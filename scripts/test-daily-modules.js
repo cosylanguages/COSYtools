@@ -220,12 +220,19 @@ async function runTests() {
     const fbBox = doc.getElementById('drill-conj-feedback');
     ok(fbBox.style.display !== 'none' && fbBox.textContent.includes('Correct'), 'Conjugation mini-drill validation works');
 
-    // Test preposition drill
+    // Test preposition drill. The drill is intentionally hidden when the day's
+    // pack has no governed preposition data, so only assert options when shown.
+    const prepDrillSection = doc.getElementById('prep-drill-section');
     const prepBtns = doc.querySelectorAll('#prep-drill-options button');
-    ok(prepBtns.length >= 2, 'Preposition drill renders choice options');
-    prepBtns[0].click();
-    const prepFb = doc.getElementById('prep-drill-feedback');
-    ok(prepFb.style.display !== 'none', 'Preposition drill displays feedback upon choice');
+    if (prepDrillSection && prepDrillSection.style.display === 'none') {
+        ok(/No (separate )?preposition/.test(doc.getElementById('prep-rule-text').textContent),
+            'Preposition drill hidden when no governed preposition data');
+    } else {
+        ok(prepBtns.length >= 2, 'Preposition drill renders choice options');
+        prepBtns[0].click();
+        const prepFb = doc.getElementById('prep-drill-feedback');
+        ok(prepFb.style.display !== 'none', 'Preposition drill displays feedback upon choice');
+    }
 
     // The strips link to the Daily page with ?lang=xx
     for (const [query, expected] of [['?lang=fr', 'fr'], ['?lang=el', 'el'], ['?lang=zz', 'en'], ['', 'en']]) {
