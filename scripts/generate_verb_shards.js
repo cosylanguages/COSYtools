@@ -1,9 +1,10 @@
 const fs = require('fs');
 const path = require('path');
 
-// Basic character mapping for Latin diacritics, Cyrillic, Greek, Armenian, Georgian
+// Character mapping for Latin diacritics, Cyrillic, Greek, Armenian, Georgian, German
 function transliterate(str) {
   const charMap = {
+    'ß':'ss','ä':'ae','ö':'oe','ü':'ue',
     'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'yo','ж':'zh','з':'z','и':'i','й':'y',
     'к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f',
     'х':'kh','ц':'ts','ч':'ch','ш':'sh','щ':'shch','ъ':'','ы':'y','ь':'','э':'e','ю':'yu','я':'ya',
