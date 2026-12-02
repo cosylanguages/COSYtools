@@ -168,9 +168,9 @@ async function runTests() {
 
     // 9. Ecosystem daily destinations: a link directory grouped by owning repository
     const dests = feed.getDailyDestinations();
-    ok(Array.isArray(dests) && dests.length === 4, 'getDailyDestinations returns one entry per owning repository (' + dests.length + ')');
+    ok(Array.isArray(dests) && dests.length === 5, 'getDailyDestinations returns one entry per owning repository (' + dests.length + ')');
     const repos = dests.map(d => d.repo);
-    ok(repos.includes('COSYdata') && repos.includes('COSYpractice') && repos.includes('COSYlanguages') && repos.includes('COSYevents'), 'the directory covers vocabulary, practice, hub and events repositories');
+    ok(repos.includes('COSYdata') && repos.includes('COSYpractice') && repos.includes('COSYlanguages') && repos.includes('COSYevents') && repos.includes('COSYplatform'), 'the directory covers vocabulary, practice, hub, events and platform repositories');
     const vocab = dests.find(d => d.repo === 'COSYdata');
     ok(/^https:\/\/cosylanguages\.github\.io\/COSYdata\//.test(vocab.url), 'vocabulary links to the COSYdata daily page');
     ok(vocab.slots.some(s => /Word of the Day/.test(s.label)) && vocab.slots.some(s => /Idiom of the Day/.test(s.label)), 'COSYdata entry lists its vocabulary slots');
@@ -207,11 +207,11 @@ async function runTests() {
 
     // The elements grid is a link directory to each owning repository's daily page.
     const destCards = doc.querySelectorAll('#elements-grid .dest-card');
-    ok(destCards.length === 4, 'Ecosystem daily destinations grid shows one card per repository (' + destCards.length + ')');
+    ok(destCards.length === 5, 'Ecosystem daily destinations grid shows one card per repository (' + destCards.length + ')');
     const gridText = doc.getElementById('elements-grid').textContent;
-    ok(/COSYdata/.test(gridText) && /COSYpractice/.test(gridText) && /COSYlanguages/.test(gridText) && /COSYevents/.test(gridText), 'Destination cards name every owning repository');
+    ok(/COSYdata/.test(gridText) && /COSYpractice/.test(gridText) && /COSYlanguages/.test(gridText) && /COSYevents/.test(gridText) && /COSYplatform/.test(gridText), 'Destination cards name every owning repository');
     const destLinks = Array.from(doc.querySelectorAll('#elements-grid .dest-card-link'));
-    ok(destLinks.length === 4 && destLinks.every(a => /^https:\/\/cosylanguages\.github\.io\//.test(a.href)), 'Every destination card links to its repository daily page');
+    ok(destLinks.length === 5 && destLinks.every(a => /^https:\/\/cosylanguages\.github\.io\//.test(a.href)), 'Every destination card links to its repository daily page');
 
     // Test mini-drill conjugation check
     const input = doc.getElementById('drill-conj-input');

@@ -89,6 +89,43 @@ test('every live element is reachable from a directory host', () => {
     }
 });
 
+console.log('Test 3b: Completion and preference state');
+const memory = new Map();
+global.localStorage = {
+    getItem: (k) => memory.has(k) ? memory.get(k) : null,
+    setItem: (k, v) => memory.set(k, String(v)),
+    removeItem: (k) => memory.delete(k)
+};
+test('marking a card done is idempotent per day', () => {
+    engine.markDone('word', '2026-12-02', true);
+    engine.markDone('word', '2026-12-02', true);
+    assert.deepStrictEqual(engine.doneIds('2026-12-02'), ['word']);
+    assert.strictEqual(engine.isDone('word', '2026-12-02'), true);
+});
+test('unmarking removes only that card', () => {
+    engine.markDone('idiom', '2026-12-02', true);
+    engine.markDone('word', '2026-12-02', false);
+    assert.deepStrictEqual(engine.doneIds('2026-12-02'), ['idiom']);
+});
+test('progress counts the requested element ids', () => {
+    const p = engine.progress(['word', 'idiom', 'verb'], '2026-12-02');
+    assert.strictEqual(p.done, 1);
+    assert.strictEqual(p.total, 3);
+    assert.strictEqual(p.percent, 33);
+});
+test('preferences round-trip', () => {
+    engine.setPrefs({ lang: 'fr', band: 'b1-b2' });
+    assert.deepStrictEqual(engine.getPrefs(), { lang: 'fr', band: 'b1-b2' });
+});
+test('tongue twister is a live platform element', () => {
+    const e = manifest.elements.find((x) => x.id === 'tongue-twister');
+    assert(e, 'tongue-twister element exists');
+    assert.strictEqual(e.owner, 'COSYplatform');
+    assert.strictEqual(e.mode, 'pool');
+    assert(e.languages.includes('en'));
+});
+
+
 console.log('Test 4: Resolvers (stubbed fetch)');
 const realFetch = global.fetch;
 function stub(routes) {

@@ -31,7 +31,8 @@
         data: 'https://cosylanguages.github.io/COSYdata',
         practice: 'https://cosylanguages.github.io/COSYpractice',
         languages: 'https://cosylanguages.github.io/COSYlanguages',
-        events: 'https://cosylanguages.github.io/COSYevents'
+        events: 'https://cosylanguages.github.io/COSYevents',
+        platform: 'https://cosylanguages.github.io/COSYplatform'
     };
 
     /**
@@ -70,11 +71,12 @@
             title: 'Daily Strip',
             icon: '🌍',
             url: `${ECOSYSTEM_BASE.languages}/`,
-            description: 'The hub daily strip: word, verb, speaking and writing prompts, and a fun fact, with level filtering.',
+            description: 'The hub daily strip: word, verb, speaking and writing prompts, a fun fact and a tongue twister, with level filtering.',
             slots: [
                 { label: 'Word & Verb', icon: '📖' },
                 { label: 'Speaking & Writing', icon: '✍️' },
-                { label: 'Fun Fact', icon: '💡' }
+                { label: 'Fun Fact', icon: '💡' },
+                { label: 'Tongue Twister', icon: '👅' }
             ]
         },
         {
@@ -88,6 +90,16 @@
                 { label: 'Today in Science', icon: '🔬' },
                 { label: 'Today in Music', icon: '🎵' },
                 { label: 'Today in Film & TV', icon: '🎬' }
+            ]
+        },
+        {
+            repo: 'COSYplatform',
+            title: 'Tongue Twister & Pronunciation',
+            icon: '👅',
+            url: `${ECOSYSTEM_BASE.platform}/profile.html`,
+            description: 'A level-aware tongue twister on your student profile, with a listen-and-repeat warm-up.',
+            slots: [
+                { label: 'Tongue Twister of the Day', icon: '👅' }
             ]
         }
     ];

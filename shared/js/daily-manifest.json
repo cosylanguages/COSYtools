@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "bands": [
     "a0-a1",
     "a2",
@@ -227,8 +227,8 @@
         "ai_allowed": false
       },
       "render": {
-        "host": "COSYdata",
-        "route": "/"
+        "host": "COSYtools",
+        "route": "/practice/daily/"
       },
       "notes": "drilled in COSYtools"
     },
@@ -262,8 +262,8 @@
         "ai_allowed": false
       },
       "render": {
-        "host": "COSYdata",
-        "route": "/"
+        "host": "COSYtools",
+        "route": "/practice/daily/"
       },
       "notes": "drilled in COSYtools"
     },
@@ -294,8 +294,8 @@
         "ai_allowed": false
       },
       "render": {
-        "host": "COSYdata",
-        "route": "/"
+        "host": "COSYtools",
+        "route": "/practice/daily/"
       },
       "notes": "English only"
     },
@@ -481,6 +481,42 @@
         "route": "/"
       },
       "notes": "single day file rebuilt at 04:00 UTC; client compares in UTC"
+    },
+    {
+      "id": "tongue-twister",
+      "title": "Tongue Twister of the Day",
+      "icon": "👅",
+      "owner": "COSYplatform",
+      "mode": "pool",
+      "status": "live",
+      "url": "https://cosylanguages.github.io/COSYplatform/data/daily/{lang}/tongue-twister.json",
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "ru",
+        "el"
+      ],
+      "bands": [
+        "a0-a1",
+        "a2",
+        "b1-b2",
+        "c1-c2"
+      ],
+      "task": {
+        "prep_seconds": 0,
+        "work_seconds": 60,
+        "output": "spoken"
+      },
+      "rules": {
+        "research_allowed": false,
+        "ai_allowed": false
+      },
+      "render": {
+        "host": "COSYplatform",
+        "route": "/profile.html"
+      },
+      "notes": "Pronunciation warm-up on the student profile; level follows the student's course level."
     },
     {
       "id": "conjugation-drill",
@@ -876,13 +912,14 @@
       "icon": "🌍",
       "title": "Daily Strip",
       "url": "https://cosylanguages.github.io/COSYlanguages/",
-      "description": "The hub daily strip: word, verb, speaking and writing prompts, and a fun fact, with level filtering.",
+      "description": "The hub daily strip: word, verb, speaking and writing prompts, a fun fact and a tongue twister, with level filtering.",
       "slots": [
         "word",
         "verb",
         "speaking",
         "writing",
-        "fact"
+        "fact",
+        "tongue-twister"
       ]
     },
     {
@@ -916,6 +953,17 @@
       "slots": [
         "conjugation-drill",
         "preposition-drill"
+      ]
+    },
+    {
+      "key": "platform",
+      "repo": "COSYplatform",
+      "icon": "👅",
+      "title": "Tongue Twister & Pronunciation",
+      "url": "https://cosylanguages.github.io/COSYplatform/profile.html",
+      "description": "A level-aware tongue twister on your student profile, with a listen-and-repeat warm-up.",
+      "slots": [
+        "tongue-twister"
       ]
     }
   ]
