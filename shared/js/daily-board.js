@@ -172,6 +172,7 @@
         var tip = card.tip || e.tip || '';
         var done = engine.isDone(card.element, state.dateKey);
         var url = ownerUrl(card);
+        var linkOwner = (card.render && card.render.host) || card.owner || '';
         var speech = [headword, body].filter(Boolean).join('. ').slice(0, 500);
         return '<article class="daily-card' + (done ? ' is-done' : '') + '" data-element="' + attr(card.element) + '" data-level="' + attr(level) + '">' +
             '<div class="daily-card-top">' +
@@ -190,7 +191,7 @@
             '<div class="daily-card-actions">' +
                 (speech ? '<button type="button" class="daily-card-btn" data-listen data-speak="' + attr(speech) + '">🔊 ' + esc(t.listen) + '</button>' : '') +
                 '<button type="button" class="daily-card-btn daily-card-done" data-done aria-pressed="' + String(done) + '">' + (done ? '✓ ' + esc(t.done) : '○ ' + esc(t.markDone)) + '</button>' +
-                (url ? '<a class="daily-card-link" href="' + attr(url) + '" target="_blank" rel="noopener">' + esc(t.open) + ' ' + esc(card.owner || '') + ' ↗</a>' : '') +
+                (url ? '<a class="daily-card-link" href="' + attr(url) + '" target="_blank" rel="noopener">' + esc(t.open) + ' ' + esc(linkOwner) + ' ↗</a>' : '') +
             '</div>' +
         '</article>';
     }
