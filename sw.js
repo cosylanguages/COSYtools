@@ -67,6 +67,7 @@ const PRECACHE_URLS = [
   './shared/engines/srs-store.js',
   './shared/styles/reference.css',
   './shared/assets/logo.png',
+  './shared/images/cosylanguages-192.png',
   './shared/images/cosylanguages.png',
   './shared/vendor/ecosystem-strip.css',
   './shared/vendor/ecosystem-strip.js',
