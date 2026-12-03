@@ -1,5 +1,5 @@
 /**
- * Automated test suite for COSYDailyFeed and practice/daily/index.html.
+ * Automated test suite for COSYDailyFeed and the COSYtools hub daily element.
  */
 require('./lib/ignore-closed-window-errors');
 const http = require('http');
@@ -20,7 +20,22 @@ const ok = (c, m) => {
     }
 };
 
+const DAILY_FIXTURE = `<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="/shared/css/daily-board.css"></head>
+<body>
+<div data-daily-tools data-lang="en" data-band="b1-b2"></div>
+<script src="/shared/js/daily-engine.js"></script>
+<script src="/shared/js/daily-feed.js"></script>
+<script src="/shared/js/daily-tools.js"></script>
+</body>
+</html>`;
+
 const server = http.createServer((req, res) => {
+    if (req.url.split('?')[0] === '/__daily-tools-fixture.html') {
+        res.setHeader('content-type', 'text/html');
+        return res.end(DAILY_FIXTURE);
+    }
     const filePath = path.join(root, decodeURIComponent(req.url.split('?')[0]));
     if (!fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
         res.statusCode = 404;
@@ -180,146 +195,100 @@ async function runTests() {
     ok(typeof feed.getDailyElements === 'undefined' && typeof feed.DAILY_ELEMENT_SOURCES === 'undefined', 'content-consolidation API is gone (no duplicated daily content)');
 
 
-    console.log('\n--- Testing practice/daily/index.html Behaviour in JSDOM ---');
-    const errs = [];
-    const vc = new VirtualConsole();
-    vc.on('jsdomError', e => errs.push(e.message));
+    console.log('\n--- Testing the self-contained daily element in JSDOM ---');
 
-    const dom = await JSDOM.fromURL(`http://localhost:${server.address().port}/practice/daily/index.html`, {
-        runScripts: 'dangerously',
-        resources: 'usable',
-        pretendToBeVisual: true,
-        virtualConsole: vc,
-        beforeParse(win) {
-            win.fetch = u => fetch(new URL(u, win.location.href).href);
+    ok(!fs.existsSync(path.join(root, 'practice/daily/index.html')), 'the separate daily page is gone');
+
+    const mockDailyFetch = async (input) => {
+        const url = String(input);
+        const json = (body) => ({ ok: true, json: async () => body });
+        const verb = { id: 'en:get:verb', word: 'get', level: 'A1', definition: 'to receive or obtain something', example: 'I get a gift today.', transcription: '/ɡet/' };
+        const prep = { id: 'en:get:verb', word: 'get', level: 'A1', definition: 'to receive or obtain something', example: 'How do you get to the train station?', preposition: 'to', prepositions: ['to'], pattern: 'get to [place]' };
+        const phrasal = { id: 'en:splash-out:verb', word: 'splash out', definition: 'To spend money freely or extravagantly on something special.', example: 'On our anniversary night, we decided to splash out on a luxury suite.', transcription: '/splæʃ aʊt/' };
+        if (/\/COSYdata\/daily\/en\/calendar\/verb\//.test(url)) return json({ days: { '2026-12-03': { B1: verb, B2: verb } } });
+        if (/\/COSYdata\/daily\/en\/calendar\/verb-prep\//.test(url)) return json({ days: { '2026-12-03': { B1: prep, B2: prep } } });
+        if (/\/COSYdata\/daily\/en\/calendar\/phrasal-verb\//.test(url)) return json({ days: { '2026-12-03': { B1: phrasal, B2: phrasal } } });
+        if (/\/tools\/en\/irregular-verbs\/data\/verbs\.json$/.test(url)) return json({ get: { base: 'get', past_simple: 'got', past_participle: 'gotten', third_person_singular: 'gets', level: 'A1', definition: 'to receive or obtain something' } });
+        if (/\/tools\/en\/verb-prep\/data\/verbs\.json$/.test(url)) return json({ get: { verb: 'get', prepositions: ['to'], pattern: 'get to [place]', level: 'A1', definition: 'to receive or obtain something', examples: ['How do you get to the train station?'] } });
+        return { ok: false, status: 404, json: async () => null };
+    };
+
+    const dailyDom = async (query) => {
+        const errs = [];
+        const vc = new VirtualConsole();
+        vc.on('jsdomError', (e) => errs.push(e.message));
+        const dom = await JSDOM.fromURL(`http://localhost:${server.address().port}/__daily-tools-fixture.html${query}`, {
+            runScripts: 'dangerously', resources: 'usable', pretendToBeVisual: true, virtualConsole: vc,
+            beforeParse(win) { win.fetch = mockDailyFetch; }
+        });
+        const start = Date.now();
+        while (Date.now() - start < 3000) {
+            if (dom.window.document.querySelector('[data-daily-check-forms]') || dom.window.document.querySelector('.daily-board-empty')) break;
+            await sleep(25);
         }
-    });
+        return { dom, doc: dom.window.document, errs };
+    };
 
-    await sleep(800);
-    const doc = dom.window.document;
-
-    ok(pageErrors(errs).length === 0, 'No script errors on daily page: ' + pageErrors(errs).join('|'));
-    ok(doc.getElementById('card-conjugation'), 'Conjugation card rendered');
-    ok(doc.getElementById('card-preposition'), 'Preposition card rendered');
-    ok(doc.getElementById('link-conversation').href.includes('COSYlanguages/?date='), 'Conversation ecosystem button rendered');
-    ok(doc.getElementById('link-practice').href.includes('COSYpractice/?verb='), 'Practice ecosystem button rendered');
-    ok(doc.getElementById('card-elements') && doc.getElementById('elements-grid'), 'Ecosystem daily elements card rendered');
-
-    // The elements grid is a link directory to each owning repository's daily page.
-    const destCards = doc.querySelectorAll('#elements-grid .dest-card');
-    ok(destCards.length === 5, 'Ecosystem daily destinations grid shows one card per repository (' + destCards.length + ')');
-    const gridText = doc.getElementById('elements-grid').textContent;
-    ok(/COSYdata/.test(gridText) && /COSYpractice/.test(gridText) && /COSYlanguages/.test(gridText) && /COSYevents/.test(gridText) && /COSYplatform/.test(gridText), 'Destination cards name every owning repository');
-    const destLinks = Array.from(doc.querySelectorAll('#elements-grid .dest-card-link'));
-    ok(destLinks.length === 5 && destLinks.every(a => /^https:\/\/cosylanguages\.github\.io\//.test(a.href)), 'Every destination card links to its repository daily page');
-
-    // Test mini-drill conjugation check
-    const input = doc.getElementById('drill-conj-input');
-    input.value = dom.window.expectedConjugationForm;
-    doc.querySelector('#card-conjugation button').click();
-    const fbBox = doc.getElementById('drill-conj-feedback');
-    ok(fbBox.style.display !== 'none' && fbBox.textContent.includes('Correct'), 'Conjugation mini-drill validation works');
-
-    // Test preposition drill. The drill is intentionally hidden when the day's
-    // pack has no governed preposition data, so only assert options when shown.
-    const prepDrillSection = doc.getElementById('prep-drill-section');
-    const prepBtns = doc.querySelectorAll('#prep-drill-options button');
-    if (prepDrillSection && prepDrillSection.style.display === 'none') {
-        ok(/No (separate )?preposition/.test(doc.getElementById('prep-rule-text').textContent),
-            'Preposition drill hidden when no governed preposition data');
-    } else {
-        ok(prepBtns.length >= 2, 'Preposition drill renders choice options');
-        prepBtns[0].click();
-        const prepFb = doc.getElementById('prep-drill-feedback');
-        ok(prepFb.style.display !== 'none', 'Preposition drill displays feedback upon choice');
-    }
-
-    // The strips link to the Daily page with ?lang=xx
-    for (const [query, expected] of [['?lang=fr', 'fr'], ['?lang=el', 'el'], ['?lang=zz', 'en'], ['', 'en']]) {
-        const langErrs = [];
-        const lvc = new VirtualConsole();
-        lvc.on('jsdomError', e => langErrs.push(e.message));
-        const ldom = await JSDOM.fromURL(`http://localhost:${server.address().port}/practice/daily/index.html${query}`, {
-            runScripts: 'dangerously', resources: 'usable', pretendToBeVisual: true, virtualConsole: lvc,
-            beforeParse(win) { win.fetch = u => fetch(new URL(u, win.location.href).href); }
-        });
-        await sleep(800);
-        const sel = ldom.window.document.getElementById('daily-language-select');
-        ok(sel.value === expected && ldom.window.currentLang === expected, `Daily page opens in '${expected}' for "${query}"`);
-        ok(pageErrors(langErrs).length === 0, `No script errors for "${query}": ` + pageErrors(langErrs).join('|'));
-        ldom.window.close();
-    }
-
-    // German must show the full tense set (the old generic matcher showed only the future).
     {
-        const deErrs = [];
-        const deVc = new VirtualConsole();
-        deVc.on('jsdomError', e => deErrs.push(e.message));
-        const deDom = await JSDOM.fromURL(`http://localhost:${server.address().port}/practice/daily/index.html?lang=de&level=B1`, {
-            runScripts: 'dangerously', resources: 'usable', pretendToBeVisual: true, virtualConsole: deVc,
-            beforeParse(win) { win.fetch = u => fetch(new URL(u, win.location.href).href); }
-        });
-        await sleep(900);
-        const deDoc = deDom.window.document;
-        const blocks = deDoc.querySelectorAll('#tenses-container .tense-block');
-        ok(blocks.length >= 3, `German conjugation shows present/past/perfect blocks (${blocks.length})`);
-        ok(/present/.test(deDoc.getElementById('tenses-container').textContent.toLowerCase()), 'German conjugation has a present block');
-        ok(deDom.window.expectedConjugationForm && deDom.window.expectedConjugationForm !== deDom.window.currentPack.lemma,
-            'German mini-drill expects a conjugated form, not the infinitive');
-        ok(pageErrors(deErrs).length === 0, 'No script errors on the German daily page: ' + pageErrors(deErrs).join('|'));
-        deDom.window.close();
+        const { dom, doc, errs } = await dailyDom('?date=2026-12-03&lang=en&band=b1-b2');
+        ok(pageErrors(errs).length === 0, 'No script errors in the daily element: ' + pageErrors(errs).join('|'));
+        ok(doc.querySelector('[data-daily-tools]'), 'Daily element mounted');
+        ok(doc.querySelectorAll('[data-daily-tab]').length === 3, 'Three daily exercise tabs rendered');
+        ok(doc.querySelector('[data-daily-tab="verb"]').getAttribute('aria-selected') === 'true', 'Verb forms tab is active by default');
+        const formInputs = doc.querySelectorAll('[data-daily-form]');
+        ok(formInputs.length === 2, 'Verb card asks for both past simple and past participle');
+        ok(/past simple and past participle/.test(doc.querySelector('.daily-tool-prompt').textContent), 'Verb prompt names both forms');
+        formInputs[0].value = 'got';
+        formInputs[1].value = 'gotten';
+        doc.querySelector('[data-daily-check-forms]').click();
+        ok(/Correct/.test(doc.querySelector('[data-daily-feedback]').textContent), 'Verb form check accepts got / gotten');
+        ok(!doc.querySelector('[data-daily-forms]').hidden, 'Verb forms are revealed after checking');
+        ok(/got/.test(doc.querySelector('[data-daily-forms]').textContent), 'The revealed forms include the correct past forms');
+
+        doc.querySelector('[data-daily-tab="verb-prep"]').click();
+        const prepChoices = Array.from(doc.querySelectorAll('[data-daily-choice]'));
+        ok(prepChoices.length >= 2, 'Preposition card renders choice buttons');
+        const toChoice = prepChoices.find((button) => button.textContent.trim() === 'to');
+        ok(!!toChoice, 'Preposition choices include the correct preposition');
+        toChoice.click();
+        ok(/Correct/.test(doc.querySelector('[data-daily-feedback]').textContent), 'Preposition choice is checked');
+        ok(/How do you get to the train station/.test(doc.querySelector('[data-daily-answer]').textContent), 'Preposition answer is revealed after the choice');
+
+        doc.querySelector('[data-daily-tab="phrasal-verb"]').click();
+        const particleChoices = Array.from(doc.querySelectorAll('[data-daily-choice]'));
+        ok(particleChoices.length >= 2, 'Phrasal verb card renders particle choices');
+        const outChoice = particleChoices.find((button) => button.textContent.trim() === 'out');
+        ok(!!outChoice, 'Phrasal choices include the correct particle');
+        outChoice.click();
+        ok(/Correct/.test(doc.querySelector('[data-daily-feedback]').textContent), 'Phrasal particle is checked');
+
+        doc.querySelector('[data-daily-done]').click();
+        ok(/1\/3/.test(doc.querySelector('[data-daily-progress-text]').textContent), 'Mark done updates progress');
+        doc.querySelector('[data-daily-tab="verb"]').click();
+        doc.querySelector('[data-daily-done]').click();
+        doc.querySelector('[data-daily-tab="verb-prep"]').click();
+        doc.querySelector('[data-daily-done]').click();
+        ok(/3\/3/.test(doc.querySelector('[data-daily-progress-text]').textContent), 'All three exercises complete');
+        ok(!doc.querySelector('a[href*="practice/daily"]'), 'No link to a separate daily page');
+        ok(!/Open in COSYtools/.test(doc.body.textContent), 'Cards do not link out to a separate daily page');
+        dom.window.close();
     }
 
-    // Spanish must show the imperfect and perfect as separate blocks, not the imperfect twice.
     {
-        const esErrs = [];
-        const esVc = new VirtualConsole();
-        esVc.on('jsdomError', e => esErrs.push(e.message));
-        const esDom = await JSDOM.fromURL(`http://localhost:${server.address().port}/practice/daily/index.html?lang=es&level=B1`, {
-            runScripts: 'dangerously', resources: 'usable', pretendToBeVisual: true, virtualConsole: esVc,
-            beforeParse(win) { win.fetch = u => fetch(new URL(u, win.location.href).href); }
+        const errs = [];
+        const vc = new VirtualConsole();
+        vc.on('jsdomError', (e) => errs.push(e.message));
+        const dom = await JSDOM.fromURL(`http://localhost:${server.address().port}/__daily-tools-fixture.html?date=2026-12-03&lang=fr&band=b1-b2`, {
+            runScripts: 'dangerously', resources: 'usable', pretendToBeVisual: true, virtualConsole: vc,
+            beforeParse(win) { win.fetch = mockDailyFetch; }
         });
-        await sleep(900);
-        const esText = esDom.window.document.getElementById('tenses-container').textContent.toLowerCase();
-        ok(/imperfect/.test(esText) && /perfect/.test(esText), 'Spanish shows separate imperfect and perfect blocks');
-        const esPack = esDom.window.currentPack;
-        ok(esPack && esPack.keyTenses && esPack.keyTenses.past && esPack.keyTenses.perfect && esPack.keyTenses.past[0] !== esPack.keyTenses.perfect[0],
-            'Spanish past and perfect are different forms');
-        ok(pageErrors(esErrs).length === 0, 'No script errors on the Spanish daily page: ' + pageErrors(esErrs).join('|'));
-        esDom.window.close();
-    }
-
-    // A language with conjugation data but no preposition data must hide the drill, not fall back to English.
-    {
-        const ptErrs = [];
-        const ptVc = new VirtualConsole();
-        ptVc.on('jsdomError', e => ptErrs.push(e.message));
-        const ptDom = await JSDOM.fromURL(`http://localhost:${server.address().port}/practice/daily/index.html?lang=pt&level=B1`, {
-            runScripts: 'dangerously', resources: 'usable', pretendToBeVisual: true, virtualConsole: ptVc,
-            beforeParse(win) { win.fetch = u => fetch(new URL(u, win.location.href).href); }
-        });
-        await sleep(900);
-        const ptDoc = ptDom.window.document;
-        const drill = ptDoc.getElementById('prep-drill-section');
-        ok(drill && drill.style.display === 'none', 'Portuguese hides the preposition drill when there is no governance data');
-        ok(/No separate preposition|No preposition data/.test(ptDoc.getElementById('prep-rule-text').textContent),
-            'Portuguese explains that there is no preposition data');
-        ok(!/We depend on daily language practice/.test(ptDoc.body.textContent), 'Portuguese never shows the English fallback example');
-        ok(pageErrors(ptErrs).length === 0, 'No script errors on the Portuguese daily page: ' + pageErrors(ptErrs).join('|'));
-        ptDom.window.close();
-    }
-
-    // ?level= selects the CEFR level used to pick the daily cards
-    for (const [query, expected] of [['?level=B2', 'B2'], ['?level=zz', 'B1'], ['', 'B1']]) {
-        const lvc = new VirtualConsole();
-        const ldom = await JSDOM.fromURL(`http://localhost:${server.address().port}/practice/daily/index.html${query}`, {
-            runScripts: 'dangerously', resources: 'usable', pretendToBeVisual: true, virtualConsole: lvc,
-            beforeParse(win) { win.fetch = u => fetch(new URL(u, win.location.href).href); }
-        });
-        await sleep(800);
-        const levelSel = ldom.window.document.getElementById('daily-level-select');
-        ok(levelSel.value === expected && ldom.window.currentLevel === expected, `Daily page uses level '${expected}' for "${query}"`);
-        ldom.window.close();
+        await sleep(350);
+        const doc = dom.window.document;
+        ok(doc.querySelector('[data-daily-lang]').value === 'fr', 'Practice language can be French');
+        ok(/Language/.test(doc.querySelector('.daily-board-controls').textContent), 'Daily chrome stays in the interface language');
+        ok(!/Langue/.test(doc.querySelector('.daily-board-controls').textContent), 'Daily chrome does not follow the practice language');
+        ok(pageErrors(errs).length === 0, 'No script errors when practising French from an English hub');
+        dom.window.close();
     }
 
     server.close();

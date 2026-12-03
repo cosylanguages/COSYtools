@@ -31,7 +31,7 @@
     <link rel="stylesheet" href="shared/css/tools.css">
     <link rel="stylesheet" href="shared/styles/reference.css">
     <link rel="stylesheet" href="shared/css/hub.css">
-    <link rel="stylesheet" href="shared/css/daily-board.css">
+    <link rel="stylesheet" href="shared/css/daily-board.css?v=20261203-5">
     <link rel="stylesheet" href="shared/css/hero.css">
 
     <script src="shared/js/shell.js" defer></script>
@@ -116,17 +116,15 @@
 
       <div class="page" style="max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;">
 
-        <!-- Daily board: the three verb exercises COSYtools owns: forms, verb + preposition and phrasal verbs -->
+        <!-- Daily element: the three verb exercises COSYtools owns, drilled in place.
+             No separate daily page: this is the daily practice surface. -->
         <section id="daily" class="daily-home-section" aria-label="Today's verb practice on COSYtools">
-          <div data-daily-board
-               data-theme="hub"
+          <div data-daily-tools
                data-lang="en"
                data-band="b1-b2"
                data-elements="verb,verb-prep,phrasal-verb"
                data-title="Today on COSYtools"
-               data-subtitle="Three short daily verb exercises: forms, verb + preposition and phrasal verbs. Each card opens the full drill in COSYtools."
-               data-group-title="Daily verb practice"></div>
-          <p class="daily-home-link"><a href="practice/daily/index.html">Open the full daily practice page →</a></p>
+               data-subtitle="Three short daily verb exercises: forms, verb + preposition and phrasal verbs."></div>
         </section>
 
         <!-- Filter Bar -->
@@ -273,20 +271,6 @@
                 </div>
                 <div class="engine-cta-btn">
                     <span data-i18n="btn_view_declensions">▶ View Noun Declensions</span>
-                </div>
-            </a>
-
-            <!-- Daily Practice: Verb Conjugation & Prepositions -->
-            <a href="practice/daily/index.html" class="ref-card" data-search="daily verb conjugation preposition governance practice drills word of the day phrasal verb idiom speaking writing fun fact spotlight ecosystem links">
-                <div>
-                    <div class="ref-card-header">
-                        <span class="ref-card-icon"><span class="cosy-icon icon-calendar" aria-hidden="true">📅</span></span>
-                        <h2 class="ref-card-title">Daily Verb &amp; Preposition</h2>
-                    </div>
-                    <p class="ref-card-desc">Featured verb conjugation and case governance drills, plus links to every daily element across the COSY ecosystem: word, phrasal verb, idiom, speaking and writing prompts, fun fact, and cultural spotlights.</p>
-                </div>
-                <div class="engine-cta-btn">
-                    <span>▶ Launch Daily Practice</span>
                 </div>
             </a>
 
@@ -948,8 +932,9 @@
     <p><small>© COSYlanguages. Open language reference tools.</small></p>
   </div>
 </footer>
-  <script src="shared/js/daily-engine.js?v=20261203-1" defer></script>
-  <script src="shared/js/daily-board.js?v=20261203-1" defer></script>
+  <script src="shared/js/daily-engine.js?v=20261203-5" defer></script>
+  <script src="shared/js/daily-feed.js?v=20261203-5" defer></script>
+  <script src="shared/js/daily-tools.js?v=20261203-5" defer></script>
   <script src="shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>

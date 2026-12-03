@@ -197,7 +197,8 @@
 }
 .daily-card-icon { font-size: 1.35rem; line-height: 1; }
 .daily-card-heading { min-width: 0; flex: 1; }
-.daily-card-heading h4 { margin: 0; font-size: .98rem; line-height: 1.25; color: var(--db-ink); }
+.daily-card-heading h4,
+.daily-card-heading h3 { margin: 0; font-size: .98rem; line-height: 1.25; color: var(--db-ink); }
 .daily-card-heading p { margin: .18rem 0 0; font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--db-muted); }
 .daily-card-level {
     flex: none;
@@ -325,4 +326,219 @@ body.theme-dark .daily-board,
     .daily-board-controls, .daily-card-actions, .daily-board-progress { display: none !important; }
     .daily-board { background: #fff; color: #000; box-shadow: none; }
     .daily-card { break-inside: avoid; box-shadow: none; }
+}
+
+/* ---- Self-contained daily exercises on the COSYtools hub ----
+   One tab at a time, with the answer hidden until the learner checks it. */
+.daily-tool-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+    max-width: 860px;
+    margin: 0 auto 1rem;
+    padding: .35rem;
+    background: var(--db-surface-2);
+    border: 1px solid var(--db-border);
+    border-radius: 14px;
+}
+.daily-tool-tab {
+    flex: 1 1 0;
+    min-width: 160px;
+    font: inherit;
+    font-size: .82rem;
+    font-weight: 800;
+    padding: .62rem .7rem;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--db-ink);
+    cursor: pointer;
+    text-align: center;
+}
+.daily-tool-tab:hover { border-color: var(--db-accent); }
+.daily-tool-tab[aria-selected="true"] {
+    background: var(--db-accent);
+    border-color: var(--db-accent);
+    color: var(--cosy-on-signal, #06201F);
+}
+.daily-tool-tab.is-done::after {
+    content: '✓';
+    margin-left: .3rem;
+    font-weight: 900;
+}
+.daily-tool-tab:focus-visible {
+    outline: 3px solid var(--db-accent);
+    outline-offset: 2px;
+}
+.daily-tool-panel { margin-top: .2rem; }
+.daily-tool-panel .daily-card { max-width: 860px; margin: 0 auto; }
+.daily-tool-panel .daily-card:hover { transform: none; }
+.daily-tool-card .daily-card-done[aria-pressed="true"] { color: var(--cosy-on-signal, #06201F); }
+
+.daily-tool-exercise {
+    margin-top: .9rem;
+    padding: .9rem;
+    border: 1px dashed var(--db-border);
+    border-radius: 12px;
+    background: var(--db-surface-2);
+}
+.daily-tool-prompt {
+    margin: 0 0 .55rem;
+    font-size: .9rem;
+    line-height: 1.5;
+    font-weight: 700;
+    color: var(--db-ink);
+}
+.daily-tool-base {
+    margin: 0 0 .55rem;
+    font-size: .82rem;
+    color: var(--db-muted);
+}
+.daily-tool-example {
+    margin: .55rem 0 0;
+    font-size: .9rem;
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--db-muted);
+}
+.daily-tool-input-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .55rem;
+    margin-bottom: .65rem;
+}
+.daily-tool-field {
+    display: flex;
+    flex: 1 1 9rem;
+    flex-direction: column;
+    gap: .22rem;
+    min-width: 0;
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--db-muted);
+}
+.daily-tool-input {
+    width: 100%;
+    padding: .58rem .7rem;
+    border: 1px solid var(--db-border);
+    border-radius: 9px;
+    background: var(--db-surface);
+    color: var(--db-ink);
+    font: inherit;
+    font-size: .95rem;
+}
+.daily-tool-input:focus-visible,
+.daily-tool-check:focus-visible,
+.daily-tool-choice:focus-visible {
+    outline: 3px solid var(--db-accent);
+    outline-offset: 2px;
+}
+.daily-tool-check {
+    font: inherit;
+    font-size: .82rem;
+    font-weight: 800;
+    padding: .55rem .85rem;
+    border: 1px solid var(--db-accent);
+    border-radius: 9px;
+    background: var(--db-accent);
+    color: var(--cosy-on-signal, #06201F);
+    cursor: pointer;
+}
+.daily-tool-check:hover { filter: brightness(.97); }
+.daily-tool-choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+}
+.daily-tool-choice {
+    min-height: 2.5rem;
+    font: inherit;
+    font-size: .86rem;
+    font-weight: 700;
+    padding: .5rem .8rem;
+    border: 1px solid var(--db-border);
+    border-radius: 9px;
+    background: var(--db-surface);
+    color: var(--db-ink);
+    cursor: pointer;
+}
+.daily-tool-choice:hover:not(:disabled) { border-color: var(--db-accent); }
+.daily-tool-choice:disabled { cursor: default; opacity: .86; }
+.daily-tool-choice.is-correct {
+    background: var(--cosy-semantic-success-light, #E5F4EC);
+    border-color: var(--cosy-semantic-success, #416B49);
+    color: var(--cosy-ink-green, #2F6B3F);
+    opacity: 1;
+}
+.daily-tool-choice.is-wrong {
+    background: var(--cosy-semantic-error-light, #FCEBEB);
+    border-color: var(--cosy-semantic-error, #A32D2D);
+    color: var(--cosy-semantic-error, #A32D2D);
+    opacity: 1;
+}
+.daily-tool-feedback {
+    margin: .6rem 0 0;
+    padding: .5rem .65rem;
+    border-radius: 9px;
+    font-size: .84rem;
+    font-weight: 700;
+    line-height: 1.45;
+}
+.daily-tool-feedback:empty { display: none; }
+.daily-tool-feedback.is-correct {
+    background: var(--cosy-semantic-success-light, #E5F4EC);
+    color: var(--cosy-ink-green, #2F6B3F);
+}
+.daily-tool-feedback.is-wrong {
+    background: var(--cosy-semantic-error-light, #FCEBEB);
+    color: var(--cosy-semantic-error, #A32D2D);
+}
+.daily-tool-forms[hidden],
+.daily-tool-answer[hidden] { display: none; }
+.daily-tool-forms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+    margin-top: .6rem;
+}
+.daily-tool-form {
+    font-size: .74rem;
+    line-height: 1.35;
+    padding: .26rem .5rem;
+    border: 1px solid var(--db-border);
+    border-radius: 8px;
+    background: var(--db-surface);
+    color: var(--db-ink);
+}
+.daily-tool-form span {
+    font-weight: 800;
+    color: var(--db-accent-ink);
+    text-transform: uppercase;
+    letter-spacing: .05em;
+}
+.daily-tool-answer {
+    margin: .6rem 0 0;
+    padding: .5rem .65rem;
+    border-left: 3px solid var(--db-accent);
+    border-radius: 0 8px 8px 0;
+    background: var(--db-accent-soft);
+    color: var(--db-ink);
+    font-size: .84rem;
+    line-height: 1.45;
+}
+.daily-tool-empty {
+    margin: .7rem 0 0;
+    padding: .6rem .7rem;
+    border: 1px dashed var(--db-border);
+    border-radius: 9px;
+    color: var(--db-muted);
+    font-size: .85rem;
+    line-height: 1.5;
+}
+@media (max-width: 640px) {
+    .daily-tool-tab { flex-basis: 100%; min-width: 0; }
+    .daily-tool-input-row { flex-direction: column; }
+    .daily-tool-check { width: 100%; }
 }

@@ -46,7 +46,7 @@
         COSYdata: 'https://cosylanguages.github.io/COSYdata/',
         COSYpractice: 'https://cosylanguages.github.io/COSYpractice/#daily-challenge',
         COSYevents: 'https://cosylanguages.github.io/COSYevents/',
-        COSYtools: 'https://cosylanguages.github.io/COSYtools/practice/daily/',
+        COSYtools: 'https://cosylanguages.github.io/COSYtools/#daily',
         COSYplatform: 'https://cosylanguages.github.io/COSYplatform/profile.html'
     };
 

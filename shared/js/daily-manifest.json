@@ -228,7 +228,7 @@
       },
       "render": {
         "host": "COSYtools",
-        "route": "/practice/daily/"
+        "route": "/#daily"
       },
       "notes": "drilled in COSYtools"
     },
@@ -263,7 +263,7 @@
       },
       "render": {
         "host": "COSYtools",
-        "route": "/practice/daily/"
+        "route": "/#daily"
       },
       "notes": "drilled in COSYtools"
     },
@@ -295,7 +295,7 @@
       },
       "render": {
         "host": "COSYtools",
-        "route": "/practice/daily/"
+        "route": "/#daily"
       },
       "notes": "English only"
     },
@@ -526,7 +526,7 @@
       "mode": "derived",
       "status": "live",
       "parent": "verb",
-      "url": "https://cosylanguages.github.io/COSYtools/practice/daily/",
+      "url": "https://cosylanguages.github.io/COSYtools/#daily",
       "languages": [
         "en",
         "fr",
@@ -552,7 +552,7 @@
       },
       "render": {
         "host": "COSYtools",
-        "route": "/practice/daily/"
+        "route": "/#daily"
       },
       "notes": "conjugate today's verb at the chosen band"
     },
@@ -564,7 +564,7 @@
       "mode": "derived",
       "status": "live",
       "parent": "verb-prep",
-      "url": "https://cosylanguages.github.io/COSYtools/practice/daily/",
+      "url": "https://cosylanguages.github.io/COSYtools/#daily",
       "languages": [
         "en",
         "fr",
@@ -588,7 +588,7 @@
       },
       "render": {
         "host": "COSYtools",
-        "route": "/practice/daily/"
+        "route": "/#daily"
       },
       "notes": "guess the preposition for today's verb"
     },
@@ -912,14 +912,13 @@
       "icon": "🌍",
       "title": "Daily Strip",
       "url": "https://cosylanguages.github.io/COSYlanguages/",
-      "description": "The hub daily strip: word, verb, speaking and writing prompts, a fun fact and a tongue twister, with level filtering.",
+      "description": "The hub daily strip: word, verb, speaking and writing prompts and a fun fact, with level filtering.",
       "slots": [
         "word",
         "verb",
         "speaking",
         "writing",
-        "fact",
-        "tongue-twister"
+        "fact"
       ]
     },
     {
@@ -948,7 +947,7 @@
       "repo": "COSYtools",
       "icon": "🛠️",
       "title": "Daily Drills",
-      "url": "https://cosylanguages.github.io/COSYtools/practice/daily/",
+      "url": "https://cosylanguages.github.io/COSYtools/#daily",
       "description": "Drill today's verb conjugation and guess the preposition, tuned to the vocabulary of the day.",
       "slots": [
         "conjugation-drill",

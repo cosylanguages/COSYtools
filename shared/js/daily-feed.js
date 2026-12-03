@@ -71,12 +71,11 @@
             title: 'Daily Strip',
             icon: '🌍',
             url: `${ECOSYSTEM_BASE.languages}/`,
-            description: 'The hub daily strip: word, verb, speaking and writing prompts, a fun fact and a tongue twister, with level filtering.',
+            description: 'The hub daily strip: word, verb, speaking and writing prompts and a fun fact, with level filtering.',
             slots: [
                 { label: 'Word & Verb', icon: '📖' },
                 { label: 'Speaking & Writing', icon: '✍️' },
-                { label: 'Fun Fact', icon: '💡' },
-                { label: 'Tongue Twister', icon: '👅' }
+                { label: 'Fun Fact', icon: '💡' }
             ]
         },
         {

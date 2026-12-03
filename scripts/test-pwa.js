@@ -52,7 +52,8 @@ for (const file of manifests) {
   assert.ok(m.icons.some((i) => i.purpose === 'maskable' && i.sizes === '512x512'), `${rel}: needs a 512 maskable icon`);
   assert.ok(fs.existsSync(path.resolve(path.dirname(file), m.start_url)), `${rel}: start_url does not exist`);
   for (const s of m.shortcuts || []) {
-    assert.ok(fs.existsSync(path.resolve(path.dirname(file), s.url, s.url.endsWith('/') ? 'index.html' : '')), `${rel}: shortcut ${s.url} does not exist`);
+    const shortcutPath = s.url.split('#')[0];
+    assert.ok(fs.existsSync(path.resolve(path.dirname(file), shortcutPath, shortcutPath.endsWith('/') ? 'index.html' : '')), `${rel}: shortcut ${s.url} does not exist`);
   }
 }
 ok(`${manifests.length} manifests: icons exist, sizes are true, maskable present, no orientation lock`);
@@ -296,7 +297,7 @@ const down = async () => { throw new TypeError('offline'); };
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
   const base = `http://127.0.0.1:${server.address().port}`;
   class LocalOnly extends ResourceLoader { fetch(url, opts) { return url.startsWith(base) ? super.fetch(url, opts) : Promise.resolve(Buffer.from('')); } }
-  const pages = ['/index.html', '/practice/index.html', '/practice/daily/', '/practice/top-verbs/index.html', '/prepositions/', '/gender/french/', '/tools/fr/genre/', '/tools/it/genere/index.html'];
+  const pages = ['/index.html', '/practice/index.html', '/practice/top-verbs/index.html', '/prepositions/', '/gender/french/', '/tools/fr/genre/', '/tools/it/genere/index.html'];
   for (const p of pages) {
     const registered = [];
     const dom = await JSDOM.fromURL(base + p, {

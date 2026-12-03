@@ -153,12 +153,14 @@ test('the default board groups cards by kind', () => {
 test('the hub asks only for the three COSYtools daily exercises', () => {
     const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
     const match = html.match(/data-elements="([^"]+)"/);
-    assert(match, 'hub daily board declares data-elements');
+    assert(match, 'hub daily element declares data-elements');
     const elements = match[1].split(',').map((s) => s.trim());
     assert.deepStrictEqual(elements, ['verb', 'verb-prep', 'phrasal-verb']);
     for (const id of ['speaking', 'writing', 'fact', 'word', 'idiom', 'tongue-twister']) {
         assert(!elements.includes(id), `${id} is not a COSYtools daily exercise`);
     }
+    assert(html.includes('data-daily-tools'), 'hub mounts the self-contained daily element');
+    assert(!html.includes('practice/daily/'), 'hub has no separate daily page link');
 });
 
 
