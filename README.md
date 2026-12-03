@@ -78,9 +78,9 @@ All COSYtools engines accept headword query parameters on page load to link dire
   *Example:* `https://cosylanguages.github.io/COSYtools/?lang=de&type=conjugation`
 
 ### Daily Page (`practice/daily/`)
-The Daily page shows the verb and preposition of the day (from COSYdata) and a directory of the other daily surfaces across the ecosystem. Each kind of daily element stays in the repository that owns it; COSYtools links out to those pages instead of copying their content.
+The Daily page shows the verb, verb + preposition and phrasal verb exercises of the day (from COSYdata) and a directory of the other daily surfaces across the ecosystem. Each kind of daily element stays in the repository that owns it; COSYtools links out to those pages instead of copying their content.
 
-The hub (`index.html`) also mounts the local `shared/js/daily-board.js` above the tool filters. It renders speaking, writing, fun fact and vocabulary cards from their owning repositories, with the same level and language controls as the full daily surfaces.
+The hub (`index.html`) also mounts the local `shared/js/daily-board.js` above the tool filters. It shows the three daily exercises COSYtools owns — verb forms, verb + preposition and phrasal verbs — with the same level and language controls as the full daily page. Speaking, writing, fun facts, words and idioms stay on their own surfaces.
 
 | Element | Owning repository | Where it is shown |
 | :--- | :--- | :--- |

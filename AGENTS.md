@@ -14,7 +14,7 @@ another's daily content; pages link out instead.
 | Hub daily strip | COSYlanguages | `js/daily-strip.js` (+ `css/daily-strip.css`) | reads the owners above, rotates by day-of-year |
 | Shared daily directory | COSYlanguages | `js/daily-directory.js` (+ `css/daily-directory.css`) | static link directory |
 | Holiday / Science / Music / Film spotlights | COSYevents | `data/daily-spotlights.json` | `.github/workflows/daily-spotlights.yml` (04:00 UTC) |
-| Conjugation + preposition drills | COSYtools | `practice/daily/index.html`, `shared/js/daily-feed.js` | reads the COSYdata calendar, client midnight rollover |
+| Conjugation, verb + preposition and phrasal verb drills | COSYtools | `practice/daily/index.html`, `shared/js/daily-feed.js` | reads the COSYdata calendar, client midnight rollover |
 
 ### How hosts mount the directory
 
@@ -31,10 +31,11 @@ owners, because there COSYtools is the host.
 ### Hub daily board
 
 The COSYtools home page mounts the local `shared/js/daily-board.js` above the tool
-filters. It uses `data-elements="speaking,writing,fact,word,verb,idiom"` so the hub
-shows the same daily practice and dictionary cards as the COSYlanguages and COSYdata
-strips without copying their content: the board fetches each card from its owning
-repository and links back there. `data-title`, `data-subtitle` and
+filters. It uses `data-elements="verb,verb-prep,phrasal-verb"`: the three daily
+exercises COSYtools owns are verb forms, verb + preposition and phrasal verbs.
+Speaking, writing, fun facts, words and idioms belong to sibling repositories and
+stay on their own surfaces. The board fetches each card from COSYdata and links back
+to the COSYtools daily page for the full drill. `data-title`, `data-subtitle` and
 `data-group-title` let a host name the section without changing the shared defaults.
 The board is already in the service-worker precache; bump `VERSION` in `sw.js` when
 its behaviour changes.

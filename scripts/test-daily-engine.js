@@ -4,6 +4,7 @@
  * Unit tests for shared/js/daily-engine.js and integrity checks for daily-manifest.json.
  */
 const assert = require('assert');
+const fs = require('fs');
 const path = require('path');
 
 const engine = require('../shared/js/daily-engine.js');
@@ -148,6 +149,16 @@ test('the default board groups cards by kind', () => {
         { element: 'fact' }
     ], { customElements: false, lang: 'en' });
     assert.deepStrictEqual(groups.map((g) => g.id), ['speak', 'words', 'culture']);
+});
+test('the hub asks only for the three COSYtools daily exercises', () => {
+    const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+    const match = html.match(/data-elements="([^"]+)"/);
+    assert(match, 'hub daily board declares data-elements');
+    const elements = match[1].split(',').map((s) => s.trim());
+    assert.deepStrictEqual(elements, ['verb', 'verb-prep', 'phrasal-verb']);
+    for (const id of ['speaking', 'writing', 'fact', 'word', 'idiom', 'tongue-twister']) {
+        assert(!elements.includes(id), `${id} is not a COSYtools daily exercise`);
+    }
 });
 
 
