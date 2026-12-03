@@ -80,6 +80,8 @@ All COSYtools engines accept headword query parameters on page load to link dire
 ### Daily Page (`practice/daily/`)
 The Daily page shows the verb and preposition of the day (from COSYdata) and a directory of the other daily surfaces across the ecosystem. Each kind of daily element stays in the repository that owns it; COSYtools links out to those pages instead of copying their content.
 
+The hub (`index.html`) also mounts the local `shared/js/daily-board.js` above the tool filters. It renders speaking, writing, fun fact and vocabulary cards from their owning repositories, with the same level and language controls as the full daily surfaces.
+
 | Element | Owning repository | Where it is shown |
 | :--- | :--- | :--- |
 | Word / Verb / Verb + Preposition / Phrasal Verb / Idiom of the Day | COSYdata | COSYdata home (dictionary daily strip) |

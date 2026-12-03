@@ -590,6 +590,42 @@ html.is-embedded body.engines-hub-page #hub > .page {
   padding: 0 0.65rem 0.75rem;
 }
 
+/* Daily board on the hub: full-width section above the tool filters. */
+.daily-home-section {
+  margin: 0 0 1.75rem;
+}
+
+.daily-home-section .daily-board {
+  padding: clamp(1rem, 2.4vw, 1.75rem);
+}
+
+.daily-home-link {
+  margin: 0.6rem 0 0;
+  text-align: right;
+}
+
+.daily-home-link a {
+  font-weight: 700;
+  color: var(--cosy-ink-sage, #2d6a4f);
+  text-decoration: none;
+}
+
+.daily-home-link a:hover,
+.daily-home-link a:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .daily-home-section .daily-board-head {
+    gap: 0.9rem;
+  }
+
+  .daily-home-section .daily-board-progress {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
 /* ── Product identity ─────────────────────────────────────────────────────
    The hub cards take their corner and lift from the product layer, so the
    `professional` identity on <body> drives them instead of a fixed choice. */

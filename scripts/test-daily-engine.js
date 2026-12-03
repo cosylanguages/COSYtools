@@ -125,6 +125,31 @@ test('tongue twister is a live platform element', () => {
     assert(e.languages.includes('en'));
 });
 
+console.log('Test 3c: Daily board grouping');
+const board = require('../shared/js/daily-board.js');
+test('a custom element list uses its configured group title', () => {
+    const groups = board.groupsFor([{ element: 'speaking' }], {
+        customElements: true,
+        lang: 'en',
+        title: 'Today on COSYtools',
+        groupTitle: 'Daily cards'
+    });
+    assert.strictEqual(groups.length, 1);
+    assert.strictEqual(groups[0].title, 'Daily cards');
+});
+test('a custom element list falls back to a readable group title', () => {
+    const groups = board.groupsFor([{ element: 'speaking' }], { customElements: true, lang: 'en' });
+    assert.strictEqual(groups[0].title, 'Daily cards');
+});
+test('the default board groups cards by kind', () => {
+    const groups = board.groupsFor([
+        { element: 'speaking' },
+        { element: 'word' },
+        { element: 'fact' }
+    ], { customElements: false, lang: 'en' });
+    assert.deepStrictEqual(groups.map((g) => g.id), ['speak', 'words', 'culture']);
+});
+
 
 console.log('Test 4: Resolvers (stubbed fetch)');
 const realFetch = global.fetch;

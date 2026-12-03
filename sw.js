@@ -13,7 +13,7 @@
  * Bump VERSION when a strategy or cache layout changes. Editing this file (including the precache
  * list) makes browsers install the new worker; old caches are removed on activation.
  */
-const VERSION = 'v2';
+const VERSION = 'v3';
 const PRECACHE = `cosytools-precache-${VERSION}`;
 const RUNTIME = `cosytools-runtime-${VERSION}`;
 const MAX_RUNTIME_ENTRIES = 300;
@@ -28,6 +28,7 @@ const PRECACHE_URLS = [
   './404.html',
   './catalog.json',
   './manifest.json',
+  './shared/js/daily-manifest.json',
   './shared/css/base.css',
   './shared/css/components.css',
   './shared/css/cosy-icons.css',

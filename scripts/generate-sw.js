@@ -18,7 +18,7 @@ const SW = path.join(ROOT, 'sw.js');
 const BEGIN = '// BEGIN GENERATED PRECACHE (scripts/generate-sw.js)';
 const END = '// END GENERATED PRECACHE';
 
-const ROOT_FILES = ['./', './index.html', './offline.html', './404.html', './catalog.json', './manifest.json'];
+const ROOT_FILES = ['./', './index.html', './offline.html', './404.html', './catalog.json', './manifest.json', './shared/js/daily-manifest.json'];
 const SHELL_DIRS = [
   { dir: 'shared/css', ext: /\.css$/ },
   { dir: 'shared/js', ext: /\.js$/ },

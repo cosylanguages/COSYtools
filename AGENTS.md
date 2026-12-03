@@ -28,6 +28,17 @@ another's daily content; pages link out instead.
 five owners (including COSYtools). COSYtools' own daily page lists only its four sibling
 owners, because there COSYtools is the host.
 
+### Hub daily board
+
+The COSYtools home page mounts the local `shared/js/daily-board.js` above the tool
+filters. It uses `data-elements="speaking,writing,fact,word,verb,idiom"` so the hub
+shows the same daily practice and dictionary cards as the COSYlanguages and COSYdata
+strips without copying their content: the board fetches each card from its owning
+repository and links back there. `data-title`, `data-subtitle` and
+`data-group-title` let a host name the section without changing the shared defaults.
+The board is already in the service-worker precache; bump `VERSION` in `sw.js` when
+its behaviour changes.
+
 ### Notes
 
 - COSYdata's daily calendars are built ~14 months ahead and are deterministic and

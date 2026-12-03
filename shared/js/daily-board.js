@@ -10,6 +10,9 @@
  *   <div data-daily-board data-theme="hub" data-lang="en" data-band="a0-a1"></div>
  *   <script src="shared/js/daily-engine.js"></script>
  *   <script src="shared/js/daily-board.js"></script>
+ *
+ * Optional host labels: `data-title`, `data-subtitle` and `data-group-title`.
+ * `data-elements` narrows the board to a comma-separated element list.
  */
 (function (root, factory) {
     if (typeof module === 'object' && module.exports) {
@@ -197,7 +200,7 @@
     }
 
     function groupsFor(cards, state) {
-        if (state.customElements) return [{ id: 'today', icon: '🌟', title: strings(state.lang).title, cards: cards }];
+        if (state.customElements) return [{ id: 'today', icon: '🌟', title: state.groupTitle || 'Daily cards', cards: cards }];
         var used = {};
         var out = [];
         GROUPS.forEach(function (g) {
@@ -221,7 +224,7 @@
         }).join('');
         return '<div class="daily-board-head">' +
                 '<div><p class="daily-board-eyebrow">' + esc(formatDate(state.dateKey, state.lang)) + '</p>' +
-                '<h2>' + esc(t.title) + '</h2><p class="daily-board-sub">' + esc(t.sub) + '</p></div>' +
+                '<h2>' + esc(state.title || t.title) + '</h2><p class="daily-board-sub">' + esc(state.subtitle || t.sub) + '</p></div>' +
                 '<div class="daily-board-progress" data-daily-progress aria-live="polite"></div>' +
             '</div>' +
             '<div class="daily-board-controls">' +
@@ -352,6 +355,9 @@
             band: options.band || host.getAttribute('data-band') || params.get('band') || prefs.band || 'a0-a1',
             dateKey: options.date || host.getAttribute('data-date') || params.get('date') || dateKeyToday(),
             theme: options.theme || host.getAttribute('data-theme') || 'hub',
+            title: options.title || host.getAttribute('data-title') || '',
+            subtitle: options.subtitle || host.getAttribute('data-subtitle') || '',
+            groupTitle: options.groupTitle || host.getAttribute('data-group-title') || '',
             elements: (options.elements || host.getAttribute('data-elements') || '').split(',').map(function (s) { return s.trim(); }).filter(Boolean),
             customElements: Boolean(options.elements || host.getAttribute('data-elements')),
             cards: [],
