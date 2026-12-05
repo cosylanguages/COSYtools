@@ -16,9 +16,9 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
     'use strict';
 
-    var BANDS = ['a0-a1', 'a2', 'b1-b2', 'c1-c2'];
-    var LEVEL_TO_BAND = { A0: 'a0-a1', A1: 'a0-a1', A2: 'a2', B1: 'b1-b2', B2: 'b1-b2', C1: 'c1-c2', C2: 'c1-c2' };
-    var LEVEL_ORDER = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    var BANDS = ['a1', 'a2', 'b1-b2', 'c1-c2'];
+    var LEVEL_TO_BAND = { A1: 'a1', A2: 'a2', B1: 'b1-b2', B2: 'b1-b2', C1: 'c1-c2', C2: 'c1-c2' };
+    var LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     var cache = new Map();
 
     function manifestUrl() {
@@ -58,14 +58,14 @@
 
     function bandOfLevel(level) {
         if (!level) return null;
-        var first = String(level).toUpperCase().match(/A0|A1|A2|B1|B2|C1|C2/);
+        var first = String(level).toUpperCase().match(/A1|A2|B1|B2|C1|C2/);
         return first ? LEVEL_TO_BAND[first[0]] : null;
     }
 
     // A band that spans two levels alternates by day so both get exposure.
     function levelPrefs(band, dayIndex) {
         var odd = Math.abs(dayIndex) % 2 === 1;
-        if (band === 'a0-a1') return odd ? ['A1', 'A0'] : ['A0', 'A1'];
+        if (band === 'a1') return ['A1'];
         if (band === 'a2') return ['A2'];
         if (band === 'b1-b2') return odd ? ['B2', 'B1'] : ['B1', 'B2'];
         if (band === 'c1-c2') return odd ? ['C2', 'C1'] : ['C1', 'C2'];
@@ -288,7 +288,7 @@
         var s = store();
         return {
             lang: (s && (s.getItem('cosy.dailyLang') || s.getItem('cosy.pinnedLang'))) || 'en',
-            band: (s && (s.getItem('cosy.dailyBand') || s.getItem('cosy.dailyLevel'))) || 'a0-a1'
+            band: (s && (s.getItem('cosy.dailyBand') || s.getItem('cosy.dailyLevel'))) || 'a1'
         };
     }
 

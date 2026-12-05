@@ -199,7 +199,7 @@
     function pickLevelCard(day, preferred = 'B1') {
         if (!day || typeof day !== 'object') return null;
         if (typeof day.word === 'string') return day;
-        const order = [preferred, 'B1', 'A2', 'B2', 'A1', 'A0', 'C1', 'C2'];
+        const order = [preferred, 'B1', 'A2', 'B2', 'A1', 'C1', 'C2'];
         for (const level of order) {
             const card = day[level];
             if (card && typeof card === 'object' && typeof card.word === 'string' && card.word.trim()) {

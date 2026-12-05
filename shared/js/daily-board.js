@@ -7,7 +7,7 @@
  *
  * Host:
  *   <link rel="stylesheet" href="shared/css/daily-board.css">
- *   <div data-daily-board data-theme="hub" data-lang="en" data-band="a0-a1"></div>
+ *   <div data-daily-board data-theme="hub" data-lang="en" data-band="a1"></div>
  *   <script src="shared/js/daily-engine.js"></script>
  *   <script src="shared/js/daily-board.js"></script>
  *
@@ -219,7 +219,7 @@
         var langOptions = (state.manifest ? state.manifest.languages : ['en']).map(function (code) {
             return '<option value="' + attr(code) + '"' + (code === state.lang ? ' selected' : '') + '>' + esc(code.toUpperCase()) + '</option>';
         }).join('');
-        var bandOptions = (state.manifest ? state.manifest.bands : ['a0-a1', 'a2', 'b1-b2', 'c1-c2']).map(function (band) {
+        var bandOptions = (state.manifest ? state.manifest.bands : ['a1', 'a2', 'b1-b2', 'c1-c2']).map(function (band) {
             return '<option value="' + attr(band) + '"' + (band === state.band ? ' selected' : '') + '>' + esc(band.toUpperCase()) + '</option>';
         }).join('');
         return '<div class="daily-board-head">' +
@@ -352,7 +352,7 @@
         var state = {
             manifestUrl: options.manifestUrl || host.getAttribute('data-manifest') || manifestUrl(),
             lang: options.lang || host.getAttribute('data-lang') || params.get('lang') || prefs.lang || 'en',
-            band: options.band || host.getAttribute('data-band') || params.get('band') || prefs.band || 'a0-a1',
+            band: options.band || host.getAttribute('data-band') || params.get('band') || prefs.band || 'a1',
             dateKey: options.date || host.getAttribute('data-date') || params.get('date') || dateKeyToday(),
             theme: options.theme || host.getAttribute('data-theme') || 'hub',
             title: options.title || host.getAttribute('data-title') || '',

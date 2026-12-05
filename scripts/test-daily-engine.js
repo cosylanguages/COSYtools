@@ -33,13 +33,13 @@ test('day index is stable and consecutive', () => {
 
 console.log('Test 2: Band mapping');
 test('single levels map to their band', () => {
-    assert.strictEqual(engine.bandOfLevel('A0'), 'a0-a1');
+    assert.strictEqual(engine.bandOfLevel('A1'), 'a1');
     assert.strictEqual(engine.bandOfLevel('A2'), 'a2');
     assert.strictEqual(engine.bandOfLevel('B2'), 'b1-b2');
     assert.strictEqual(engine.bandOfLevel('C2'), 'c1-c2');
 });
 test('ranged prompt labels map by their lower bound', () => {
-    assert.strictEqual(engine.bandOfLevel('A1-A2'), 'a0-a1');
+    assert.strictEqual(engine.bandOfLevel('A1-A2'), 'a1');
     assert.strictEqual(engine.bandOfLevel('A2-B1'), 'a2');
     assert.strictEqual(engine.bandOfLevel('B2-C1'), 'b1-b2');
     assert.strictEqual(engine.bandOfLevel('C1-C2'), 'c1-c2');

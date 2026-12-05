@@ -19,7 +19,7 @@ To prevent data divergence, duplicate maintenance, and drift across ecosystem re
 1. **Vocabulary Canon Authority**:
    - **COSYdata** is the canonical source of truth for **VOCABULARY UNITS** across the entire COSY ecosystem. It maintains one dictionary-style entry per word/sense, including definitions, translations, POS tags, CEFR levels, and basic usage examples.
    - Downstream repositories consume vocabulary data from **COSYdata** as read-only mirrors.
-   - *Legacy Stub Notice*: The file `vocabulary/_canonical/en/A0-A1_master.json` in **COSYtools** (containing only 20 stub entries) is a stale legacy stub inconsistent with this governance model. It is flagged to be removed or replaced with a pointer to COSYdata's stable canonical URL in a follow-up task. (The file is kept in place in this task to avoid breaking downstream references prior to that cleanup).
+   - *Legacy Stub Notice*: The file `vocabulary/_canonical/en/A1_master.json` in **COSYtools** (containing only 20 stub entries) is a stale legacy stub inconsistent with this governance model. It is flagged to be removed or replaced with a pointer to COSYdata's stable canonical URL in a follow-up task. (The file is kept in place in this task to avoid breaking downstream references prior to that cleanup).
 
 2. **Verb Mechanics Canon Authority**:
    - **COSYtools** is the canonical source of truth for **DEEPER VERB MECHANICS & MORPHOLOGY** across the entire COSY ecosystem. This includes all detailed verb datasets in `tools/<lang>/<tool>/data/*.json` and `shared/data/*.json` (covering full conjugation tables across tenses/moods, aspectual pairs, voice, prepositional regimes/government, and noun gender/declension paradigms).

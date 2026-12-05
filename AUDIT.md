@@ -168,7 +168,7 @@ The following table lists content held in `COSYtools` that overlaps with canonic
 | **Lexicon & Morphology Datasets** | `shared/data/*.json`<br>`tools/*/data/*.json` | 448 files | `2026-10-14 16:33:51 +0200` | **COSYdata** (Vocabulary authority) |
 | **Interactive Practice Engines** | `practice/index.html`<br>`practice/quick-drills/index.html`<br>`practice/weak-spots/index.html`<br>`shared/engines/practice-engine.js`<br>`shared/engines/srs-store.js` | 5 files | `2026-10-14 16:33:51 +0200` | **COSYgames** (Interactive practice authority) |
 | **Grammar Reference Docs** | `verb-patterns/index.html`<br>`noun-declensions/index.html` | 2 files | `2026-10-14 16:33:51 +0200` | **COSYmanuals** (Manual & reference authority) |
-| **Staged Verb Lists & Audits** | `docs/staging/a0-a1-master-verb-list-raw.md`<br>`docs/staging/verb-coverage-audit.md` | 2 files | `2026-10-14 16:33:51 +0200` | **COSYdata** / **COSYlanguages** |
+| **Staged Verb Lists & Audits** | `docs/staging/a1-master-verb-list-raw.md`<br>`docs/staging/verb-coverage-audit.md` | 2 files | `2026-10-14 16:33:51 +0200` | **COSYdata** / **COSYlanguages** |
 
 ---
 
@@ -219,7 +219,7 @@ The following files represent non-production utility scripts, staging files, and
 | :--- | :--- | :--- |
 | **Archived Audit Docs** | `docs/archive/AUDIT.md` | Stale legacy audit document. |
 | **Archived Policy Docs** | `docs/archive/CANON_SOURCE_OF_TRUTH.md` | Archived governance document. |
-| **Raw Staging Data** | `docs/staging/a0-a1-master-verb-list-raw.md` | Unparsed raw master verb import text file. |
+| **Raw Staging Data** | `docs/staging/a1-master-verb-list-raw.md` | Unparsed raw master verb import text file. |
 | **Raw Audit Data** | `docs/staging/verb-coverage-audit.md` | Static staging coverage audit markdown document. |
 | **One-Off / Maintenance Scripts** | `scripts/assert_tenses.js`<br>`scripts/build_language_lexicons.js`<br>`scripts/cleanup_it_verbs.js`<br>`scripts/generate_data_manifest.js`<br>`scripts/generate_el_verb_tenses.js`<br>`scripts/generate_es_verb_tenses.js`<br>`scripts/generate_ru_perfective_verbs.js`<br>`scripts/generate_verbs.py`<br>`scripts/import_kaikki.js`<br>`scripts/import_unimorph.js`<br>`scripts/report_language_coverage.js`<br>`scripts/shard-data.js`<br>`scripts/sync-shell.js`<br>`scripts/update_pt_verbs.js`<br>`scripts/verify-shard-results.js` | One-time data generation, extraction, sharding, and cleanup scripts. |
 

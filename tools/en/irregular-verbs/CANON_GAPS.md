@@ -1,6 +1,6 @@
 # Canonical A1 Master List Gap Analysis & Recommendation Report
 
-This report documents the gap analysis performed between COSYtools English practice dataset entries tagged as `A1` and the canonical A0–A1 master vocabulary list (`vocabulary/_canonical/en/A0-A1_master.json` from the COSYlanguages repository).
+This report documents the gap analysis performed between COSYtools English practice dataset entries tagged as `A1` and the canonical A1 master vocabulary list (`vocabulary/_canonical/en/A1_master.json` from the COSYlanguages repository).
 
 ---
 

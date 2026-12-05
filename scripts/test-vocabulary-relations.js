@@ -40,7 +40,7 @@ assert.strictEqual(vocab.bandFromLevel('A2'), 'a2', 'A2 maps to a2');
 assert.strictEqual(vocab.bandFromLevel('B1'), 'b1-b2', 'B1 maps to b1-b2');
 assert.strictEqual(vocab.bandFromLevel('c2'), 'c1-c2', 'c2 maps to c1-c2');
 assert.strictEqual(vocab.bandFromLevel('zz'), '', 'unknown level maps to nothing');
-assert.strictEqual(vocab.allowsSynonyms('a0-a1'), false, 'no synonyms at a0-a1');
+assert.strictEqual(vocab.allowsSynonyms('a1'), false, 'no synonyms at a1');
 assert.strictEqual(vocab.allowsSynonyms('a2'), false, 'no synonyms at a2');
 assert.strictEqual(vocab.allowsSynonyms('b1-b2'), true, 'synonyms at b1-b2');
 assert.strictEqual(vocab.allowsSynonyms('C1'), true, 'synonyms at C1');
@@ -62,7 +62,7 @@ console.log('  PASS: resolution — case-insensitive, band-gated, empty for unkn
 // 4. Rendering helpers
 const line = vocab.relationsLine('calm', { band: 'b1-b2', lang: 'en' });
 assert(line.includes('vocab-antonym') && line.includes('vocab-synonym'), 'line carries both relations');
-assert.strictEqual(vocab.relationsLine('calm', { band: 'a0-a1', lang: 'en' }).includes('vocab-synonym'), false, 'a0-a1 line has no synonym');
+assert.strictEqual(vocab.relationsLine('calm', { band: 'a1', lang: 'en' }).includes('vocab-synonym'), false, 'a1 line has no synonym');
 assert.strictEqual(vocab.relationsLine('notaword', { band: 'c1-c2', lang: 'en' }), '', 'unknown word renders nothing');
 const chip = vocab.decorate('happy', { band: 'a2', lang: 'en' });
 assert.strictEqual(chip.word, 'happy', 'decorate keeps the word');

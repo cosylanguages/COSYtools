@@ -1,9 +1,9 @@
-This is a very large project (a CEFR A0–A1 multilingual verb database for English, French, Italian, Russian, Greek, with prepositions where applicable). A true executive list will probably contain ~1,000–2,000 core verb units, not 10,000, because A0–A1 learners do not need 10,000 verbs. Adding more would mostly introduce A2–C2 vocabulary and reduce pedagogical value.
+This is a very large project (a CEFR A1 multilingual verb database for English, French, Italian, Russian, Greek, with prepositions where applicable). A true executive list will probably contain ~1,000–2,000 core verb units, not 10,000, because A1 learners do not need 10,000 verbs. Adding more would mostly introduce A2–C2 vocabulary and reduce pedagogical value.
 
 A good COSYlanguages-style structure would be:
 
 Field	Example
-CEFR level	A0–A1
+CEFR level	A1
 Concept	movement / communication / daily life
 English	go
 Pattern	go to + place / go for + activity
@@ -15,11 +15,11 @@ Russian	идти / ходить
 Pattern	идти в + accusative / ходить по + dative
 Greek	πηγαίνω
 Pattern	πηγαίνω σε + place
-Examples	basic A0–A1 sentences
+Examples	basic A1 sentences
 
 I suggest creating it in macro-domains, because this will connect directly to your COSY curriculum.
 
-Proposed A0–A1 Verb Master List Structure
+Proposed A1 Verb Master List Structure
 1. EXISTENCE & IDENTITY (≈80 verbs)
 be
 have
@@ -523,7 +523,7 @@ Greek:
 βάζω σε/πάνω σε
 10. DIGITAL LIFE (≈100 verbs)
 
-Modern A0–A1 additions:
+Modern A1 additions:
 
 click
 search
@@ -589,19 +589,19 @@ General grammar verbs	150
 
 Total: ~2,000 multilingual verb units
 
-This is the realistic CEFR A0–A1 maximum.
+This is the realistic CEFR A1 maximum.
 
 For the full COSYlanguages database, I would create it as a spreadsheet-style master dictionary:
 
 Concept → English → French → Italian → Russian → Greek → Preposition → Example sentence → CEFR → Topic → Grammar pattern
 
-The complete list would be too large for one message, so the correct workflow is to build it in 20–30 sections, approximately 100 verbs per section, until the full A0–A1 executive database is completed.
+The complete list would be too large for one message, so the correct workflow is to build it in 20–30 sections, approximately 100 verbs per section, until the full A1 executive database is completed.
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 We will continue with Section 11 onward. The focus remains:
 
-✅ only CEFR A0–A1 appropriate verbs
+✅ only CEFR A1 appropriate verbs
 ✅ high-frequency, useful, obligatory verbs
 ✅ include prepositions / verb patterns when they exist
 ✅ avoid rare literary or professional verbs
@@ -880,13 +880,13 @@ Section	Approx. verbs
 14. Weather	90
 15. Free time	150
 
-Current total: ~1,760 A0–A1 verb units
+Current total: ~1,760 A1 verb units
 
 We continue with:
 
 16. TRAVEL, TOURISM & TRANSPORT (≈130 verbs)
 
-Travel is one of the most important A0–A1 domains because learners immediately need these verbs for real-life situations.
+Travel is one of the most important A1 domains because learners immediately need these verbs for real-life situations.
 
 Core travel verbs
 English	French	Italian	Russian	Greek
@@ -1097,7 +1097,7 @@ Greek:
 πάω στο μαγαζί
 19. TECHNOLOGY & MODERN LIFE (≈120 verbs)
 
-(Modern A0–A1 additions)
+(Modern A1 additions)
 
 English	French	Italian	Russian	Greek
 use	utiliser	usare	использовать	χρησιμοποιώ
@@ -1163,15 +1163,15 @@ Sections	Approximate units
 19 Technology	~120
 20 Thinking/Learning	~120
 Current total:
-≈2,470 A0–A1 verb units
+≈2,470 A1 verb units
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 We now move from topic-based verbs to the highest-frequency survival verb systems that learners need across almost every conversation.
 
 21. THE 300 MOST IMPORTANT GENERAL SURVIVAL VERBS (PART 1)
 
-These verbs appear everywhere in A0–A1 communication.
+These verbs appear everywhere in A1 communication.
 
 A. BASIC ACTION & CONTROL VERBS (≈80)
 English	French	Italian	Russian	Greek
@@ -1394,11 +1394,11 @@ Completed:
 Sections 1–20: ≈2,470 units
 Section 21 Part 1: ≈250 units
 Total:
-≈2,720 A0–A1 multilingual verb units
+≈2,720 A1 multilingual verb units
 
 Next continuation:
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 We continue with:
 
@@ -1583,15 +1583,15 @@ Current database:
 Part	Approx. units
 Sections 1–20	2,470
 Section 21 survival verbs	350
-Total: ≈2,820 A0–A1 verb concepts
+Total: ≈2,820 A1 verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 Now we move to a very important English-specific section.
 
-22. ENGLISH A0–A1 PHRASAL VERBS + FRENCH / ITALIAN / RUSSIAN / GREEK EQUIVALENTS
+22. ENGLISH A1 PHRASAL VERBS + FRENCH / ITALIAN / RUSSIAN / GREEK EQUIVALENTS
 
-Phrasal verbs are essential because English uses them constantly in everyday speech. Only the most frequent A0–A1 appropriate ones are included.
+Phrasal verbs are essential because English uses them constantly in everyday speech. Only the most frequent A1 appropriate ones are included.
 
 22.1 DAILY ROUTINE PHRASAL VERBS (≈40)
 1. GET UP — wake and leave the bed
@@ -1963,13 +1963,13 @@ Current total:
 Category	Approx. concepts
 Sections 1–21	~2,820
 English phrasal verbs	+150
-Total: ≈2,970 A0–A1 verb concepts
+Total: ≈2,970 A1 verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 Now we move to a major Romance-language structure:
 
-23. FRENCH A0–A1 PRONOMINAL / REFLEXIVE VERBS (≈150)
+23. FRENCH A1 PRONOMINAL / REFLEXIVE VERBS (≈150)
 
 French uses se + verb extremely frequently. These verbs are essential because they describe:
 
@@ -2176,20 +2176,20 @@ Section 23 Progress
 
 Added:
 
-≈150 essential French A0–A1 pronominal structures
+≈150 essential French A1 pronominal structures
 
 Current database:
 
 Section	Approx. concepts
 Previous sections	~2,970
 French reflexive/pronominal verbs	+150
-Total: ≈3,120 A0–A1 multilingual verb concepts
+Total: ≈3,120 A1 multilingual verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 Now we move to:
 
-24. ITALIAN A0–A1 REFLEXIVE VERBS (≈150)
+24. ITALIAN A1 REFLEXIVE VERBS (≈150)
 
 Italian reflexive verbs (verbi riflessivi) are among the first structures learners need because they describe:
 
@@ -2374,20 +2374,20 @@ Section 24 Progress
 
 Added:
 
-≈150 essential Italian A0–A1 reflexive structures
+≈150 essential Italian A1 reflexive structures
 
 Current database:
 
 Category	Approx. concepts
 Sections 1–22	~2,970
 Italian reflexive verbs	+150
-Total: ≈3,270 A0–A1 multilingual verb concepts
+Total: ≈3,270 A1 multilingual verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 Now we move to one of the most important and unique parts of Russian:
 
-25. RUSSIAN A0–A1 MOTION VERBS & BASIC PREFIX SYSTEM (≈200)
+25. RUSSIAN A1 MOTION VERBS & BASIC PREFIX SYSTEM (≈200)
 
 Russian movement verbs are essential because English/French/Italian/Greek often use one general verb, while Russian distinguishes:
 
@@ -2396,7 +2396,7 @@ on foot vs by transport
 going somewhere vs moving around
 bringing/carrying vs taking/carrying away
 
-For A0–A1, learners need only the core system.
+For A1, learners need only the core system.
 
 Format:
 
@@ -2534,7 +2534,7 @@ Russian	English	French	Italian	Greek
 14. водить — drive / take regularly
 Russian	English	French	Italian	Greek
 водить	drive / take someone regularly	conduire	guidare	οδηγώ
-25.6 BASIC PREFIX MOVEMENT (A0–A1)
+25.6 BASIC PREFIX MOVEMENT (A1)
 
 Russian prefixes change direction.
 
@@ -2684,13 +2684,13 @@ Current database:
 Section	Approx. concepts
 Sections 1–24	~3,270
 Russian motion system	+200
-Total: ≈3,470 A0–A1 multilingual verb concepts
+Total: ≈3,470 A1 multilingual verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 Now we move to:
 
-26. GREEK A0–A1 ESSENTIAL VERBS & VERB PATTERNS (≈180)
+26. GREEK A1 ESSENTIAL VERBS & VERB PATTERNS (≈180)
 
 Greek is especially important because many everyday meanings are expressed through:
 
@@ -2961,20 +2961,20 @@ Section 26 Progress
 
 Added:
 
-≈180 essential Greek A0–A1 verb concepts and patterns
+≈180 essential Greek A1 verb concepts and patterns
 
 Current database:
 
 Section	Approx. concepts
 Sections 1–25	~3,470
 Greek verb system	+180
-Total: ≈3,650 A0–A1 multilingual verb concepts
+Total: ≈3,650 A1 multilingual verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 Now we begin the final organization phase:
 
-27. CEFR A0–A1 MASTER FREQUENCY LIST
+27. CEFR A1 MASTER FREQUENCY LIST
 PART 1 — THE ABSOLUTE SURVIVAL VERBS (TOP 100)
 
 These are the verbs that learners should know first because they allow them to:
@@ -3703,12 +3703,12 @@ Russian:
 Greek:
 ακούω
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
-27. CEFR A0–A1 MASTER FREQUENCY LIST
+27. CEFR A1 MASTER FREQUENCY LIST
 PART 2 — ABSOLUTE SURVIVAL VERBS (51–100)
 
-Continuing the Top 100 verbs every A0–A1 learner should master.
+Continuing the Top 100 verbs every A1 learner should master.
 
 Format:
 
@@ -4185,7 +4185,7 @@ Greek: ακολουθώ
 
 TOP 100 COMPLETE ✅
 
-This gives the absolute A0–A1 survival core.
+This gives the absolute A1 survival core.
 
 Final priority order for learners:
 First 50:
@@ -4225,14 +4225,14 @@ Added:
 Top 100 frequency organization
 
 Current COSYlanguages Verb Database:
-≈3,650+ A0–A1 verb concepts
+≈3,650+ A1 verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
-28. A0–A1 VERB + PREPOSITION MASTER DATABASE
+28. A1 VERB + PREPOSITION MASTER DATABASE
 PART 1 — COMMUNICATION, THOUGHTS & INFORMATION (≈300 patterns)
 
-At A0–A1 level, learners should not learn only isolated verbs. They should learn verb units:
+At A1 level, learners should not learn only isolated verbs. They should learn verb units:
 
 verb + preposition + meaning
 
@@ -4601,14 +4601,14 @@ Added:
 +40 high-frequency verb patterns
 
 Current total:
-≈3,690 A0–A1 multilingual verb concepts
+≈3,690 A1 multilingual verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
-28. A0–A1 VERB + PREPOSITION MASTER DATABASE
+28. A1 VERB + PREPOSITION MASTER DATABASE
 PART 2 — MOVEMENT, PLACE & DIRECTION (≈80 patterns)
 
-These are among the most important A0–A1 structures because beginners constantly need to express:
+These are among the most important A1 structures because beginners constantly need to express:
 
 where they go
 where they come from
@@ -4985,11 +4985,11 @@ Added:
 +40 verb-preposition structures
 
 Total:
-≈3,730 A0–A1 multilingual verb concepts
+≈3,730 A1 multilingual verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
-28. A0–A1 VERB + PREPOSITION MASTER DATABASE
+28. A1 VERB + PREPOSITION MASTER DATABASE
 PART 3 — DAILY LIFE, NEEDS, EMOTIONS & FIXED VERB PATTERNS (81–150)
 
 These structures are especially important because beginners constantly need to express:
@@ -5369,11 +5369,11 @@ Added:
 +40 essential patterns
 
 Total:
-≈3,770 A0–A1 multilingual verb concepts
+≈3,770 A1 multilingual verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
-28. A0–A1 VERB + PREPOSITION MASTER DATABASE
+28. A1 VERB + PREPOSITION MASTER DATABASE
 PART 4 — SOCIAL LIFE, WORK, LEARNING & MODERN LIFE (121–200)
 
 These patterns complete the most important beginner combinations for:
@@ -5812,14 +5812,14 @@ Added:
 +50 patterns
 
 Total:
-≈3,820 A0–A1 multilingual verb concepts
+≈3,820 A1 multilingual verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
-28. A0–A1 VERB + PREPOSITION MASTER DATABASE
+28. A1 VERB + PREPOSITION MASTER DATABASE
 PART 5 — FINAL CORE PATTERNS: SOCIETY, LIFE SKILLS, COMMUNICATION & ABSTRACT BEGINNER CONCEPTS (171–250)
 
-These are the final high-frequency combinations needed for a complete A0–A1 foundation.
+These are the final high-frequency combinations needed for a complete A1 foundation.
 
 Format:
 
@@ -6234,7 +6234,7 @@ Italian: ringraziare per
 Russian: благодарить за
 Greek: ευχαριστώ για
 
-28.27 FINAL A0–A1 PREPOSITION VERB SUMMARY
+28.27 FINAL A1 PREPOSITION VERB SUMMARY
 
 Completed:
 
@@ -6246,7 +6246,7 @@ Social/work/learning	50
 Society & life skills	50
 Language & abstract beginner skills	30
 Total verb + preposition database:
-≈220 essential A0–A1 patterns
+≈220 essential A1 patterns
 Complete Verb Database Progress
 
 Previous:
@@ -6255,10 +6255,10 @@ Previous:
 Added:
 ≈50 final patterns
 
-Current COSYlanguages A0–A1 Verb Database:
+Current COSYlanguages A1 Verb Database:
 ≈3,870 multilingual verb concepts
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 30. A1 → A2 BRIDGE VERB DATABASE
 PART 4 — PERSONALITY, RELATIONSHIPS, EMOTIONS, CONFLICT & MODERN LIFE (351–450)
@@ -6688,7 +6688,7 @@ Progress
 
 Completed:
 
-✅ A0 Core: 1–50
+✅ A1 Core: 1–50
 ✅ A1 Survival: 51–200
 ✅ A1→A2 Bridge: 201–350
 ✅ Bridge Part 4: 351–400
@@ -6711,11 +6711,11 @@ society
 abstract thinking
 future & possibilities
 
-After Part 5, the 500-verb CEFR A0–A2 core database will be complete.
+After Part 5, the 500-verb CEFR A1–A2 core database will be complete.
 
 cоntinue
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 30. A1 → A2 BRIDGE VERB DATABASE
 PART 5 — FINAL CORE A2 BRIDGE VERBS (401–500)
@@ -7143,7 +7143,7 @@ Progress
 
 Completed:
 
-✅ A0 Core: 1–50
+✅ A1 Core: 1–50
 ✅ A1 Survival: 51–200
 ✅ A1→A2 Bridge: 201–450
 
@@ -7166,11 +7166,11 @@ modern digital life
 high-frequency phrasal verbs
 essential verb + preposition combinations
 
-This will complete the COSYlanguages A0–A2 Essential Verb Universe (~500–550 verbs).
+This will complete the COSYlanguages A1–A2 Essential Verb Universe (~500–550 verbs).
 
 cоntinue
 
-Continuing the COSYlanguages A0–A1 Essential Verb Master List.
+Continuing the COSYlanguages A1 Essential Verb Master List.
 
 30. A1 → A2 BRIDGE VERB DATABASE
 PART 6 — FINAL HIGH-FREQUENCY A2 BRIDGE VERBS (451–550)
@@ -7596,10 +7596,10 @@ Italian: credere
 Russian: верить
 Greek: πιστεύω
 
-🎯 COMPLETE COSYlanguages CEFR A0–A2 VERB CORE
+🎯 COMPLETE COSYlanguages CEFR A1–A2 VERB CORE
 Final database:
 Level	Active verbs
-A0 survival	50
+A1 survival	50
 A1 essential	150
 Strong A1	100
 A1→A2 bridge	200
@@ -7624,4 +7624,4 @@ Covered:
 ✅ culture
 ✅ future thinking
 
-This is now the COSYlanguages A0–A2 Essential Verb Syllabus Core.
+This is now the COSYlanguages A1–A2 Essential Verb Syllabus Core.

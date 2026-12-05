@@ -46,7 +46,7 @@ function main() {
   console.log('=== COSYtools Linguistic Dataset Validation Suite ===\n');
 
   // Valid CEFR levels across COSYtools tools
-  const VALID_CEFR = new Set(['A0', 'A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C2', 'All', 'all']);
+  const VALID_CEFR = new Set(['A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C2', 'All', 'all']);
 
   // Language-specific rules & expected schemas
   catalog.forEach((tool) => {

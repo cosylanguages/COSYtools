@@ -80,7 +80,7 @@ All COSYtools engines accept headword query parameters on page load to link dire
 ### Daily verb practice (hub element)
 The daily practice lives on the hub itself. `index.html` mounts `shared/js/daily-tools.js` above the tool filters: one self-contained element with three tabs — verb forms, verb + preposition and phrasal verb — and the exercise happens in the card. There is no separate `/practice/daily/` page any more; old links to that path are redirected to `/#daily` by `404.html`.
 
-The exercises read the verb, verb + preposition and phrasal verb cards from COSYdata and drill them locally. Speaking, writing, fun facts, words and idioms stay on their own surfaces. The element accepts `?lang=<code>` and `?band=<a0-a1|a2|b1-b2|c1-c2>`; `?date=<YYYY-MM-DD>` opens another day.
+The exercises read the verb, verb + preposition and phrasal verb cards from COSYdata and drill them locally. Speaking, writing, fun facts, words and idioms stay on their own surfaces. The element accepts `?lang=<code>` and `?band=<a1|a2|b1-b2|c1-c2>`; `?date=<YYYY-MM-DD>` opens another day.
 
 | Element | Owning repository | Where it is shown |
 | :--- | :--- | :--- |
