@@ -99,7 +99,7 @@ html[data-theme="dark"], body.theme-dark {
     --cefr-c1-color: #d7aefb;
     --cefr-c2-bg: #132e42;
     --cefr-c2-color: #7dd3fc;
-    /* COSY Button System Dark Overrides */
+    /* Cosy Button System Dark Overrides */
     --btn-primary-bg: var(--sage, #6c9172);
     --btn-primary-hover-bg: var(--sage-dark, #a8c0ab);
     --btn-secondary-border: 1.5px solid var(--sage-soft, #6b9474);
@@ -292,7 +292,7 @@ body.theme-projector .btn-projector-toggle {
   box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #000000 !important;
 }
 
-/* ── Buttons (Unified COSY Button System) ──────────── */
+/* ── Buttons (Unified Cosy Button System) ──────────── */
 .btn-primary, a.btn-primary, button.btn-primary {
   display: inline-flex;
   align-items: center;
@@ -1719,7 +1719,7 @@ body.theme-projector .btn-projector-toggle {
     max-height: 60vh;
   }
 
-  /* COSY Tour Guide Elements */
+  /* Cosy Tour Guide Elements */
   .cosy-tour-fab {
     bottom: calc(72px + var(--safe-bottom, 0px));
     left: 1rem;
