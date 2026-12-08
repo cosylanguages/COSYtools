@@ -2799,3 +2799,10 @@ button:active, .btn-primary:active, .btn-secondary:active, .ref-btn:active {
 @media (max-width: 600px) {
   div:has(> select.daily-lang-select) { flex-wrap: wrap !important; }
 }
+
+/* COSY card language (canonical, mirrors COSYlanguages .info-card) */
+.lang-card {
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(46, 74, 51, 0.08);
+  border: 1px solid rgba(74, 107, 80, 0.12);
+}
