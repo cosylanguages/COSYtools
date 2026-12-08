@@ -240,22 +240,19 @@ async function runSmokeTests() {
                     structuralCheck.forEach(e => pageErrors.push(`Structural Error: ${e}`));
                 }
 
-                // Theme Toggle Assertion
+                // Theme Toggle Assertion (light-only design system)
                 if (vp.width === 1280) {
                     const themeTogglePassed = await page.evaluate(() => {
                         const toggleBtn = document.getElementById('cosy-theme-toggle');
                         if (!toggleBtn) return true;
 
-                        const initialTheme = document.documentElement.getAttribute('data-theme') || 'light';
                         toggleBtn.click();
-                        const newTheme = document.documentElement.getAttribute('data-theme') || 'light';
-                        const themeChanged = initialTheme !== newTheme;
-                        toggleBtn.click(); // restore
-                        return themeChanged;
+                        const theme = document.documentElement.getAttribute('data-theme') || 'light';
+                        return theme === 'light';
                     });
 
                     if (!themeTogglePassed) {
-                        pageErrors.push(`Theme toggle assertion failed: clicking #cosy-theme-toggle did not change data-theme`);
+                        pageErrors.push(`Theme toggle assertion failed: clicking #cosy-theme-toggle left light-only mode`);
                     }
                 }
 
