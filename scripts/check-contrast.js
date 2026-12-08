@@ -24,11 +24,8 @@ function vars(text) {
   text.replace(/(--[\w-]+)\s*:\s*([^;]+);/g, (_, k, v) => { out[k] = v.trim(); });
   return out;
 }
-const DARK_SEL = /html\[data-theme="dark"\],\s*body\.theme-dark\s*\{/;
 const light = Object.assign(vars(block(/^:root\s*\{/m)), vars(block(/^:root\s*\{/m, localCss)));
-// cosy-tokens.css has a short `color-scheme` dark block before the full token block.
-// Pick the last match so the resolved dark map uses the complete overrides.
-const dark = Object.assign({}, light, vars(block(DARK_SEL, css, 'last')), vars(block(DARK_SEL, localCss, 'last')));
+// Light-only design system: there is no dark theme, so contrast is validated on the light palette only.
 
 function resolve(v, map, depth = 0) {
   if (depth > 10) return v;
@@ -76,7 +73,7 @@ const PAIRS = [
 ];
 
 let fails = 0;
-for (const [theme, map] of [['light', light], ['dark', dark]]) {
+for (const [theme, map] of [['light', light]]) {
   for (const [label, fg, bg, min] of PAIRS) {
     const fixed = !fg.startsWith('tok:') && !bg.startsWith('tok:');
     if (fixed && theme === 'dark') continue;               // checked once
