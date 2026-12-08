@@ -85,7 +85,7 @@
     --cefr-c2-color: #0369a1;
 }
 
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
     /* CEFR Level Tag Dark Overrides */
     --cefr-a1-bg: #1b3823;
     --cefr-a1-color: #81c995;
@@ -135,8 +135,8 @@ html[data-theme="dark"], body.theme-dark {
   gap: 1rem;
 }
 
-html[data-theme="dark"] #cosy-nav,
-body.theme-dark #cosy-nav {
+html[data-theme="cosy-dark-disabled"] #cosy-nav,
+body.cosy-dark-disabled #cosy-nav {
   background: rgba(22, 26, 23, 0.95) !important;
   border-color: #323A34 !important;
 }
@@ -1927,32 +1927,32 @@ body.theme-projector .btn-projector-toggle {
 }
 
 /* Dark Mode Support for In-Page Jump Navigation */
-html[data-theme="dark"] .session-mini-nav,
-body.theme-dark .session-mini-nav {
+html[data-theme="cosy-dark-disabled"] .session-mini-nav,
+body.cosy-dark-disabled .session-mini-nav {
   background: rgba(30, 36, 32, 0.95) !important;
   border-color: #38423b !important;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4) !important;
 }
 
-html[data-theme="dark"] .sd-jump-link,
-body.theme-dark .sd-jump-link,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link,
-body.theme-dark .session-mini-nav .sd-jump-link {
+html[data-theme="cosy-dark-disabled"] .sd-jump-link,
+body.cosy-dark-disabled .sd-jump-link,
+html[data-theme="cosy-dark-disabled"] .session-mini-nav .sd-jump-link,
+body.cosy-dark-disabled .session-mini-nav .sd-jump-link {
   color: #c2cfc5 !important;
 }
 
-html[data-theme="dark"] .sd-jump-link:hover,
-body.theme-dark .sd-jump-link:hover,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link:hover,
-body.theme-dark .session-mini-nav .sd-jump-link:hover {
+html[data-theme="cosy-dark-disabled"] .sd-jump-link:hover,
+body.cosy-dark-disabled .sd-jump-link:hover,
+html[data-theme="cosy-dark-disabled"] .session-mini-nav .sd-jump-link:hover,
+body.cosy-dark-disabled .session-mini-nav .sd-jump-link:hover {
   color: #ffffff !important;
   background: rgba(255, 255, 255, 0.1) !important;
 }
 
-html[data-theme="dark"] .sd-jump-link.active,
-body.theme-dark .sd-jump-link.active,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link.active,
-body.theme-dark .session-mini-nav .sd-jump-link.active {
+html[data-theme="cosy-dark-disabled"] .sd-jump-link.active,
+body.cosy-dark-disabled .sd-jump-link.active,
+html[data-theme="cosy-dark-disabled"] .session-mini-nav .sd-jump-link.active,
+body.cosy-dark-disabled .session-mini-nav .sd-jump-link.active {
   color: #ffffff !important;
   background: var(--indigo, #4F46E5) !important;
   box-shadow: 0 2px 8px rgba(79, 70, 229, 0.4);

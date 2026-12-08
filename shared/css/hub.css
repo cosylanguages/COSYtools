@@ -421,9 +421,9 @@
 .status-beta { color: #8a5a00; background: #fff4d6; border-color: #d99b00; }
 .status-stub { color: #555; background: #f0f0f0; border-color: #ccc; }
 
-[data-theme="dark"] .card-type-tag { color: #81c784; background: #1e3323; }
-[data-theme="dark"] .status-beta { color: #ffd479; background: #3a2d0b; border-color: #8a5a00; }
-[data-theme="dark"] .status-stub { color: #ccc; background: #333; border-color: #555; }
+[data-theme="cosy-dark-disabled"] .card-type-tag { color: #81c784; background: #1e3323; }
+[data-theme="cosy-dark-disabled"] .status-beta { color: #ffd479; background: #3a2d0b; border-color: #8a5a00; }
+[data-theme="cosy-dark-disabled"] .status-stub { color: #ccc; background: #333; border-color: #555; }
 
 .engine-card[data-status="stub"] { opacity: 0.88; border-style: dashed; }
 .hub-section + .hub-section { margin-top: 0.5rem; }

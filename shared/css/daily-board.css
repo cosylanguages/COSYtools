@@ -279,8 +279,8 @@
 .daily-board-loading,
 .daily-board-empty { padding: 2rem 1rem; text-align: center; color: var(--db-muted); }
 
-html[data-theme="dark"] .daily-board,
-body.theme-dark .daily-board,
+html[data-theme="cosy-dark-disabled"] .daily-board,
+body.cosy-dark-disabled .daily-board,
 .daily-board[data-daily-theme="dark"] {
     --db-bg: #151a16;
     --db-surface: #1d241e;
@@ -293,7 +293,7 @@ body.theme-dark .daily-board,
     --db-accent-soft: #0b3331;
 }
 
-@media (prefers-color-scheme: dark) {
+@media not all {
     :root:not([data-theme="light"]) .daily-board {
         --db-bg: #151a16;
         --db-surface: #1d241e;

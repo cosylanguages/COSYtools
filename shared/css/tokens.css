@@ -67,8 +67,8 @@
 	--contrast-txt: #ffffff;
 }
 
-html[data-theme="dark"],
-body.theme-dark {
+html[data-theme="cosy-dark-disabled"],
+body.cosy-dark-disabled {
 	--cosy-on-sage-dark: #111611;
 	--cosy-focus-ring: var(--cosy-300);
 	--cosy-signal-soft: #0B3331;
@@ -84,7 +84,7 @@ body.theme-dark {
 }
 
 /* No saved choice: follow the system setting, as cosy-tokens.css does. */
-@media (prefers-color-scheme: dark) {
+@media not all {
 	:root:not([data-theme="light"]) {
 		--cosy-on-sage-dark: #111611;
 		--cosy-focus-ring: var(--cosy-300);
@@ -92,3 +92,9 @@ body.theme-dark {
 		--cosy-ink-teal: var(--cosy-300);
 	}
 }
+
+/* Light-only policy: dark mode removed; hide now-inert theme toggles. */
+#cosy-theme-toggle, .cosy-theme-toggle-btn, .cosy-theme-fab, #theme-btn,
+[data-cosy-theme-toggle], .cg-theme-btn, .dh-theme-btn, .ex-theme-btn,
+.st-theme-btn, .vd-theme-btn, #bn-theme, .theme-toggle, #themeToggle,
+[data-theme-toggle], .theme-switch { display: none !important; }

@@ -41,20 +41,20 @@ body { background: var(--paper-gradient, var(--cream-bg)); background-attachment
 .noun-result-card, .verb-result-card, .result-card, .game-card { background: rgba(255, 255, 255, 0.96); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.25rem; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.045); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .noun-result-card:hover, .verb-result-card:hover, .result-card:hover, .game-card:hover { box-shadow: 0 8px 22px rgba(0, 0, 0, 0.07); }
 
-html[data-theme="dark"] .search-box, body.theme-dark .search-box {
+html[data-theme="cosy-dark-disabled"] .search-box, body.cosy-dark-disabled .search-box {
     background-color: rgba(34, 43, 34, 0.9) !important;
     border-color: rgba(107, 143, 113, 0.3) !important;
 }
-html[data-theme="dark"] .suggestions-list, html[data-theme="dark"] .suggestions-box,
-body.theme-dark .suggestions-list, body.theme-dark .suggestions-box {
+html[data-theme="cosy-dark-disabled"] .suggestions-list, html[data-theme="cosy-dark-disabled"] .suggestions-box,
+body.cosy-dark-disabled .suggestions-list, body.cosy-dark-disabled .suggestions-box {
     background: rgba(34, 43, 34, 0.95) !important;
     border-color: rgba(107, 143, 113, 0.3) !important;
 }
-html[data-theme="dark"] .suggestion-item:hover, body.theme-dark .suggestion-item:hover {
+html[data-theme="cosy-dark-disabled"] .suggestion-item:hover, body.cosy-dark-disabled .suggestion-item:hover {
     background-color: rgba(107, 143, 113, 0.2) !important;
 }
-html[data-theme="dark"] .noun-result-card, html[data-theme="dark"] .verb-result-card, html[data-theme="dark"] .result-card, html[data-theme="dark"] .game-card,
-body.theme-dark .noun-result-card, body.theme-dark .verb-result-card, body.theme-dark .result-card, body.theme-dark .game-card {
+html[data-theme="cosy-dark-disabled"] .noun-result-card, html[data-theme="cosy-dark-disabled"] .verb-result-card, html[data-theme="cosy-dark-disabled"] .result-card, html[data-theme="cosy-dark-disabled"] .game-card,
+body.cosy-dark-disabled .noun-result-card, body.cosy-dark-disabled .verb-result-card, body.cosy-dark-disabled .result-card, body.cosy-dark-disabled .game-card {
     background: rgba(34, 43, 34, 0.92) !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
 }

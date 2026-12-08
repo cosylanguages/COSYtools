@@ -228,103 +228,103 @@
 }
 
 /* ── Dark Mode Adaptations for Games ── */
-html[data-theme="dark"] .gc,
-body.theme-dark .gc {
+html[data-theme="cosy-dark-disabled"] .gc,
+body.cosy-dark-disabled .gc {
     background: #222b22 !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
 }
 
-html[data-theme="dark"] .game-card,
-body.theme-dark .game-card {
+html[data-theme="cosy-dark-disabled"] .game-card,
+body.cosy-dark-disabled .game-card {
     background: #222b22 !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .setup-opt,
-body.theme-dark .setup-opt {
+html[data-theme="cosy-dark-disabled"] .setup-opt,
+body.cosy-dark-disabled .setup-opt {
     background: #222b22 !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
     color: #c8d8c9 !important;
 }
 
-html[data-theme="dark"] .setup-opt:hover,
-body.theme-dark .setup-opt:hover {
+html[data-theme="cosy-dark-disabled"] .setup-opt:hover,
+body.cosy-dark-disabled .setup-opt:hover {
     border-color: var(--cosy-ink-sage, #6c9172) !important;
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .word-opt,
-body.theme-dark .word-opt {
+html[data-theme="cosy-dark-disabled"] .word-opt,
+body.cosy-dark-disabled .word-opt {
     background: #222b22 !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .chain-display,
-body.theme-dark .chain-display {
+html[data-theme="cosy-dark-disabled"] .chain-display,
+body.cosy-dark-disabled .chain-display {
     background: #182019 !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .score-bar,
-body.theme-dark .score-bar {
+html[data-theme="cosy-dark-disabled"] .score-bar,
+body.cosy-dark-disabled .score-bar {
     background: #1f2c20 !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .sb-val,
-body.theme-dark .sb-val {
+html[data-theme="cosy-dark-disabled"] .sb-val,
+body.cosy-dark-disabled .sb-val {
     color: var(--sage-dark, #a8c0ab) !important;
 }
 
-html[data-theme="dark"] .game-input,
-body.theme-dark .game-input {
+html[data-theme="cosy-dark-disabled"] .game-input,
+body.cosy-dark-disabled .game-input {
     background: #182019 !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .btn-g-secondary,
-body.theme-dark .btn-g-secondary {
+html[data-theme="cosy-dark-disabled"] .btn-g-secondary,
+body.cosy-dark-disabled .btn-g-secondary {
     background: #222b22 !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .round-end,
-body.theme-dark .round-end {
+html[data-theme="cosy-dark-disabled"] .round-end,
+body.cosy-dark-disabled .round-end {
     background: #222b22 !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .re-stats,
-body.theme-dark .re-stats {
+html[data-theme="cosy-dark-disabled"] .re-stats,
+body.cosy-dark-disabled .re-stats {
     background: #182019 !important;
     border-color: rgba(107, 143, 113, 0.25) !important;
 }
 
-html[data-theme="dark"] .re-title,
-body.theme-dark .re-title {
+html[data-theme="cosy-dark-disabled"] .re-title,
+body.cosy-dark-disabled .re-title {
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .why-container,
-body.theme-dark .why-container {
+html[data-theme="cosy-dark-disabled"] .why-container,
+body.cosy-dark-disabled .why-container {
     background: #1f2c20 !important;
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .why-text,
-body.theme-dark .why-text {
+html[data-theme="cosy-dark-disabled"] .why-text,
+body.cosy-dark-disabled .why-text {
     color: #e8f0e9 !important;
 }
 
-html[data-theme="dark"] .btn-gender,
-body.theme-dark .btn-gender {
+html[data-theme="cosy-dark-disabled"] .btn-gender,
+body.cosy-dark-disabled .btn-gender {
     background: #222b22 !important;
     color: #e8f0e9 !important;
     border-color: rgba(107, 143, 113, 0.3) !important;
@@ -406,31 +406,31 @@ body.theme-dark .btn-gender {
   background: var(--sage-mist, #f0f5f1);
 }
 
-html[data-theme="dark"] .table-wrapper, html[data-theme="dark"] .conjugation-wrapper, html[data-theme="dark"] .declension-wrapper,
-body.theme-dark .table-wrapper, body.theme-dark .conjugation-wrapper, body.theme-dark .declension-wrapper {
+html[data-theme="cosy-dark-disabled"] .table-wrapper, html[data-theme="cosy-dark-disabled"] .conjugation-wrapper, html[data-theme="cosy-dark-disabled"] .declension-wrapper,
+body.cosy-dark-disabled .table-wrapper, body.cosy-dark-disabled .conjugation-wrapper, body.cosy-dark-disabled .declension-wrapper {
   background: #222b22 !important;
   border-color: rgba(107, 143, 113, 0.25) !important;
 }
 
-html[data-theme="dark"] .table-wrapper th, html[data-theme="dark"] .conjugation-table th, html[data-theme="dark"] .declension-table th,
-body.theme-dark .table-wrapper th, body.theme-dark .conjugation-table th, body.theme-dark .declension-table th {
+html[data-theme="cosy-dark-disabled"] .table-wrapper th, html[data-theme="cosy-dark-disabled"] .conjugation-table th, html[data-theme="cosy-dark-disabled"] .declension-table th,
+body.cosy-dark-disabled .table-wrapper th, body.cosy-dark-disabled .conjugation-table th, body.cosy-dark-disabled .declension-table th {
   background: #1f2720 !important;
   color: var(--sage-dark, #a8c0ab) !important;
   border-bottom-color: rgba(107, 143, 113, 0.3) !important;
 }
 
-html[data-theme="dark"] .table-wrapper td, html[data-theme="dark"] .conjugation-table td, html[data-theme="dark"] .declension-table td,
-body.theme-dark .table-wrapper td, body.theme-dark .conjugation-table td, body.theme-dark .declension-table td {
+html[data-theme="cosy-dark-disabled"] .table-wrapper td, html[data-theme="cosy-dark-disabled"] .conjugation-table td, html[data-theme="cosy-dark-disabled"] .declension-table td,
+body.cosy-dark-disabled .table-wrapper td, body.cosy-dark-disabled .conjugation-table td, body.cosy-dark-disabled .declension-table td {
   border-bottom-color: rgba(107, 143, 113, 0.2) !important;
 }
 
-html[data-theme="dark"] .table-wrapper tr:nth-child(even), html[data-theme="dark"] .conjugation-table tr:nth-child(even), html[data-theme="dark"] .declension-table tr:nth-child(even),
-body.theme-dark .table-wrapper tr:nth-child(even), body.theme-dark .conjugation-table tr:nth-child(even), body.theme-dark .declension-table tr:nth-child(even) {
+html[data-theme="cosy-dark-disabled"] .table-wrapper tr:nth-child(even), html[data-theme="cosy-dark-disabled"] .conjugation-table tr:nth-child(even), html[data-theme="cosy-dark-disabled"] .declension-table tr:nth-child(even),
+body.cosy-dark-disabled .table-wrapper tr:nth-child(even), body.cosy-dark-disabled .conjugation-table tr:nth-child(even), body.cosy-dark-disabled .declension-table tr:nth-child(even) {
   background: rgba(255, 255, 255, 0.02) !important;
 }
 
-html[data-theme="dark"] .table-wrapper tr:hover td, html[data-theme="dark"] .conjugation-table tr:hover td, html[data-theme="dark"] .declension-table tr:hover td,
-body.theme-dark .table-wrapper tr:hover td, body.theme-dark .conjugation-table tr:hover td, body.theme-dark .declension-table tr:hover td {
+html[data-theme="cosy-dark-disabled"] .table-wrapper tr:hover td, html[data-theme="cosy-dark-disabled"] .conjugation-table tr:hover td, html[data-theme="cosy-dark-disabled"] .declension-table tr:hover td,
+body.cosy-dark-disabled .table-wrapper tr:hover td, body.cosy-dark-disabled .conjugation-table tr:hover td, body.cosy-dark-disabled .declension-table tr:hover td {
   background: rgba(107, 143, 113, 0.15) !important;
 }
 
