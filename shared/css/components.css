@@ -2814,3 +2814,74 @@ button:active, .btn-primary:active, .btn-secondary:active, .ref-btn:active {
   font-weight: 800;
   font-size: 0.72rem;
 }
+
+/* Verb family / prefixed derivatives */
+.verb-family-block {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color, #e2e8f0);
+}
+.verb-family-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+}
+.verb-family-kicker {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft, #64748b);
+}
+.verb-family-base {
+    font-size: 0.85rem;
+    color: var(--ink-soft, #64748b);
+}
+.verb-family-intro {
+    margin: 0 0 0.75rem;
+    font-size: 0.9rem;
+    color: var(--ink-soft, #64748b);
+}
+.verb-family-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.verb-family-pill {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.1rem;
+    padding: 0.45rem 0.7rem;
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 999px;
+    background: var(--bg-soft, #f8fafc);
+    color: var(--ink, #0f172a);
+    font: inherit;
+    line-height: 1.15;
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
+}
+.verb-family-pill:hover,
+.verb-family-pill:focus-visible {
+    border-color: var(--accent, #2563eb);
+    background: var(--accent-soft, #eff6ff);
+    transform: translateY(-1px);
+}
+.verb-family-pill.is-current {
+    border-color: var(--accent, #2563eb);
+    background: var(--accent-soft, #eff6ff);
+    cursor: default;
+}
+.verb-family-pill-verb {
+    font-weight: 700;
+}
+.verb-family-pill-meta {
+    font-size: 0.72rem;
+    color: var(--ink-soft, #64748b);
+    white-space: nowrap;
+}
+.tense-card[hidden] { display: none; }

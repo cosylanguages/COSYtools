@@ -134,15 +134,959 @@
       }
     },
     {
+      "lemma": "алу",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "take",
+        "infinitive": "алырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Ия булу, кулга алу.",
+        "tenses": {
+          "present": [
+            "алам",
+            "аласың",
+            "ала",
+            "алабыз",
+            "аласыз",
+            "алалар"
+          ]
+        },
+        "examples": [
+          "Мин хат алам."
+        ]
+      }
+    },
+    {
+      "lemma": "алу (get)",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "get",
+        "infinitive": "алырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Ия булу, кулга алу.",
+        "tenses": {
+          "present": [
+            "алам",
+            "аласың",
+            "ала",
+            "алабыз",
+            "аласыз",
+            "алалар"
+          ]
+        },
+        "examples": [
+          "Мин хат алам."
+        ]
+      }
+    },
+    {
+      "lemma": "аңлау",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "understand",
+        "infinitive": "аңларга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Мәгънәне төшенү, уйга алу.",
+        "tenses": {
+          "present": [
+            "аңлыйм",
+            "аңлыйсың",
+            "аңлый",
+            "аңлыйбыз",
+            "аңлыйсыз",
+            "аңлыйлар"
+          ]
+        },
+        "examples": [
+          "Мин сине аңлыйм."
+        ]
+      }
+    },
+    {
+      "lemma": "ашау",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "eat",
+        "infinitive": "ашарга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Тамак ялҗыту, ризык кабу.",
+        "tenses": {
+          "present": [
+            "ашам",
+            "ашайсың",
+            "ашай",
+            "ашайбыз",
+            "ашайсыз",
+            "ашайлар"
+          ]
+        },
+        "examples": [
+          "Мин иртәнге ашны ашам."
+        ]
+      }
+    },
+    {
+      "lemma": "әйтү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "say",
+        "infinitive": "әйтергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Сүз белән белдерү.",
+        "tenses": {
+          "present": [
+            "әйтәм",
+            "әйтәсең",
+            "әйтә",
+            "әйтәбез",
+            "әйтәсез",
+            "әйтәләр"
+          ]
+        },
+        "examples": [
+          "Мин дөресен әйтәм."
+        ]
+      }
+    },
+    {
+      "lemma": "бару",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "go",
+        "infinitive": "барырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Бер урыннан икенче урынга хәрәкәт итү.",
+        "tenses": {
+          "present": [
+            "барам",
+            "барасың",
+            "бара",
+            "барабыз",
+            "барасыз",
+            "баралар"
+          ]
+        },
+        "examples": [
+          "Мин өйгә барам."
+        ]
+      }
+    },
+    {
+      "lemma": "белү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "know",
+        "infinitive": "белергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Мәгълүматка ия булу.",
+        "tenses": {
+          "present": [
+            "беләм",
+            "беләсең",
+            "белә",
+            "беләбез",
+            "беләсез",
+            "беләләр"
+          ]
+        },
+        "examples": [
+          "Мин моны беләм."
+        ]
+      }
+    },
+    {
+      "lemma": "бирү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "give",
+        "infinitive": "бирергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Берәрсенә тапшыру.",
+        "tenses": {
+          "present": [
+            "бирәм",
+            "бирәсең",
+            "бирә",
+            "бирәбез",
+            "бирәсез",
+            "бирәләр"
+          ]
+        },
+        "examples": [
+          "Мин аңа китап бирәм."
+        ]
+      }
+    },
+    {
+      "lemma": "булдыру",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "can",
+        "infinitive": "булдырырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Кулдан килү, булдыра алу.",
+        "tenses": {
+          "present": [
+            "булдырам",
+            "булдырасың",
+            "булдыра",
+            "булдырабыз",
+            "булдырасыз",
+            "булдыралар"
+          ]
+        },
+        "examples": [
+          "Мин моны булдырам."
+        ]
+      }
+    },
+    {
+      "lemma": "булу",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "be",
+        "infinitive": "булырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Бар булу, яшәү, тормышта булу.",
+        "tenses": {
+          "present": [
+            "булам",
+            "буласың",
+            "була",
+            "булабыз",
+            "буласыз",
+            "булалар"
+          ]
+        },
+        "examples": [
+          "Мин укытучы булам."
+        ]
+      }
+    },
+    {
+      "lemma": "булышу",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "help",
+        "infinitive": "булышу",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Кемгәдер эшен җиңеләйтергә ярдәм итү.",
+        "tenses": {
+          "present": [
+            "булышам",
+            "булышасың",
+            "булыша",
+            "булышабыз",
+            "булышасыз",
+            "булышалар"
+          ]
+        },
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "җавап бирү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "answer",
+        "infinitive": "җавап бирергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Сорауга җавап кайтару.",
+        "tenses": {
+          "present": [
+            "җавап бирәм",
+            "җавап бирәсең",
+            "җавап бирә",
+            "җавап бирәбез",
+            "җавап бирәсез",
+            "җавап бирәләр"
+          ]
+        },
+        "examples": [
+          "Мин сорауга җавап бирәм."
+        ]
+      }
+    },
+    {
+      "lemma": "җибәрү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "send",
+        "infinitive": "җибәрергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Берәр нәрсә юллау.",
+        "tenses": {
+          "present": [
+            "җибәрәм",
+            "җибәрәсең",
+            "җибәрә",
+            "җибәрәбез",
+            "җибәрәсез",
+            "җибәрәләр"
+          ]
+        },
+        "examples": [
+          "Мин хат җибәрәм."
+        ]
+      }
+    },
+    {
+      "lemma": "җыю",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "type",
+        "infinitive": "җыйгарга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Клавиатурада басып язу.",
+        "tenses": {
+          "present": [
+            "җыям",
+            "җыясың",
+            "җыя",
+            "җыябыз",
+            "җыясыз",
+            "җыялар"
+          ]
+        },
+        "examples": [
+          "Мин текст җыям."
+        ]
+      }
+    },
+    {
+      "lemma": "итеү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "do",
+        "infinitive": "итәргә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Эш башкару, ясау.",
+        "tenses": {
+          "present": [
+            "итәм",
+            "итәсең",
+            "итә",
+            "итәбез",
+            "итәсез",
+            "итәләр"
+          ]
+        },
+        "examples": [
+          "Мин эшемне итәм."
+        ]
+      }
+    },
+    {
+      "lemma": "ишетү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "hear",
+        "infinitive": "ишетергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Авазны, тавышны ишетү.",
+        "tenses": {
+          "present": [
+            "ишетәм",
+            "ишетәсең",
+            "ишетә",
+            "ишетәбез",
+            "ишетәсез",
+            "ишетәләр"
+          ]
+        },
+        "examples": [
+          "Мин тавыш ишетәм."
+        ]
+      }
+    },
+    {
+      "lemma": "ия булу",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "have",
+        "infinitive": "ия булырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Нинди дә булса нәрсәгә ия булу.",
+        "tenses": {
+          "present": [
+            "ия булам",
+            "ия буласың",
+            "ия була",
+            "ия булабыз",
+            "ия буласыз",
+            "ия булалар"
+          ]
+        },
+        "examples": [
+          "Мин китапка ия булам."
+        ]
+      }
+    },
+    {
+      "lemma": "карар итү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "decide",
+        "infinitive": "карар итәргә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Шулай итергә карарга килү.",
+        "tenses": {
+          "present": [
+            "карар итәм",
+            "карар итәсең",
+            "карар итә",
+            "карар итәбез",
+            "карар итәсез",
+            "карар итәләр"
+          ]
+        },
+        "examples": [
+          "Мин китәргә карар итәм."
+        ]
+      }
+    },
+    {
+      "lemma": "карау",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "look",
+        "infinitive": "карарга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Күз салу, күзәтү.",
+        "tenses": {
+          "present": [
+            "карыйм",
+            "карыйсың",
+            "карый",
+            "карыйбыз",
+            "карыйсыз",
+            "карыйлар"
+          ]
+        },
+        "examples": [
+          "Мин тәрәзәгә карыйм."
+        ]
+      }
+    },
+    {
+      "lemma": "килешмәү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "disagree",
+        "infinitive": "килешмәскә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Фикер белән килешмәү.",
+        "tenses": {
+          "present": [
+            "килешмим",
+            "килешмисең",
+            "килешми",
+            "килешмибез",
+            "килешмисез",
+            "килешмиләр"
+          ]
+        },
+        "examples": [
+          "Мин моның белән килешмим."
+        ]
+      }
+    },
+    {
+      "lemma": "килешү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "agree",
+        "infinitive": "килешергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Бергә фикергә килү.",
+        "tenses": {
+          "present": [
+            "килешәм",
+            "килешәсең",
+            "килешә",
+            "килешәбез",
+            "килешәсез",
+            "килешәләр"
+          ]
+        },
+        "examples": [
+          "Мин синең белән килешәм."
+        ]
+      }
+    },
+    {
+      "lemma": "килү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "come",
+        "infinitive": "килү",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Сөйләүчегә таба хәрәкәтләнү.",
+        "tenses": {
+          "present": [
+            "киләм",
+            "киләсең",
+            "килә",
+            "киләбез",
+            "киләсез",
+            "киләләр"
+          ]
+        },
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "кирәк булу",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "need",
+        "infinitive": "кирәк булырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Зарурият кичерү, ихтыяҗ булу.",
+        "tenses": {
+          "present": [
+            "кирәк була",
+            "кирәк була",
+            "кирәк була",
+            "кирәк була",
+            "кирәк була",
+            "кирәк булалар"
+          ]
+        },
+        "examples": [
+          "Миңа бу китап кирәк була."
+        ]
+      }
+    },
+    {
+      "lemma": "китү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "leave",
+        "infinitive": "китү",
+        "group": "I төркем",
+        "level": "A2",
+        "definition": "Бер урыннан икенчесенә китеп барыу.",
+        "tenses": {
+          "present": [
+            "китәм",
+            "китәсең",
+            "китә",
+            "китәбез",
+            "китәсез",
+            "китәләр"
+          ]
+        },
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "көтү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "wait",
+        "infinitive": "көтергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Берәр нәрсәне яки кемнедер көтеп тору.",
+        "tenses": {
+          "present": [
+            "көтәм",
+            "көтәсең",
+            "көтә",
+            "көтәбез",
+            "көтәсез",
+            "көтәләр"
+          ]
+        },
+        "examples": [
+          "Мин сине көтәм."
+        ]
+      }
+    },
+    {
+      "lemma": "кулланып бетерү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "waste",
+        "infinitive": "әрәм итәргә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Акчаны/вакытны әрәм итү.",
+        "tenses": {
+          "present": [
+            "әрәм итәм",
+            "әрәм итәсең",
+            "әрәм итә",
+            "әрәм итәбез",
+            "әрәм итәсез",
+            "әрәм итәләр"
+          ]
+        },
+        "examples": [
+          "Мин вакытны әрәм итәм."
+        ]
+      }
+    },
+    {
+      "lemma": "күзәтү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "watch",
+        "infinitive": "күзәтергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Диккать белән карап тору.",
+        "tenses": {
+          "present": [
+            "күзәтәм",
+            "күзәтәсең",
+            "күзәтә",
+            "күзәтәбез",
+            "күзәтәсез",
+            "күзәтәләр"
+          ]
+        },
+        "examples": [
+          "Мин телевизор карыйм."
+        ]
+      }
+    },
+    {
+      "lemma": "күрү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "see",
+        "infinitive": "күрергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Күз белән аеру, күреп алу.",
+        "tenses": {
+          "present": [
+            "күрәм",
+            "күрәсең",
+            "күрә",
+            "күрәбез",
+            "күрәсез",
+            "күрәләр"
+          ]
+        },
+        "examples": [
+          "Мин сине күрәм."
+        ]
+      }
+    },
+    {
+      "lemma": "мәҗбүр булу",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "have to",
+        "infinitive": "мәҗбүр булырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Шартлар аркасында туры килү.",
+        "tenses": {
+          "present": [
+            "мәҗбүрмен",
+            "мәҗбүрсең",
+            "мәҗбүр",
+            "мәҗбүрбез",
+            "мәҗбүрсез",
+            "мәҗбүрләр"
+          ]
+        },
+        "examples": [
+          "Мин кырга барырга мәҗбүрмен."
+        ]
+      }
+    },
+    {
+      "lemma": "нечкәртү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "hate",
+        "infinitive": "жекрәнергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Нәфрәт итү, күрә алмау.",
+        "tenses": {
+          "present": [
+            "жекрәнәм",
+            "жекрәнәсең",
+            "жекрәнә",
+            "жекрәнәбез",
+            "жекрәнәсез",
+            "жекрәнәләр"
+          ]
+        },
+        "examples": [
+          "Мин ялганны жекрәнәм."
+        ]
+      }
+    },
+    {
+      "lemma": "ойнау",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "play",
+        "infinitive": "ойнарга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Уен уйнау, музыка коралларында уйнау.",
+        "tenses": {
+          "present": [
+            "ойнайм",
+            "ойнайсың",
+            "ойнай",
+            "ойнайбыз",
+            "ойнайсыз",
+            "ойнайлар"
+          ]
+        },
+        "examples": [
+          "Без футбол ойнайбыз."
+        ]
+      }
+    },
+    {
+      "lemma": "оныту",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "forget",
+        "infinitive": "онытырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Истән чыгару.",
+        "tenses": {
+          "present": [
+            "онытам",
+            "онытасың",
+            "оныта",
+            "онытабыз",
+            "онытасыз",
+            "оныталар"
+          ]
+        },
+        "examples": [
+          "Мин исемне онытам."
+        ]
+      }
+    },
+    {
+      "lemma": "ошату",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "like",
+        "infinitive": "ошатырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Күңелгә яту, ошау.",
+        "tenses": {
+          "present": [
+            "ошатам",
+            "ошатасың",
+            "ошата",
+            "ошатабыз",
+            "ошатасыз",
+            "ошаталар"
+          ]
+        },
+        "examples": [
+          "Мин бу китапны ошатам."
+        ]
+      }
+    },
+    {
+      "lemma": "почта/каршы алу",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "meet",
+        "infinitive": "очрашырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Бергә җыелу, очрашу.",
+        "tenses": {
+          "present": [
+            "очрашам",
+            "очрашасың",
+            "очраша",
+            "очрашабыз",
+            "очрашасыз",
+            "очрашалар"
+          ]
+        },
+        "examples": [
+          "Без дуслар белән очрашабыз."
+        ]
+      }
+    },
+    {
+      "lemma": "сарф итү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "spend",
+        "infinitive": "сарф итәргә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Акча яки вакыт сарф итү.",
+        "tenses": {
+          "present": [
+            "сарф итәм",
+            "сарф итәсең",
+            "сарф итә",
+            "сарф итәбез",
+            "сарф итәсез",
+            "сарф итәләр"
+          ]
+        },
+        "examples": [
+          "Мин акча сарф итәм."
+        ]
+      }
+    },
+    {
+      "lemma": "сатып алу",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "buy",
+        "infinitive": "сатып алырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Акчага сатып алу.",
+        "tenses": {
+          "present": [
+            "сатып алам",
+            "сатып аласың",
+            "сатып ала",
+            "сатып алабыз",
+            "сатып аласыз",
+            "сатып алалар"
+          ]
+        },
+        "examples": [
+          "Мин китап сатып алам."
+        ]
+      }
+    },
+    {
+      "lemma": "сорау",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "ask",
+        "infinitive": "сорарга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Сорау бирү, үтенеч ясау.",
+        "tenses": {
+          "present": [
+            "сорыйм",
+            "сорыйсың",
+            "сорый",
+            "сорыйбыз",
+            "сорыйсыз",
+            "сорыйлар"
+          ]
+        },
+        "examples": [
+          "Мин укытучыдан сорыйм."
+        ]
+      }
+    },
+    {
+      "lemma": "сөйләп бирү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "tell",
+        "infinitive": "сөйләп бирергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Берәрсенә хикәяләп бирү.",
+        "tenses": {
+          "present": [
+            "сөйләп бирәм",
+            "сөйләп бирәсең",
+            "сөйләп бирә",
+            "сөйләп бирәбез",
+            "сөйләп бирәсез",
+            "сөйләп бирәләр"
+          ]
+        },
+        "examples": [
+          "Мин аңа барын да сөйләп бирәм."
+        ]
+      }
+    },
+    {
       "lemma": "сөйләү",
       "kind": "verbs",
       "source": "tools/tt/conjugeur/data/verbs.json",
       "data": {
+        "en_lemma": "speak",
+        "infinitive": "сөйләргә",
         "group": "I төркем",
         "level": "A1",
-        "definition": "Сүзләр белән аңлату.",
-        "needs_review": true,
-        "review_notes": "Standard Tatar definite past and definite future forms derived; verb entries not directly present in morphology dataset",
+        "definition": "Сүз сөйләү, тел белән белдерү.",
         "tenses": {
           "present": [
             "сөйлим",
@@ -151,26 +1095,160 @@
             "сөйлибез",
             "сөйлисез",
             "сөйлиләр"
-          ],
-          "past": [
-            "сөйләдем",
-            "сөйләдең",
-            "сөйләде",
-            "сөйләдек",
-            "сөйләдегез",
-            "сөйләделәр"
-          ],
-          "future": [
-            "сөйләячәкмен",
-            "сөйләячәксең",
-            "сөйләячәк",
-            "сөйләячәкбез",
-            "сөйләячәксез",
-            "сөйләячәкләр"
           ]
         },
         "examples": [
-          "Ул татарча яхшы сөйли."
+          "Мин татарча сөйләшәм."
+        ]
+      }
+    },
+    {
+      "lemma": "сөйләшү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "talk",
+        "infinitive": "сөйләшергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Үзара сөйләшү, әңгәмә кору.",
+        "tenses": {
+          "present": [
+            "сөйләшәм",
+            "сөйләшәсең",
+            "сөйләшә",
+            "сөйләшәбез",
+            "сөйләшәсез",
+            "сөйләшәләр"
+          ]
+        },
+        "examples": [
+          "Без дус белән сөйләшәбез."
+        ]
+      }
+    },
+    {
+      "lemma": "теләү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "want",
+        "infinitive": "теләргә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Нинди дә булса нәрсәгә ихтыяҗ белдерү.",
+        "tenses": {
+          "present": [
+            "телим",
+            "телисең",
+            "тели",
+            "телибез",
+            "телисез",
+            "телиләр"
+          ]
+        },
+        "examples": [
+          "Мин су эчергә телим."
+        ]
+      }
+    },
+    {
+      "lemma": "тиеш булу",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "must",
+        "infinitive": "тиеш булырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Мәҗбүр булу, тиешлек.",
+        "tenses": {
+          "present": [
+            "тиешмен",
+            "тиешсең",
+            "тиеш",
+            "тиешбез",
+            "тиешсез",
+            "тиешләр"
+          ]
+        },
+        "examples": [
+          "Мин эшләргә тиешмен."
+        ]
+      }
+    },
+    {
+      "lemma": "түләү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "pay",
+        "infinitive": "түләргә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Ача түләү, бәясен бирү.",
+        "tenses": {
+          "present": [
+            "түлим",
+            "түлисең",
+            "түли",
+            "түлибез",
+            "түлисез",
+            "түлиләр"
+          ]
+        },
+        "examples": [
+          "Мин акча түлим."
+        ]
+      }
+    },
+    {
+      "lemma": "тыңлау",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "listen",
+        "infinitive": "тыңларга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Колак салу, тыңлап тору.",
+        "tenses": {
+          "present": [
+            "тыңлыйм",
+            "тыңлыйсың",
+            "тыңлый",
+            "тыңлыйбыз",
+            "тыңлыйсыз",
+            "тыңлыйлар"
+          ]
+        },
+        "examples": [
+          "Мин музыка тыңлыйм."
+        ]
+      }
+    },
+    {
+      "lemma": "уйлау",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "think",
+        "infinitive": "уйларга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Фикер йөртү, уйга калу.",
+        "tenses": {
+          "present": [
+            "уйлыйм",
+            "уйлыйсың",
+            "уйлый",
+            "уйлыйбыз",
+            "уйлыйсыз",
+            "уйлыйлар"
+          ]
+        },
+        "examples": [
+          "Мин аның турында уйлыйм."
         ]
       }
     },
@@ -179,11 +1257,11 @@
       "kind": "verbs",
       "source": "tools/tt/conjugeur/data/verbs.json",
       "data": {
+        "en_lemma": "study",
+        "infinitive": "укырга",
         "group": "I төркем",
         "level": "A1",
-        "definition": "Текстның мәгънәсен аңлап кабул итү.",
-        "needs_review": true,
-        "review_notes": "Standard Tatar definite past and definite future forms derived; verb entries not directly present in morphology dataset",
+        "definition": "Текстның мәгънәсен аңлау.",
         "tenses": {
           "present": [
             "укыйм",
@@ -192,26 +1270,133 @@
             "укыйбыз",
             "укыйсыз",
             "укыйлар"
-          ],
-          "past": [
-            "укыдым",
-            "укыдың",
-            "укыды",
-            "укыдык",
-            "укыдыгыз",
-            "укыдылар"
-          ],
-          "future": [
-            "укыячакмын",
-            "укыячаксың",
-            "укыячак",
-            "укыячакбыз",
-            "укыячаксыз",
-            "укыячаклар"
           ]
         },
         "examples": [
-          "Мин көн саен кызыклы китап укыйм."
+          "Мин китап укыйм."
+        ]
+      }
+    },
+    {
+      "lemma": "уку (read)",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "read",
+        "infinitive": "укырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Текстның мәгънәсен аңлау.",
+        "tenses": {
+          "present": [
+            "укыйм",
+            "укыйсың",
+            "укый",
+            "укыйбыз",
+            "укыйсыз",
+            "укыйлар"
+          ]
+        },
+        "examples": [
+          "Мин китап укыйм."
+        ]
+      }
+    },
+    {
+      "lemma": "хәтерләү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "remember",
+        "infinitive": "хәтерләргә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Истә тоту, хәтергә төшөрү.",
+        "tenses": {
+          "present": [
+            "хәтерлим",
+            "хәтерлисең",
+            "хәтерли",
+            "хәтерлибез",
+            "хәтерлисез",
+            "хәтерлиләр"
+          ]
+        },
+        "examples": [
+          "Мин бу вакыйганы хәтерлим."
+        ]
+      }
+    },
+    {
+      "lemma": "хис итү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "feel",
+        "infinitive": "хис итәргә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Тою, күңел белән сизү.",
+        "tenses": {
+          "present": [
+            "хис итәм",
+            "хис итәсең",
+            "хис итә",
+            "хис итәбез",
+            "хис итәсез",
+            "хис итәләр"
+          ]
+        },
+        "examples": [
+          "Мин шатлык хис итәм."
+        ]
+      }
+    },
+    {
+      "lemma": "шалтырату",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "call",
+        "infinitive": "шалтырату",
+        "group": "I төркем",
+        "level": "A2",
+        "definition": "Телефон аша элемтәгә керү.",
+        "tenses": {
+          "present": [
+            "шалтыратам",
+            "шалтыратасың",
+            "шалтырата",
+            "шалтыратабыз",
+            "шалтыратасыз",
+            "шалтыраталар"
+          ]
+        },
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "эчү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "drink",
+        "infinitive": "эчергә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Секс яки сыеклык йоту.",
+        "tenses": {
+          "present": [
+            "эчәм",
+            "эчәсең",
+            "эчә",
+            "эчәбез",
+            "эчәсез",
+            "эчәләр"
+          ]
+        },
+        "examples": [
+          "Мин чәй эчәм."
         ]
       }
     },
@@ -220,11 +1405,11 @@
       "kind": "verbs",
       "source": "tools/tt/conjugeur/data/verbs.json",
       "data": {
+        "en_lemma": "work",
+        "infinitive": "эшләргә",
         "group": "I төркем",
         "level": "A1",
-        "definition": "Хезмәт эшчәнлеге алып бару.",
-        "needs_review": true,
-        "review_notes": "Standard Tatar definite past and definite future forms derived; verb entries not directly present in morphology dataset",
+        "definition": "Мехнәт итү, эш башкару.",
         "tenses": {
           "present": [
             "эшлим",
@@ -233,26 +1418,10 @@
             "эшлибез",
             "эшлисез",
             "эшлиләр"
-          ],
-          "past": [
-            "эшләдем",
-            "эшләдең",
-            "эшләде",
-            "эшләдек",
-            "эшләдегез",
-            "эшләделәр"
-          ],
-          "future": [
-            "эшләячәкмен",
-            "эшләячәксең",
-            "эшләячәк",
-            "эшләячәкбез",
-            "эшләячәксез",
-            "эшләячәкләр"
           ]
         },
         "examples": [
-          "Без үзәктә эшлибез."
+          "Мин заводта эшлим."
         ]
       }
     },
@@ -261,11 +1430,11 @@
       "kind": "verbs",
       "source": "tools/tt/conjugeur/data/verbs.json",
       "data": {
+        "en_lemma": "write",
+        "infinitive": "язарга",
         "group": "I төркем",
         "level": "A1",
-        "definition": "Хәрефләр белән фикерне белдерү.",
-        "needs_review": true,
-        "review_notes": "Standard Tatar definite past and definite future forms derived; verb entries not directly present in morphology dataset",
+        "definition": "Сүзләрне кәгазьгә язу.",
         "tenses": {
           "present": [
             "язам",
@@ -274,26 +1443,110 @@
             "язабыз",
             "язасыз",
             "язалар"
-          ],
-          "past": [
-            "яздым",
-            "яздың",
-            "язды",
-            "яздык",
-            "яздыгыз",
-            "яздылар"
-          ],
-          "future": [
-            "язачакмын",
-            "язачаксың",
-            "язачак",
-            "язачакбыз",
-            "язачаксыз",
-            "язачаклар"
           ]
         },
         "examples": [
           "Мин хат язам."
+        ]
+      }
+    },
+    {
+      "lemma": "яратмау",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "dislike",
+        "infinitive": "яратмаска",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Ошатмау, күңелгә ятмау.",
+        "tenses": {
+          "present": [
+            "яратмыйм",
+            "яратмыйсың",
+            "яратмый",
+            "яратмыйбыз",
+            "яратмыйсыз",
+            "яратмыйлар"
+          ]
+        },
+        "examples": [
+          "Мин салкынны яратмыйм."
+        ]
+      }
+    },
+    {
+      "lemma": "ярату",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "love",
+        "infinitive": "яратырга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Күңелгә яту, яратып карау.",
+        "tenses": {
+          "present": [
+            "яратам",
+            "яратасың",
+            "ярата",
+            "яратабыз",
+            "яратасыз",
+            "яраталар"
+          ]
+        },
+        "examples": [
+          "Мин сине яратам."
+        ]
+      }
+    },
+    {
+      "lemma": "ясау",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "make",
+        "infinitive": "ясарга",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Берәр нәрсә булдыру, булдырып чыгару.",
+        "tenses": {
+          "present": [
+            "ясыйм",
+            "ясыйсың",
+            "ясый",
+            "ясыйбыз",
+            "ясыйсыз",
+            "ясыйлар"
+          ]
+        },
+        "examples": [
+          "Мин өстәл ясыйм."
+        ]
+      }
+    },
+    {
+      "lemma": "яшәү",
+      "kind": "verbs",
+      "source": "tools/tt/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "live",
+        "infinitive": "яшәргә",
+        "group": "I төркем",
+        "level": "A1",
+        "definition": "Тормыш итү, гомер итү.",
+        "tenses": {
+          "present": [
+            "яшим",
+            "яшисең",
+            "яши",
+            "яшибез",
+            "яшисез",
+            "яшиләр"
+          ]
+        },
+        "examples": [
+          "Мин Казанда яшим."
         ]
       }
     }

@@ -2,14 +2,16 @@ const fs = require('fs');
 const path = require('path');
 
 const toolsRoot = path.join(__dirname, '..', 'tools');
-const only = process.argv[2];
+
+const MIRROR_DIRS = new Set(['by-group', 'groups', 'shards']);
 
 function collectDataFiles(directory) {
     const files = [];
     for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+        if (entry.isDirectory() && MIRROR_DIRS.has(entry.name)) continue;
         const fullPath = path.join(directory, entry.name);
         if (entry.isDirectory()) {
-            if (['by-group', 'groups', 'shards'].includes(entry.name)) continue;
+            if (['shards', 'by-group', 'groups', 'particles'].includes(entry.name)) continue;
             files.push(...collectDataFiles(fullPath));
         } else if (entry.name.endsWith('.json') && !['lexicon.json', 'morphology.json', 'kaikki.json'].includes(entry.name) && fullPath.includes(`${path.sep}data${path.sep}`)) {
             files.push(fullPath);
@@ -24,8 +26,10 @@ function getDataKind(filePath) {
     return 'lexical';
 }
 
+const only = process.argv[2];
 for (const entry of fs.readdirSync(toolsRoot, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;
+    if (only && entry.name !== only) continue;
 
     const language = entry.name;
     if (only && language !== only) continue;
@@ -36,6 +40,7 @@ for (const entry of fs.readdirSync(toolsRoot, { withFileTypes: true })) {
     for (const filePath of collectDataFiles(languageRoot)) {
         const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
         const kind = getDataKind(filePath);
+        if (kind === 'lexical') continue;
         const source = path.relative(path.join(__dirname, '..'), filePath).replaceAll(path.sep, '/');
 
         for (const [lemma, record] of Object.entries(data)) {

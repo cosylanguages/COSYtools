@@ -1,3 +1,7 @@
+function foldGreek(value) {
+    return typeof COSYGreekSearch !== 'undefined' ? COSYGreekSearch.fold(value) : String(value || '').toLowerCase();
+}
+
 class GreekGenderCasesEngine {
     constructor() {
         this.nounDb = {};
@@ -6,7 +10,9 @@ class GreekGenderCasesEngine {
         this.gameStreak = 0;
         this.currentQuestion = null;
         this.gamePracticeMode = 'gender';
+        this.regularityFilter = 'all';
         this.srsStore = typeof SpacedRepetitionStore !== 'undefined' ? new SpacedRepetitionStore('cosy-el-genos-ptoseis') : null;
+        this.emptyStateDefaults = null;
         this.init();
     }
 
@@ -15,6 +21,13 @@ class GreekGenderCasesEngine {
             const res = await fetch('data/nouns.json');
             this.nounDb = await res.json();
             this.bindEvents();
+            const params = new URLSearchParams(window.location.search);
+            const initial = ['noun', 'word', 'q', 'search'].map((key) => params.get(key)).find((v) => v && v.trim());
+            const input = document.getElementById('noun-search-input');
+            if (initial && input) {
+                input.value = initial;
+                this.searchNoun(initial);
+            }
         } catch (e) { console.error(e); }
     }
 
@@ -24,18 +37,135 @@ class GreekGenderCasesEngine {
             input.addEventListener('input', (e) => this.handleInput(e.target.value));
             input.addEventListener('keydown', (e) => { if (e.key === 'Enter') this.searchNoun(input.value); });
         }
+        this.attachRegularityFilter();
+        this.captureEmptyState();
+
+        const clearBtn = document.getElementById('clear-search-btn');
+        if (clearBtn && clearBtn.dataset.bound !== 'true') {
+            clearBtn.dataset.bound = 'true';
+            clearBtn.addEventListener('click', () => {
+                if (input) {
+                    input.value = '';
+                    this.handleInput('');
+                    input.focus();
+                }
+                this.resetDisplay();
+            });
+        }
+
+        const ttsBtn = document.getElementById('speak-noun-btn');
+        if (ttsBtn && ttsBtn.dataset.bound !== 'true') {
+            ttsBtn.dataset.bound = 'true';
+            ttsBtn.addEventListener('click', () => this.speakCurrentNoun());
+        }
+    }
+
+    captureEmptyState() {
+        const empty = document.getElementById('empty-state');
+        if (!empty) return;
+        const title = empty.querySelector('h3');
+        const body = empty.querySelector('p');
+        this.emptyStateDefaults = {
+            title: title ? title.textContent : '',
+            body: body ? body.innerHTML : ''
+        };
+    }
+
+    restoreEmptyState() {
+        const empty = document.getElementById('empty-state');
+        if (!empty || !this.emptyStateDefaults) return;
+        const title = empty.querySelector('h3');
+        const body = empty.querySelector('p');
+        if (title) title.textContent = this.emptyStateDefaults.title;
+        if (body) body.innerHTML = this.emptyStateDefaults.body;
+    }
+
+    resetDisplay() {
+        const result = document.getElementById('noun-result-container');
+        const empty = document.getElementById('empty-state');
+        if (result) result.style.display = 'none';
+        if (empty) empty.style.display = this.isGameActive ? 'none' : 'block';
+        this.restoreEmptyState();
+    }
+
+    showNotFound(term) {
+        const result = document.getElementById('noun-result-container');
+        const empty = document.getElementById('empty-state');
+        if (result) result.style.display = 'none';
+        if (empty) {
+            empty.style.display = 'block';
+            const title = empty.querySelector('h3');
+            const body = empty.querySelector('p');
+            if (title) title.textContent = `Δεν βρέθηκε ουσιαστικό «${term}»`;
+            if (body) body.textContent = 'Δοκιμάστε άλλη γραφή ή επιλέξτε ένα από τα προτεινόμενα ουσιαστικά.';
+        }
+    }
+
+    findNounKey(query) {
+        const target = foldGreek(query);
+        return Object.keys(this.nounDb).find(key => foldGreek(key) === target) || null;
+    }
+
+    speak(text) {
+        if (!text || !('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'el-GR';
+        utterance.rate = 0.9;
+        window.speechSynthesis.speak(utterance);
+    }
+
+    speakCurrentNoun() {
+        const title = document.getElementById('noun-title');
+        this.speak(title ? title.textContent.trim() : '');
+    }
+
+    getFilteredNouns() {
+        const keys = Object.keys(this.nounDb);
+        if (this.regularityFilter === 'all') return keys;
+        return keys.filter((noun) => {
+            const data = this.nounDb[noun] || {};
+            const regularity = data.regularity || (data.irregular ? 'irregular' : 'regular');
+            return regularity === this.regularityFilter;
+        });
+    }
+
+    attachRegularityFilter() {
+        const select = document.getElementById('regularity-filter');
+        if (!select || select.dataset.bound === 'true') return;
+        select.dataset.bound = 'true';
+        let regular = 0;
+        let irregular = 0;
+        for (const data of Object.values(this.nounDb)) {
+            if (data && (data.regularity === 'irregular' || data.irregular)) irregular += 1;
+            else regular += 1;
+        }
+        const allLabel = select.dataset.allLabel || 'All nouns';
+        select.innerHTML = `
+            <option value="all">${allLabel} (${regular + irregular})</option>
+            <option value="regular">Ομαλά (${regular})</option>
+            <option value="irregular">Ανώμαλα (${irregular})</option>`;
+        select.value = 'all';
+        select.addEventListener('change', () => {
+            this.regularityFilter = select.value;
+            const input = document.getElementById('noun-search-input');
+            if (input && input.value) this.handleInput(input.value);
+            if (this.isGameActive) this.nextGameQuestion();
+        });
     }
 
     handleInput(query) {
-        const q = query.trim().toLowerCase();
+        const clearBtn = document.getElementById('clear-search-btn');
+        if (clearBtn) clearBtn.style.display = query ? 'block' : 'none';
+        const q = foldGreek(query);
         const box = document.getElementById('search-suggestions');
         if (!q) { box.style.display = 'none'; return; }
-        const matches = Object.keys(this.nounDb).filter(n => n.startsWith(q));
+        const matches = this.getFilteredNouns().filter(n => foldGreek(n).startsWith(q));
         if (matches.length > 0) {
             box.innerHTML = matches.map(n => `
                 <button type="button" class="suggestion-item" data-key="${String(n).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}" onclick="appEngine.searchNoun(this.dataset.key)">
                     <span><strong>${n}</strong></span>
-                    <span>${this.nounDb[n].gender}</span>
+                    <span>${this.nounDb[n].gender} · ${this.nounDb[n].regularity === 'irregular' ? 'Ανώμαλο' : 'Ομαλό'}</span>
                 </button>
             `).join('');
             box.style.display = 'block';
@@ -43,25 +173,15 @@ class GreekGenderCasesEngine {
     }
 
     searchNoun(query) {
+        const clearBtn = document.getElementById('clear-search-btn');
+        if (clearBtn) clearBtn.style.display = query ? 'block' : 'none';
         const q = query.trim().toLowerCase();
         document.getElementById('search-suggestions').style.display = 'none';
-        if (this.nounDb[q]) {
-            this.renderNoun(q, this.nounDb[q]);
+        const key = this.findNounKey(q);
+        if (key) {
+            this.renderNoun(key, this.nounDb[key]);
         } else if (q) {
-            let isMasc = q.endsWith('ος') || q.endsWith('ης') || q.endsWith('ας');
-            let isFem = q.endsWith('α') || q.endsWith('η');
-            this.renderNoun(q, {
-                gender: isMasc ? 'Αρσενικό' : (isFem ? 'Θηλυκό' : 'Ουδέτερο'),
-                article: isMasc ? 'ο' : (isFem ? 'η' : 'το'),
-                definition: `Ουσιαστικό (${q}).`,
-                antonyms: [],
-                cases: {
-                    nom: [isMasc ? 'ο ' + q : (isFem ? 'η ' + q : 'το ' + q), 'οι ' + q + 'ες'],
-                    gen: ['του ' + q, 'των ' + q + 'ων'],
-                    acc: ['τον ' + q, 'τους ' + q + 'ους'],
-                    voc: [q, q + 'ες']
-                }
-            });
+            this.showNotFound(q);
         }
     }
 
@@ -84,16 +204,25 @@ class GreekGenderCasesEngine {
     }
 
     renderNoun(noun, data) {
+        this.restoreEmptyState();
         document.getElementById('empty-state').style.display = 'none';
         document.getElementById('noun-result-container').style.display = 'block';
         document.getElementById('noun-title').textContent = noun;
 
         const badge = document.getElementById('gender-badge');
-        const artDisplay = (data.article || (data.gender === 'Αρσενικό' ? 'ο' : (data.gender === 'Θηλυκό' ? 'η' : 'το'))).toUpperCase();
+        const dualGender = String(data.gender || '').includes('/');
+        const artDisplay = (data.article || (dualGender ? 'ο/η' : (data.gender === 'Αρσενικό' ? 'ο' : (data.gender === 'Θηλυκό' ? 'η' : 'το')))).toUpperCase();
         badge.textContent = `${data.gender} (${artDisplay})`;
-        badge.className = `badge ${data.gender === 'Αρσενικό' ? 'gender-masc' : (data.gender === 'Θηλυκό' ? 'gender-fem' : 'gender-neut')}`;
+        badge.className = `badge ${dualGender ? 'gender-dual' : (data.gender === 'Αρσενικό' ? 'gender-masc' : (data.gender === 'Θηλυκό' ? 'gender-fem' : 'gender-neut'))}`;
         const patternBadge = document.getElementById('gender-pattern-badge');
         if (patternBadge) patternBadge.textContent = this.getEndingClass(noun, data).label;
+
+        const regularityBadge = document.getElementById('regularity-badge');
+        if (regularityBadge) {
+            const irregular = data.regularity === 'irregular' || data.irregular === true;
+            regularityBadge.textContent = irregular ? 'Ανώμαλο' : 'Ομαλό';
+            regularityBadge.className = `badge ${irregular ? 'regularity-irregular' : 'regularity-regular'}`;
+        }
 
         let levelBadge = document.getElementById('noun-cefr-badge');
         if (!levelBadge) {
@@ -179,7 +308,8 @@ class GreekGenderCasesEngine {
         const mcGroup = document.getElementById('game-mc-options');
         if (choiceGroup) choiceGroup.style.display = 'flex';
         if (mcGroup) mcGroup.style.display = 'none';
-        const nouns = Object.keys(this.nounDb);
+        const nouns = this.getFilteredNouns();
+        if (nouns.length === 0) return;
         const randomNoun = nouns[Math.floor(Math.random() * nouns.length)];
         this.currentQuestion = { noun: randomNoun, expectedGender: this.nounDb[randomNoun].gender };
         document.getElementById('game-noun-prompt').textContent = randomNoun;
@@ -191,6 +321,7 @@ class GreekGenderCasesEngine {
         if (data.irregular) return { key: 'exception', label: 'Εξαίρεση: απομνημόνευση' };
         const plain = noun.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
         const gender = data.gender;
+        if (String(gender).includes('/')) return { key: 'dual', label: 'Κοινό γένος: αρσενικό ή θηλυκό' };
         if (gender === 'Αρσενικό' && ['ος', 'ης', 'ας'].some(suffix => plain.endsWith(suffix))) return { key: 'masculine', label: 'Αρσενικό: τυπική κατάληξη -ος/-ης/-ας' };
         if (gender === 'Θηλυκό' && ['α', 'η', 'ση', 'ξη', 'ψη', 'ωση'].some(suffix => plain.endsWith(suffix))) return { key: 'feminine', label: 'Θηλυκό: τυπική κατάληξη -α/-η' };
         if (gender === 'Ουδέτερο' && ['ο', 'ι', 'μα'].some(suffix => plain.endsWith(suffix))) return { key: 'neuter', label: 'Ουδέτερο: τυπική κατάληξη -ο/-ι/-μα' };
@@ -208,7 +339,8 @@ class GreekGenderCasesEngine {
             document.querySelector('.game-prompt-box').insertAdjacentElement('afterend', mcGroup);
         }
         mcGroup.style.display = 'grid';
-        const nouns = Object.keys(this.nounDb);
+        const nouns = this.getFilteredNouns();
+        if (nouns.length === 0) return;
         const noun = nouns[Math.floor(Math.random() * nouns.length)];
         const pattern = this.getEndingClass(noun, this.nounDb[noun]);
         const keys = ['masculine', 'feminine', 'neuter', 'ambiguous', 'exception'];
@@ -255,21 +387,22 @@ class GreekGenderCasesEngine {
         }
         mcGroup.style.display = 'grid';
 
-        const nouns = Object.keys(this.nounDb);
+        const nouns = this.getFilteredNouns();
         if (nouns.length === 0) return;
 
         const targetNoun = nouns[Math.floor(Math.random() * nouns.length)];
         const data = this.nounDb[targetNoun];
 
         const caseMeta = [
-            { key: 'gen_sing', name: 'Γενική ενικού (Gen. Sing.)' },
-            { key: 'acc_sing', name: 'Αιτιατική ενικού (Acc. Sing.)' },
-            { key: 'nom_plur', name: 'Ονομαστική πληθυντικού (Nom. Plur.)' },
-            { key: 'gen_plur', name: 'Γενική πληθυντικού (Gen. Plur.)' },
-            { key: 'acc_plur', name: 'Αιτιατική πληθυντικού (Acc. Plur.)' }
+            { key: 'gen_sing', name: 'Γενική ενικού' },
+            { key: 'acc_sing', name: 'Αιτιατική ενικού' },
+            { key: 'nom_plur', name: 'Ονομαστική πληθυντικού' },
+            { key: 'gen_plur', name: 'Γενική πληθυντικού' },
+            { key: 'acc_plur', name: 'Αιτιατική πληθυντικού' }
         ];
 
-        const targetCase = caseMeta[Math.floor(Math.random() * caseMeta.length)];
+        const availableCases = caseMeta.filter(c => data.cases && data.cases[c.key] && data.cases[c.key] !== '—');
+        const targetCase = availableCases[Math.floor(Math.random() * availableCases.length)] || caseMeta[0];
         let correctVal = data.cases ? data.cases[targetCase.key] : targetNoun;
 
         const distractors = new Set();
@@ -339,7 +472,8 @@ class GreekGenderCasesEngine {
 
     checkGameChoice(gender) {
         if (!this.currentQuestion) return;
-        const isCorrect = gender === this.currentQuestion.expectedGender;
+        const expected = String(this.currentQuestion.expectedGender || '');
+        const isCorrect = expected.includes('/') ? expected.includes(gender) : gender === expected;
         const feedback = document.getElementById('game-feedback-box');
         feedback.style.display = 'block';
         if (isCorrect) {

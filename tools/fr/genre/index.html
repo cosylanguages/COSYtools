@@ -52,8 +52,8 @@
             <section id="search-section-container" class="search-section">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="noun-search-input" placeholder="Tapez un nom (ex: soleil, maison, hibou)..." autocomplete="off" autofocus aria-label="Search noun">
-                    <button id="clear-search-btn" class="clear-btn" aria-label="Clear search">&times;</button>
+                    <input type="text" id="noun-search-input" placeholder="Tapez un nom (ex: soleil, maison, hibou)..." autocomplete="off" autofocus aria-label="Rechercher un nom">
+                    <button id="clear-search-btn" class="clear-btn" aria-label="Effacer la recherche">&times;</button>
                 </div>
                 <div id="search-suggestions" class="suggestions-list"></div>
             </section>
@@ -64,10 +64,16 @@
                     <div class="game-title">
                         <h2>🎮 Jeu d'Entraînement : Le ou La ?</h2>
                         <div class="game-mode-selector" style="margin-top: 6px;"><button id="mode-gender-btn" class="badge active-mode" onclick="appEngine.setPracticeMode('gender')">🏷️ Genre</button> <button id="mode-ending-btn" class="badge" onclick="appEngine.setPracticeMode('ending')">🔤 Terminaisons</button> <button id="mode-cases-btn" class="badge" onclick="appEngine.setPracticeMode('articles')">📌 Articles &amp; Pluriels</button></div>
+                        <div class="game-mode-selector" style="margin-top: 6px;" role="group" aria-label="Filtrer les noms par régularité">
+                            <span class="practice-filter-label">Type de nom :</span>
+                            <button id="regularity-all-btn" class="badge active-mode" onclick="appEngine.setRegularityFilter('all')">Tous</button>
+                            <button id="regularity-regular-btn" class="badge" onclick="appEngine.setRegularityFilter('regular')">Réguliers</button>
+                            <button id="regularity-irregular-btn" class="badge" onclick="appEngine.setRegularityFilter('irregular')">Irréguliers</button>
+                        </div>
                     </div>
                     <div class="score-badge">
                         <span>Score : <strong id="game-score">0</strong></span>
-                        <span class="streak">🔥 Streak: <strong id="game-streak">0</strong></span>
+                        <span class="streak">🔥 Série : <strong id="game-streak">0</strong></span>
                     </div>
                 </div>
 

@@ -141,7 +141,20 @@
       "They have given us a warm welcome."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-a-i"
+    "vowel_pattern": "i-a-i",
+    "family": {
+      "root": "give",
+      "label": "🌱 Verb family / derivatives:",
+      "compareLabel": "Same pattern:",
+      "note": "forgive keeps the give / gave / given pattern.",
+      "members": [
+        {
+          "verb": "forgive",
+          "prefix": "for-",
+          "meaning": "pardon"
+        }
+      ]
+    }
   },
   "grow": {
     "base": "grow",
@@ -253,7 +266,20 @@
       "They have taken many photos."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "a-o-a"
+    "vowel_pattern": "a-o-a",
+    "family": {
+      "root": "take",
+      "label": "🌱 Verb family / derivatives:",
+      "compareLabel": "Same pattern:",
+      "note": "mistake keeps the take / took / taken pattern.",
+      "members": [
+        {
+          "verb": "mistake",
+          "prefix": "mis-",
+          "meaning": "identify wrongly"
+        }
+      ]
+    }
   },
   "throw": {
     "base": "throw",
@@ -317,7 +343,20 @@
       "I have written three chapters so far."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-o-i"
+    "vowel_pattern": "i-o-i",
+    "family": {
+      "root": "write",
+      "label": "🌱 Verb family / derivatives:",
+      "compareLabel": "Same pattern:",
+      "note": "rewrite keeps the write / wrote / written pattern.",
+      "members": [
+        {
+          "verb": "rewrite",
+          "prefix": "re-",
+          "meaning": "write again"
+        }
+      ]
+    }
   },
   "awake": {
     "base": "awake",
@@ -381,7 +420,10 @@
       "I have mistaken the date of meeting."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "i-i-i",
+    "family_root": "take",
+    "family_prefix": "mis-",
+    "family_meaning": "identify wrongly"
   },
   "rise": {
     "base": "rise",
@@ -493,7 +535,10 @@
       "We have forgiven their shortcomings."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "family_root": "give",
+    "family_prefix": "for-",
+    "family_meaning": "pardon"
   },
   "forsake": {
     "base": "forsake",
@@ -829,7 +874,10 @@
       "Article has been rewritten cleanly."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family_root": "write",
+    "family_prefix": "re-",
+    "family_meaning": "write again"
   },
   "slay": {
     "base": "slay",
@@ -1677,7 +1725,25 @@
       "We have stood in line for hours."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "a-o-o"
+    "vowel_pattern": "a-o-o",
+    "family": {
+      "root": "stand",
+      "label": "🌱 Verb family / derivatives:",
+      "compareLabel": "Same pattern:",
+      "note": "understand and withstand keep the stand / stood / stood pattern.",
+      "members": [
+        {
+          "verb": "understand",
+          "prefix": "under-",
+          "meaning": "comprehend"
+        },
+        {
+          "verb": "withstand",
+          "prefix": "with-",
+          "meaning": "resist"
+        }
+      ]
+    }
   },
   "teach": {
     "base": "teach",
@@ -1741,7 +1807,10 @@
       "They have understood the rules."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "family_root": "stand",
+    "family_prefix": "under-",
+    "family_meaning": "comprehend"
   },
   "bend": {
     "base": "bend",
@@ -2109,7 +2178,10 @@
       "The fortress has withstood attacks."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "i-i-i",
+    "family_root": "stand",
+    "family_prefix": "with-",
+    "family_meaning": "resist"
   },
   "abide": {
     "base": "abide",
@@ -2413,7 +2485,35 @@
       "We have done all the work."
     ],
     "subgroup": "totally_irregular",
-    "vowel_pattern": "o-i-o"
+    "vowel_pattern": "o-i-o",
+    "family": {
+      "root": "do",
+      "label": "🌱 Verb family / derivatives:",
+      "compareLabel": "Same pattern:",
+      "note": "Prefixed forms keep the do / did / done pattern: undo → undid → undone.",
+      "members": [
+        {
+          "verb": "undo",
+          "prefix": "un-",
+          "meaning": "cancel an action"
+        },
+        {
+          "verb": "redo",
+          "prefix": "re-",
+          "meaning": "do again"
+        },
+        {
+          "verb": "outdo",
+          "prefix": "out-",
+          "meaning": "do better than"
+        },
+        {
+          "verb": "overdo",
+          "prefix": "over-",
+          "meaning": "do too much"
+        }
+      ]
+    }
   },
   "eat": {
     "base": "eat",
@@ -2445,7 +2545,20 @@
       "They have gone to the market."
     ],
     "subgroup": "totally_irregular",
-    "vowel_pattern": "o-e-o"
+    "vowel_pattern": "o-e-o",
+    "family": {
+      "root": "go",
+      "label": "🌱 Verb family / derivatives:",
+      "compareLabel": "Same pattern:",
+      "note": "undergo keeps the go / went / gone pattern.",
+      "members": [
+        {
+          "verb": "undergo",
+          "prefix": "under-",
+          "meaning": "experience or endure"
+        }
+      ]
+    }
   },
   "have": {
     "base": "have",
@@ -2509,7 +2622,10 @@
       "They have outdone all competitors."
     ],
     "subgroup": "did_done_family",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "family_root": "do",
+    "family_prefix": "out-",
+    "family_meaning": "do better than"
   },
   "overeat": {
     "base": "overeat",
@@ -2541,7 +2657,10 @@
       "The company has undergone changes."
     ],
     "subgroup": "did_done_family",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "family_root": "go",
+    "family_prefix": "under-",
+    "family_meaning": "experience or endure"
   },
   "undo": {
     "base": "undo",
@@ -2557,7 +2676,10 @@
       "Damage cannot be easily undone."
     ],
     "subgroup": "did_done_family",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "family_root": "do",
+    "family_prefix": "un-",
+    "family_meaning": "cancel an action"
   },
   "overdo": {
     "base": "overdo",
@@ -2573,7 +2695,10 @@
       "The meat has been overdone in oven."
     ],
     "subgroup": "did_done_family",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "family_root": "do",
+    "family_prefix": "over-",
+    "family_meaning": "do too much"
   },
   "redo": {
     "base": "redo",
@@ -2589,7 +2714,10 @@
       "We have redone electrical wiring."
     ],
     "subgroup": "did_done_family",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family_root": "do",
+    "family_prefix": "re-",
+    "family_meaning": "do again"
   },
   "become": {
     "base": "become",
@@ -2605,7 +2733,10 @@
       "It has become very cold outside."
     ],
     "subgroup": "a_ou_a_come_family",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family_root": "come",
+    "family_prefix": "be-",
+    "family_meaning": "begin to be"
   },
   "begin": {
     "base": "begin",
@@ -2637,7 +2768,20 @@
       "My parents have come to stay with us."
     ],
     "subgroup": "a_ou_a_come_family",
-    "vowel_pattern": "o-a-o"
+    "vowel_pattern": "o-a-o",
+    "family": {
+      "root": "come",
+      "label": "🌱 Verb family / derivatives:",
+      "compareLabel": "Same pattern:",
+      "note": "become keeps the come / came / come pattern.",
+      "members": [
+        {
+          "verb": "become",
+          "prefix": "be-",
+          "meaning": "begin to be"
+        }
+      ]
+    }
   },
   "drink": {
     "base": "drink",
@@ -2749,7 +2893,20 @@
       "They have run two marathons this year."
     ],
     "subgroup": "base_past_base",
-    "vowel_pattern": "u-a-u"
+    "vowel_pattern": "u-a-u",
+    "family": {
+      "root": "run",
+      "label": "🌱 Verb family / derivatives:",
+      "compareLabel": "Same pattern:",
+      "note": "outrun keeps the run / ran / run pattern.",
+      "members": [
+        {
+          "verb": "outrun",
+          "prefix": "out-",
+          "meaning": "run faster than"
+        }
+      ]
+    }
   },
   "sing": {
     "base": "sing",
@@ -3181,7 +3338,10 @@
       "They have outrun the police car."
     ],
     "subgroup": "base_past_base",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "family_root": "run",
+    "family_prefix": "out-",
+    "family_meaning": "run faster than"
   },
   "shrink": {
     "base": "shrink",

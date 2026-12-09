@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coniugatore di Verbi Italiani | COSYtools</title>
     <link rel="icon" href="../../../shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
-    <meta name="description" content="Tabelle di coniugazione dei verbi italiani in tutti i tempi e modi.">
+    <meta name="description" content="Tabelle di coniugazione dei verbi italiani nei tempi principali e nei modi più usati.">
     <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/it/coniugatore/index.html">
     <meta property="og:title" content="Coniugatore di Verbi Italiani | COSYtools">
-    <meta property="og:description" content="Tabelle di coniugazione dei verbi italiani in tutti i tempi e modi.">
+    <meta property="og:description" content="Tabelle di coniugazione dei verbi italiani nei tempi principali e nei modi più usati.">
     <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/it/coniugatore/index.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="it_IT">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Coniugatore di Verbi Italiani | COSYtools">
-    <meta name="twitter:description" content="Tabelle di coniugazione dei verbi italiani in tutti i tempi e modi.">
+    <meta name="twitter:description" content="Tabelle di coniugazione dei verbi italiani nei tempi principali e nei modi più usati.">
     <script src="../../../shared/js/cosy-theme.js"></script>
     <link rel="stylesheet" href="../../../shared/css/fonts.css">
     <link rel="stylesheet" href="../../../shared/css/cosy-tokens.css">
@@ -43,7 +43,7 @@
             </div>
             <div class="header-actions">
                 <button id="toggle-game-btn" class="mode-toggle-btn" onclick="appEngine.toggleGameMode()">
-                    🎮 Mode Entraînement
+                    🎮 Modalità Allenamento
                 </button>
             </div>
         </header>
@@ -52,13 +52,25 @@
             <section id="search-section-container" class="search-section">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="verb-search-input" placeholder="Cerca un verbo (es: parlare, andare, fare, sapere)..." autocomplete="off" autofocus aria-label="Search verb or entry">
-                    <button id="clear-search-btn" class="clear-btn" aria-label="Clear search">&times;</button>
+                    <input type="text" id="verb-search-input" placeholder="Cerca un verbo (es: parlare, andare, fare, sapere)..." autocomplete="off" autofocus aria-label="Cerca un verbo o una voce">
+                    <button id="clear-search-btn" class="clear-btn" aria-label="Cancella la ricerca">&times;</button>
                 </div>
                 <div id="search-suggestions" class="suggestions-list"></div>
             </section>
 
             <section id="game-container" class="game-card" style="display: none;">
+                <div class="game-filter-bar" style="display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; margin-bottom:1rem;">
+                    <label for="game-group-filter" style="font-weight:700; font-size:.9rem;">Gruppo:
+                        <select id="game-group-filter" style="margin-left:.35rem; padding:.35rem .5rem; border-radius:.5rem; border:1px solid var(--cosy-line, #d8d1c5); background:var(--cosy-color-surface, #fff); color:inherit;"></select>
+                    </label>
+                    <label for="game-regularity-filter" style="font-weight:700; font-size:.9rem;">Tipo:
+                        <select id="game-regularity-filter" style="margin-left:.35rem; padding:.35rem .5rem; border-radius:.5rem; border:1px solid var(--cosy-line, #d8d1c5); background:var(--cosy-color-surface, #fff); color:inherit;">
+                            <option value="all">Tutti</option>
+                            <option value="regular">Regolari</option>
+                            <option value="irregular">Irregolari</option>
+                        </select>
+                    </label>
+                </div>
                 <div id="practice-card-content"></div>
             </section>
 
@@ -66,13 +78,21 @@
                 <div class="verb-header">
                     <div class="verb-title-group">
                         <h2 id="verb-infinitive">parlare</h2>
+                        <span id="verb-transcription" class="ipa-badge" aria-label="Trascrizione fonetica"></span>
+                        <button id="speak-verb-btn" class="tts-btn" type="button" title="Ascolta la pronuncia">🔊 Ascolta</button>
+                        <span id="verb-form-hint" class="badge form-hint" style="display:none;"></span>
                         <span id="verb-group-badge" class="badge">1ª coniugazione (-are)</span>
+                        <span id="verb-regularity-badge" class="badge">Regolare</span>
                         <span id="verb-aux-badge" class="badge aux-badge">Ausiliare: Avere</span>
                     </div>
                     <div class="lexical-box">
                         <div class="def-block">
                             <span class="lexical-label">📖 Definizione:</span>
                             <span id="verb-definition" class="def-text">Esprimere il proprio pensiero con le parole.</span>
+                        </div>
+                        <div id="verb-examples-container" class="examples-block" style="display:none;">
+                            <span class="lexical-label">💬 Frasi di esempio:</span>
+                            <ul id="verb-examples-list" class="examples-list"></ul>
                         </div>
                         <div id="usage-container" class="usage-block">
                             <span class="lexical-label">💡 Preposizioni & Uso:</span>
@@ -95,8 +115,10 @@
                         <div class="tense-cards" role="region" aria-label="Coniugazioni Indicativo">
                             <div class="tense-card"><h4 id="lbl-it-pres">Presente</h4><ul id="tense-pres" class="conjugation-list" role="list" aria-labelledby="lbl-it-pres"></ul></div>
                             <div class="tense-card"><h4 id="lbl-it-imp">Imperfetto</h4><ul id="tense-imp" class="conjugation-list" role="list" aria-labelledby="lbl-it-imp"></ul></div>
+                            <div class="tense-card"><h4 id="lbl-it-pass_rem">Passato Remoto</h4><ul id="tense-pass_rem" class="conjugation-list" role="list" aria-labelledby="lbl-it-pass_rem"></ul></div>
                             <div class="tense-card"><h4 id="lbl-it-pc">Passato Prossimo</h4><ul id="tense-pc" class="conjugation-list" role="list" aria-labelledby="lbl-it-pc"></ul></div>
                             <div class="tense-card"><h4 id="lbl-it-trap_pass">Trapassato Prossimo</h4><ul id="tense-trap_pass" class="conjugation-list" role="list" aria-labelledby="lbl-it-trap_pass"></ul></div>
+                            <div class="tense-card"><h4 id="lbl-it-trap_rem">Trapassato Remoto</h4><ul id="tense-trap_rem" class="conjugation-list" role="list" aria-labelledby="lbl-it-trap_rem"></ul></div>
                             <div class="tense-card"><h4 id="lbl-it-fut">Futuro Semplice</h4><ul id="tense-fut" class="conjugation-list" role="list" aria-labelledby="lbl-it-fut"></ul></div>
                             <div class="tense-card"><h4 id="lbl-it-fut_ant">Futuro Anteriore</h4><ul id="tense-fut_ant" class="conjugation-list" role="list" aria-labelledby="lbl-it-fut_ant"></ul></div>
                         </div>
@@ -108,6 +130,7 @@
                             <div class="tense-card"><h4 id="lbl-it-subj">Congiuntivo Presente</h4><ul id="tense-subj" class="conjugation-list" role="list" aria-labelledby="lbl-it-subj"></ul></div>
                             <div class="tense-card"><h4 id="lbl-it-subj_pass">Congiuntivo Passato</h4><ul id="tense-subj_pass" class="conjugation-list" role="list" aria-labelledby="lbl-it-subj_pass"></ul></div>
                             <div class="tense-card"><h4 id="lbl-it-subj_imp">Congiuntivo Imperfetto</h4><ul id="tense-subj_imp" class="conjugation-list" role="list" aria-labelledby="lbl-it-subj_imp"></ul></div>
+                            <div class="tense-card"><h4 id="lbl-it-subj_trap">Congiuntivo Trapassato</h4><ul id="tense-subj_trap" class="conjugation-list" role="list" aria-labelledby="lbl-it-subj_trap"></ul></div>
                             <div class="tense-card"><h4 id="lbl-it-cond">Condizionale Presente</h4><ul id="tense-cond" class="conjugation-list" role="list" aria-labelledby="lbl-it-cond"></ul></div>
                             <div class="tense-card"><h4 id="lbl-it-cond_pass">Condizionale Passato</h4><ul id="tense-cond_pass" class="conjugation-list" role="list" aria-labelledby="lbl-it-cond_pass"></ul></div>
                             <div class="tense-card"><h4 id="lbl-it-impv">Imperativo</h4><ul id="tense-impv" class="conjugation-list" role="list" aria-labelledby="lbl-it-impv"></ul></div>
@@ -143,6 +166,7 @@
     <script src="../../../shared/engines/srs-store.js"></script>
     <script src="../../../shared/engines/practice-engine.js"></script>
     <script src="../../../shared/js/escape.js"></script>
+    <script src="../../../shared/js/verb-families.js"></script>
     <script src="../../../shared/engines/conjugator-base.js"></script>
     <script src="js/engine.js"></script>
     <script src="../../../shared/js/languages.js"></script>

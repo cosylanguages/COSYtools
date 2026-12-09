@@ -1,6 +1,6 @@
 /**
  * Hub filtering: language + tool type + free-text search + "in development" toggle.
- * State is mirrored in the URL (?lang=fr&type=gender-case&q=avoir&dev=1) so views can be
+ * State is mirrored in the URL (?lang=fr&type=gender&q=avoir&dev=1) so views can be
  * bookmarked and other COSY apps can deep-link into a filtered hub.
  * Cards and filter controls are rendered by scripts/generate_hub.js from catalog.json.
  */

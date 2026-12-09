@@ -65,6 +65,7 @@
     </main>
     <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/conjugation_table.js"></script>
+    <script src="../../../shared/js/verb-families.js"></script>
     <script src="../../../shared/js/supplemental_lexicon.js"></script>
     <script src="../../../shared/js/top_verbs_preset.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
@@ -107,6 +108,7 @@
                         html += `<p class="table-unavailable" style="color: var(--ink-soft, #666); font-style: italic; margin-top: 1rem;">Full conjugation table not available for this verb yet.</p>`;
                     }
                     display.innerHTML = html;
+                    if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('tt', v, display, render);
                     return;
                 }
 
@@ -120,6 +122,7 @@
                         html += `<p class="table-unavailable" style="color: var(--ink-soft, #666); font-style: italic; margin-top: 1rem;">Full conjugation table not available for this verb yet.</p>`;
                     }
                     display.innerHTML = html;
+                    if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('tt', v, display, render);
                     return;
                 }
 
@@ -214,7 +217,7 @@
     <!-- Shared Shell Footer -->
 <footer class="app-footer cosy-footer">
   <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
-    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side & private.</p>
+    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
     <p><small>© COSYlanguages. Open language reference tools.</small></p>
   </div>
 </footer>

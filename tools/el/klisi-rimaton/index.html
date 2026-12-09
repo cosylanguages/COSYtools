@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="../../../shared/css/fonts.css">
     <link rel="stylesheet" href="../../../shared/css/cosy-tokens.css">
     <link rel="stylesheet" href="../../../shared/css/tokens.css">
-    <link rel="stylesheet" href="../../../shared/css/tool-lookup.css">
+    <link rel="stylesheet" href="../../../shared/css/tool-lookup.css?v=20261209b">
     <link rel="stylesheet" href="style.css">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="../../../shared/images/pwa/apple-touch-icon.png">
@@ -63,11 +63,16 @@
                 </button>
             </div>
 
+            <div class="tool-filter-row">
+                <label for="group-filter">Ομάδα ρημάτων</label>
+                <select id="group-filter" data-all-label="Όλες οι ομάδες" aria-label="Φιλτράρισμα ρημάτων ανά ομάδα"></select>
+            </div>
+
             <section id="search-section-container" class="search-section">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="verb-search-input" placeholder="Αναζητήστε ρήμα (π.χ. γράφω, αγαπώ, είμαι, ξέρω)..." autocomplete="off" autofocus aria-label="Search verb or entry">
-                    <button id="clear-search-btn" class="clear-btn" aria-label="Clear search">&times;</button>
+                    <input type="text" id="verb-search-input" placeholder="Αναζητήστε ρήμα (π.χ. γράφω, αγαπώ, είμαι, ξέρω)..." autocomplete="off" autofocus aria-label="Αναζήτηση ρήματος ή λήμματος">
+                    <button id="clear-search-btn" class="clear-btn" aria-label="Καθαρισμός αναζήτησης">&times;</button>
                 </div>
                 <div id="search-suggestions" class="suggestions-list"></div>
             </section>
@@ -82,6 +87,7 @@
                         <h2 id="verb-infinitive">γράφω</h2>
                         <span id="verb-group-badge" class="badge">Τύπος Α' (-ω)</span>
                         <span id="verb-voice-badge" class="badge aux-badge">Ενεργητική Φωνή</span>
+                        <button id="speak-verb-btn" class="tts-btn" title="Ακρόαση προφοράς" aria-label="Ακρόαση προφοράς">🔊 Προφορά</button>
                     </div>
                     <div class="lexical-box">
                         <div class="def-block">
@@ -110,11 +116,13 @@
                             <div class="tense-card"><h4 id="lbl-el-pres">Ενεστώτας</h4><ul id="tense-pres" class="conjugation-list" role="list" aria-labelledby="lbl-el-pres"></ul></div>
                             <div class="tense-card"><h4 id="lbl-el-imp">Παρατατικός</h4><ul id="tense-imp" class="conjugation-list" role="list" aria-labelledby="lbl-el-imp"></ul></div>
                             <div class="tense-card"><h4 id="lbl-el-aor">Αόριστος</h4><ul id="tense-aor" class="conjugation-list" role="list" aria-labelledby="lbl-el-aor"></ul></div>
-                            <div class="tense-card"><h4 id="lbl-el-fut">Μέλλουσας</h4><ul id="tense-fut" class="conjugation-list" role="list" aria-labelledby="lbl-el-fut"></ul></div>
+                            <div class="tense-card"><h4 id="lbl-el-fut">Μέλλοντας</h4><ul id="tense-fut" class="conjugation-list" role="list" aria-labelledby="lbl-el-fut"></ul></div>
                             <div class="tense-card"><h4 id="lbl-el-perf">Παρακείμενος</h4><ul id="tense-perf" class="conjugation-list" role="list" aria-labelledby="lbl-el-perf"></ul></div>
                             <div class="tense-card"><h4 id="lbl-el-subj">Υποτακτική</h4><ul id="tense-subj" class="conjugation-list" role="list" aria-labelledby="lbl-el-subj"></ul></div>
-                            <div class="tense-card"><h4 id="lbl-el-cond">Υποθετική (Conditionnel)</h4><ul id="tense-cond" class="conjugation-list" role="list" aria-labelledby="lbl-el-cond"></ul></div>
-                            <div class="tense-card"><h4 id="lbl-el-impv">Προστακτική</h4><ul id="tense-impv" class="conjugation-list" role="list" aria-labelledby="lbl-el-impv"></ul></div>
+                            <div class="tense-card"><h4 id="lbl-el-cond">Υποθετική / Δυνητική</h4><ul id="tense-cond" class="conjugation-list" role="list" aria-labelledby="lbl-el-cond"></ul></div>
+                            <ul id="tense-impv" class="hidden" aria-hidden="true"></ul>
+                            <div class="tense-card" id="card-impv-imp"><h4 id="lbl-el-impv-imp">Προστακτική (εξακολουθητική)</h4><ul id="tense-impv_imperfective" class="conjugation-list" role="list" aria-labelledby="lbl-el-impv-imp"></ul></div>
+                            <div class="tense-card" id="card-impv-perf"><h4 id="lbl-el-impv-perf">Προστακτική (συνοπτική)</h4><ul id="tense-impv_perfective" class="conjugation-list" role="list" aria-labelledby="lbl-el-impv-perf"></ul></div>
                         </div>
                     </div>
                 </div>
@@ -122,7 +130,7 @@
 
             <section id="empty-state" class="empty-state-box">
                 <span class="empty-icon">🍃</span>
-                <h3>Αναζητήστε οποιοδήποτε ελληνικό ρήμα</h3>
+                <h2>Αναζητήστε οποιοδήποτε ελληνικό ρήμα</h2>
                 <p>Δείτε την πλήρη κλίση με <strong class="text-terracotta">χρωματισμένες καταλήξεις</strong>, σημασίες και αντίθετα.</p>
                 <div class="quick-tags">
                     <span>Γρήγορες επιλογές:</span>
@@ -147,8 +155,10 @@
     <script src="../../../shared/engines/practice-engine.js"></script>
     <script src="../../../shared/js/top_verbs_preset.js"></script>
     <script src="../../../shared/js/escape.js"></script>
+    <script src="../../../shared/js/greek-search.js"></script>
+    <script src="../../../shared/js/verb-families.js"></script>
     <script src="../../../shared/engines/conjugator-base.js"></script>
-    <script src="js/engine.js"></script>
+    <script src="js/engine.js?v=20261209c"></script>
     <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
       <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>

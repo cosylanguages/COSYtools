@@ -24,6 +24,8 @@ const STATUSES = ['stable', 'beta', 'stub'];
 // Catalog `type` -> hub section. "syntax" and "prepositions" share one section.
 const TYPE_GROUP = {
   conjugation: 'conjugation',
+  gender: 'gender',
+  case: 'case',
   'gender-case': 'gender-case',
   prepositions: 'syntax',
   syntax: 'syntax',
@@ -31,6 +33,8 @@ const TYPE_GROUP = {
 };
 const GROUPS = [
   { id: 'conjugation', i18n: 'type_conjugation', label: 'Verb conjugation', icon: 'icon-book' },
+  { id: 'gender', i18n: 'type_gender', label: 'Noun gender', icon: 'icon-scale' },
+  { id: 'case', i18n: 'type_case', label: 'Noun cases', icon: 'icon-scale' },
   { id: 'gender-case', i18n: 'type_gender_case', label: 'Gender & cases', icon: 'icon-scale' },
   { id: 'syntax', i18n: 'type_syntax', label: 'Prepositions & syntax', icon: 'icon-puzzle' },
   { id: 'speaking', i18n: 'type_speaking', label: 'Speaking practice', icon: 'icon-speech' }

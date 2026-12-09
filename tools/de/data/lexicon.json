@@ -553,177 +553,6 @@
       }
     },
     {
-      "lemma": "an",
-      "kind": "lexical",
-      "source": "tools/de/praepositionen/data/two_way_prepositions.json",
-      "data": {
-        "preposition": "an",
-        "translation": "at / on (vertical surface / border)",
-        "dativ_wo": {
-          "question": "Wo? (Ort / Position -> Dativ)",
-          "rule": "Position an einer Fläche, einem Rand oder Gewässer.",
-          "example": "Das Bild hängt an der Wand. / Wir stehen am (an dem) Fenster."
-        },
-        "akkusativ_wohin": {
-          "question": "Wohin? (Richtung / Bewegung -> Akkusativ)",
-          "rule": "Bewegung an eine Fläche oder einen Rand.",
-          "example": "Ich hänge das Bild an die Wand. / Wir gehen an den Strand."
-        }
-      }
-    },
-    {
-      "lemma": "auf",
-      "kind": "lexical",
-      "source": "tools/de/praepositionen/data/two_way_prepositions.json",
-      "data": {
-        "preposition": "auf",
-        "translation": "on / onto (horizontal surface)",
-        "dativ_wo": {
-          "question": "Wo? (Ort / Position -> Dativ)",
-          "rule": "Position auf einer horizontalen Fläche oder einem Platz.",
-          "example": "Das Buch liegt auf dem Tisch. / Sie sitzt auf dem Stuhl."
-        },
-        "akkusativ_wohin": {
-          "question": "Wohin? (Richtung / Bewegung -> Akkusativ)",
-          "rule": "Bewegung auf eine Fläche hinauf.",
-          "example": "Ich lege das Buch auf den Tisch. / Sie setzt sich auf den Stuhl."
-        }
-      }
-    },
-    {
-      "lemma": "hinter",
-      "kind": "lexical",
-      "source": "tools/de/praepositionen/data/two_way_prepositions.json",
-      "data": {
-        "preposition": "hinter",
-        "translation": "behind",
-        "dativ_wo": {
-          "question": "Wo? (Ort / Position -> Dativ)",
-          "rule": "Position hinter etwas.",
-          "example": "Der Garten liegt hinter dem Haus."
-        },
-        "akkusativ_wohin": {
-          "question": "Wohin? (Richtung / Bewegung -> Akkusativ)",
-          "rule": "Bewegung hinter etwas.",
-          "example": "Er geht hinter das Haus."
-        }
-      }
-    },
-    {
-      "lemma": "in",
-      "kind": "lexical",
-      "source": "tools/de/praepositionen/data/two_way_prepositions.json",
-      "data": {
-        "preposition": "in",
-        "translation": "in / inside / into",
-        "dativ_wo": {
-          "question": "Wo? (Ort / Position -> Dativ)",
-          "rule": "Statische Lage oder Aufenthalt an einem Ort. Artikel im Dativ: dem (m/n), der (f), den (Pl.).",
-          "example": "Ich bin in der Schule. / Er sitzt im (in dem) Park."
-        },
-        "akkusativ_wohin": {
-          "question": "Wohin? (Richtung / Bewegung -> Akkusativ)",
-          "rule": "Zielgerichtete Bewegung oder Ortswechsel. Artikel im Akkusativ: den (m), die (f), das (n), die (Pl.).",
-          "example": "Ich gehe in die Schule. / Er geht in den Park."
-        }
-      }
-    },
-    {
-      "lemma": "neben",
-      "kind": "lexical",
-      "source": "tools/de/praepositionen/data/two_way_prepositions.json",
-      "data": {
-        "preposition": "neben",
-        "translation": "next to / beside",
-        "dativ_wo": {
-          "question": "Wo? (Ort / Position -> Dativ)",
-          "rule": "Position seitlich neben etwas.",
-          "example": "Die Garage steht neben dem Haus."
-        },
-        "akkusativ_wohin": {
-          "question": "Wohin? (Richtung / Bewegung -> Akkusativ)",
-          "rule": "Bewegung neben etwas.",
-          "example": "Er stellt sein Fahrrad neben das Haus."
-        }
-      }
-    },
-    {
-      "lemma": "über",
-      "kind": "lexical",
-      "source": "tools/de/praepositionen/data/two_way_prepositions.json",
-      "data": {
-        "preposition": "über",
-        "translation": "over / above / across",
-        "dativ_wo": {
-          "question": "Wo? (Ort / Position -> Dativ)",
-          "rule": "Position oberhalb von etwas ohne direkte Berührung.",
-          "example": "Die Lampe hängt über dem Tisch."
-        },
-        "akkusativ_wohin": {
-          "question": "Wohin? (Richtung / Bewegung -> Akkusativ)",
-          "rule": "Bewegung über etwas hinweg oder auf die andere Seite.",
-          "example": "Er hängt die Lampe über den Tisch. / Der Hund springt über die Mauer."
-        }
-      }
-    },
-    {
-      "lemma": "unter",
-      "kind": "lexical",
-      "source": "tools/de/praepositionen/data/two_way_prepositions.json",
-      "data": {
-        "preposition": "unter",
-        "translation": "under / below / among",
-        "dativ_wo": {
-          "question": "Wo? (Ort / Position -> Dativ)",
-          "rule": "Position unterhalb von etwas.",
-          "example": "Der Hund schläft unter dem Tisch."
-        },
-        "akkusativ_wohin": {
-          "question": "Wohin? (Richtung / Bewegung -> Akkusativ)",
-          "rule": "Bewegung unter etwas hinunter.",
-          "example": "Der Hund läuft unter den Tisch."
-        }
-      }
-    },
-    {
-      "lemma": "vor",
-      "kind": "lexical",
-      "source": "tools/de/praepositionen/data/two_way_prepositions.json",
-      "data": {
-        "preposition": "vor",
-        "translation": "in front of / before",
-        "dativ_wo": {
-          "question": "Wo? (Ort / Position -> Dativ)",
-          "rule": "Position vor einer Person oder Sache.",
-          "example": "Das Auto steht vor dem Haus."
-        },
-        "akkusativ_wohin": {
-          "question": "Wohin? (Richtung / Bewegung -> Akkusativ)",
-          "rule": "Bewegung vor etwas hin.",
-          "example": "Er fährt das Auto vor das Haus."
-        }
-      }
-    },
-    {
-      "lemma": "zwischen",
-      "kind": "lexical",
-      "source": "tools/de/praepositionen/data/two_way_prepositions.json",
-      "data": {
-        "preposition": "zwischen",
-        "translation": "between",
-        "dativ_wo": {
-          "question": "Wo? (Ort / Position -> Dativ)",
-          "rule": "Position mitten zwischen zwei Orten oder Personen.",
-          "example": "Der Stuhl steht zwischen dem Tisch und dem Schrank."
-        },
-        "akkusativ_wohin": {
-          "question": "Wohin? (Richtung / Bewegung -> Akkusativ)",
-          "rule": "Bewegung in den Zwischenraum.",
-          "example": "Er stellt den Stuhl zwischen den Tisch und den Schrank."
-        }
-      }
-    },
-    {
       "lemma": "Angst",
       "kind": "nouns",
       "source": "tools/de/praepositionen/data/nouns.json",
@@ -2545,7 +2374,8 @@
         },
         "examples": [
           "Sie antwortet freundlich auf die E-Mail."
-        ]
+        ],
+        "en_lemma": "answer"
       }
     },
     {
@@ -2670,7 +2500,8 @@
         },
         "examples": [
           "Er arbeitet in einer großen Firma."
-        ]
+        ],
+        "en_lemma": "work"
       }
     },
     {
@@ -2941,26 +2772,124 @@
     {
       "lemma": "ausgeben",
       "kind": "verbs",
-      "source": "tools/de/praepositionen/data/verbs.json",
+      "source": "tools/de/konjugation/data/verbs.json",
       "data": {
-        "prepositions": [
-          "für"
-        ],
-        "case": "Akkusativ",
-        "pattern": "ausgeben [Akk.] für [Akkusativ]",
-        "level": "A1",
-        "definition": "Geld für den Kauf von Gegenständen oder Dienstleistungen aufwenden.",
-        "grammar_rule": "Geld im Akkusativ + «für» + Akkusativ (z.B. Geld für Kleidung ausgeben).",
+        "group": "Trennbares Verb",
+        "level": "A2",
+        "definition": "Geld für etwas verwenden.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich gebe aus",
+            "du gibst aus",
+            "er/sie/es gibt aus",
+            "wir geben aus",
+            "ihr gebt aus",
+            "sie geben aus"
+          ],
+          "präteritum": [
+            "ich gab aus",
+            "du gabst aus",
+            "er/sie/es gab aus",
+            "wir gaben aus",
+            "ihr gabt aus",
+            "sie gaben aus"
+          ],
+          "perfekt": [
+            "ich habe ausgegeben",
+            "du hast ausgegeben",
+            "er/sie/es hat ausgegeben",
+            "wir haben ausgegeben",
+            "ihr habt ausgegeben",
+            "sie haben ausgegeben"
+          ],
+          "futur_1": [
+            "ich werde ausgeben",
+            "du wirst ausgeben",
+            "er/sie/es wird ausgeben",
+            "wir werden ausgeben",
+            "ihr werdet ausgeben",
+            "sie werden ausgeben"
+          ],
+          "konjunktiv_2": [
+            "ich würde ausgeben",
+            "du würdest ausgeben",
+            "er/sie/es würde ausgeben",
+            "wir würden ausgeben",
+            "ihr würdet ausgeben",
+            "sie würden ausgeben"
+          ],
+          "imperativ": [
+            "gib aus!",
+            "gebt aus!"
+          ]
+        },
         "examples": [
-          "Sie gibt viel Geld für Bücher aus.",
-          "Wie viel hast du für das Ticket ausgegeben?"
+          "Sie gibt viel Geld für Bücher aus."
         ],
-        "common_mistake": "❌ ausgeben Geld auf Bücher ➜ ✅ ausgeben Geld für Bücher",
-        "synonyms": [
-          "investieren in"
-        ],
+        "en_lemma": "spend",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "ausruhen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Trennbares Verb",
+        "level": "A1",
+        "definition": "Sich erholen oder eine Pause machen.",
         "antonyms": [
-          "sparen"
+          "arbeiten"
+        ],
+        "tenses": {
+          "präsens": [
+            "ich ruhe aus",
+            "du ruhst aus",
+            "er/sie/es ruht aus",
+            "wir ruhen aus",
+            "ihr ruht aus",
+            "sie ruhen aus"
+          ],
+          "präteritum": [
+            "ich ruhte aus",
+            "du ruhtest aus",
+            "er/sie/es ruhte aus",
+            "wir ruhten aus",
+            "ihr ruhtet aus",
+            "sie ruhten aus"
+          ],
+          "perfekt": [
+            "ich habe ausgeruht",
+            "du hast ausgeruht",
+            "er/sie/es hat ausgeruht",
+            "wir haben ausgeruht",
+            "ihr habt ausgeruht",
+            "sie haben ausgeruht"
+          ],
+          "futur_1": [
+            "ich werde ausruhen",
+            "du wirst ausruhen",
+            "er/sie/es wird ausruhen",
+            "wir werden ausruhen",
+            "ihr werdet ausruhen",
+            "sie werden ausruhen"
+          ],
+          "konjunktiv_2": [
+            "ich würde ausruhen",
+            "du würdest ausruhen",
+            "er/sie/es würde ausruhen",
+            "wir würden ausruhen",
+            "ihr würdet ausruhen",
+            "sie würden ausruhen"
+          ],
+          "imperativ": [
+            "ruhe aus!",
+            "ruht aus!"
+          ]
+        },
+        "examples": [
+          "Nach dem Sport muss ich mich ausruhen."
         ]
       }
     },
@@ -3440,7 +3369,8 @@
         },
         "examples": [
           "Ich bekomme viele Geschenke."
-        ]
+        ],
+        "en_lemma": "get"
       }
     },
     {
@@ -3501,6 +3431,69 @@
         "examples": [
           "Ich benutze oft den Computer."
         ]
+      }
+    },
+    {
+      "lemma": "beobachten",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Schwaches Verb",
+        "level": "A2",
+        "definition": "Aufmerksam mit den Augen verfolgen.",
+        "antonyms": [
+          "ignorieren"
+        ],
+        "tenses": {
+          "präsens": [
+            "ich beobachte",
+            "du beobachtest",
+            "er/sie/es beobachtet",
+            "wir beobachten",
+            "ihr beobachtet",
+            "sie beobachten"
+          ],
+          "präteritum": [
+            "ich beobachtete",
+            "du beobachtetest",
+            "er/sie/es beobachtete",
+            "wir beobachteten",
+            "ihr beobachtetet",
+            "sie beobachteten"
+          ],
+          "perfekt": [
+            "ich habe beobachtet",
+            "du hast beobachtet",
+            "er/sie/es hat beobachtet",
+            "wir haben beobachtet",
+            "ihr habt beobachtet",
+            "sie haben beobachtet"
+          ],
+          "futur_1": [
+            "ich werde beobachten",
+            "du wirst beobachten",
+            "er/sie/es wird beobachten",
+            "wir werden beobachten",
+            "ihr werdet beobachten",
+            "sie werden beobachten"
+          ],
+          "konjunktiv_2": [
+            "ich würde beobachten",
+            "du würdest beobachten",
+            "er/sie/es würde beobachten",
+            "wir würden beobachten",
+            "ihr würdet beobachten",
+            "sie würden beobachten"
+          ],
+          "imperativ": [
+            "beobachte!",
+            "beobachtet!"
+          ]
+        },
+        "examples": [
+          "Der Forscher beobachtet die Tiere im Wald."
+        ],
+        "en_lemma": "watch"
       }
     },
     {
@@ -3848,7 +3841,8 @@
         },
         "examples": [
           "Ich bezahle die Rechnung bar."
-        ]
+        ],
+        "en_lemma": "pay"
       }
     },
     {
@@ -3968,7 +3962,8 @@
         },
         "examples": [
           "Ich brauche Hilfe bei dieser Aufgabe."
-        ]
+        ],
+        "en_lemma": "need"
       }
     },
     {
@@ -4208,7 +4203,8 @@
         },
         "examples": [
           "Ich denke oft an meine Heimat."
-        ]
+        ],
+        "en_lemma": "think"
       }
     },
     {
@@ -4591,7 +4587,8 @@
         },
         "examples": [
           "Er entscheidet sich für das Studium."
-        ]
+        ],
+        "en_lemma": "decide"
       }
     },
     {
@@ -4767,7 +4764,8 @@
         },
         "examples": [
           "Ich erinnere mich gut an diesen Tag."
-        ]
+        ],
+        "en_lemma": "remember"
       }
     },
     {
@@ -5001,7 +4999,8 @@
         },
         "examples": [
           "Oma erzählt den Kindern ein Märchen."
-        ]
+        ],
+        "en_lemma": "tell"
       }
     },
     {
@@ -5063,7 +5062,8 @@
         },
         "examples": [
           "Wir essen um 12 Uhr zu Mittag."
-        ]
+        ],
+        "en_lemma": "eat"
       }
     },
     {
@@ -5492,7 +5492,8 @@
         },
         "examples": [
           "Er fragt nach dem Weg."
-        ]
+        ],
+        "en_lemma": "ask"
       }
     },
     {
@@ -5579,7 +5580,8 @@
         },
         "examples": [
           "Ich fühle mich heute sehr gut."
-        ]
+        ],
+        "en_lemma": "feel"
       }
     },
     {
@@ -5641,7 +5643,8 @@
         },
         "examples": [
           "Bitte gib mir das Buch."
-        ]
+        ],
+        "en_lemma": "give"
       }
     },
     {
@@ -5826,7 +5829,8 @@
         },
         "examples": [
           "Ich gehe heute spazieren."
-        ]
+        ],
+        "en_lemma": "go"
       }
     },
     {
@@ -6182,7 +6186,8 @@
         },
         "examples": [
           "Wir haben viele Freunde."
-        ]
+        ],
+        "en_lemma": "have"
       }
     },
     {
@@ -6270,6 +6275,70 @@
         "antonyms": [
           ""
         ]
+      }
+    },
+    {
+      "lemma": "hassen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Schwaches Verb",
+        "level": "A1",
+        "definition": "Starke Abneigung oder Hass empfinden.",
+        "antonyms": [
+          "lieben",
+          "mögen"
+        ],
+        "tenses": {
+          "präsens": [
+            "ich hasse",
+            "du hasst",
+            "er/sie/es hasst",
+            "wir hassen",
+            "ihr hasst",
+            "sie hassen"
+          ],
+          "präteritum": [
+            "ich hasste",
+            "du hasstest",
+            "er/sie/es hasste",
+            "wir hassten",
+            "ihr hasstet",
+            "sie hassten"
+          ],
+          "perfekt": [
+            "ich habe gehasst",
+            "du hast gehasst",
+            "er/sie/es hat gehasst",
+            "wir haben gehasst",
+            "ihr habt gehasst",
+            "sie haben gehasst"
+          ],
+          "futur_1": [
+            "ich werde hassen",
+            "du wirst hassen",
+            "er/sie/es wird hassen",
+            "wir werden hassen",
+            "ihr werdet hassen",
+            "sie werden hassen"
+          ],
+          "konjunktiv_2": [
+            "ich würde hassen",
+            "du würdest hassen",
+            "er/sie/es würde hassen",
+            "wir würden hassen",
+            "ihr würdet hassen",
+            "sie würden hassen"
+          ],
+          "imperativ": [
+            "hasse!",
+            "hasst!"
+          ]
+        },
+        "examples": [
+          "Ich hasse Verspätungen bei Verabredungen."
+        ],
+        "en_lemma": "hate"
       }
     },
     {
@@ -6393,6 +6462,68 @@
       }
     },
     {
+      "lemma": "herstellen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Trennbares Verb",
+        "level": "A2",
+        "definition": "Produkte oder Gegenstände aus Materialien anfertigen.",
+        "antonyms": [
+          "zerstören"
+        ],
+        "tenses": {
+          "präsens": [
+            "ich stelle her",
+            "du stellst her",
+            "er/sie/es stellt her",
+            "wir stellen her",
+            "ihr stellt her",
+            "sie stellen her"
+          ],
+          "präteritum": [
+            "ich stellte her",
+            "du stelltest her",
+            "er/sie/es stellte her",
+            "wir stellten her",
+            "ihr stelltet her",
+            "sie stellten her"
+          ],
+          "perfekt": [
+            "ich habe hergestellt",
+            "du hast hergestellt",
+            "er/sie/es hat hergestellt",
+            "wir haben hergestellt",
+            "ihr habt hergestellt",
+            "sie haben hergestellt"
+          ],
+          "futur_1": [
+            "ich werde herstellen",
+            "du wirst herstellen",
+            "er/sie/es wird herstellen",
+            "wir werden herstellen",
+            "ihr werdet herstellen",
+            "sie werden herstellen"
+          ],
+          "konjunktiv_2": [
+            "ich würde herstellen",
+            "du würdest herstellen",
+            "er/sie/es würde herstellen",
+            "wir würden herstellen",
+            "ihr würdet herstellen",
+            "sie würden herstellen"
+          ],
+          "imperativ": [
+            "stelle her!",
+            "stellt her!"
+          ]
+        },
+        "examples": [
+          "Die Firma stellt moderne Möbel her."
+        ]
+      }
+    },
+    {
       "lemma": "hoffen",
       "kind": "verbs",
       "source": "tools/de/konjugation/data/verbs.json",
@@ -6511,7 +6642,8 @@
         },
         "examples": [
           "Ich höre gerne Musik."
-        ]
+        ],
+        "en_lemma": "hear"
       }
     },
     {
@@ -6625,7 +6757,8 @@
         },
         "examples": [
           "Ich kaufe im Supermarkt frisches Brot."
-        ]
+        ],
+        "en_lemma": "buy"
       }
     },
     {
@@ -6834,6 +6967,66 @@
         "examples": [
           "Er kommt aus Deutschland."
         ]
+      }
+    },
+    {
+      "lemma": "können",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Modalverb",
+        "level": "A1",
+        "definition": "Fähig sein oder die Möglichkeit haben, etwas zu tun.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich kann",
+            "du kannst",
+            "er/sie/es kann",
+            "wir können",
+            "ihr könnt",
+            "sie können"
+          ],
+          "präteritum": [
+            "ich konnte",
+            "du konntest",
+            "er/sie/es konnte",
+            "wir konnten",
+            "ihr konntet",
+            "sie konnten"
+          ],
+          "perfekt": [
+            "ich habe gekonnt",
+            "du hast gekonnt",
+            "er/sie/es hat gekonnt",
+            "wir haben gekonnt",
+            "ihr habt gekonnt",
+            "sie haben gekonnt"
+          ],
+          "futur_1": [
+            "ich werde können",
+            "du wirst können",
+            "er/sie/es wird können",
+            "wir werden können",
+            "ihr werdet können",
+            "sie werden können"
+          ],
+          "konjunktiv_2": [
+            "ich könnte",
+            "du könntest",
+            "er/sie/es könnte",
+            "wir könnten",
+            "ihr könntet",
+            "sie könnten"
+          ],
+          "imperativ": [
+            "kann!"
+          ]
+        },
+        "examples": [
+          "Ich kann sehr gut Deutsch sprechen."
+        ],
+        "en_lemma": "can"
       }
     },
     {
@@ -7075,6 +7268,69 @@
       }
     },
     {
+      "lemma": "leben",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Schwaches Verb",
+        "level": "A1",
+        "definition": "Am Leben sein oder einen Wohnsitz haben.",
+        "antonyms": [
+          "sterben"
+        ],
+        "tenses": {
+          "präsens": [
+            "ich lebe",
+            "du lebst",
+            "er/sie/es lebt",
+            "wir leben",
+            "ihr lebt",
+            "sie leben"
+          ],
+          "präteritum": [
+            "ich lebte",
+            "du lebtest",
+            "er/sie/es lebte",
+            "wir lebten",
+            "ihr lebtet",
+            "sie lebten"
+          ],
+          "perfekt": [
+            "ich habe gelebt",
+            "du hast gelebt",
+            "er/sie/es hat gelebt",
+            "wir haben gelebt",
+            "ihr habt gelebt",
+            "sie haben gelebt"
+          ],
+          "futur_1": [
+            "ich werde leben",
+            "du wirst leben",
+            "er/sie/es wird leben",
+            "wir werden leben",
+            "ihr werdet leben",
+            "sie werden leben"
+          ],
+          "konjunktiv_2": [
+            "ich würde leben",
+            "du würdest leben",
+            "er/sie/es würde leben",
+            "wir würden leben",
+            "ihr würdet leben",
+            "sie würden leben"
+          ],
+          "imperativ": [
+            "lebe!",
+            "lebt!"
+          ]
+        },
+        "examples": [
+          "Meine Großeltern leben in einem kleinen Dorf."
+        ],
+        "en_lemma": "live"
+      }
+    },
+    {
       "lemma": "legen",
       "kind": "verbs",
       "source": "tools/de/konjugation/data/verbs.json",
@@ -7305,7 +7561,71 @@
         },
         "examples": [
           "Sie liest abends gerne ein Buch."
-        ]
+        ],
+        "en_lemma": "read"
+      }
+    },
+    {
+      "lemma": "lieben",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Schwaches Verb",
+        "level": "A1",
+        "definition": "Starke Zuneigung oder Liebe für jemanden oder etwas empfinden.",
+        "antonyms": [
+          "hassen"
+        ],
+        "tenses": {
+          "präsens": [
+            "ich liebe",
+            "du liebst",
+            "er/sie/es liebt",
+            "wir lieben",
+            "ihr liebt",
+            "sie lieben"
+          ],
+          "präteritum": [
+            "ich liebte",
+            "du liebtest",
+            "er/sie/es liebte",
+            "wir liebten",
+            "ihr liebtet",
+            "sie liebten"
+          ],
+          "perfekt": [
+            "ich habe geliebt",
+            "du hast geliebt",
+            "er/sie/es hat geliebt",
+            "wir haben geliebt",
+            "ihr habt geliebt",
+            "sie haben geliebt"
+          ],
+          "futur_1": [
+            "ich werde lieben",
+            "du wirst lieben",
+            "er/sie/es wird lieben",
+            "wir werden lieben",
+            "ihr werdet lieben",
+            "sie werden lieben"
+          ],
+          "konjunktiv_2": [
+            "ich würde lieben",
+            "du würdest lieben",
+            "er/sie/es würde lieben",
+            "wir würden lieben",
+            "ihr würdet lieben",
+            "sie würden lieben"
+          ],
+          "imperativ": [
+            "liebe!",
+            "liebt!"
+          ]
+        },
+        "examples": [
+          "Sie liebt klassische Musik und Literatur."
+        ],
+        "en_lemma": "love"
       }
     },
     {
@@ -7371,6 +7691,68 @@
       }
     },
     {
+      "lemma": "lösen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Schwaches Verb",
+        "level": "A2",
+        "definition": "Eine Antwort auf ein Problem finden.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich löse",
+            "du löst",
+            "er/sie/es löst",
+            "wir lösen",
+            "ihr löst",
+            "sie lösen"
+          ],
+          "präteritum": [
+            "ich löste",
+            "du löstest",
+            "er/sie/es löste",
+            "wir lösten",
+            "ihr löstet",
+            "sie lösten"
+          ],
+          "perfekt": [
+            "ich habe gelöst",
+            "du hast gelöst",
+            "er/sie/es hat gelöst",
+            "wir haben gelöst",
+            "ihr habt gelöst",
+            "sie haben gelöst"
+          ],
+          "futur_1": [
+            "ich werde lösen",
+            "du wirst lösen",
+            "er/sie/es wird lösen",
+            "wir werden lösen",
+            "ihr werdet lösen",
+            "sie werden lösen"
+          ],
+          "konjunktiv_2": [
+            "ich würde lösen",
+            "du würdest lösen",
+            "er/sie/es würde lösen",
+            "wir würden lösen",
+            "ihr würdet lösen",
+            "sie würden lösen"
+          ],
+          "imperativ": [
+            "löse!",
+            "löst!"
+          ]
+        },
+        "examples": [
+          "Wir lösen das Problem zusammen."
+        ],
+        "en_lemma": "solve",
+        "needs_review": true
+      }
+    },
+    {
       "lemma": "machen",
       "kind": "verbs",
       "source": "tools/de/konjugation/data/verbs.json",
@@ -7427,7 +7809,8 @@
         },
         "examples": [
           "Wir machen unsere Hausaufgaben."
-        ]
+        ],
+        "en_lemma": "make"
       }
     },
     {
@@ -7673,6 +8056,188 @@
       }
     },
     {
+      "lemma": "mögen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Modalverb",
+        "level": "A1",
+        "definition": "Gefallen an etwas oder jemandem haben.",
+        "antonyms": [
+          "hassen"
+        ],
+        "tenses": {
+          "präsens": [
+            "ich mag",
+            "du magst",
+            "er/sie/es mag",
+            "wir mögen",
+            "ihr mögt",
+            "sie mögen"
+          ],
+          "präteritum": [
+            "ich mochte",
+            "du mochtest",
+            "er/sie/es mochte",
+            "wir mochten",
+            "ihr mochtet",
+            "sie mochten"
+          ],
+          "perfekt": [
+            "ich habe gemocht",
+            "du hast gemocht",
+            "er/sie/es hat gemocht",
+            "wir haben gemocht",
+            "ihr habt gemocht",
+            "sie haben gemocht"
+          ],
+          "futur_1": [
+            "ich werde mögen",
+            "du wirst mögen",
+            "er/sie/es wird mögen",
+            "wir werden mögen",
+            "ihr werdet mögen",
+            "sie werden mögen"
+          ],
+          "konjunktiv_2": [
+            "ich möchte",
+            "du möchtest",
+            "er/sie/es möchte",
+            "wir möchten",
+            "ihr möchtet",
+            "sie möchten"
+          ],
+          "imperativ": [
+            "mag!"
+          ]
+        },
+        "examples": [
+          "Ich mag frisches Obst und Gemüse."
+        ],
+        "en_lemma": "like"
+      }
+    },
+    {
+      "lemma": "müssen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Modalverb",
+        "level": "A1",
+        "definition": "Aus Notwendigkeit oder Pflicht etwas tun müssen.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich muss",
+            "du musst",
+            "er/sie/es muss",
+            "wir müssen",
+            "ihr müsst",
+            "sie müssen"
+          ],
+          "präteritum": [
+            "ich musste",
+            "du musstest",
+            "er/sie/es musste",
+            "wir mussten",
+            "ihr musstet",
+            "sie mussten"
+          ],
+          "perfekt": [
+            "ich habe gemusst",
+            "du hast gemusst",
+            "er/sie/es hat gemusst",
+            "wir haben gemusst",
+            "ihr habt gemusst",
+            "sie haben gemusst"
+          ],
+          "futur_1": [
+            "ich werde müssen",
+            "du wirst müssen",
+            "er/sie/es wird müssen",
+            "wir werden müssen",
+            "ihr werdet müssen",
+            "sie werden müssen"
+          ],
+          "konjunktiv_2": [
+            "ich müsste",
+            "du müsstest",
+            "er/sie/es müsste",
+            "wir müssten",
+            "ihr müsstet",
+            "sie müssten"
+          ],
+          "imperativ": [
+            "muss!"
+          ]
+        },
+        "examples": [
+          "Ich muss jetzt zum Bahnhof gehen."
+        ],
+        "en_lemma": "must"
+      }
+    },
+    {
+      "lemma": "müssen (have to)",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Modalverb",
+        "level": "A1",
+        "definition": "Aus Notwendigkeit oder Pflicht etwas tun müssen.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich muss",
+            "du musst",
+            "er/sie/es muss",
+            "wir müssen",
+            "ihr müsst",
+            "sie müssen"
+          ],
+          "präteritum": [
+            "ich musste",
+            "du musstest",
+            "er/sie/es musste",
+            "wir mussten",
+            "ihr musstet",
+            "sie mussten"
+          ],
+          "perfekt": [
+            "ich habe gemusst",
+            "du hast gemusst",
+            "er/sie/es hat gemusst",
+            "wir haben gemusst",
+            "ihr habt gemusst",
+            "sie haben gemusst"
+          ],
+          "futur_1": [
+            "ich werde müssen",
+            "du wirst müssen",
+            "er/sie/es wird müssen",
+            "wir werden müssen",
+            "ihr werdet müssen",
+            "sie werden müssen"
+          ],
+          "konjunktiv_2": [
+            "ich müsste",
+            "du müsstest",
+            "er/sie/es müsste",
+            "wir müssten",
+            "ihr müsstet",
+            "sie müssten"
+          ],
+          "imperativ": [
+            "muss!"
+          ]
+        },
+        "examples": [
+          "Ich muss jetzt zum Bahnhof gehen."
+        ],
+        "en_lemma": "have to"
+      }
+    },
+    {
       "lemma": "nachdenken",
       "kind": "verbs",
       "source": "tools/de/praepositionen/data/verbs.json",
@@ -7757,6 +8322,67 @@
         },
         "examples": [
           "Er nimmt ein Stück Kuchen."
+        ],
+        "en_lemma": "take"
+      }
+    },
+    {
+      "lemma": "nicht mögen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "en_lemma": "dislike",
+        "infinitive": "nicht mögen",
+        "group": "Modalverb",
+        "level": "A1",
+        "definition": "Etwas nicht gern haben.",
+        "tenses": {
+          "präsens": [
+            "ich mag nicht",
+            "du magst nicht",
+            "er/sie/es mag nicht",
+            "wir mögen nicht",
+            "ihr mögt nicht",
+            "sie mögen nicht"
+          ],
+          "präteritum": [
+            "ich mochte nicht",
+            "du mochtest nicht",
+            "er/sie/es mochte nicht",
+            "wir mochten nicht",
+            "ihr mochtet nicht",
+            "sie mochten nicht"
+          ],
+          "perfekt": [
+            "ich habe nicht gemocht",
+            "du hast nicht gemocht",
+            "er/sie/es hat nicht gemocht",
+            "wir haben nicht gemocht",
+            "ihr habt nicht gemocht",
+            "sie haben nicht gemocht"
+          ],
+          "futur_1": [
+            "ich werde nicht mögen",
+            "du wirst nicht mögen",
+            "er/sie/es wird nicht mögen",
+            "wir werden nicht mögen",
+            "ihr werdet nicht mögen",
+            "sie werden nicht mögen"
+          ],
+          "konjunktiv_2": [
+            "ich würde nicht mögen",
+            "du würdest nicht mögen",
+            "er/sie/es würde nicht mögen",
+            "wir würden nicht mögen",
+            "ihr würdet nicht mögen",
+            "sie würden nicht mögen"
+          ]
+        },
+        "examples": [
+          "Ich mag keinen Kaffee, ich trinke lieber Tee."
+        ],
+        "antonyms": [
+          "mögen"
         ]
       }
     },
@@ -8177,29 +8803,64 @@
     {
       "lemma": "reden",
       "kind": "verbs",
-      "source": "tools/de/praepositionen/data/verbs.json",
+      "source": "tools/de/konjugation/data/verbs.json",
       "data": {
-        "prepositions": [
-          "mit",
-          "über"
-        ],
-        "case": "Dativ / Akkusativ",
-        "pattern": "reden mit [Dat.] über [Akk.]",
+        "group": "Schwaches Verb",
         "level": "A1",
-        "definition": "Miteinander sprechen oder ein Thema erörtern.",
-        "grammar_rule": "Verb mit «mit» + Dativ (Person) und «über» + Akkusativ / «von» + Dativ (Thema).",
-        "examples": [
-          "Wir müssen dringend mit dem Chef über das Gehalt reden.",
-          "Worüber redet ihr gerade?"
-        ],
-        "common_mistake": "❌ reden für das Thema ➜ ✅ reden über das Thema",
-        "synonyms": [
-          "sprechen mit",
-          "diskutieren"
-        ],
+        "definition": "Sich mündlich äußern oder ein Gespräch führen.",
         "antonyms": [
           "schweigen"
-        ]
+        ],
+        "tenses": {
+          "präsens": [
+            "ich rede",
+            "du redest",
+            "er/sie/es redet",
+            "wir reden",
+            "ihr redet",
+            "sie reden"
+          ],
+          "präteritum": [
+            "ich redete",
+            "du redetest",
+            "er/sie/es redete",
+            "wir redeten",
+            "ihr redetet",
+            "sie redeten"
+          ],
+          "perfekt": [
+            "ich habe geredet",
+            "du hast geredet",
+            "er/sie/es hat geredet",
+            "wir haben geredet",
+            "ihr habt geredet",
+            "sie haben geredet"
+          ],
+          "futur_1": [
+            "ich werde reden",
+            "du wirst reden",
+            "er/sie/es wird reden",
+            "wir werden reden",
+            "ihr werdet reden",
+            "sie werden reden"
+          ],
+          "konjunktiv_2": [
+            "ich würde reden",
+            "du würdest reden",
+            "er/sie/es würde reden",
+            "wir würden reden",
+            "ihr würdet reden",
+            "sie würden reden"
+          ],
+          "imperativ": [
+            "rede!",
+            "redet!"
+          ]
+        },
+        "examples": [
+          "Wir reden oft über unsere Pläne für die Zukunft."
+        ],
+        "en_lemma": "talk"
       }
     },
     {
@@ -8383,6 +9044,68 @@
       }
     },
     {
+      "lemma": "ruhen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Schwaches Verb",
+        "level": "A2",
+        "definition": "In einem Zustand der Entspannung oder Stille sein.",
+        "antonyms": [
+          "arbeiten"
+        ],
+        "tenses": {
+          "präsens": [
+            "ich ruhe",
+            "du ruhst",
+            "er/sie/es ruht",
+            "wir ruhen",
+            "ihr ruht",
+            "sie ruhen"
+          ],
+          "präteritum": [
+            "ich ruhte",
+            "du ruhtest",
+            "er/sie/es ruhte",
+            "wir ruhten",
+            "ihr ruhtet",
+            "sie ruhten"
+          ],
+          "perfekt": [
+            "ich habe geruht",
+            "du hast geruht",
+            "er/sie/es hat geruht",
+            "wir haben geruht",
+            "ihr habt geruht",
+            "sie haben geruht"
+          ],
+          "futur_1": [
+            "ich werde ruhen",
+            "du wirst ruhen",
+            "er/sie/es wird ruhen",
+            "wir werden ruhen",
+            "ihr werdet ruhen",
+            "sie werden ruhen"
+          ],
+          "konjunktiv_2": [
+            "ich würde ruhen",
+            "du würdest ruhen",
+            "er/sie/es würde ruhen",
+            "wir würden ruhen",
+            "ihr würdet ruhen",
+            "sie würden ruhen"
+          ],
+          "imperativ": [
+            "ruhe!",
+            "ruht!"
+          ]
+        },
+        "examples": [
+          "Der See ruht stumm im Wald."
+        ]
+      }
+    },
+    {
       "lemma": "sagen",
       "kind": "verbs",
       "source": "tools/de/konjugation/data/verbs.json",
@@ -8441,7 +9164,8 @@
         },
         "examples": [
           "Was sagst du dazu?"
-        ]
+        ],
+        "en_lemma": "say"
       }
     },
     {
@@ -8501,7 +9225,8 @@
         },
         "examples": [
           "Wir schauen aus dem Fenster."
-        ]
+        ],
+        "en_lemma": "look"
       }
     },
     {
@@ -8987,7 +9712,8 @@
         },
         "examples": [
           "Ich schreibe eine E-Mail an meine Mutter."
-        ]
+        ],
+        "en_lemma": "write"
       }
     },
     {
@@ -9133,7 +9859,8 @@
         },
         "examples": [
           "Sie sieht einen Vogel am Himmel."
-        ]
+        ],
+        "en_lemma": "see"
       }
     },
     {
@@ -9219,7 +9946,8 @@
         },
         "examples": [
           "Das Leben ist schön."
-        ]
+        ],
+        "en_lemma": "be"
       }
     },
     {
@@ -9280,7 +10008,8 @@
         "examples": [
           "Wir senden die Unterlagen per E-Mail."
         ],
-        "needs_review": true
+        "needs_review": true,
+        "en_lemma": "send"
       }
     },
     {
@@ -9466,6 +10195,64 @@
       }
     },
     {
+      "lemma": "sollen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Modalverb",
+        "level": "A1",
+        "definition": "Eine Pflicht oder einen Rat ausdrücken.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich soll",
+            "du sollst",
+            "er/sie/es soll",
+            "wir sollen",
+            "ihr sollt",
+            "sie sollen"
+          ],
+          "präteritum": [
+            "ich sollte",
+            "du solltest",
+            "er/sie/es sollte",
+            "wir sollten",
+            "ihr solltet",
+            "sie sollten"
+          ],
+          "perfekt": [
+            "ich habe gesollt",
+            "du hast gesollt",
+            "er/sie/es hat gesollt",
+            "wir haben gesollt",
+            "ihr habt gesollt",
+            "sie haben gesollt"
+          ],
+          "futur_1": [
+            "ich werde sollen",
+            "du wirst sollen",
+            "er/sie/es wird sollen",
+            "wir werden sollen",
+            "ihr werdet sollen",
+            "sie werden sollen"
+          ],
+          "konjunktiv_2": [
+            "ich sollte",
+            "du solltest",
+            "er/sie/es sollte",
+            "wir sollten",
+            "ihr solltet",
+            "sie sollten"
+          ]
+        },
+        "examples": [
+          "Du sollst mehr schlafen."
+        ],
+        "en_lemma": "should",
+        "needs_review": true
+      }
+    },
+    {
       "lemma": "sorgen",
       "kind": "verbs",
       "source": "tools/de/praepositionen/data/verbs.json",
@@ -9549,7 +10336,8 @@
         },
         "examples": [
           "Die Kinder spielen gerne im Garten."
-        ]
+        ],
+        "en_lemma": "play"
       }
     },
     {
@@ -9611,7 +10399,8 @@
         },
         "examples": [
           "Wir sprechen Deutsch und Englisch."
-        ]
+        ],
+        "en_lemma": "speak"
       }
     },
     {
@@ -9975,6 +10764,67 @@
       }
     },
     {
+      "lemma": "studieren",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Schwaches Verb",
+        "level": "A1",
+        "definition": "An einer Hochschule oder Universität lernen.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich studiere",
+            "du studierst",
+            "er/sie/es studiert",
+            "wir studieren",
+            "ihr studiert",
+            "sie studieren"
+          ],
+          "präteritum": [
+            "ich studierte",
+            "du studiertest",
+            "er/sie/es studierte",
+            "wir studierten",
+            "ihr studiertet",
+            "sie studierten"
+          ],
+          "perfekt": [
+            "ich habe studiert",
+            "du hast studiert",
+            "er/sie/es hat studiert",
+            "wir haben studiert",
+            "ihr habt studiert",
+            "sie haben studiert"
+          ],
+          "futur_1": [
+            "ich werde studieren",
+            "du wirst studieren",
+            "er/sie/es wird studieren",
+            "wir werden studieren",
+            "ihr werdet studieren",
+            "sie werden studieren"
+          ],
+          "konjunktiv_2": [
+            "ich würde studieren",
+            "du würdest studieren",
+            "er/sie/es würde studieren",
+            "wir würden studieren",
+            "ihr würdet studieren",
+            "sie würden studieren"
+          ],
+          "imperativ": [
+            "studiere!",
+            "studiert!"
+          ]
+        },
+        "examples": [
+          "Er studiert Informatik an der Universität."
+        ],
+        "en_lemma": "study"
+      }
+    },
+    {
       "lemma": "suchen",
       "kind": "verbs",
       "source": "tools/de/konjugation/data/verbs.json",
@@ -10209,6 +11059,67 @@
       }
     },
     {
+      "lemma": "tippen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "en_lemma": "type",
+        "infinitive": "tippen",
+        "group": "Schwaches Verb",
+        "level": "A1",
+        "definition": "Mit den Fingern oder auf einer Tastatur schreiben.",
+        "tenses": {
+          "präsens": [
+            "ich tippe",
+            "du tippst",
+            "er/sie/es tippt",
+            "wir tippen",
+            "ihr tippt",
+            "sie tippen"
+          ],
+          "präteritum": [
+            "ich tippte",
+            "du tipptest",
+            "er/sie/es tippte",
+            "wir tippten",
+            "ihr tipptet",
+            "sie tippten"
+          ],
+          "perfekt": [
+            "ich habe getippt",
+            "du hast getippt",
+            "er/sie/es hat getippt",
+            "wir haben getippt",
+            "ihr habt getippt",
+            "sie haben getippt"
+          ],
+          "futur_1": [
+            "ich werde tippen",
+            "du wirst tippen",
+            "er/sie/es wird tippen",
+            "wir werden tippen",
+            "ihr werdet tippen",
+            "sie werden tippen"
+          ],
+          "konjunktiv_2": [
+            "ich würde tippen",
+            "du würdest tippen",
+            "er/sie/es würde tippen",
+            "wir würden tippen",
+            "ihr würdet tippen",
+            "sie würden tippen"
+          ],
+          "imperativ": [
+            "tipp!",
+            "tippt!"
+          ]
+        },
+        "examples": [
+          "Ich tippe die Adresse in die Suchmaschine."
+        ]
+      }
+    },
+    {
       "lemma": "tragen",
       "kind": "verbs",
       "source": "tools/de/konjugation/data/verbs.json",
@@ -10377,7 +11288,8 @@
         },
         "examples": [
           "Wir treffen uns um acht Uhr im Café."
-        ]
+        ],
+        "en_lemma": "meet"
       }
     },
     {
@@ -10437,7 +11349,69 @@
         },
         "examples": [
           "Er trinkt morgens immer Kaffee."
-        ]
+        ],
+        "en_lemma": "drink"
+      }
+    },
+    {
+      "lemma": "tun",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Unregelmäßiges Verb",
+        "level": "A1",
+        "definition": "Eine Handlung oder Aktivität ausführen.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich tue",
+            "du tust",
+            "er/sie/es tut",
+            "wir tun",
+            "ihr tut",
+            "sie tun"
+          ],
+          "präteritum": [
+            "ich tat",
+            "du tatest",
+            "er/sie/es tat",
+            "wir taten",
+            "ihr tatet",
+            "sie taten"
+          ],
+          "perfekt": [
+            "ich habe getan",
+            "du hast getan",
+            "er/sie/es hat getan",
+            "wir haben getan",
+            "ihr habt getan",
+            "sie haben getan"
+          ],
+          "futur_1": [
+            "ich werde tun",
+            "du wirst tun",
+            "er/sie/es wird tun",
+            "wir werden tun",
+            "ihr werdet tun",
+            "sie werden tun"
+          ],
+          "konjunktiv_2": [
+            "ich täte",
+            "du tätest",
+            "er/sie/es täte",
+            "wir täten",
+            "ihr tätet",
+            "sie täten"
+          ],
+          "imperativ": [
+            "tu!",
+            "tut!"
+          ]
+        },
+        "examples": [
+          "Was kann ich heute für dich tun?"
+        ],
+        "en_lemma": "do"
       }
     },
     {
@@ -10898,7 +11872,8 @@
         },
         "examples": [
           "Ich vergesse oft Namen."
-        ]
+        ],
+        "en_lemma": "forget"
       }
     },
     {
@@ -11021,6 +11996,68 @@
         "examples": [
           "Er verkauft sein altes Auto."
         ]
+      }
+    },
+    {
+      "lemma": "verlassen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Starkes Verb",
+        "level": "A2",
+        "definition": "Einen Ort oder eine Person hinter sich lassen.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich verlasse",
+            "du verlässt",
+            "er/sie/es verlässt",
+            "wir verlassen",
+            "ihr verlasst",
+            "sie verlassen"
+          ],
+          "präteritum": [
+            "ich verließ",
+            "du verließt",
+            "er/sie/es verließ",
+            "wir verließen",
+            "ihr verließt",
+            "sie verließen"
+          ],
+          "perfekt": [
+            "ich habe verlassen",
+            "du hast verlassen",
+            "er/sie/es hat verlassen",
+            "wir haben verlassen",
+            "ihr habt verlassen",
+            "sie haben verlassen"
+          ],
+          "futur_1": [
+            "ich werde verlassen",
+            "du wirst verlassen",
+            "er/sie/es wird verlassen",
+            "wir werden verlassen",
+            "ihr werdet verlassen",
+            "sie werden verlassen"
+          ],
+          "konjunktiv_2": [
+            "ich würde verlassen",
+            "du würdest verlassen",
+            "er/sie/es würde verlassen",
+            "wir würden verlassen",
+            "ihr würdet verlassen",
+            "sie würden verlassen"
+          ],
+          "imperativ": [
+            "verlass!",
+            "verlasst!"
+          ]
+        },
+        "examples": [
+          "Er verlässt das Haus um acht Uhr."
+        ],
+        "en_lemma": "leave",
+        "needs_review": true
       }
     },
     {
@@ -11175,6 +12212,68 @@
       }
     },
     {
+      "lemma": "verschwenden",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Schwaches Verb",
+        "level": "B1",
+        "definition": "Etwas unnötig oder übermäßig verbrauchen.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich verschwende",
+            "du verschwendest",
+            "er/sie/es verschwendet",
+            "wir verschwenden",
+            "ihr verschwendet",
+            "sie verschwenden"
+          ],
+          "präteritum": [
+            "ich verschwendete",
+            "du verschwendetest",
+            "er/sie/es verschwendete",
+            "wir verschwendeten",
+            "ihr verschwendetet",
+            "sie verschwendeten"
+          ],
+          "perfekt": [
+            "ich habe verschwendet",
+            "du hast verschwendet",
+            "er/sie/es hat verschwendet",
+            "wir haben verschwendet",
+            "ihr habt verschwendet",
+            "sie haben verschwendet"
+          ],
+          "futur_1": [
+            "ich werde verschwenden",
+            "du wirst verschwenden",
+            "er/sie/es wird verschwenden",
+            "wir werden verschwenden",
+            "ihr werdet verschwenden",
+            "sie werden verschwenden"
+          ],
+          "konjunktiv_2": [
+            "ich würde verschwenden",
+            "du würdest verschwenden",
+            "er/sie/es würde verschwenden",
+            "wir würden verschwenden",
+            "ihr würdet verschwenden",
+            "sie würden verschwenden"
+          ],
+          "imperativ": [
+            "verschwende!",
+            "verschwendet!"
+          ]
+        },
+        "examples": [
+          "Verschwende keine Zeit!"
+        ],
+        "en_lemma": "waste",
+        "needs_review": true
+      }
+    },
+    {
       "lemma": "verstehen",
       "kind": "verbs",
       "source": "tools/de/konjugation/data/verbs.json",
@@ -11231,7 +12330,8 @@
         },
         "examples": [
           "Ich verstehe diese Grammatikregel gut."
-        ]
+        ],
+        "en_lemma": "understand"
       }
     },
     {
@@ -11583,7 +12683,8 @@
         },
         "examples": [
           "Ich warte an der Bushaltestelle."
-        ]
+        ],
+        "en_lemma": "wait"
       }
     },
     {
@@ -11769,6 +12870,70 @@
       }
     },
     {
+      "lemma": "widersprechen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "en_lemma": "disagree",
+        "infinitive": "widersprechen",
+        "group": "Starkes Verb",
+        "level": "A1",
+        "definition": "Eine andere Meinung äußern als jemand anderes.",
+        "tenses": {
+          "präsens": [
+            "ich widerspreche",
+            "du widersprichst",
+            "er/sie/es widerspricht",
+            "wir widersprechen",
+            "ihr widersprecht",
+            "sie widersprechen"
+          ],
+          "präteritum": [
+            "ich widersprach",
+            "du widersprachst",
+            "er/sie/es widersprach",
+            "wir widersprachen",
+            "ihr widerspracht",
+            "sie widersprachen"
+          ],
+          "perfekt": [
+            "ich habe widersprochen",
+            "du hast widersprochen",
+            "er/sie/es hat widersprochen",
+            "wir haben widersprochen",
+            "ihr habt widersprochen",
+            "sie haben widersprochen"
+          ],
+          "futur_1": [
+            "ich werde widersprechen",
+            "du wirst widersprechen",
+            "er/sie/es wird widersprechen",
+            "wir werden widersprechen",
+            "ihr werdet widersprechen",
+            "sie werden widersprechen"
+          ],
+          "konjunktiv_2": [
+            "ich würde widersprechen",
+            "du würdest widersprechen",
+            "er/sie/es würde widersprechen",
+            "wir würden widersprechen",
+            "ihr würdet widersprechen",
+            "sie würden widersprechen"
+          ],
+          "imperativ": [
+            "widersprich!",
+            "widersprecht!"
+          ]
+        },
+        "examples": [
+          "Ich widerspreche dir nur ungern, aber das stimmt nicht."
+        ],
+        "antonyms": [
+          "zustimmen"
+        ]
+      }
+    },
+    {
       "lemma": "wiederholen",
       "kind": "verbs",
       "source": "tools/de/konjugation/data/verbs.json",
@@ -11885,7 +13050,8 @@
         },
         "examples": [
           "Ich weiß die Antwort nicht."
-        ]
+        ],
+        "en_lemma": "know"
       }
     },
     {
@@ -11946,6 +13112,67 @@
         "examples": [
           "Wir wohnen seit drei Jahren in Berlin."
         ]
+      }
+    },
+    {
+      "lemma": "wollen",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Modalverb",
+        "level": "A1",
+        "definition": "Den Absicht oder Wunsch haben, etwas zu tun.",
+        "antonyms": [],
+        "tenses": {
+          "präsens": [
+            "ich will",
+            "du willst",
+            "er/sie/es will",
+            "wir wollen",
+            "ihr wollt",
+            "sie wollen"
+          ],
+          "präteritum": [
+            "ich wollte",
+            "du wolltest",
+            "er/sie/es wollte",
+            "wir wollten",
+            "ihr wolltet",
+            "sie wollten"
+          ],
+          "perfekt": [
+            "ich habe gewollt",
+            "du hast gewollt",
+            "er/sie/es hat gewollt",
+            "wir haben gewollt",
+            "ihr habt gewollt",
+            "sie haben gewollt"
+          ],
+          "futur_1": [
+            "ich werde wollen",
+            "du wirst wollen",
+            "er/sie/es wird wollen",
+            "wir werden wollen",
+            "ihr werdet wollen",
+            "sie werden wollen"
+          ],
+          "konjunktiv_2": [
+            "ich wollte",
+            "du wolltest",
+            "er/sie/es wollte",
+            "wir wollten",
+            "ihr wolltet",
+            "sie wollten"
+          ],
+          "imperativ": [
+            "wolle!",
+            "wollt!"
+          ]
+        },
+        "examples": [
+          "Ich will morgen nach Berlin fahren."
+        ],
+        "en_lemma": "want"
       }
     },
     {
@@ -12155,6 +13382,69 @@
       }
     },
     {
+      "lemma": "zuhören",
+      "kind": "verbs",
+      "source": "tools/de/konjugation/data/verbs.json",
+      "data": {
+        "group": "Trennbares Verb",
+        "level": "A1",
+        "definition": "Aufmerksam Geräuschen oder Worten lauschen.",
+        "antonyms": [
+          "weghören"
+        ],
+        "tenses": {
+          "präsens": [
+            "ich höre zu",
+            "du hörst zu",
+            "er/sie/es hört zu",
+            "wir hören zu",
+            "ihr hört zu",
+            "sie hören zu"
+          ],
+          "präteritum": [
+            "ich hörte zu",
+            "du hörtest zu",
+            "er/sie/es hörte zu",
+            "wir hörten zu",
+            "ihr hörtet zu",
+            "sie hörten zu"
+          ],
+          "perfekt": [
+            "ich habe zugehört",
+            "du hast zugehört",
+            "er/sie/es hat zugehört",
+            "wir haben zugehört",
+            "ihr habt zugehört",
+            "sie haben zugehört"
+          ],
+          "futur_1": [
+            "ich werde zuhören",
+            "du wirst zuhören",
+            "er/sie/es wird zuhören",
+            "wir werden zuhören",
+            "ihr werdet zuhören",
+            "sie werden zuhören"
+          ],
+          "konjunktiv_2": [
+            "ich würde zuhören",
+            "du würdest zuhören",
+            "er/sie/es würde zuhören",
+            "wir würden zuhören",
+            "ihr würdet zuhören",
+            "sie würden zuhören"
+          ],
+          "imperativ": [
+            "höre zu!",
+            "hört zu!"
+          ]
+        },
+        "examples": [
+          "Bitte hör mir aufmerksam zu!"
+        ],
+        "en_lemma": "listen"
+      }
+    },
+    {
       "lemma": "zurechtkommen",
       "kind": "verbs",
       "source": "tools/de/praepositionen/data/verbs.json",
@@ -12265,7 +13555,8 @@
         },
         "examples": [
           "Ich stimme deinem Vorschlag zu."
-        ]
+        ],
+        "en_lemma": "agree"
       }
     },
     {
