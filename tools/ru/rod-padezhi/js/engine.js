@@ -48,21 +48,14 @@ class RussianGenderCasesEngine {
         if (this.nounDb[q]) {
             this.renderNoun(q, this.nounDb[q]);
         } else if (q) {
-            let isFem = q.endsWith('а') || q.endsWith('я');
-            let isNeut = q.endsWith('о') || q.endsWith('е');
             this.renderNoun(q, {
-                gender: isFem ? 'Женский' : (isNeut ? 'Средний' : 'Мужской'),
-                animacy: 'Неодушевлённое',
-                definition: `Существительное (${q}).`,
+                gender: '—',
+                animacy: '—',
+                level: '—',
+                definition: `Существительное «${q}» отсутствует в базе. Проверьте написание или выберите вариант из подсказок.`,
                 antonyms: [],
-                cases: {
-                    nom: [q, q + 'ы'],
-                    gen: [q + 'а', q + 'ов'],
-                    dat: [q + 'у', q + 'ам'],
-                    acc: [q, q + 'ы'],
-                    inst: [q + 'ом', q + 'ами'],
-                    prep: [q + 'е', q + 'ах']
-                }
+                cases: {},
+                irregular: false
             });
         }
     }
@@ -183,7 +176,8 @@ class RussianGenderCasesEngine {
         const mcGroup = document.getElementById('game-mc-options');
         if (choiceGroup) choiceGroup.style.display = 'flex';
         if (mcGroup) mcGroup.style.display = 'none';
-        const nouns = Object.keys(this.nounDb);
+        const nouns = Object.keys(this.nounDb).filter(n => ['Мужской', 'Женский', 'Средний'].includes(this.nounDb[n].gender));
+        if (!nouns.length) return;
         const randomNoun = nouns[Math.floor(Math.random() * nouns.length)];
         this.currentQuestion = { noun: randomNoun, expectedGender: this.nounDb[randomNoun].gender };
         document.getElementById('game-noun-prompt').textContent = randomNoun;
@@ -259,12 +253,6 @@ class RussianGenderCasesEngine {
         }
         mcGroup.style.display = 'grid';
 
-        const nouns = Object.keys(this.nounDb);
-        if (nouns.length === 0) return;
-
-        const targetNoun = nouns[Math.floor(Math.random() * nouns.length)];
-        const data = this.nounDb[targetNoun];
-
         const caseMeta = [
             { key: 'gen_sing', legacyKey: 'gen', legacyIdx: 0, name: 'Родительный п. (ед.ч.)' },
             { key: 'dat_sing', legacyKey: 'dat', legacyIdx: 0, name: 'Дательный п. (ед.ч.)' },
@@ -274,22 +262,38 @@ class RussianGenderCasesEngine {
             { key: 'nom_plur', legacyKey: 'nom', legacyIdx: 1, name: 'Именительный п. (мн.ч.)' },
             { key: 'gen_plur', legacyKey: 'gen', legacyIdx: 1, name: 'Родительный п. (мн.ч.)' }
         ];
+        const caseValue = (data, c) => data.cases
+            ? (data.cases[c.key] || (data.cases[c.legacyKey] ? data.cases[c.legacyKey][c.legacyIdx] : null))
+            : null;
 
-        const targetCase = caseMeta[Math.floor(Math.random() * caseMeta.length)];
-        let correctVal = data.cases ? (data.cases[targetCase.key] || (data.cases[targetCase.legacyKey] ? data.cases[targetCase.legacyKey][targetCase.legacyIdx] : null)) : null;
-        if (!correctVal) correctVal = targetNoun;
-        correctVal = correctVal.replace(/[\u0300-\u036f]/g, "");
+        const nouns = Object.keys(this.nounDb).filter(n => caseMeta.some(c => {
+            const value = caseValue(this.nounDb[n], c);
+            return value && value !== '—';
+        }));
+        if (nouns.length === 0) return;
+
+        const targetNoun = nouns[Math.floor(Math.random() * nouns.length)];
+        const data = this.nounDb[targetNoun];
+
+        const availableCases = caseMeta.filter(c => {
+            const value = caseValue(data, c);
+            return value && value !== '—';
+        });
+        if (availableCases.length === 0) return;
+
+        const targetCase = availableCases[Math.floor(Math.random() * availableCases.length)];
+        const rawCorrect = caseValue(data, targetCase);
+        if (!rawCorrect || rawCorrect === '—') return;
+        const correctVal = rawCorrect.replace(/[\u0300-\u036f]/g, "");
 
         const distractors = new Set();
-        if (data.cases) {
-            caseMeta.forEach(c => {
-                let val = data.cases[c.key] || (data.cases[c.legacyKey] ? data.cases[c.legacyKey][c.legacyIdx] : null);
-                if (val) {
-                    val = val.replace(/[\u0300-\u036f]/g, "");
-                    if (val !== correctVal) distractors.add(val);
-                }
-            });
-        }
+        availableCases.forEach(c => {
+            let value = caseValue(data, c);
+            if (value && value !== '—') {
+                value = value.replace(/[\u0300-\u036f]/g, "");
+                if (value !== correctVal) distractors.add(value);
+            }
+        });
 
         let distractorList = Array.from(distractors).sort(() => 0.5 - Math.random());
 

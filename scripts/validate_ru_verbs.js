@@ -2,8 +2,14 @@ const fs = require('fs');
 const path = require('path');
 const assert = require('assert');
 
-const verbsPath = path.join(__dirname, '..', 'tools', 'ru', 'spryazhenie', 'data', 'verbs.json');
+const root = path.join(__dirname, '..');
+const verbsPath = path.join(root, 'tools', 'ru', 'spryazhenie', 'data', 'verbs.json');
 const verbs = JSON.parse(fs.readFileSync(verbsPath, 'utf8'));
+
+const stripAccents = (s) => s.replace(/[\u0300-\u036f]/g, '');
+const stripPronoun = (s) => s.replace(/^(я|ты|он\/она́|он|она|оно́|оно|мы|вы|они́|они)\s+/i, '').trim();
+const firstWord = (s) => stripAccents(stripPronoun(s)).split(/\s+/)[0] || '';
+const bareForm = (s) => stripAccents(stripPronoun(s)).replace(/!$/, '').trim();
 
 let totalVerbs = 0;
 let perfectiveVerbs = 0;
@@ -13,20 +19,84 @@ for (const [verb, data] of Object.entries(verbs)) {
     totalVerbs++;
     assert(data.group, `Verb ${verb} missing group`);
     assert(data.level, `Verb ${verb} missing level`);
-    assert(data.definition !== undefined, `Verb ${verb} missing definition`);
+    assert(data.definition && data.definition.trim(), `Verb ${verb} missing definition`);
     assert(data.tenses, `Verb ${verb} missing tenses object`);
+    assert(!data.needs_review, `Verb ${verb} still marked needs_review`);
 
-    const isPerfective = data.group.includes("(СВ)") || data.group.startsWith("Совершенный вид");
+    for (const field of ['definition', 'usage_hint', 'grammar_rule']) {
+        const text = data[field] || '';
+        assert(!/\b(?![IVX]+\b)[A-Za-z]{2,}\b/.test(text), `Verb ${verb} has non-Russian text in ${field}: ${text}`);
+    }
+
+    const t = data.tenses;
+    const isPerfective = data.group.includes('(СВ)') || data.group.startsWith('Совершенный вид');
+    const isSpecial = data.group === 'разносклоняемое' || data.group === 'разноспрягаемое';
+
+    assert(Array.isArray(t.past) && t.past.length === 4, `Verb ${verb} must have 4 past forms`);
+    assert(Array.isArray(t.fut) && t.fut.length === 6, `Verb ${verb} must have 6 future forms`);
+    assert(Array.isArray(t.cond) && t.cond.length === 6, `Verb ${verb} must have 6 conditional forms`);
+    assert(Array.isArray(t.impv) && (t.impv.length === 2 || (t.impv.length === 1 && t.impv[0] === '—')), `Verb ${verb} must have 2 imperative forms or ["—"]`);
+    assert(Array.isArray(t.part) && t.part.length === 2, `Verb ${verb} must have a 2-slot participle array`);
+    assert(Array.isArray(t.ger) && t.ger.length === 2, `Verb ${verb} must have a 2-slot gerund array`);
+
+    for (const key of ['past', 'fut', 'cond']) {
+        assert(t[key].every((form) => form && form.trim()), `Verb ${verb} has an empty ${key} form`);
+    }
+
     if (isPerfective) {
         perfectiveVerbs++;
-        assert(!data.tenses.pres, `Perfective verb ${verb} must NOT have a "pres" key`);
-        assert(Array.isArray(data.tenses.past) && data.tenses.past.length === 4, `Perfective verb ${verb} must have past array with 4 forms`);
-        assert(Array.isArray(data.tenses.fut) && data.tenses.fut.length === 6, `Perfective verb ${verb} must have fut array with 6 forms`);
-        assert(Array.isArray(data.tenses.impv) && (data.tenses.impv.length === 2 || (data.tenses.impv.length === 1 && data.tenses.impv[0] === '—')), `Perfective verb ${verb} must have impv array with 2 forms or ["—"]`);
+        assert(!t.pres || t.pres.length === 0, `Perfective verb ${verb} must NOT have present forms`);
+        assert(!t.ger[0], `Perfective verb ${verb} must not have a present gerund`);
     } else {
         imperfectiveVerbs++;
-        assert(Array.isArray(data.tenses.pres) && data.tenses.pres.length === 6, `Imperfective verb ${verb} must have pres array with 6 forms`);
+        if (verb === 'быть') {
+            assert(Array.isArray(t.pres) && t.pres.length === 0, `Verb быть must have an empty present array`);
+        } else {
+            assert(Array.isArray(t.pres) && t.pres.length === 6, `Imperfective verb ${verb} must have 6 present forms`);
+        }
+    }
+
+    if (!isPerfective && !isSpecial && verb !== 'быть') {
+        const second = firstWord(t.pres[1]).replace(/(ся|сь)$/, '');
+        if (data.group.startsWith('II')) {
+            assert(second.endsWith('ишь'), `Verb ${verb}: group says II but 2sg is "${second}"`);
+        } else if (data.group.startsWith('I ')) {
+            assert(/(ешь|ёшь)$/.test(second), `Verb ${verb}: group says I but 2sg is "${second}"`);
+        }
+    }
+
+    for (const key of ['pres', 'past', 'fut']) {
+        for (const form of t[key] || []) {
+            assert(bareForm(form) !== stripAccents(verb), `Verb ${verb}: ${key} contains the infinitive instead of a finite form`);
+        }
+    }
+
+    if (t.impv[0] !== '—') {
+        for (const form of t.impv) {
+            const clean = stripAccents(form).replace(/!$/, '').trim();
+            assert(!/(ий|сй)$/.test(clean), `Verb ${verb}: malformed imperative "${form}"`);
+            assert(!clean.includes('тьс'), `Verb ${verb}: malformed imperative "${form}"`);
+            if (bareForm(form) === stripAccents(verb)) {
+                assert(['расти', 'вырасти'].includes(verb), `Verb ${verb}: imperative repeats the infinitive`);
+            }
+        }
+    }
+
+    for (const form of t.part) {
+        assert(!/(тьющий|тьвший|сющий|свший|зющий|звший|кющий|квший|гющий|гвший|бющий|бвший)$/.test(stripAccents(form)),
+            `Verb ${verb}: malformed participle "${form}"`);
     }
 }
+
+const groupsDir = path.join(root, 'tools', 'ru', 'spryazhenie', 'data', 'by-group');
+const merged = {};
+for (const file of fs.readdirSync(groupsDir).filter((f) => f.endsWith('.json')).sort()) {
+    Object.assign(merged, JSON.parse(fs.readFileSync(path.join(groupsDir, file), 'utf8')));
+}
+assert.deepStrictEqual(merged, verbs, 'by-group shards do not merge back into verbs.json');
+
+const sharedPath = path.join(root, 'shared', 'data', 'verbs-ru.json');
+assert.deepStrictEqual(JSON.parse(fs.readFileSync(sharedPath, 'utf8')), verbs,
+    'shared/data/verbs-ru.json differs from the canonical tool dataset');
 
 console.log(`Russian verb validation passed! Total verbs: ${totalVerbs} (Imperfective: ${imperfectiveVerbs}, Perfective: ${perfectiveVerbs})`);

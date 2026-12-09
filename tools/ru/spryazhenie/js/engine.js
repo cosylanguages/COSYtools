@@ -10,21 +10,15 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         if (this.verbDb[q]) {
             this.renderVerb(q, this.verbDb[q]);
         } else if (q) {
-            let stem = q.slice(0, -2);
             this.renderVerb(q, {
-                group: 'I спряжение (НСВ)',
-                pair: 'н/д',
-                definition: `Действие (${q}).`,
-                usage_hint: `${q} + винительный падеж (кого/что)`,
+                group: 'не найден',
+                pair: '—',
+                level: '—',
+                definition: `Глагол «${q}» отсутствует в базе. Проверьте написание или выберите вариант из подсказок.`,
+                usage_hint: '',
                 antonyms: [],
-                tenses: {
-                    pres: [`я ${stem}ю`, `ты ${stem}ешь`, `он/она ${stem}ет`, `мы ${stem}ем`, `вы ${stem}ете`, `они ${stem}ют`],
-                    past: [`он ${stem}л`, `она ${stem}ла`, `оно ${stem}ло`, `они ${stem}ли`],
-                    fut: [`я буду ${q}`, `ты будешь ${q}`, `он/она будет ${q}`, `мы будем ${q}`, `вы будете ${q}`, `они будут ${q}`],
-                    cond: [`я бы ${stem}л`, `ты бы ${stem}л`, `он(а) бы ${stem}л`, `мы бы ${stem}ли`, `вы бы ${stem}ли`, `они бы ${stem}ли`],
-                    impv: [`${stem}й!`, `${stem}йте!`],
-                    part: [`${stem}ющий`, `${stem}вший`]
-                }
+                tenses: {},
+                irregular: false
             });
         }
     }
@@ -69,10 +63,13 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
 
         const usageBox = document.getElementById('usage-container');
         const usageHintEl = document.getElementById('verb-usage-hint');
-        if (usageHintEl) {
-            const usage = data.usage_hint || `${verb} + винительный падеж (кого/что)`;
-            usageHintEl.textContent = usage;
-            if (usageBox) usageBox.style.display = 'flex';
+        if (usageHintEl && usageBox) {
+            if (data.usage_hint) {
+                usageHintEl.textContent = data.usage_hint;
+                usageBox.style.display = 'flex';
+            } else {
+                usageBox.style.display = 'none';
+            }
         }
 
         const ruleBox = document.getElementById('grammar-rule-container');
@@ -93,51 +90,84 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         } else document.getElementById('antonyms-container').style.display = 'none';
 
         const pronounsPres = ['я', 'ты', 'он/она́', 'мы', 'вы', 'они́'];
+        const pronounsPast = ['он', 'она́', 'оно́', 'они́'];
+        const showCard = (list, visible) => {
+            if (!list) return;
+            const card = list.closest('.tense-card');
+            if (card) card.style.display = visible ? '' : 'none';
+        };
+        const stripPronoun = (f, re) => f.replace(re, '').trim();
+
         const listPres = document.getElementById('tense-pres');
-        if (listPres && data.tenses.pres) {
-            listPres.innerHTML = data.tenses.pres.map((f, i) => {
-                const cleanForm = f.replace(/^(я|ты|он\/она́|он|она|мы|вы|они́|они)\s+/i, '').trim();
-                return `<li><span class="pronoun">${pronounsPres[i] || ''}</span> <span>${this.formatColorCoded(cleanForm, data.irregular)}</span></li>`;
-            }).join('');
+        const pres = data.tenses.pres || [];
+        if (listPres) {
+            if (pres.length) {
+                listPres.innerHTML = pres.map((f, i) => {
+                    const cleanForm = stripPronoun(f, /^(я|ты|он\/она́|он|она|мы|вы|они́|они)\s+/i);
+                    return `<li><span class="pronoun">${pronounsPres[i] || ''}</span> <span>${this.formatColorCoded(cleanForm, data.irregular)}</span></li>`;
+                }).join('');
+            } else listPres.innerHTML = '';
+            showCard(listPres, pres.length > 0);
         }
 
-        const pronounsPast = ['он', 'она́', 'оно́', 'они́'];
         const listPast = document.getElementById('tense-past');
-        if (listPast && data.tenses.past) {
-            listPast.innerHTML = data.tenses.past.map((f, i) => {
-                const cleanForm = f.replace(/^(он|она́|она|оно́|оно|они́|они)\s+/i, '').trim();
-                return `<li><span class="pronoun">${pronounsPast[i] || ''}</span> <span>${this.formatColorCoded(cleanForm, data.irregular)}</span></li>`;
-            }).join('');
+        const past = data.tenses.past || [];
+        if (listPast) {
+            if (past.length) {
+                listPast.innerHTML = past.map((f, i) => {
+                    const cleanForm = stripPronoun(f, /^(он|она́|она|оно́|оно|они́|они)\s+/i);
+                    return `<li><span class="pronoun">${pronounsPast[i] || ''}</span> <span>${this.formatColorCoded(cleanForm, data.irregular)}</span></li>`;
+                }).join('');
+            } else listPast.innerHTML = '';
+            showCard(listPast, past.length > 0);
         }
 
         const listFut = document.getElementById('tense-fut');
-        if (listFut && data.tenses.fut) {
-            listFut.innerHTML = data.tenses.fut.map((f, i) => {
-                const cleanForm = f.replace(/^(я|ты|он\/она́|он|она|мы|вы|они́|они)\s+/i, '').trim();
-                return `<li><span class="pronoun">${pronounsPres[i] || ''}</span> <span>${COSYEscape.escapeHtml(cleanForm)}</span></li>`;
-            }).join('');
+        const fut = data.tenses.fut || [];
+        if (listFut) {
+            if (fut.length) {
+                listFut.innerHTML = fut.map((f, i) => {
+                    const cleanForm = stripPronoun(f, /^(я|ты|он\/она́|он|она|мы|вы|они́|они)\s+/i);
+                    return `<li><span class="pronoun">${pronounsPres[i] || ''}</span> <span>${COSYEscape.escapeHtml(cleanForm)}</span></li>`;
+                }).join('');
+            } else listFut.innerHTML = '';
+            showCard(listFut, fut.length > 0);
         }
 
         const listCond = document.getElementById('tense-cond');
-        if (listCond && data.tenses.cond) {
-            listCond.innerHTML = data.tenses.cond.map((f, i) => {
-                const cleanForm = f.replace(/^(я|ты|он\/она́|он|она|мы|вы|они́|они)\s+/i, '').trim();
-                return `<li><span class="pronoun">${pronounsPres[i] || ''}</span> <span>${COSYEscape.escapeHtml(cleanForm)}</span></li>`;
-            }).join('');
+        const cond = data.tenses.cond || [];
+        if (listCond) {
+            if (cond.length) {
+                listCond.innerHTML = cond.map((f, i) => {
+                    const cleanForm = stripPronoun(f, /^(я|ты|он\/она́|он|она|мы|вы|они́|они)\s+/i);
+                    return `<li><span class="pronoun">${pronounsPres[i] || ''}</span> <span>${COSYEscape.escapeHtml(cleanForm)}</span></li>`;
+                }).join('');
+            } else listCond.innerHTML = '';
+            showCard(listCond, cond.length > 0);
         }
 
         const listImpv = document.getElementById('tense-impv');
-        if (listImpv && data.tenses.impv) {
-            listImpv.innerHTML = data.tenses.impv.map((f, i) => `
+        const impv = data.tenses.impv || [];
+        if (listImpv) {
+            listImpv.innerHTML = impv.map((f, i) => `
                 <li><span class="pronoun">${i === 0 ? '(ты)' : '(вы)'}</span> <span>${COSYEscape.escapeHtml(f)}</span></li>
             `).join('');
+            showCard(listImpv, impv.length > 0);
         }
 
         const listPart = document.getElementById('tense-part');
-        if (listPart && data.tenses.part) {
-            listPart.innerHTML = data.tenses.part.map((f, i) => `
-                <li><span class="pronoun">${i === 0 ? 'наст.' : 'прош.'}</span> <span>${COSYEscape.escapeHtml(f)}</span></li>
+        const part = data.tenses.part || [];
+        const ger = data.tenses.ger || [];
+        const partItems = [];
+        if (part[0]) partItems.push(['наст. прич.', part[0]]);
+        if (part[1]) partItems.push(['прош. прич.', part[1]]);
+        if (ger[0]) partItems.push(['деепр. наст.', ger[0]]);
+        if (ger[1]) partItems.push(['деепр. прош.', ger[1]]);
+        if (listPart) {
+            listPart.innerHTML = partItems.map(([label, form]) => `
+                <li><span class="pronoun">${label}</span> <span>${COSYEscape.escapeHtml(form)}</span></li>
             `).join('');
+            showCard(listPart, partItems.length > 0);
         }
     }
 
@@ -167,13 +197,18 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         const mcGroup = document.getElementById('game-mc-options');
         if (inputGroup) inputGroup.style.display = 'flex';
         if (mcGroup) mcGroup.style.display = 'none';
-        const verbs = Object.keys(this.verbDb);
+        const verbs = Object.keys(this.verbDb).filter(v => {
+            const t = this.verbDb[v].tenses;
+            return t && Array.isArray(t.pres) && t.pres.length > 0;
+        });
+        if (verbs.length === 0) return;
         const randomVerb = verbs[Math.floor(Math.random() * verbs.length)];
         const data = this.verbDb[randomVerb];
         const pronouns = ['я', 'ты', 'он/она', 'мы', 'вы', 'они'];
         const pIdx = Math.floor(Math.random() * 6);
         const presForms = data.tenses.pres || [];
-        const rawTarget = presForms[pIdx] || 'читает';
+        const rawTarget = presForms[pIdx];
+        if (!rawTarget) return;
         const target = rawTarget.replace(/[\u0300-\u036f]/g, "").replace(/^(я|ты|он\/она́|мы|вы|они́)\s+/i, '').trim();
 
         this.currentQuestion = { verb: randomVerb, pronoun: pronouns[pIdx], expected: target };
@@ -196,7 +231,9 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
 
         const verb = verbs[Math.floor(Math.random() * verbs.length)];
         const data = this.verbDb[verb];
-        const tenseKey = Math.random() < 0.5 ? 'pres' : 'past';
+        const tenseKeys = ['pres', 'past'].filter(k => Array.isArray(data.tenses[k]) && data.tenses[k].length > 0);
+        if (tenseKeys.length === 0) return;
+        const tenseKey = tenseKeys[Math.floor(Math.random() * tenseKeys.length)];
         const forms = data.tenses[tenseKey] || [];
         const pIdx = Math.floor(Math.random() * forms.length);
         const pronouns = tenseKey === 'past' ? ['он', 'она', 'оно', 'они'] : ['я', 'ты', 'он/она', 'мы', 'вы', 'они'];
@@ -217,7 +254,8 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
 
     irregularFamily(data) {
         if (data.group === 'разносклоняемое') return `Разносклоняемый · вид: ${data.pair || '—'}`;
-        if (data.group && data.group.includes('искл.')) return `Исключение спряжения · вид: ${data.pair || '—'}`;
+        if (data.group === 'разноспрягаемое') return `Разноспрягаемый · вид: ${data.pair || '—'}`;
+        if (data.group === 'особое спряжение') return `Особое спряжение · вид: ${data.pair || '—'}`;
         return `Иррегулярный глагол · вид: ${data.pair || '—'}`;
     }
 

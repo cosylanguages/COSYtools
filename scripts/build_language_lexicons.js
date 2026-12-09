@@ -2,12 +2,14 @@ const fs = require('fs');
 const path = require('path');
 
 const toolsRoot = path.join(__dirname, '..', 'tools');
+const only = process.argv[2];
 
 function collectDataFiles(directory) {
     const files = [];
     for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
         const fullPath = path.join(directory, entry.name);
         if (entry.isDirectory()) {
+            if (['by-group', 'groups', 'shards'].includes(entry.name)) continue;
             files.push(...collectDataFiles(fullPath));
         } else if (entry.name.endsWith('.json') && !['lexicon.json', 'morphology.json', 'kaikki.json'].includes(entry.name) && fullPath.includes(`${path.sep}data${path.sep}`)) {
             files.push(fullPath);
@@ -26,6 +28,7 @@ for (const entry of fs.readdirSync(toolsRoot, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;
 
     const language = entry.name;
+    if (only && language !== only) continue;
     const languageRoot = path.join(toolsRoot, language);
     const entries = [];
     const seen = new Set();
