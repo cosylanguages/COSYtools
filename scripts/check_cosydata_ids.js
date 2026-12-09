@@ -57,6 +57,7 @@ for (const dataset of datasets) {
     const ids = [entry.cosydata_id, ...(entry.cosydata_id_secondary || [])].filter(Boolean);
     if (!ids.length) {
       datasetUnmatched += 1;
+      errors.push(`${dataset.path}: "${key}" has no cosydata_id`);
       continue;
     }
 
