@@ -3,7 +3,7 @@
   "log": [
    {
     "label": "search:maison",
-    "result": "maison ♀️ Féminin (La / Une)Niveau : A1 Terminaison typiquement féminine 📖 Définition : Bâtiment servant d'habitation. 📌 Règle Grammaticale : ↔️ Contraires / Opposés : Singulier la maison (une) Pluriel les maisons",
+    "result": "maison ♀️ Féminin (La / Une)Niveau : A1 Terminaison typiquement féminine✅ Régulier 📖 Définition : Bâtiment servant d'habitation. 📌 Règle Grammaticale : ↔️ Contraires / Opposés : Singulier la maison (une) Pluriel les maisons",
     "resultShown": "block",
     "prompt": "Quel est le genre de :",
     "noun": "soleil",
@@ -18,8 +18,8 @@
     "srsCalls": 1
    },
    {
-    "label": "search:départ",
-    "result": "départ ♂️ Masculin (Le / Un)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Action de s'en aller. 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier le départ (un) Pluriel les départs",
+    "label": "search:esprit",
+    "result": "esprit ♂️ Masculin (Le / Un)Niveau : A2 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Activité intellectuelle. 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ matière Singulier l'esprit (un) Pluriel les esprits",
     "resultShown": "block",
     "prompt": "Quel est le genre de :",
     "noun": "soleil",
@@ -34,8 +34,8 @@
     "srsCalls": 1
    },
    {
-    "label": "search:brouillard",
-    "result": "brouillard ♂️ Masculin (Le / Un)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nuage bas au niveau du sol réduisant la visibilité. 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier le brouillard (un) Pluriel les brouillards",
+    "label": "search:mademoiselle",
+    "result": "mademoiselle ♀️ Féminin (La / Une)Niveau : A1 Exception à mémoriser⚠️ Irrégulier 📖 Définition : Formule de politesse traditionnelle pour une jeune femme. 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la mademoiselle (une) Pluriel les mesdemoiselles",
     "resultShown": "block",
     "prompt": "Quel est le genre de :",
     "noun": "soleil",
@@ -51,7 +51,7 @@
    },
    {
     "label": "search:zzmaison",
-    "result": "zzmaison ♂️ Masculin (Le / Un)Niveau : A1 Terminaison typiquement féminine 📖 Définition : Nom commun (zzmaison). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier le zzmaison Pluriel les zzmaisons",
+    "result": "zzmaison ♂️ Masculin (Le / Un)Niveau : A1 Terminaison typiquement féminine✅ Régulier 📖 Définition : Nom commun (zzmaison). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier le zzmaison Pluriel les zzmaisons",
     "resultShown": "block",
     "prompt": "Quel est le genre de :",
     "noun": "soleil",
@@ -67,7 +67,7 @@
    },
    {
     "label": "search:zzcasa",
-    "result": "zzcasa ♂️ Masculin (Le / Un)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzcasa). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier le zzcasa Pluriel les zzcasas",
+    "result": "zzcasa ♂️ Masculin (Le / Un)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzcasa). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier le zzcasa Pluriel les zzcasas",
     "resultShown": "block",
     "prompt": "Quel est le genre de :",
     "noun": "soleil",
@@ -83,7 +83,7 @@
    },
    {
     "label": "search:zzvoce",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "block",
     "prompt": "Quel est le genre de :",
     "noun": "soleil",
@@ -113,15 +113,18 @@
      "mai Masculin",
      "match Masculin",
      "malentendu Masculin",
-     "mathématiques Féminin"
+     "mathématiques Féminin",
+     "mari Masculin",
+     "madame Féminin",
+     "mademoiselle Féminin"
     ]
    },
    {
     "label": "toggle-on",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "rue",
+    "noun": "école",
     "feedback": "",
     "feedbackClass": "feedback-card",
     "score": "0",
@@ -134,10 +137,10 @@
    },
    {
     "label": "gender:start",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "fenêtre",
+    "noun": "ville",
     "feedback": "",
     "feedbackClass": "feedback-card",
     "score": "0",
@@ -150,11 +153,11 @@
    },
    {
     "label": "gender:answer0",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "fenêtre",
-    "feedback": "❌ Erreur ! fenêtre est Féminin.",
+    "noun": "ville",
+    "feedback": "❌ Erreur ! ville est Féminin.",
     "feedbackClass": "feedback-card wrong",
     "score": "0",
     "streak": "0",
@@ -166,11 +169,11 @@
    },
    {
     "label": "gender:next0",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "effort",
-    "feedback": "❌ Erreur ! fenêtre est Féminin.",
+    "noun": "blanc",
+    "feedback": "❌ Erreur ! ville est Féminin.",
     "feedbackClass": "feedback-card wrong",
     "score": "0",
     "streak": "0",
@@ -182,11 +185,11 @@
    },
    {
     "label": "gender:answer1",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "effort",
-    "feedback": "❌ Erreur ! effort est Masculin.",
+    "noun": "blanc",
+    "feedback": "❌ Erreur ! blanc est Masculin.",
     "feedbackClass": "feedback-card wrong",
     "score": "0",
     "streak": "0",
@@ -198,11 +201,11 @@
    },
    {
     "label": "gender:next1",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "fils",
-    "feedback": "❌ Erreur ! effort est Masculin.",
+    "noun": "pluie",
+    "feedback": "❌ Erreur ! blanc est Masculin.",
     "feedbackClass": "feedback-card wrong",
     "score": "0",
     "streak": "0",
@@ -214,14 +217,14 @@
    },
    {
     "label": "gender:answer2",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "fils",
-    "feedback": "✅ Bravo ! fils est bien Masculin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "10",
-    "streak": "1",
+    "noun": "pluie",
+    "feedback": "❌ Erreur ! pluie est Féminin.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "0",
+    "streak": "0",
     "options": [
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
@@ -230,14 +233,14 @@
    },
    {
     "label": "gender:next2",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "déception",
-    "feedback": "✅ Bravo ! fils est bien Masculin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "10",
-    "streak": "1",
+    "noun": "parents",
+    "feedback": "❌ Erreur ! pluie est Féminin.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "0",
+    "streak": "0",
     "options": [
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
@@ -246,14 +249,14 @@
    },
    {
     "label": "gender:answer3",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "déception",
-    "feedback": "✅ Bravo ! déception est bien Féminin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "20",
-    "streak": "2",
+    "noun": "parents",
+    "feedback": "❌ Erreur ! parents est Masculin.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "0",
+    "streak": "0",
     "options": [
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
@@ -262,14 +265,14 @@
    },
    {
     "label": "gender:next3",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "heure",
-    "feedback": "✅ Bravo ! déception est bien Féminin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "20",
-    "streak": "2",
+    "noun": "joie",
+    "feedback": "❌ Erreur ! parents est Masculin.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "0",
+    "streak": "0",
     "options": [
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
@@ -278,13 +281,13 @@
    },
    {
     "label": "gender:answer4",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "heure",
-    "feedback": "❌ Erreur ! heure est Féminin.",
+    "noun": "joie",
+    "feedback": "❌ Erreur ! joie est Féminin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "20",
+    "score": "0",
     "streak": "0",
     "options": [
      "♂️ Masculin (Le)",
@@ -294,13 +297,13 @@
    },
    {
     "label": "gender:next4",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "cuisinier",
-    "feedback": "❌ Erreur ! heure est Féminin.",
+    "noun": "escalier",
+    "feedback": "❌ Erreur ! joie est Féminin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "20",
+    "score": "0",
     "streak": "0",
     "options": [
      "♂️ Masculin (Le)",
@@ -310,13 +313,13 @@
    },
    {
     "label": "gender:answer5",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "cuisinier",
-    "feedback": "❌ Erreur ! cuisinier est Masculin.",
+    "noun": "escalier",
+    "feedback": "❌ Erreur ! escalier est Masculin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "20",
+    "score": "0",
     "streak": "0",
     "options": [
      "♂️ Masculin (Le)",
@@ -326,13 +329,13 @@
    },
    {
     "label": "gender:next5",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quel est le genre de :",
-    "noun": "employé",
-    "feedback": "❌ Erreur ! cuisinier est Masculin.",
+    "noun": "violet",
+    "feedback": "❌ Erreur ! escalier est Masculin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "20",
+    "score": "0",
     "streak": "0",
     "options": [
      "♂️ Masculin (Le)",
@@ -342,13 +345,13 @@
    },
    {
     "label": "ending:start",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "vert",
-    "feedback": "❌ Erreur ! cuisinier est Masculin.",
+    "noun": "samedi",
+    "feedback": "❌ Erreur ! escalier est Masculin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "20",
+    "score": "0",
     "streak": "0",
     "options": [
      "Terminaison typiquement féminine",
@@ -362,13 +365,13 @@
    },
    {
     "label": "ending:answer0",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "vert",
+    "noun": "samedi",
     "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "20",
+    "score": "0",
     "streak": "0",
     "options": [
      "Terminaison typiquement féminine",
@@ -382,13 +385,13 @@
    },
    {
     "label": "ending:next0",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "ordinateur",
+    "noun": "médicament",
     "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "20",
+    "score": "0",
     "streak": "0",
     "options": [
      "Terminaison typiquement féminine",
@@ -402,14 +405,14 @@
    },
    {
     "label": "ending:answer1",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "ordinateur",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "20",
-    "streak": "0",
+    "noun": "médicament",
+    "feedback": "✅ Correct ! Terminaison typiquement masculine. Genre : Masculin.",
+    "feedbackClass": "feedback-card correct",
+    "score": "10",
+    "streak": "1",
     "options": [
      "Terminaison typiquement féminine",
      "Terminaison typiquement masculine",
@@ -422,14 +425,14 @@
    },
    {
     "label": "ending:next1",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "fleur",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "20",
-    "streak": "0",
+    "noun": "pomme",
+    "feedback": "✅ Correct ! Terminaison typiquement masculine. Genre : Masculin.",
+    "feedbackClass": "feedback-card correct",
+    "score": "10",
+    "streak": "1",
     "options": [
      "Terminaison typiquement féminine",
      "Terminaison typiquement masculine",
@@ -442,14 +445,14 @@
    },
    {
     "label": "ending:answer2",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "fleur",
+    "noun": "pomme",
     "feedback": "✅ Correct ! Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
     "feedbackClass": "feedback-card correct",
-    "score": "30",
-    "streak": "1",
+    "score": "20",
+    "streak": "2",
     "options": [
      "Terminaison typiquement féminine",
      "Terminaison typiquement masculine",
@@ -462,14 +465,14 @@
    },
    {
     "label": "ending:next2",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "gare",
+    "noun": "octobre",
     "feedback": "✅ Correct ! Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
     "feedbackClass": "feedback-card correct",
-    "score": "30",
-    "streak": "1",
+    "score": "20",
+    "streak": "2",
     "options": [
      "Terminaison typiquement féminine",
      "Terminaison typiquement masculine",
@@ -482,13 +485,13 @@
    },
    {
     "label": "ending:answer3",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "gare",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
+    "noun": "octobre",
+    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "30",
+    "score": "20",
     "streak": "0",
     "options": [
      "Terminaison typiquement féminine",
@@ -502,13 +505,13 @@
    },
    {
     "label": "ending:next3",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "géographie",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
+    "noun": "cochon",
+    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "30",
+    "score": "20",
     "streak": "0",
     "options": [
      "Terminaison typiquement féminine",
@@ -522,14 +525,14 @@
    },
    {
     "label": "ending:answer4",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "géographie",
-    "feedback": "✅ Correct ! Terminaison typiquement féminine. Genre : Féminin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "40",
-    "streak": "1",
+    "noun": "cochon",
+    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "20",
+    "streak": "0",
     "options": [
      "Terminaison typiquement féminine",
      "Terminaison typiquement masculine",
@@ -542,14 +545,14 @@
    },
    {
     "label": "ending:next4",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "guerre",
-    "feedback": "✅ Correct ! Terminaison typiquement féminine. Genre : Féminin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "40",
-    "streak": "1",
+    "noun": "main",
+    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "20",
+    "streak": "0",
     "options": [
      "Terminaison typiquement féminine",
      "Terminaison typiquement masculine",
@@ -562,13 +565,13 @@
    },
    {
     "label": "ending:answer5",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "guerre",
+    "noun": "main",
     "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "Terminaison typiquement féminine",
@@ -582,13 +585,13 @@
    },
    {
     "label": "ending:next5",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "chaussure",
+    "noun": "fierté",
     "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "Terminaison typiquement féminine",
@@ -602,13 +605,13 @@
    },
    {
     "label": "articles:start",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "à + le (contrôle)",
+    "noun": "à + le (dimanche)",
     "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "à l'",
@@ -622,13 +625,13 @@
    },
    {
     "label": "articles:answer0",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "à + le (contrôle)",
-    "feedback": "❌ Oups ! La forme correcte est : au contrôle.",
+    "noun": "à + le (dimanche)",
+    "feedback": "❌ Oups ! La forme correcte est : au dimanche.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "à l'",
@@ -642,19 +645,19 @@
    },
    {
     "label": "articles:next0",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "à + le (départ)",
-    "feedback": "❌ Oups ! La forme correcte est : au contrôle.",
+    "noun": "à + l' (espace)",
+    "feedback": "❌ Oups ! La forme correcte est : au dimanche.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
-     "au",
-     "à la",
-     "aux",
      "à l'",
+     "au",
+     "aux",
+     "à la",
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
     ],
@@ -662,19 +665,19 @@
    },
    {
     "label": "articles:answer1",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "à + le (départ)",
-    "feedback": "❌ Oups ! La forme correcte est : au départ.",
+    "noun": "à + l' (espace)",
+    "feedback": "❌ Oups ! La forme correcte est : à l' espace.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
-     "au",
-     "à la",
-     "aux",
      "à l'",
+     "au",
+     "aux",
+     "à la",
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
     ],
@@ -682,13 +685,13 @@
    },
    {
     "label": "articles:next1",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "à + l' (agneau)",
-    "feedback": "❌ Oups ! La forme correcte est : au départ.",
+    "noun": "à + l' (avertissement)",
+    "feedback": "❌ Oups ! La forme correcte est : à l' espace.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "à l'",
@@ -702,13 +705,13 @@
    },
    {
     "label": "articles:answer2",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "à + l' (agneau)",
-    "feedback": "❌ Oups ! La forme correcte est : à l' agneau.",
+    "noun": "à + l' (avertissement)",
+    "feedback": "❌ Oups ! La forme correcte est : à l' avertissement.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "à l'",
@@ -722,19 +725,19 @@
    },
    {
     "label": "articles:next2",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "à + la (curiosité)",
-    "feedback": "❌ Oups ! La forme correcte est : à l' agneau.",
+    "noun": "à + le (journal)",
+    "feedback": "❌ Oups ! La forme correcte est : à l' avertissement.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "aux",
      "à l'",
-     "à la",
      "au",
+     "à la",
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
     ],
@@ -742,19 +745,19 @@
    },
    {
     "label": "articles:answer3",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "à + la (curiosité)",
-    "feedback": "❌ Oups ! La forme correcte est : à la curiosité.",
+    "noun": "à + le (journal)",
+    "feedback": "❌ Oups ! La forme correcte est : au journal.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "aux",
      "à l'",
-     "à la",
      "au",
+     "à la",
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
     ],
@@ -762,13 +765,13 @@
    },
    {
     "label": "articles:next3",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "de + le (pantalon)",
-    "feedback": "❌ Oups ! La forme correcte est : à la curiosité.",
+    "noun": "de + le (poisson)",
+    "feedback": "❌ Oups ! La forme correcte est : au journal.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "des",
@@ -782,13 +785,13 @@
    },
    {
     "label": "articles:answer4",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "de + le (pantalon)",
-    "feedback": "❌ Oups ! La forme correcte est : du pantalon.",
+    "noun": "de + le (poisson)",
+    "feedback": "❌ Oups ! La forme correcte est : du poisson.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "des",
@@ -802,19 +805,19 @@
    },
    {
     "label": "articles:next4",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "à + l' (infirmier)",
-    "feedback": "❌ Oups ! La forme correcte est : du pantalon.",
+    "noun": "à + le (passeport)",
+    "feedback": "❌ Oups ! La forme correcte est : du poisson.",
     "feedbackClass": "feedback-card wrong",
-    "score": "40",
+    "score": "20",
     "streak": "0",
     "options": [
      "aux",
-     "à l'",
      "au",
      "à la",
+     "à l'",
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
     ],
@@ -822,19 +825,19 @@
    },
    {
     "label": "articles:answer5",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "à + l' (infirmier)",
-    "feedback": "✅ Excellent ! à l' infirmier est la forme correcte (+10 pts).",
+    "noun": "à + le (passeport)",
+    "feedback": "✅ Excellent ! au passeport est la forme correcte (+10 pts).",
     "feedbackClass": "feedback-card correct",
-    "score": "50",
+    "score": "30",
     "streak": "1",
     "options": [
      "aux",
-     "à l'",
      "au",
      "à la",
+     "à l'",
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
     ],
@@ -842,19 +845,19 @@
    },
    {
     "label": "articles:next5",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "de + le (cadeau)",
-    "feedback": "✅ Excellent ! à l' infirmier est la forme correcte (+10 pts).",
+    "noun": "de + la (colère)",
+    "feedback": "✅ Excellent ! au passeport est la forme correcte (+10 pts).",
     "feedbackClass": "feedback-card correct",
-    "score": "50",
+    "score": "30",
     "streak": "1",
     "options": [
-     "de la",
+     "du",
      "de l'",
      "des",
-     "du",
+     "de la",
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
     ],
@@ -862,19 +865,19 @@
    },
    {
     "label": "toggle-off",
-    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ arrivée Singulier la zzvoce Pluriel les zzvoces",
+    "result": "zzvoce ♀️ Féminin (La / Une)Niveau : A1 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Nom commun (zzvoce). 📌 Règle Grammaticale : 💡 REMEMBER: Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
     "resultShown": "none",
     "prompt": "Contractez la préposition :",
-    "noun": "de + le (cadeau)",
-    "feedback": "✅ Excellent ! à l' infirmier est la forme correcte (+10 pts).",
+    "noun": "de + la (colère)",
+    "feedback": "✅ Excellent ! au passeport est la forme correcte (+10 pts).",
     "feedbackClass": "feedback-card correct",
-    "score": "50",
+    "score": "30",
     "streak": "1",
     "options": [
-     "de la",
+     "du",
      "de l'",
      "des",
-     "du",
+     "de la",
      "♂️ Masculin (Le)",
      "♀️ Féminin (La)"
     ],
@@ -887,75 +890,75 @@
     "cosy-fr-genre"
    ],
    [
-    "fenêtre",
+    "ville",
     false
    ],
    [
-    "effort",
+    "blanc",
     false
    ],
    [
-    "fils",
+    "pluie",
+    false
+   ],
+   [
+    "parents",
+    false
+   ],
+   [
+    "joie",
+    false
+   ],
+   [
+    "escalier",
+    false
+   ],
+   [
+    "samedi",
+    false
+   ],
+   [
+    "médicament",
     true
    ],
    [
-    "déception",
+    "pomme",
     true
    ],
    [
-    "heure",
+    "octobre",
     false
    ],
    [
-    "cuisinier",
+    "cochon",
     false
    ],
    [
-    "vert",
+    "main",
     false
    ],
    [
-    "ordinateur",
+    "dimanche",
     false
    ],
    [
-    "fleur",
-    true
-   ],
-   [
-    "gare",
+    "espace",
     false
    ],
    [
-    "géographie",
-    true
-   ],
-   [
-    "guerre",
+    "avertissement",
     false
    ],
    [
-    "contrôle",
+    "journal",
     false
    ],
    [
-    "départ",
+    "poisson",
     false
    ],
    [
-    "agneau",
-    false
-   ],
-   [
-    "curiosité",
-    false
-   ],
-   [
-    "pantalon",
-    false
-   ],
-   [
-    "infirmier",
+    "passeport",
     true
    ]
   ]

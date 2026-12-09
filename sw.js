@@ -60,6 +60,7 @@ const PRECACHE_URLS = [
   './shared/js/sw-register.js',
   './shared/js/top_verbs_preset.js',
   './shared/js/types.js',
+  './shared/js/verb-families.js',
   './shared/js/vocabulary-relations.js',
   './shared/engines/conjugator-base.js',
   './shared/engines/gender-base.js',

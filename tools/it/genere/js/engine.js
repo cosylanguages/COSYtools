@@ -21,6 +21,7 @@ class ItalianGenderEngine extends GenderEngineBase {
             plural: '🎮 Gioco: Plurali'
         };
         this.emptyFilterMessage = 'Nessun nome corrisponde al filtro selezionato.';
+        this.excludeDualGender = true;
         this.formToNounMap = {};
         this.currentFormHint = '';
         this.currentNoun = '';

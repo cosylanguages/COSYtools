@@ -8,13 +8,16 @@ class ConjugationEngine {
         this.verbDb = {};
         this.formToInfinitiveMap = {};
         this.isGameActive = false;
+        this.groupFilter = 'all';
         this.srsStore = typeof SpacedRepetitionStore !== 'undefined' ? new SpacedRepetitionStore('cosy-fr-conjugeur') : null;
         this.practice = typeof PracticeEngine !== 'undefined' ? new PracticeEngine({
             engine: this,
             srsStore: this.srsStore,
             containerId: 'practice-card-content',
-            practiceModes: ['conjugate']
+            practiceModes: ['conjugate'],
+            labelOverrides: { part: ['Participe présent', 'Participe passé'], imperatif: ['(tu)', '(nous)', '(vous)'] }
         }) : null;
+        if (this.practice) this.practice.defaultExtraParams = { group: this.groupFilter };
         this.init();
     }
 
@@ -49,7 +52,8 @@ class ConjugationEngine {
                 for (const forms of Object.values(data.tenses)) {
                     forms.forEach(fullForm => {
                         const cleanForm = fullForm
-                            .replace(/^(je|j'|tu|il\/elle|nous|vous|ils\/elles|que|qu'|que tu|que nous|que vous)\s+/i, '')
+                            .replace(/^(qu'ils\/elles|qu'il\/elle|qu'ils|qu'elles|qu'il|qu'elle|qu'on|que\s+je|que\s+tu|que\s+nous|que\s+vous|que|ils\/elles|il\/elle|ils|elles|il|elle|on|je|tu|nous|vous)\s+/i, '')
+                            .replace(/^j'/i, '')
                             .trim()
                             .toLowerCase();
                         if (cleanForm) {
@@ -176,6 +180,8 @@ class ConjugationEngine {
         const queJePronoun = startsWithVowel ? "que j'" : "que je ";
         return {
             group: "1er groupe (-er)",
+            group_id: "1",
+            group_label: "1er groupe",
             auxiliary: "avoir",
             definition: `Action de ${infinitive}.`,
             usage_hint: `${infinitive} + COD (complément d'objet direct)`,
@@ -183,6 +189,7 @@ class ConjugationEngine {
             tenses: {
                 indicatif_present: [`${jePronoun}${stem}e`, `tu ${stem}es`, `il/elle ${stem}e`, `nous ${stem}ons`, `vous ${stem}ez`, `ils/elles ${stem}ent`],
                 indicatif_imparfait: [`${jePronoun}${stem}ais`, `tu ${stem}ais`, `il/elle ${stem}ait`, `nous ${stem}ions`, `vous ${stem}iez`, `ils/elles ${stem}aient`],
+                indicatif_passe_simple: [`${jePronoun}${stem}ai`, `tu ${stem}as`, `il/elle ${stem}a`, `nous ${stem}âmes`, `vous ${stem}âtes`, `ils/elles ${stem}èrent`],
                 pc: [`j'ai ${stem}é`, `tu as ${stem}é`, `il/elle a ${stem}é`, `nous avons ${stem}é`, `vous avez ${stem}é`, `ils/elles ont ${stem}é`],
                 pqp: [`j'avais ${stem}é`, `tu avais ${stem}é`, `il/elle avait ${stem}é`, `nous avions ${stem}é`, `vous aviez ${stem}é`, `ils/elles avaient ${stem}é`],
                 indicatif_futur_simple: [`${jePronoun}${infinitive}ai`, `tu ${infinitive}as`, `il/elle ${infinitive}a`, `nous ${infinitive}ons`, `vous ${infinitive}ez`, `ils/elles ${infinitive}ont`],
@@ -201,7 +208,7 @@ class ConjugationEngine {
         if (isIrregular) {
             return COSYEscape.escapeHtml(form);
         }
-        const regularEndings = ['issent', 'issez', 'issons', 'issais', 'issait', 'issaient', 'issiez', 'issions', 'eraient', 'erions', 'eriez', 'erais', 'erait', 'eront', 'erez', 'erons', 'eras', 'erai', 'aient', 'ions', 'iez', 'ais', 'ait', 'ons', 'ez', 'ent', 'es', 'is', 'it', 'e', 's', 't', 'é'];
+        const regularEndings = ['issent', 'issez', 'issons', 'issais', 'issait', 'issaient', 'issiez', 'issions', 'eraient', 'erions', 'eriez', 'erais', 'erait', 'eront', 'erez', 'erons', 'eras', 'erai', 'èrent', 'âmes', 'âtes', 'aient', 'ions', 'iez', 'ais', 'ait', 'ons', 'ez', 'ent', 'es', 'is', 'it', 'ai', 'as', 'e', 's', 't', 'é'];
 
         let words = form.split(' ');
         let lastWord = words.pop();
@@ -256,13 +263,18 @@ class ConjugationEngine {
     }
 
     renderVerbResult(infinitive, data) {
+        for (const id of ['pres', 'imp', 'ps', 'pc', 'pqp', 'fut', 'fut_ant', 'subj', 'subj_pass', 'cond', 'cond_pass', 'impv', 'part', 'ger']) {
+            const list = document.getElementById(`tense-${id}`);
+            if (list) list.innerHTML = '';
+        }
         document.getElementById('empty-state').style.display = 'none';
         const resultCard = document.getElementById('verb-result-container');
         resultCard.style.display = 'block';
 
         document.getElementById('verb-infinitive').textContent = infinitive;
         document.getElementById('verb-group-badge').textContent = data.group;
-        document.getElementById('verb-aux-badge').textContent = `Auxiliaire : ${data.auxiliary}`;
+        const auxiliaryLabel = data.auxiliary === 'both' ? 'avoir / être' : data.auxiliary;
+        document.getElementById('verb-aux-badge').textContent = `Auxiliaire : ${auxiliaryLabel}`;
 
         let levelBadge = document.getElementById('verb-cefr-badge');
         if (!levelBadge) {
@@ -307,6 +319,7 @@ class ConjugationEngine {
         const pronounsMap = {
             indicatif_present: ["je", "tu", "il/elle", "nous", "vous", "ils/elles"],
             indicatif_imparfait: ["je", "tu", "il/elle", "nous", "vous", "ils/elles"],
+            indicatif_passe_simple: ["je", "tu", "il/elle", "nous", "vous", "ils/elles"],
             pc: ["j'", "tu", "il/elle", "nous", "vous", "ils/elles"],
             pqp: ["j'", "tu", "il/elle", "nous", "vous", "ils/elles"],
             indicatif_futur_simple: ["je", "tu", "il/elle", "nous", "vous", "ils/elles"],
@@ -322,6 +335,7 @@ class ConjugationEngine {
         const tenseIdMap = {
             indicatif_present: "pres",
             indicatif_imparfait: "imp",
+            indicatif_passe_simple: "ps",
             indicatif_futur_simple: "fut",
             conditionnel_present: "cond",
             cond_pass: "cond_pass",
@@ -339,12 +353,31 @@ class ConjugationEngine {
             const listEl = document.getElementById(`tense-${targetId}`);
             if (listEl) {
                 listEl.innerHTML = forms.map((form, idx) => {
-                    const cleanForm = form.replace(/^(je\s+|j'|tu\s+|il\/elle\s+|nous\s+|vous\s+|ils\/elles\s+|que\s+je\s+|que\s+j'|que\s+tu\s+|qu'il\/elle\s+|que\s+nous\s+|que\s+vous\s+|qu'ils\/elles\s+)/i, '').trim();
+                    const cleanForm = form.replace(/^(qu'ils\/elles\s+|qu'il\/elle\s+|qu'ils\s+|qu'elles\s+|qu'il\s+|qu'elle\s+|qu'on\s+|que\s+je\s+|que\s+j'|que\s+tu\s+|que\s+nous\s+|que\s+vous\s+|je\s+|j'|tu\s+|il\/elle\s+|ils\/elles\s+|il\s+|elle\s+|on\s+|ils\s+|elles\s+|nous\s+|vous\s+)/i, '').trim();
+                    const embedded = form.match(/^(qu'?(?:il|elle|on|ils|elles)|(?:il|elle|on|ils|elles))\s+/i);
+                    let pronoun = embedded ? embedded[1].toLowerCase() : (pronounsMap[tenseKey]?.[idx] || '');
+                    let separator = ' ';
+                    if (!embedded) {
+                        if (/^que\s+j'/i.test(form)) { pronoun = "que j'"; separator = ''; }
+                        else if (/^j'/i.test(form)) { pronoun = "j'"; separator = ''; }
+                    }
                     const formattedForm = this.formatColorCodedForm(cleanForm, infinitive, data.irregular);
-                    return `<li><span class="pronoun">${pronounsMap[tenseKey]?.[idx] || ''}</span> <span class="verb-form">${formattedForm}</span></li>`;
+                    return `<li><span class="pronoun">${pronoun}</span>${separator}<span class="verb-form">${formattedForm}</span></li>`;
                 }).join('');
             }
         }
+        const gerundList = document.getElementById('tense-ger');
+        const presentParticiple = data.tenses?.part?.[0];
+        if (gerundList && presentParticiple && !presentParticiple.startsWith('—')) {
+            const gerund = `en ${presentParticiple}`;
+            gerundList.innerHTML = `<li><span class="verb-form">${this.formatColorCodedForm(gerund, infinitive, data.irregular)}</span></li>`;
+        }
+        for (const id of ['pres', 'imp', 'ps', 'pc', 'pqp', 'fut', 'fut_ant', 'subj', 'subj_pass', 'cond', 'cond_pass', 'impv', 'part', 'ger']) {
+            const list = document.getElementById(`tense-${id}`);
+            const card = list && list.closest('.tense-card');
+            if (card) card.hidden = !list.children.length;
+        }
+        if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('fr', infinitive, resultCard, v => this.searchVerb(v));
     }
 
     resetDisplay() {
@@ -362,6 +395,24 @@ class ConjugationEngine {
         if (!this.isGameActive) {
             this.toggleGameMode();
         }
+    }
+
+    setGroupFilter(group) {
+        this.groupFilter = group;
+        const ids = { all: 'practice-group-all', '1': 'practice-group-1', '2': 'practice-group-2', '3': 'practice-group-3' };
+        for (const [value, id] of Object.entries(ids)) {
+            const btn = document.getElementById(id);
+            if (btn) btn.className = value === group ? 'badge active-mode' : 'badge';
+        }
+        if (this.practice) this.practice.defaultExtraParams = { group: this.groupFilter };
+        if (this.isGameActive && this.practice) {
+            this.practice.startSession('all', 'all', false, { group: this.groupFilter });
+        }
+    }
+
+    startPracticeSession() {
+        if (!this.practice) return;
+        this.practice.startSession('all', 'all', false, { group: this.groupFilter });
     }
 
     toggleGameMode() {
@@ -382,7 +433,7 @@ class ConjugationEngine {
             if (searchContainer) searchContainer.style.display = 'none';
             if (resultContainer) resultContainer.style.display = 'none';
             if (emptyState) emptyState.style.display = 'none';
-            if (this.practice) this.practice.startSession();
+            this.startPracticeSession();
         } else {
             if (toggleBtn) {
                 toggleBtn.textContent = '🎮 Mode Entraînement';
@@ -435,10 +486,11 @@ class ConjugationEngine {
         const randomVerb = verbs[Math.floor(Math.random() * verbs.length)];
         const verbData = this.verbDb[randomVerb];
 
-        const tenseKeys = ['indicatif_present', 'indicatif_imparfait', 'pc', 'indicatif_futur_simple', 'conditionnel_present', 'subjonctif_present'];
+        const tenseKeys = ['indicatif_present', 'indicatif_imparfait', 'indicatif_passe_simple', 'pc', 'indicatif_futur_simple', 'conditionnel_present', 'subjonctif_present'];
         const tenseNameMap = {
             indicatif_present: 'Présent',
             indicatif_imparfait: 'Imparfait',
+            indicatif_passe_simple: 'Passé simple',
             pc: 'Passé composé',
             indicatif_futur_simple: 'Futur simple',
             conditionnel_present: 'Conditionnel Présent',
@@ -459,10 +511,10 @@ class ConjugationEngine {
         const pronoun = isSingleForm ? 'il/elle' : (pronouns[randomIdx] || 'il/elle');
 
         const cleanExpected = targetForm
-            .replace(/^((je|tu|il\/elle|nous|vous|ils\/elles|que|qu'|que tu|que nous|que vous)\s+|j')/i, '')
+            .replace(/^((qu'ils\/elles|qu'il\/elle|qu'ils|qu'elles|qu'il|qu'elle|qu'on|que\s+je|que\s+tu|que\s+nous|que\s+vous|que|ils\/elles|il\/elle|ils|elles|il|elle|on|je|tu|nous|vous)\s+|j')/i, '')
             .trim();
-
-        const displayPronoun = targetForm.startsWith("j'") ? "j'" : (isSingleForm ? "il" : pronoun);
+        const embedded = targetForm.match(/^(qu'?(?:il|elle|on|ils|elles)|(?:il|elle|on|ils|elles))\s+/i);
+        const displayPronoun = targetForm.startsWith("j'") ? "j'" : (embedded ? embedded[1].toLowerCase() : (isSingleForm ? "il" : pronoun));
 
         this.currentQuestion = {
             verb: randomVerb,
@@ -496,9 +548,10 @@ class ConjugationEngine {
 
         const randomVerb = verbs[Math.floor(Math.random() * verbs.length)];
         const verbData = this.verbDb[randomVerb];
-        const tenseKeys = ['indicatif_present', 'pc', 'indicatif_futur_simple', 'conditionnel_present', 'subjonctif_present'];
+        const tenseKeys = ['indicatif_present', 'indicatif_passe_simple', 'pc', 'indicatif_futur_simple', 'conditionnel_present', 'subjonctif_present'];
         const tenseNameMap = {
             indicatif_present: 'Présent',
+            indicatif_passe_simple: 'Passé simple',
             pc: 'Passé composé',
             indicatif_futur_simple: 'Futur simple',
             conditionnel_present: 'Conditionnel présent',
@@ -512,9 +565,10 @@ class ConjugationEngine {
         const targetForm = tenseForms[randomIdx];
         const pronouns = ['je', 'tu', 'il/elle', 'nous', 'vous', 'ils/elles'];
         const cleanExpected = targetForm
-            .replace(/^((je|tu|il\/elle|nous|vous|ils\/elles|que|qu'|que tu|que nous|que vous)\s+|j')/i, '')
+            .replace(/^((qu'ils\/elles|qu'il\/elle|qu'ils|qu'elles|qu'il|qu'elle|qu'on|que\s+je|que\s+tu|que\s+nous|que\s+vous|que|ils\/elles|il\/elle|ils|elles|il|elle|on|je|tu|nous|vous)\s+|j')/i, '')
             .trim();
-        const displayPronoun = targetForm.startsWith("j'") ? "j'" : (isSingleForm ? 'il' : (pronouns[randomIdx] || 'il/elle'));
+        const embedded = targetForm.match(/^(qu'?(?:il|elle|on|ils|elles)|(?:il|elle|on|ils|elles))\s+/i);
+        const displayPronoun = targetForm.startsWith("j'") ? "j'" : (embedded ? embedded[1].toLowerCase() : (isSingleForm ? 'il' : (pronouns[randomIdx] || 'il/elle')));
 
         this.currentQuestion = {
             verb: randomVerb,

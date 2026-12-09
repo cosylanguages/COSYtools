@@ -334,43 +334,7 @@ class EnglishIrregularVerbsEngine {
         } else {
             document.getElementById('examples-container').style.display = 'none';
         }
-        this.renderVerbFamily(verbKey, data);
-    }
-
-    renderVerbFamily(verbKey, data) {
-        const existing = document.getElementById('verb-family-container');
-        const familyData = data.family || (data.family_root && this.verbDb[data.family_root] && this.verbDb[data.family_root].family);
-        if (!familyData || !Array.isArray(familyData.members) || !familyData.members.length) {
-            if (existing) existing.remove();
-            return;
-        }
-        const esc = COSYEscape.escapeHtml;
-        const rootKey = familyData.root || data.family_root || verbKey;
-        let box = existing;
-        if (!box) {
-            box = document.createElement('div');
-            box.id = 'verb-family-container';
-            box.className = 'verb-family-card';
-            const anchor = document.querySelector('.forms-matrix-card') || document.querySelector('.verb-header');
-            if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling);
-            else if (anchor) anchor.appendChild(box);
-            box.addEventListener('click', (event) => {
-                const target = event.target.closest('[data-family-verb]');
-                if (target && target.dataset.familyVerb) this.searchVerb(target.dataset.familyVerb);
-            });
-        }
-        const list = familyData.members.filter(m => m && (typeof m === 'string' ? m : m.verb));
-        const members = [{ verb: rootKey }].concat(list.filter(m => (typeof m === 'string' ? m : m.verb) !== rootKey));
-        box.innerHTML = `<div class="verb-family-heading"><span class="lexical-label">${esc(familyData.label || '🌱 Verb family / derivatives:')}</span> <strong>${esc(rootKey)}</strong></div>` +
-            (familyData.note ? `<p class="verb-family-note">${esc(familyData.note)}</p>` : '') +
-            `<div class="verb-family-pills">${members.map(m => {
-                const key = typeof m === 'string' ? m : m.verb;
-                const entry = this.verbDb[key];
-                const prefix = typeof m === 'object' && m.prefix ? m.prefix : (entry && entry.family_prefix || '');
-                const meaning = typeof m === 'object' && m.meaning ? m.meaning : (entry && entry.family_meaning || '');
-                return `<button type="button" class="verb-family-pill${key === verbKey ? ' is-current' : ''}" data-family-verb="${esc(key)}"${key === verbKey ? ' aria-current="true"' : ''}><strong>${esc(key)}</strong>${prefix ? `<small>${esc(prefix)}</small>` : ''}${meaning ? `<span>${esc(meaning)}</span>` : ''}</button>`;
-            }).join('')}</div>`;
-        box.style.display = 'block';
+        if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('en', data.base || verbKey, resultCard, v => this.searchVerb(v));
     }
 
     navigateNext() {

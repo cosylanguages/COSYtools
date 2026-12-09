@@ -2,7 +2,7 @@
   {
     "id": "ba-cases",
     "language": "ba",
-    "type": "gender-case",
+    "type": "case",
     "status": "stub",
     "title": "Башҡорт килештәре",
     "description": "Башҡорт теле исемдәренең килеш ялғауҙары таблицаһы.",
@@ -56,7 +56,7 @@
   {
     "id": "br-genre",
     "language": "br",
-    "type": "gender-case",
+    "type": "gender",
     "status": "stub",
     "title": "Rizh an Anvioù Brezhonek",
     "description": "Reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg.",
@@ -74,7 +74,7 @@
   {
     "id": "cv-cases",
     "language": "cv",
-    "type": "gender-case",
+    "type": "case",
     "status": "stub",
     "title": "Чӑваш ятсен падежĕсем",
     "description": "Чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем.",
@@ -110,7 +110,7 @@
   {
     "id": "de-genus",
     "language": "de",
-    "type": "gender-case",
+    "type": "gender",
     "status": "beta",
     "title": "Genus der Substantive & Artikel",
     "description": "Regeln für der, die, das und Genusbestimmung deutscher Nomen.",
@@ -306,7 +306,7 @@
   {
     "id": "es-genre",
     "language": "es",
-    "type": "gender-case",
+    "type": "gender",
     "status": "beta",
     "title": "Género de Sustantivos en Español",
     "description": "Reglas de género masculino y femenino para sustantivos en español.",
@@ -334,16 +334,16 @@
       "tools/fr/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 241,
+      "total": 684,
       "by_file": {
-        "tools/fr/conjugeur/data/verbs.json": 241
+        "tools/fr/conjugeur/data/verbs.json": 684
       }
     }
   },
   {
     "id": "fr-genre",
     "language": "fr",
-    "type": "gender-case",
+    "type": "gender",
     "status": "stable",
     "title": "Genre des Noms et Pluriels en Français",
     "description": "Vérificateur de genre des noms français, terminaisons et règles du pluriel.",
@@ -353,9 +353,9 @@
       "tools/fr/genre/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 357,
+      "total": 396,
       "by_file": {
-        "tools/fr/genre/data/nouns.json": 357
+        "tools/fr/genre/data/nouns.json": 396
       }
     }
   },
@@ -374,18 +374,18 @@
       "tools/fr/regime/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 244,
+      "total": 262,
       "by_file": {
         "tools/fr/regime/data/adjectives.json": 16,
         "tools/fr/regime/data/nouns.json": 18,
-        "tools/fr/regime/data/verbs.json": 210
+        "tools/fr/regime/data/verbs.json": 228
       }
     }
   },
   {
     "id": "hy-cases",
     "language": "hy",
-    "type": "gender-case",
+    "type": "case",
     "status": "stub",
     "title": "Հայերեն հոլովումներ",
     "description": "Գոյականների հոլովման աղյուսակներ և վերջավորություններ:",
@@ -440,7 +440,7 @@
   {
     "id": "it-genere",
     "language": "it",
-    "type": "gender-case",
+    "type": "gender",
     "status": "stable",
     "title": "Genere dei Nomi e Articoli Italiani",
     "description": "Guida al genere dei nomi italiani, regole ed eccezioni.",
@@ -482,7 +482,7 @@
   {
     "id": "ka-cases",
     "language": "ka",
-    "type": "gender-case",
+    "type": "case",
     "status": "stub",
     "title": "ქართული ბრუნება",
     "description": "არსებითი სახელების ბრუნების ცხრილები და ნიშნები.",
@@ -536,7 +536,7 @@
   {
     "id": "pt-genre",
     "language": "pt",
-    "type": "gender-case",
+    "type": "gender",
     "status": "beta",
     "title": "Gênero dos Substantivos em Português",
     "description": "Regras de gênero gramatical e uso de artigos em português.",
@@ -583,16 +583,16 @@
       "tools/ru/spryazhenie/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 408,
+      "total": 426,
       "by_file": {
-        "tools/ru/spryazhenie/data/verbs.json": 408
+        "tools/ru/spryazhenie/data/verbs.json": 426
       }
     }
   },
   {
     "id": "tt-cases",
     "language": "tt",
-    "type": "gender-case",
+    "type": "case",
     "status": "stub",
     "title": "Татар килешләре",
     "description": "Татар теле исемнәренең килеш аффикслары таблицасы.",

@@ -2815,117 +2815,73 @@ button:active, .btn-primary:active, .btn-secondary:active, .ref-btn:active {
   font-size: 0.72rem;
 }
 
-/* Verb-family / derivative card */
-.verb-family-card {
-  margin: 0.9rem 0 0;
-  padding: 0.9rem 1rem;
-  border: 1px solid var(--cosy-line, #d8d1c5);
-  border-radius: 14px;
-  background: var(--cosy-color-surface, #fffdfa);
-  text-align: left;
+/* Verb family / prefixed derivatives */
+.verb-family-block {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color, #e2e8f0);
 }
-.verb-family-heading {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.35rem;
-  margin-bottom: 0.35rem;
+.verb-family-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
 }
-.verb-family-heading strong { color: var(--cosy-color-sage-dark, #234027); }
-.verb-family-note {
-  margin: 0.15rem 0 0.65rem;
-  color: var(--cosy-ink-soft, #666);
-  font-size: 0.86rem;
-  line-height: 1.45;
+.verb-family-kicker {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft, #64748b);
 }
-.verb-family-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
+.verb-family-base {
+    font-size: 0.85rem;
+    color: var(--ink-soft, #64748b);
+}
+.verb-family-intro {
+    margin: 0 0 0.75rem;
+    font-size: 0.9rem;
+    color: var(--ink-soft, #64748b);
+}
+.verb-family-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
 }
 .verb-family-pill {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.05rem;
-  padding: 0.35rem 0.6rem;
-  border: 1px solid var(--cosy-line, #d8d1c5);
-  border-radius: 10px;
-  background: var(--cosy-color-surface, #fff);
-  color: var(--cosy-ink, #1c1917);
-  cursor: pointer;
-  font: inherit;
-  line-height: 1.2;
-  text-align: left;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.1rem;
+    padding: 0.45rem 0.7rem;
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 999px;
+    background: var(--bg-soft, #f8fafc);
+    color: var(--ink, #0f172a);
+    font: inherit;
+    line-height: 1.15;
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
 }
 .verb-family-pill:hover,
-.verb-family-pill:focus-visible { border-color: var(--cosy-color-sage, #416b49); }
+.verb-family-pill:focus-visible {
+    border-color: var(--accent, #2563eb);
+    background: var(--accent-soft, #eff6ff);
+    transform: translateY(-1px);
+}
 .verb-family-pill.is-current {
-  border-color: var(--cosy-color-sage, #416b49);
-  background: var(--cosy-color-sage-pale, #e8f0e8);
+    border-color: var(--accent, #2563eb);
+    background: var(--accent-soft, #eff6ff);
+    cursor: default;
 }
-.verb-family-pill strong { font-size: 0.9rem; }
-.verb-family-pill small {
-  color: var(--cosy-ink-soft, #666);
-  font-size: 0.7rem;
+.verb-family-pill-verb {
+    font-weight: 700;
 }
-.verb-family-pill span {
-  color: var(--cosy-ink-soft, #666);
-  font-size: 0.7rem;
-  max-width: 16rem;
+.verb-family-pill-meta {
+    font-size: 0.72rem;
+    color: var(--ink-soft, #64748b);
+    white-space: nowrap;
 }
-.verb-family-compare {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.35rem 0.8rem;
-  margin-top: 0.65rem;
-  padding-top: 0.55rem;
-  border-top: 1px dashed var(--cosy-line, #d8d1c5);
-  color: var(--cosy-ink, #1c1917);
-  font-size: 0.8rem;
-}
-.verb-family-compare .family-compare-label {
-  color: var(--cosy-ink-soft, #666);
-  font-weight: 700;
-}
-.verb-family-compare b { font-weight: 700; }
-
-/* Learner aids shared by reference tools */
-.ipa-badge {
-    font-family: "Gentium Plus", "Charis SIL", "Doulos SIL", "Noto Serif", Georgia, serif;
-    font-size: 0.95rem;
-    color: var(--ink-soft, #5f5a52);
-    letter-spacing: 0.01em;
-}
-
-.form-hint {
-    background: var(--honey-pale, #f7efd8);
-    color: var(--honey, #945e05);
-    border: 1px solid var(--cosy-line, #d8d1c5);
-}
-
-.examples-block {
-    display: flex;
-    flex-direction: column;
-    gap: 0.3rem;
-    background-color: var(--sage-mist);
-    padding: 0.5rem 0.85rem;
-    border-radius: 8px;
-    border-left: 3px solid var(--sage-primary);
-}
-
-.examples-list {
-    margin: 0;
-    padding-left: 1.2rem;
-    display: grid;
-    gap: 0.25rem;
-}
-
-.examples-list li {
-    line-height: 1.45;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .examples-block { transition: none; }
-}
+.tense-card[hidden] { display: none; }

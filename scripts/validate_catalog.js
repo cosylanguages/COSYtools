@@ -15,7 +15,7 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 
-const ALLOWED_TYPES = new Set(['conjugation', 'gender-case', 'prepositions', 'syntax', 'speaking']);
+const ALLOWED_TYPES = new Set(['conjugation', 'gender', 'case', 'gender-case', 'prepositions', 'syntax', 'speaking']);
 const ALLOWED_STATUSES = new Set(['stable', 'beta', 'stub']);
 
 function readLanguages() {

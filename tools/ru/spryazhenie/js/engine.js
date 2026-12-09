@@ -51,6 +51,10 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
     }
 
     renderVerb(verb, data) {
+        for (const id of ['pres', 'past', 'fut', 'cond', 'impv', 'part']) {
+            const list = document.getElementById(`tense-${id}`);
+            if (list) list.innerHTML = '';
+        }
         document.getElementById('empty-state').style.display = 'none';
         document.getElementById('verb-result-container').style.display = 'block';
         document.getElementById('verb-infinitive').textContent = verb;
@@ -142,6 +146,12 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
                 <li><span class="pronoun">${i === 0 ? 'наст.' : 'прош.'}</span> <span>${COSYEscape.escapeHtml(f)}</span></li>
             `).join('');
         }
+        for (const id of ['pres', 'past', 'fut', 'cond', 'impv', 'part']) {
+            const list = document.getElementById(`tense-${id}`);
+            const card = list && list.closest('.tense-card');
+            if (card) card.hidden = !list.children.length;
+        }
+        if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('ru', verb, document.getElementById('verb-result-container'), v => this.searchVerb(v));
     }
 
     setPracticeMode(mode) {

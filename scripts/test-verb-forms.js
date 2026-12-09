@@ -79,7 +79,8 @@ ok(Object.values(itNouns).every(v => v.transcription && Array.isArray(v.examples
 const ru = JSON.parse(fs.readFileSync(path.join(root, 'tools/ru/spryazhenie/data/verbs.json'), 'utf8'));
 ok(ru['вести'] && ru['вести'].family && ru['вести'].family.root === 'вести', 'ru вести has a verb family');
 ok(ru['провести'] && ru['провести'].family_root === 'вести', 'ru провести points back to вести');
-ok(ru['провести'].tenses.fut[0] === 'я проведу' && ru['провести'].tenses.past[1] === 'она провела', 'ru провести keeps the base pattern without duplicated prefixes');
+const stripStress = (value) => String(value).normalize('NFD').replace(/\p{M}/gu, '');
+ok(stripStress(ru['провести'].tenses.fut[0]) === 'я проведу' && stripStress(ru['провести'].tenses.past[1]) === 'она провела', 'ru провести keeps the base pattern without duplicated prefixes');
 ok(!Object.values(ru['провести'].tenses).flat().some(f => f.includes('про-про')), 'ru family forms have no duplicated prefix');
 const itFamily = JSON.parse(fs.readFileSync(path.join(root, 'tools/it/coniugatore/data/verbs.json'), 'utf8'));
 ok(itFamily['mettere'].family && itFamily['ammettere'].family_root === 'mettere', 'it mettere family links to ammettere');
@@ -87,6 +88,15 @@ const en = JSON.parse(fs.readFileSync(path.join(root, 'tools/en/irregular-verbs/
 ok(en['do'].family && en['undo'].family_root === 'do' && en['undo'].base === 'undo', 'en do family links to undo');
 const el = JSON.parse(fs.readFileSync(path.join(root, 'tools/el/klisi-rimaton/data/verbs.json'), 'utf8'));
 ok(el['σκέφτομαι'].tenses.pres[3] === 'σκεφτόμαστε', 'el σκέφτομαι: σκεφτόμαστε');
+
+const fr = JSON.parse(fs.readFileSync(path.join(root, 'tools/fr/conjugeur/data/verbs.json'), 'utf8'));
+const frBadMeta = Object.entries(fr).filter(([, v]) => !v.id?.endsWith(':verb') || !v.group_id || !v.group_label);
+ok(frBadMeta.length === 0, 'fr verbs carry verb ids and group metadata ' + frBadMeta.slice(0, 3).map(([w]) => w).join(', '));
+const frPhrases = Object.keys(fr).filter((w) => /\s/.test(w) && !/^s'|^se /.test(w));
+ok(frPhrases.length === 0, 'fr conjugation has no multi-word phrases ' + frPhrases.slice(0, 3).join(', '));
+ok(fr['contredire'].tenses.indicatif_present[4] === 'vous contredisez', 'fr contredire keeps vous contredisez');
+ok(fr['haïr'].tenses.indicatif_present[0] === 'je hais', 'fr haïr keeps the aspirated h (je hais)');
+ok(fr['se souvenir'].tenses.imperatif[0] === 'souviens-toi !', 'fr se souvenir imperative is souviens-toi');
 
 console.log(fails ? 'FAILURES: ' + fails : 'ALL VERB FORM CHECKS PASSED');
 process.exit(fails ? 1 : 0);
