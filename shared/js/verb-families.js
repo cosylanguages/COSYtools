@@ -62,6 +62,48 @@
             prefix: 'πρόθεμα',
             level: 'επίπεδο',
             current: 'τρέχον ρήμα'
+        },
+        br: {
+            title: 'Familh ar verb',
+            intro: "Ar verboù-mañ a rann ar memes diazez. Ar rakger a cheñch ar ster, met an anvlazh a heul alies ar memes patrom.",
+            prefix: 'rakger',
+            level: 'live',
+            current: 'verb diskouezet'
+        },
+        ba: {
+            title: 'Ҡылым ғаиләһе',
+            intro: 'Был ҡылымдар уртаҡ нигеҙҙән яһалған. Префикс мәғәнәне үҙгәртә, әммә ҡалып йыш ҡына шул уҡ схема буйынса бара.',
+            prefix: 'префикс',
+            level: 'кимәл',
+            current: 'күрһәтелгән ҡылым'
+        },
+        cv: {
+            title: 'Глагол çемйи',
+            intro: 'Ку глаголсем пĕр никĕсрен пулнă. Префикс пĕлтерĕшне улăштара, анчах сăпăрлану час-часах çавнах схемапа пырать.',
+            prefix: 'префикс',
+            level: 'шай',
+            current: 'кăтартнă глагол'
+        },
+        hy: {
+            title: 'Բայի ընտանիք',
+            intro: 'Այս բայերը կազմված են նույն հիմքից։ Նախածանցը փոխում է իմաստը, սակայն խոնարհումը հաճախ հետևում է նույն ձևին։',
+            prefix: 'նախածանց',
+            level: 'մակարդակ',
+            current: 'ցուցադրված բայ'
+        },
+        ka: {
+            title: 'ზმნის ოჯახი',
+            intro: 'ეს ზმნები ერთი და იმავე ფუძიდანაა წარმოებული. პრეფიქსი ცვლის მნიშვნელობას, მაგრამ უღვლილება ხშირად იმავე ნიმუშს მიჰყვება.',
+            prefix: 'პრეფიქსი',
+            level: 'დონე',
+            current: 'ნაჩვენები ზმნა'
+        },
+        tt: {
+            title: 'Фигыль гаиләсе',
+            intro: 'Бу фигыльләр бер үк нигездән ясалган. Префикс мәгънәне үзгәртә, әмма затланыш еш кына шул ук схема буенча бара.',
+            prefix: 'префикс',
+            level: 'дәрәҗә',
+            current: 'күрсәтелгән фигыль'
         }
     };
 
@@ -92,11 +134,22 @@
     function aspectLabel(lang, aspect) {
         if (!aspect) return '';
         const a = String(aspect).toLowerCase();
+        const ASPECT = {
+            ru: ['несов.', 'сов.'],
+            fr: ['imperfectif', 'perfectif'],
+            de: ['imperfektiv', 'perfektiv'],
+            br: ['imperfectif', 'perfectif'],
+            ba: ['тамамланмаған', 'тамамланған'],
+            cv: ['тулă мар', 'тулă'],
+            hy: ['անկատար', 'կատարյալ'],
+            ka: ['უსრული', 'სრული'],
+            tt: ['тәмамланмаган', 'тәмамланган']
+        };
         if (/impf|imperfect|несоверш/.test(a)) {
-            return lang === 'ru' ? 'несов.' : (lang === 'fr' ? 'imperfectif' : (lang === 'de' ? 'imperfektiv' : 'imperfective'));
+            return (ASPECT[lang] || ['imperfective', 'perfective'])[0];
         }
         if (/perf|perfect|соверш/.test(a)) {
-            return lang === 'ru' ? 'сов.' : (lang === 'fr' ? 'perfectif' : (lang === 'de' ? 'perfektiv' : 'perfective'));
+            return (ASPECT[lang] || ['imperfective', 'perfective'])[1];
         }
         return '';
     }
