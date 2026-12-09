@@ -42,8 +42,17 @@ for (const [verb, forms] of Object.entries(expected)) {
   assert.ok(Array.isArray(actual), `missing passé simple: ${verb}`);
   for (const form of forms) assert.ok(actual.includes(form), `${verb} passé simple missing ${form}`);
 }
-const withPasseSimple = Object.values(verbs).filter((entry) => Array.isArray(entry.tenses?.indicatif_passe_simple) && entry.tenses.indicatif_passe_simple.length).length;
-assert.equal(withPasseSimple, Object.keys(verbs).length, `passé simple coverage incomplete: ${withPasseSimple}/${Object.keys(verbs).length}`);
+const regularVerbs = Object.entries(verbs).filter(([, entry]) => !entry.defective);
+const withPasseSimple = regularVerbs.filter(([, entry]) => Array.isArray(entry.tenses?.indicatif_passe_simple) && entry.tenses.indicatif_passe_simple.length).length;
+assert.equal(withPasseSimple, regularVerbs.length, `passé simple coverage incomplete: ${withPasseSimple}/${regularVerbs.length}`);
+assert.equal(verbs['frire'].defective, true, 'frire is marked defective');
+assert.equal(verbs['forclore'].defective, true, 'forclore is marked defective');
+assert.equal(verbs['frire'].tenses.indicatif_present.length, 3, 'frire only has singular present forms');
+assert.equal(verbs['forclore'].tenses.part[1], 'forclos', 'forclore keeps its past participle');
+
+const phraseMap = readJson('tools/fr/conjugeur/data/phrase-map.json');
+const unresolvedPhrases = Object.entries(phraseMap.entries).filter(([id, entry]) => !id.endsWith(':verb') || !entry.word || !verbs[entry.base]);
+assert.equal(unresolvedPhrases.length, 0, `phrase map has unresolved entries: ${unresolvedPhrases.slice(0, 3).map(([id]) => id).join(', ')}`);
 
 assert.match(html, /id="tense-ps"/);
 assert.match(html, /id="tense-ger"/);
