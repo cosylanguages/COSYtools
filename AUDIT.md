@@ -121,12 +121,13 @@ Below is the folder structure up to depth 3, along with file counts and a primar
       - `tools/pt/conjugeur/`: 3 files (2 direct). Portuguese verb conjugation engine.
       - `tools/pt/data/`: 26 files (2 direct). Portuguese lexicon, morphology, and alphabetical shards.
       - `tools/pt/genre/`: 2 files (1 direct). Portuguese noun gender engine.
-    - `tools/ru/`: 45 files total (Russian language reference engines and datasets).
-      - `tools/ru/data/`: 31 files (2 direct). Russian lexicon, morphology, and alphabetical shards.
-      - `tools/ru/particles/`: 4 files (4 direct). Russian preposition datasets.
+    - `tools/ru/`: 65 files total (Russian language reference engines and datasets).
+      - `tools/ru/data/`: 29 files (1 direct). Russian lexicon, morphology, and alphabetical shards.
+      - `tools/ru/particles/`: 8 files (7 direct). Russian preposition datasets.
       - `tools/ru/rod-padezhi/`: 5 files (3 direct). Russian noun gender and case declension engine.
-      - `tools/ru/spryazhenie/`: 5 files (3 direct). Russian verb conjugation engine (`Спряжение`).
-      - `tools/ru/verb-patterns/`: 0 files (0 direct). Placeholder directory for Russian verb patterns.
+      - `tools/ru/sklonenie/`: 5 files (3 direct). Russian adjective, pronoun and numeral declension engine.
+      - `tools/ru/spryazhenie/`: 16 files (3 direct). Russian verb conjugation engine (`Спряжение`).
+      - `tools/ru/verb-patterns/`: 2 files (2 direct). Russian verb-pattern data.
     - `tools/tt/`: 45 files total (Tatar language reference engines and datasets).
       - `tools/tt/cases/`: 2 files (1 direct). Tatar case declension engine.
       - `tools/tt/conjugeur/`: 2 files (1 direct). Tatar verb conjugation engine.

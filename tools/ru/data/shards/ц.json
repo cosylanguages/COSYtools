@@ -3,155 +3,6 @@
   "letter": "ц",
   "units": [
     {
-      "lemma": "церковь",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "церквей",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "церкви",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "церкви",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "церкви",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "церкви",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "церквям",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "церквями",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "церквях",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "церковь",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "церковь",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "церковью",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "цена",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A2",
-        "definition": "Стоимость товара в деньгах.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "цена́",
-          "gen_sing": "цены́",
-          "dat_sing": "цене́",
-          "acc_sing": "це́ну",
-          "ins_sing": "ценой",
-          "pre_sing": "цене́",
-          "nom_plur": "це́ны",
-          "gen_plur": "цен",
-          "dat_plur": "цена́м",
-          "acc_plur": "це́ны",
-          "ins_plur": "цена́ми",
-          "pre_plur": "цена́х"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "церковь",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Здание для христианских богослужений.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "це́рковь",
-          "gen_sing": "це́ркви",
-          "dat_sing": "це́ркви",
-          "acc_sing": "це́рковь",
-          "ins_sing": "це́рковью",
-          "pre_sing": "це́ркви",
-          "nom_plur": "це́ркви",
-          "gen_plur": "церкве́й",
-          "dat_plur": "церква́м",
-          "acc_plur": "це́ркви",
-          "ins_plur": "церква́ми",
-          "pre_plur": "церква́х"
-        },
-        "grammar_rule": "💡 REMEMBER: Существительное III склонения на ь (церкви, церковью, церквей).",
-        "irregular": false
-      }
-    },
-    {
       "lemma": "цвести",
       "pos": "V",
       "forms": [
@@ -234,7 +85,7 @@
           ]
         },
         {
-          "form": "он/она цветёт",
+          "form": "цветёт",
           "features": [
             "V",
             "PRS",
@@ -272,6 +123,69 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "цена",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A2",
+        "definition": "Стоимость товара в деньгах.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "цена́",
+          "gen_sing": "цены́",
+          "dat_sing": "цене́",
+          "acc_sing": "це́ну",
+          "ins_sing": "цено́й",
+          "pre_sing": "цене́",
+          "nom_plur": "це́ны",
+          "gen_plur": "цен",
+          "dat_plur": "це́нам",
+          "acc_plur": "це́ны",
+          "ins_plur": "це́нами",
+          "pre_plur": "це́нах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "церковь",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Здание для христианских богослужений.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "це́рковь",
+          "gen_sing": "це́ркви",
+          "dat_sing": "це́ркви",
+          "acc_sing": "це́рковь",
+          "ins_sing": "це́рковью",
+          "pre_sing": "це́ркви",
+          "nom_plur": "це́ркви",
+          "gen_plur": "церкве́й",
+          "dat_plur": "церквя́м",
+          "acc_plur": "це́ркви",
+          "ins_plur": "церквя́ми",
+          "pre_plur": "церквя́х"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное III склонения на ь (церкви, церковью, церквей).",
+        "irregular": true,
+        "declension": "3-е",
+        "group": "3-е склонение",
+        "pattern": "беглая гласная",
+        "regular": false,
+        "animacy": "Неодушевлённое"
+      }
     }
   ]
 }

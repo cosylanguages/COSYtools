@@ -165,8 +165,7 @@ function renderCard(t, langMap) {
                   <h3>${esc(t.title)}</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">${esc(l.native)} (${esc(l.name)})</span>
-                    <span class="card-type-tag" data-i18n="${groupObj.i18n}">${esc(groupObj.label)}</span>
-                    ${statusBadge}
+                    <span class="card-type-tag" data-i18n="${groupObj.i18n}">${esc(groupObj.label)}</span>${statusBadge ? `\n                    ${statusBadge}` : ''}
                   </div>
                 </div>
               </div>

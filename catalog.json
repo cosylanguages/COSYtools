@@ -564,9 +564,53 @@
       "tools/ru/rod-padezhi/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 282,
+      "total": 279,
       "by_file": {
-        "tools/ru/rod-padezhi/data/nouns.json": 282
+        "tools/ru/rod-padezhi/data/nouns.json": 279
+      }
+    }
+  },
+  {
+    "id": "ru-sklonenie",
+    "language": "ru",
+    "type": "gender-case",
+    "status": "stable",
+    "title": "Склонение прилагательных и местоимений",
+    "description": "Падежные формы русских прилагательных, местоимений и правила для числительных.",
+    "keywords": "russian ru русский склонение прилагательные местоимения числительные adjectives pronouns declension",
+    "entry_url": "tools/ru/sklonenie/index.html",
+    "data_file_paths": [
+      "tools/ru/sklonenie/data/declensions.json"
+    ],
+    "entry_counts": {
+      "total": 3,
+      "by_file": {
+        "tools/ru/sklonenie/data/declensions.json": 3
+      }
+    }
+  },
+  {
+    "id": "ru-particles",
+    "language": "ru",
+    "type": "prepositions",
+    "status": "stable",
+    "title": "Предлоги и падежное управление русского языка",
+    "description": "Русские предлоги места, времени и направления, а также предложное управление глаголов с падежами и примерами.",
+    "keywords": "russian ru русский предлоги падежи управление prepositions cases",
+    "entry_url": "tools/ru/particles/index.html",
+    "data_file_paths": [
+      "tools/ru/particles/prepositions_place.json",
+      "tools/ru/particles/prepositions_time.json",
+      "tools/ru/particles/prepositions_direction.json",
+      "tools/ru/particles/dependent_prepositions.json"
+    ],
+    "entry_counts": {
+      "total": 36,
+      "by_file": {
+        "tools/ru/particles/prepositions_place.json": 9,
+        "tools/ru/particles/prepositions_time.json": 9,
+        "tools/ru/particles/prepositions_direction.json": 9,
+        "tools/ru/particles/dependent_prepositions.json": 9
       }
     }
   },
@@ -583,9 +627,9 @@
       "tools/ru/spryazhenie/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 408,
+      "total": 436,
       "by_file": {
-        "tools/ru/spryazhenie/data/verbs.json": 408
+        "tools/ru/spryazhenie/data/verbs.json": 436
       }
     }
   },

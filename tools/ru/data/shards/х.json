@@ -3,102 +3,6 @@
   "letter": "х",
   "units": [
     {
-      "lemma": "холм",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "холм",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "холм",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "холма",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "холмам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "холмами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "холмах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "холме",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "холмов",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "холмом",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "холму",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "холмы",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
       "lemma": "хлеб",
       "kind": "nouns",
       "source": "tools/ru/rod-padezhi/data/nouns.json",
@@ -123,63 +27,12 @@
           "ins_plur": "хлеба́ми",
           "pre_plur": "хлеба́х"
         },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "холм",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Небольшая возвышенность с округлой вершиной.",
-        "antonyms": [
-          "впадина"
-        ],
-        "cases": {
-          "nom_sing": "холм",
-          "gen_sing": "холма́",
-          "dat_sing": "холму́",
-          "acc_sing": "холм",
-          "ins_sing": "холмо́м",
-          "pre_sing": "холме́",
-          "nom_plur": "холмы́",
-          "gen_plur": "холмо́в",
-          "dat_plur": "холма́м",
-          "acc_plur": "холмы́",
-          "ins_plur": "холма́ми",
-          "pre_plur": "холма́х"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "холод",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Низкая температура.",
-        "antonyms": [
-          "тепло"
-        ],
-        "cases": {
-          "nom_sing": "холод",
-          "gen_sing": "холода",
-          "dat_sing": "холоду",
-          "acc_sing": "холод",
-          "ins_sing": "холодом",
-          "pre_sing": "холоде",
-          "nom_plur": "холода",
-          "gen_plur": "холодов",
-          "dat_plur": "холодам",
-          "acc_plur": "холода",
-          "ins_plur": "холодами",
-          "pre_plur": "холодах"
-        },
-        "irregular": false
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
       }
     },
     {
@@ -265,7 +118,7 @@
           ]
         },
         {
-          "form": "он/она ходит",
+          "form": "ходит",
           "features": [
             "V",
             "PRS",
@@ -303,6 +156,72 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "холм",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Небольшая возвышенность с округлой вершиной.",
+        "antonyms": [
+          "впадина"
+        ],
+        "cases": {
+          "nom_sing": "холм",
+          "gen_sing": "холма́",
+          "dat_sing": "холму́",
+          "acc_sing": "холм",
+          "ins_sing": "холмо́м",
+          "pre_sing": "холме́",
+          "nom_plur": "холмы́",
+          "gen_plur": "холмо́в",
+          "dat_plur": "холма́м",
+          "acc_plur": "холмы́",
+          "ins_plur": "холма́ми",
+          "pre_plur": "холма́х"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "холод",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Низкая температура.",
+        "antonyms": [
+          "тепло"
+        ],
+        "cases": {
+          "nom_sing": "хо́лод",
+          "gen_sing": "хо́лода",
+          "dat_sing": "хо́лоду",
+          "acc_sing": "хо́лод",
+          "ins_sing": "хо́лодом",
+          "pre_sing": "хо́лоде",
+          "nom_plur": "холода́",
+          "gen_plur": "холодо́в",
+          "dat_plur": "холода́м",
+          "acc_plur": "холода́",
+          "ins_plur": "холода́ми",
+          "pre_plur": "холода́х"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "хотеть",
@@ -369,7 +288,7 @@
           ]
         },
         {
-          "form": "он/она хочет",
+          "form": "хочет",
           "features": [
             "V",
             "PRS",

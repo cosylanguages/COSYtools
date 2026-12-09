@@ -20,6 +20,8 @@ for (const [verb, data] of Object.entries(verbs)) {
     assert(data.group, `Verb ${verb} missing group`);
     assert(data.level, `Verb ${verb} missing level`);
     assert(data.definition && data.definition.trim(), `Verb ${verb} missing definition`);
+    assert(Array.isArray(data.antonyms), `Verb ${verb} antonyms must be an array`);
+    assert(data.antonyms.every((a) => typeof a === 'string' && a.trim()), `Verb ${verb} invalid antonym`);
     assert(data.tenses, `Verb ${verb} missing tenses object`);
     assert(!data.needs_review, `Verb ${verb} still marked needs_review`);
 
@@ -29,8 +31,38 @@ for (const [verb, data] of Object.entries(verbs)) {
     }
 
     const t = data.tenses;
-    const isPerfective = data.group.includes('(СВ)') || data.group.startsWith('Совершенный вид');
-    const isSpecial = data.group === 'разносклоняемое' || data.group === 'разноспрягаемое';
+    assert(data.aspect === 'НСВ' || data.aspect === 'СВ', `Verb ${verb} has invalid aspect "${data.aspect}"`);
+    assert(['I', 'II', 'разноспрягаемое', 'особое'].includes(data.conjugation),
+        `Verb ${verb} has invalid conjugation "${data.conjugation}"`);
+    assert(!verb.includes(' '), `Verb ${verb} is a phrase; only the head verb belongs in the dataset`);
+    assert(!data.pair || !data.pair.includes(' '), `Verb ${verb} has a phrase as its aspect pair: ${data.pair}`);
+    assert(data.pair !== verb, `Verb ${verb} cannot be its own aspect pair`);
+    assert(!data.pair || data.pair === '—' || !/[\u0300-\u036f]/.test(data.pair),
+        `Verb ${verb} aspect pair must use the unaccented lemma key: ${data.pair}`);
+    if (data.pair && data.pair !== '—' && verbs[data.pair]) {
+        assert(verbs[data.pair].aspect !== data.aspect,
+            `Verb ${verb} and its pair ${data.pair} must have opposite aspects`);
+    }
+    if (data.pair && data.pair !== '—') {
+        assert(data.pair_infinitive, `Verb ${verb} missing accented pair_infinitive`);
+        assert(!/[A-Za-z]{2,}/.test(data.pair_infinitive),
+            `Verb ${verb} has non-Russian text in pair_infinitive: ${data.pair_infinitive}`);
+    }
+    assert(data.infinitive && stripAccents(data.infinitive) === verb,
+        `Verb ${verb} has an invalid accented infinitive: ${data.infinitive}`);
+    assert(typeof data.irregular === 'boolean', `Verb ${verb} missing boolean irregular flag`);
+
+    const labels = {
+        I: 'I спряжение',
+        II: 'II спряжение',
+        'разноспрягаемое': 'Разноспрягаемое',
+        'особое': 'Особое спряжение',
+    };
+    assert(data.group === `${labels[data.conjugation]} (${data.aspect})`,
+        `Verb ${verb}: group "${data.group}" does not match ${data.conjugation}/${data.aspect}`);
+
+    const isPerfective = data.aspect === 'СВ';
+    const isSpecial = data.conjugation === 'разноспрягаемое' || data.conjugation === 'особое';
 
     assert(Array.isArray(t.past) && t.past.length === 4, `Verb ${verb} must have 4 past forms`);
     assert(Array.isArray(t.fut) && t.fut.length === 6, `Verb ${verb} must have 6 future forms`);
@@ -56,12 +88,13 @@ for (const [verb, data] of Object.entries(verbs)) {
         }
     }
 
-    if (!isPerfective && !isSpecial && verb !== 'быть') {
-        const second = firstWord(t.pres[1]).replace(/(ся|сь)$/, '');
-        if (data.group.startsWith('II')) {
-            assert(second.endsWith('ишь'), `Verb ${verb}: group says II but 2sg is "${second}"`);
-        } else if (data.group.startsWith('I ')) {
-            assert(/(ешь|ёшь)$/.test(second), `Verb ${verb}: group says I but 2sg is "${second}"`);
+    if (!isSpecial) {
+        const forms = isPerfective ? t.fut : t.pres;
+        const second = firstWord(forms[1]).replace(/(ся|сь)$/, '');
+        if (data.conjugation === 'II') {
+            assert(second.endsWith('ишь'), `Verb ${verb}: conjugation II but 2sg is "${second}"`);
+        } else {
+            assert(/(ешь|ёшь)$/.test(second), `Verb ${verb}: conjugation I but 2sg is "${second}"`);
         }
     }
 

@@ -3,132 +3,224 @@
   "letter": "п",
   "units": [
     {
-      "lemma": "парк",
-      "pos": "OTHER",
+      "lemma": "падать",
+      "pos": "V",
       "forms": [
         {
-          "form": "аттракционов",
+          "form": "падать",
           "features": [
-            "парка"
+            "V",
+            "NFIN"
           ]
         },
         {
-          "form": "аттракционов",
+          "form": "падал",
           "features": [
-            "паркам"
+            "V",
+            "PST",
+            "SG",
+            "MASC"
           ]
         },
         {
-          "form": "аттракционов",
+          "form": "падала",
           "features": [
-            "парками"
+            "V",
+            "PST",
+            "SG",
+            "FEM"
           ]
         },
         {
-          "form": "аттракционов",
+          "form": "падало",
           "features": [
-            "парк"
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
           ]
         },
         {
-          "form": "аттракционов",
+          "form": "падали",
           "features": [
-            "парках"
+            "V",
+            "PST",
+            "PL"
           ]
         },
         {
-          "form": "аттракционов",
+          "form": "падай",
           "features": [
-            "парке"
+            "V",
+            "IMP",
+            "2",
+            "SG"
           ]
         },
         {
-          "form": "аттракционов",
+          "form": "падайте",
           "features": [
-            "парки"
+            "V",
+            "IMP",
+            "2",
+            "PL"
           ]
         },
         {
-          "form": "аттракционов",
+          "form": "падаю",
           "features": [
-            "парков"
+            "V",
+            "PRS",
+            "1",
+            "SG"
           ]
         },
         {
-          "form": "аттракционов",
+          "form": "падаешь",
           "features": [
-            "парком"
+            "V",
+            "PRS",
+            "2",
+            "SG"
           ]
         },
         {
-          "form": "аттракционов",
+          "form": "падает",
           "features": [
-            "парку"
+            "V",
+            "PRS",
+            "3",
+            "SG"
           ]
         },
         {
-          "form": "развлечений",
+          "form": "падаем",
           "features": [
-            "парками"
+            "V",
+            "PRS",
+            "1",
+            "PL"
           ]
         },
         {
-          "form": "развлечений",
+          "form": "падаете",
           "features": [
-            "паркам"
+            "V",
+            "PRS",
+            "2",
+            "PL"
           ]
         },
         {
-          "form": "развлечений",
+          "form": "падают",
           "features": [
-            "парка"
-          ]
-        },
-        {
-          "form": "развлечений",
-          "features": [
-            "парках"
-          ]
-        },
-        {
-          "form": "развлечений",
-          "features": [
-            "парке"
-          ]
-        },
-        {
-          "form": "развлечений",
-          "features": [
-            "парки"
-          ]
-        },
-        {
-          "form": "развлечений",
-          "features": [
-            "парков"
-          ]
-        },
-        {
-          "form": "развлечений",
-          "features": [
-            "парком"
-          ]
-        },
-        {
-          "form": "развлечений",
-          "features": [
-            "парк"
-          ]
-        },
-        {
-          "form": "развлечений",
-          "features": [
-            "парку"
+            "V",
+            "PRS",
+            "3",
+            "PL"
           ]
         }
       ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "пальто",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "A1",
+        "definition": "Верхняя одежда.",
+        "antonyms": [
+          "куртка"
+        ],
+        "cases": {
+          "nom_sing": "пальто́",
+          "gen_sing": "пальто́",
+          "dat_sing": "пальто́",
+          "acc_sing": "пальто́",
+          "ins_sing": "пальто́",
+          "pre_sing": "пальто́",
+          "nom_plur": "пальто́",
+          "gen_plur": "пальто́",
+          "dat_plur": "пальто́",
+          "acc_plur": "пальто́",
+          "ins_plur": "пальто́",
+          "pre_plur": "пальто́"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Несклоняемое существительное среднего рода (не меняет окончания по падежам).",
+        "irregular": true,
+        "declension": "несклоняемое",
+        "group": "Несклоняемое",
+        "pattern": "несклоняемое",
+        "regular": false,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "парк",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Озеленённая территория для отдыха.",
+        "antonyms": [
+          "лес"
+        ],
+        "cases": {
+          "nom_sing": "парк",
+          "gen_sing": "па́рка",
+          "dat_sing": "па́рку",
+          "acc_sing": "парк",
+          "ins_sing": "па́рком",
+          "pre_sing": "па́рке",
+          "nom_plur": "па́рки",
+          "gen_plur": "па́рков",
+          "dat_plur": "па́ркам",
+          "acc_plur": "па́рки",
+          "ins_plur": "па́рками",
+          "pre_plur": "па́рках"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "паспорт",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A2",
+        "definition": "Официальный документ, удостоверяющий личность.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "па́спорт",
+          "gen_sing": "па́спорта",
+          "dat_sing": "па́спорту",
+          "acc_sing": "па́спорт",
+          "ins_sing": "па́спортом",
+          "pre_sing": "па́спорте",
+          "nom_plur": "паспорта́",
+          "gen_plur": "паспорто́в",
+          "dat_plur": "паспорта́м",
+          "acc_plur": "паспорта́",
+          "ins_plur": "паспорта́ми",
+          "pre_plur": "паспорта́х"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "пахать",
@@ -213,7 +305,7 @@
           ]
         },
         {
-          "form": "он/она пашет",
+          "form": "пашет",
           "features": [
             "V",
             "PRS",
@@ -335,7 +427,7 @@
           ]
         },
         {
-          "form": "он/она пачкает",
+          "form": "пачкает",
           "features": [
             "V",
             "PRS",
@@ -373,6 +465,106 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "перец",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Острая приправа или овощ.",
+        "antonyms": [
+          "соль"
+        ],
+        "cases": {
+          "nom_sing": "пе́рец",
+          "gen_sing": "пе́рца",
+          "dat_sing": "пе́рцу",
+          "acc_sing": "пе́рец",
+          "ins_sing": "пе́рцем",
+          "pre_sing": "пе́рце",
+          "nom_plur": "пе́рцы",
+          "gen_plur": "пе́рцев",
+          "dat_plur": "пе́рцам",
+          "acc_plur": "пе́рцы",
+          "ins_plur": "пе́рцами",
+          "pre_plur": "пе́рцах"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное с беглой гласной 'е' в косых падежах (перец — перца, перцу, перцем).",
+        "irregular": true,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "беглая гласная",
+        "regular": false,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "перчатка",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Одежда для кисти руки с чехлами для каждого пальца.",
+        "antonyms": [
+          "носок"
+        ],
+        "cases": {
+          "nom_sing": "перча́тка",
+          "gen_sing": "перча́тки",
+          "dat_sing": "перча́тке",
+          "acc_sing": "перча́тку",
+          "ins_sing": "перча́ткой",
+          "pre_sing": "перча́тке",
+          "nom_plur": "перча́тки",
+          "gen_plur": "перча́ток",
+          "dat_plur": "перча́ткам",
+          "acc_plur": "перча́тки",
+          "ins_plur": "перча́тками",
+          "pre_plur": "перча́тках"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "песня",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Словесно-музыкальное произведение.",
+        "antonyms": [
+          "стих"
+        ],
+        "cases": {
+          "nom_sing": "пе́сня",
+          "gen_sing": "пе́сни",
+          "dat_sing": "пе́сне",
+          "acc_sing": "пе́сню",
+          "ins_sing": "пе́сней",
+          "pre_sing": "пе́сне",
+          "nom_plur": "пе́сни",
+          "gen_plur": "пе́сен",
+          "dat_plur": "пе́сням",
+          "acc_plur": "пе́сни",
+          "ins_plur": "пе́снями",
+          "pre_plur": "пе́снях"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "петь",
@@ -457,7 +649,7 @@
           ]
         },
         {
-          "form": "он/она поёт",
+          "form": "поёт",
           "features": [
             "V",
             "PRS",
@@ -485,4057 +677,6 @@
         },
         {
           "form": "поют",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "плакать",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "плакать",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "плакал",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "плакала",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "плакало",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "плакали",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "плачь",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "плачьте",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "плачу",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "плачешь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она плачет",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "плачем",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "плачете",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "плачут",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "платить",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "платить",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "платил",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "платила",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "платило",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "платили",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "плати",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "платите",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "плачу",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "платишь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она платит",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "платим",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "платите",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "платят",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "плыть",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "плыть",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "плыл",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "плыла",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "плыло",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "плыли",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "плыви",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "плывите",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "плыву",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "плывёшь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она плывёт",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "плывём",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "плывёте",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "плывут",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "прыгать",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "прыгать",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "прыгал",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "прыгала",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "прыгало",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "прыгали",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "прыгай",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "прыгайте",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "прыгаю",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "прыгаешь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она прыгает",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "прыгаем",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "прыгаете",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "прыгают",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "прятать",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "прятать",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "прятал",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "прятала",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "прятало",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "прятали",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "прячь",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "прячьте",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "прячу",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "прячешь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она прячет",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "прячем",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "прячете",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "прячут",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "путешествовать",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "путешествовать",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "путешествовал",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "путешествовала",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "путешествовало",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "путешествовали",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "путешествуй",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "путешествуйте",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "путешествую",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "путешествуешь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она путешествует",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "путешествуем",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "путешествуете",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "путешествуют",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "пачкать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "пачкать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "пачкать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "пачкать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "пачкать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "пачкать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "пачкать"
-          ]
-        },
-        {
-          "form": "пачкав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "пачкавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "пачкаемый",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PRS"
-          ]
-        },
-        {
-          "form": "пачканный",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PST"
-          ]
-        },
-        {
-          "form": "пачкающий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "пачкая",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "перец",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "перец",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "перец",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "перца",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "перцам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "перцами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "перцах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "перце",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "перцев",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "перцем",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "перцу",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "перцы",
-          "features": [
-            "N",
-            "ACC",
-            "PL"
-          ]
-        },
-        {
-          "form": "перцы",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "платить",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "платить"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "платить"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "платить"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "платить"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "платить"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "платить"
-          ]
-        },
-        {
-          "form": "платив",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "плативший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "платимый",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PRS"
-          ]
-        },
-        {
-          "form": "платя",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        },
-        {
-          "form": "платящий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "плаченный",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PST"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "платье",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "платье",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "платье",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "платье",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "платьев",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "платьем",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "платью",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "платья",
-          "features": [
-            "N",
-            "ACC",
-            "PL"
-          ]
-        },
-        {
-          "form": "платья",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "платья",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "платьям",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "платьями",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "платьях",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "повар",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "повар",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "повара",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "повара",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "повара",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "поварам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "поварами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "поварах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "поваре",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "поваров",
-          "features": [
-            "N",
-            "ACC",
-            "PL"
-          ]
-        },
-        {
-          "form": "поваров",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "поваром",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "повару",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "простуда",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "простуд",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "простуда",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "простудам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "простудами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "простудах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "простуде",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "простуде",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "простудой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "простуду",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "простуды",
-          "features": [
-            "N",
-            "ACC",
-            "PL"
-          ]
-        },
-        {
-          "form": "простуды",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "простуды",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "прятать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "прятать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "прятать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "прятать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "прятать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "прятать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "прятать"
-          ]
-        },
-        {
-          "form": "прятав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "прятавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "прятанный",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PST"
-          ]
-        },
-        {
-          "form": "пряча",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        },
-        {
-          "form": "прячемый",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PRS"
-          ]
-        },
-        {
-          "form": "прячущий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "парк",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "парк",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "парк",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "парка",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "паркам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "парками",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "парках",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "парке",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "парки",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "парков",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "парком",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "парку",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "паспорт",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "паспорт",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "паспорт",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "паспорта",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "паспорта",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "паспортам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "паспортами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "паспортах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "паспорте",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "паспортов",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "паспортом",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "паспорту",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "перчатка",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "перчатка",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "перчаткам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "перчатками",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "перчатках",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "перчатке",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "перчатке",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "перчатки",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "перчатки",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "перчаткой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "перчатку",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "перчаток",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "песня",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "песен",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "песне",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "песне",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "песней",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "песни",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "песни",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "песню",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "песня",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "песням",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "песнями",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "песнях",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "петь",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "петь"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "петь"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "петь"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "петь"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "петь"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "петь"
-          ]
-        },
-        {
-          "form": "пев",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "певший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "петый",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PST"
-          ]
-        },
-        {
-          "form": "поющий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "поя",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "письмо",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "писем",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "письма",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "письма",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "письмам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "письмами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "письмах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "письме",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "письмо",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "письмо",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "письмом",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "письму",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "площадь",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "площадей",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "площади",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "площади",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "площади",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "площади",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "площадь",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "площадь",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "площадью",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "площадям",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "площадями",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "площадях",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "погода",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "погод",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "погода",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "погодам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "погодами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "погодах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "погоде",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "погоде",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "погодой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "погоду",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "погоды",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "погоды",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "почта",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "почт",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "почта",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "почтам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "почтами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "почтах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "почте",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "почте",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "почтой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "почту",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "почты",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "почты",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "правда",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "правд",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "правда",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "правдам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "правдами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "правдах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "правде",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "правде",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "правдой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "правду",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "правды",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "правды",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "правительство",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "правительств",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "правительства",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "правительства",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "правительствам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "правительствами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "правительствах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "правительстве",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "правительство",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "правительство",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "правительством",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "правительству",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "проблема",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "проблем",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "проблема",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "проблемам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "проблемами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "проблемах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "проблеме",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "проблеме",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "проблемой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "проблему",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "проблемы",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "проблемы",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "программа",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "программ",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "программа",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "программам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "программами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "программах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "программе",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "программе",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "программой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "программу",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "программы",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "программы",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "птица",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "птиц",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "птица",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "птицам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "птицами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "птицах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "птице",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "птице",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "птицей",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "птицу",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "птицы",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "птицы",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "пустыня",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "пустыне",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "пустыне",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "пустыней",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "пустыни",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "пустыни",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "пустынь",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "пустыню",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "пустыня",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "пустыням",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "пустынями",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "пустынях",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "пахать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "пахать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "пахать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "пахать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "пахать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "пахать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "пахать"
-          ]
-        },
-        {
-          "form": "пахав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "пахавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "паша",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        },
-        {
-          "form": "пашущий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "плакать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "плакать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "плакать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "плакать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "плакать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "плакать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "плакать"
-          ]
-        },
-        {
-          "form": "плакав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "плакавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "плача",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        },
-        {
-          "form": "плачущий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "плыть",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "плыть"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "плыть"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "плыть"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "плыть"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "плыть"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "плыть"
-          ]
-        },
-        {
-          "form": "плыв",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "плывущий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "плывший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "плывя",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "прыгать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "прыгать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "прыгать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "прыгать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "прыгать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "прыгать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "прыгать"
-          ]
-        },
-        {
-          "form": "прыгав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "прыгавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "прыгающий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "прыгая",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "путешествовать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "путешествовать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "путешествовать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "путешествовать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "путешествовать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "путешествовать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "путешествовать"
-          ]
-        },
-        {
-          "form": "путешествовав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "путешествовавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "путешествующий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "путешествуя",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "полицейский",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "полицейский",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "полицейским",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "полицейского",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "полицейском",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "полицейскому",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "пальто",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "A1",
-        "definition": "Верхняя одежда.",
-        "antonyms": [
-          "куртка"
-        ],
-        "cases": {
-          "nom_sing": "пальто",
-          "gen_sing": "пальто",
-          "dat_sing": "пальто",
-          "acc_sing": "пальто",
-          "ins_sing": "пальто",
-          "pre_sing": "пальто",
-          "nom_plur": "пальто",
-          "gen_plur": "пальто",
-          "dat_plur": "пальто",
-          "acc_plur": "пальто",
-          "ins_plur": "пальто",
-          "pre_plur": "пальто"
-        },
-        "grammar_rule": "💡 REMEMBER: Несклоняемое существительное среднего рода (не меняет окончания по падежам).",
-        "irregular": true
-      }
-    },
-    {
-      "lemma": "парк",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Озеленённая территория для отдыха.",
-        "antonyms": [
-          "лес"
-        ],
-        "cases": {
-          "nom_sing": "парк",
-          "gen_sing": "па́рка",
-          "dat_sing": "па́рку",
-          "acc_sing": "парк",
-          "ins_sing": "па́рком",
-          "pre_sing": "па́рке",
-          "nom_plur": "па́рки",
-          "gen_plur": "па́рков",
-          "dat_plur": "па́ркам",
-          "acc_plur": "па́рки",
-          "ins_plur": "па́рками",
-          "pre_plur": "па́рках"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "паспорт",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A2",
-        "definition": "Официальный документ, удостоверяющий личность.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "па́спорт",
-          "gen_sing": "па́спорта",
-          "dat_sing": "па́спорту",
-          "acc_sing": "па́спорт",
-          "ins_sing": "па́спортом",
-          "pre_sing": "па́спорте",
-          "nom_plur": "паспорта́",
-          "gen_plur": "паспорто́в",
-          "dat_plur": "паспорта́м",
-          "acc_plur": "паспорта́",
-          "ins_plur": "паспорта́ми",
-          "pre_plur": "паспорта́х"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "перец",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Острая приправа или овощ.",
-        "antonyms": [
-          "соль"
-        ],
-        "cases": {
-          "nom_sing": "пе́рец",
-          "gen_sing": "пе́рца",
-          "dat_sing": "пе́рцу",
-          "acc_sing": "пе́рец",
-          "ins_sing": "пе́рцем",
-          "pre_sing": "пе́рце",
-          "nom_plur": "пе́рцы",
-          "gen_plur": "пе́рцев",
-          "dat_plur": "пе́рцам",
-          "acc_plur": "пе́рцы",
-          "ins_plur": "пе́рцами",
-          "pre_plur": "пе́рцах"
-        },
-        "grammar_rule": "💡 REMEMBER: Существительное с беглой гласной 'е' в косых падежах (перец — перца, перцу, перцем).",
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "перчатка",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Одежда для кисти руки с чехлами для каждого пальца.",
-        "antonyms": [
-          "носок"
-        ],
-        "cases": {
-          "nom_sing": "перча́тка",
-          "gen_sing": "перча́тки",
-          "dat_sing": "перча́тке",
-          "acc_sing": "перча́тку",
-          "ins_sing": "перча́ткой",
-          "pre_sing": "перча́тке",
-          "nom_plur": "перча́тки",
-          "gen_plur": "перча́ток",
-          "dat_plur": "перча́ткам",
-          "acc_plur": "перча́тки",
-          "ins_plur": "перча́тками",
-          "pre_plur": "перча́тках"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "песня",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Словесно-музыкальное произведение.",
-        "antonyms": [
-          "стих"
-        ],
-        "cases": {
-          "nom_sing": "пе́сня",
-          "gen_sing": "пе́сни",
-          "dat_sing": "пе́сне",
-          "acc_sing": "пе́сню",
-          "ins_sing": "пе́сней",
-          "pre_sing": "пе́сне",
-          "nom_plur": "пе́сни",
-          "gen_plur": "песен",
-          "dat_plur": "пе́сням",
-          "acc_plur": "пе́сни",
-          "ins_plur": "пе́снями",
-          "pre_plur": "пе́снях"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "письмо",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "A1",
-        "definition": "Написанный текст для отправки кому-либо.",
-        "antonyms": [
-          "звонок"
-        ],
-        "cases": {
-          "nom_sing": "письмо́",
-          "gen_sing": "письма́",
-          "dat_sing": "письму́",
-          "acc_sing": "письмо́",
-          "ins_sing": "письмо́м",
-          "pre_sing": "письме́",
-          "nom_plur": "пи́сьма",
-          "gen_plur": "писем",
-          "dat_plur": "пи́сьмам",
-          "acc_plur": "пи́сьма",
-          "ins_plur": "пи́сьмами",
-          "pre_plur": "пи́сьмах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "платье",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "A1",
-        "definition": "Женская одежда из слитного верха и юбки.",
-        "antonyms": [
-          "брюки"
-        ],
-        "cases": {
-          "nom_sing": "пла́тье",
-          "gen_sing": "пла́тья",
-          "dat_sing": "пла́тью",
-          "acc_sing": "пла́тье",
-          "ins_sing": "пла́тьем",
-          "pre_sing": "пла́тье",
-          "nom_plur": "пла́тья",
-          "gen_plur": "пла́тьев",
-          "dat_plur": "пла́тьям",
-          "acc_plur": "пла́тья",
-          "ins_plur": "пла́тьями",
-          "pre_plur": "пла́тьях"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "площадь",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Открытое ровное место в городе.",
-        "antonyms": [
-          "улица"
-        ],
-        "cases": {
-          "nom_sing": "пло́щадь",
-          "gen_sing": "пло́щади",
-          "dat_sing": "пло́щади",
-          "acc_sing": "пло́щадь",
-          "ins_sing": "пло́щадью",
-          "pre_sing": "пло́щади",
-          "nom_plur": "пло́щади",
-          "gen_plur": "площаде́й",
-          "dat_plur": "площадя́м",
-          "acc_plur": "пло́щади",
-          "ins_plur": "площадя́ми",
-          "pre_plur": "площадя́х"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "повар",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Специалист по приготовлению пищи.",
-        "antonyms": [
-          "официант"
-        ],
-        "cases": {
-          "nom_sing": "по́вар",
-          "gen_sing": "по́вара",
-          "dat_sing": "по́вару",
-          "acc_sing": "по́вара",
-          "ins_sing": "по́варом",
-          "pre_sing": "по́варе",
-          "nom_plur": "повара́",
-          "gen_plur": "поваро́в",
-          "dat_plur": "повара́м",
-          "acc_plur": "поваро́в",
-          "ins_plur": "повара́ми",
-          "pre_plur": "повара́х"
-        },
-        "grammar_rule": "💡 REMEMBER: Грамматически мужской род. Разговорная женская форма 'повариха' имеет сниженный или устаревший оттенок, в литературном языке говорят 'шеф-повар' или 'повар'.",
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "погода",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Состояние атмосферы.",
-        "antonyms": [
-          "климат"
-        ],
-        "cases": {
-          "nom_sing": "пого́да",
-          "gen_sing": "пого́ды",
-          "dat_sing": "пого́де",
-          "acc_sing": "пого́ду",
-          "ins_sing": "пого́дой",
-          "pre_sing": "пого́де",
-          "nom_plur": "пого́ды",
-          "gen_plur": "пого́д",
-          "dat_plur": "пого́дам",
-          "acc_plur": "пого́ды",
-          "ins_plur": "пого́дами",
-          "pre_plur": "пого́дах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "поезд",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Состав сцепленных железнодорожных вагонов.",
-        "antonyms": [
-          "самолёт"
-        ],
-        "cases": {
-          "nom_sing": "по́езд",
-          "gen_sing": "по́езда",
-          "dat_sing": "по́езду",
-          "acc_sing": "по́езд",
-          "ins_sing": "по́ездом",
-          "pre_sing": "по́езде",
-          "nom_plur": "поезда́",
-          "gen_plur": "поездо́в",
-          "dat_plur": "поезда́м",
-          "acc_plur": "поезда́",
-          "ins_plur": "поезда́ми",
-          "pre_plur": "поезда́х"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "поле",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "A1",
-        "definition": "Безлесный участок земли.",
-        "antonyms": [
-          "лес"
-        ],
-        "cases": {
-          "nom_sing": "по́ле",
-          "gen_sing": "по́ля",
-          "dat_sing": "по́лю",
-          "acc_sing": "по́ле",
-          "ins_sing": "по́лем",
-          "pre_sing": "по́ле",
-          "nom_plur": "поля́",
-          "gen_plur": "полей",
-          "dat_plur": "поля́м",
-          "acc_plur": "поля́",
-          "ins_plur": "поля́ми",
-          "pre_plur": "поля́х"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "полицейский",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Служащий правоохранительных органов.",
-        "antonyms": [
-          "преступник"
-        ],
-        "cases": {
-          "nom_sing": "полице́йский",
-          "gen_sing": "полице́йского",
-          "dat_sing": "полице́йскому",
-          "acc_sing": "полице́йского",
-          "ins_sing": "полице́йским",
-          "pre_sing": "полице́йском",
-          "nom_plur": "полице́йские",
-          "gen_plur": "полице́йских",
-          "dat_plur": "полице́йским",
-          "acc_plur": "полице́йских",
-          "ins_plur": "полице́йскими",
-          "pre_plur": "полице́йских"
-        },
-        "grammar_rule": "💡 REMEMBER: Субстантивированное прилагательное. В официальной речи употребляется в мужском роде и для женщин ('она полицейский').",
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "полка",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Горизонтальная доска для хранения книг или предметов.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "по́лка",
-          "gen_sing": "по́лки",
-          "dat_sing": "по́лке",
-          "acc_sing": "по́лку",
-          "ins_sing": "по́лкой",
-          "pre_sing": "по́лке",
-          "nom_plur": "по́лки",
-          "gen_plur": "поло́к",
-          "dat_plur": "по́лкам",
-          "acc_plur": "по́лки",
-          "ins_plur": "по́лками",
-          "pre_plur": "по́лках"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "почта",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Учреждение связи.",
-        "antonyms": [
-          "банк"
-        ],
-        "cases": {
-          "nom_sing": "по́чта",
-          "gen_sing": "по́чты",
-          "dat_sing": "по́чте",
-          "acc_sing": "по́чту",
-          "ins_sing": "по́чтой",
-          "pre_sing": "по́чте",
-          "nom_plur": "по́чты",
-          "gen_plur": "по́чт",
-          "dat_plur": "по́чтам",
-          "acc_plur": "по́чты",
-          "ins_plur": "по́чтами",
-          "pre_plur": "по́чтах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "правда",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "То, что соответствует действительности.",
-        "antonyms": [
-          "ложь"
-        ],
-        "cases": {
-          "nom_sing": "пра́вда",
-          "gen_sing": "пра́вды",
-          "dat_sing": "пра́вде",
-          "acc_sing": "пра́вду",
-          "ins_sing": "пра́вдой",
-          "pre_sing": "пра́вде",
-          "nom_plur": "пра́вды",
-          "gen_plur": "пра́вд",
-          "dat_plur": "пра́вдам",
-          "acc_plur": "пра́вды",
-          "ins_plur": "пра́вдами",
-          "pre_plur": "пра́вдах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "правительство",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "B1",
-        "definition": "Высший исполнительный орган государственной власти.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "пра́вительство",
-          "gen_sing": "пра́вительства",
-          "dat_sing": "пра́вительству",
-          "acc_sing": "пра́вительство",
-          "ins_sing": "пра́вительством",
-          "pre_sing": "пра́вительстве",
-          "nom_plur": "пра́вительства",
-          "gen_plur": "пра́вительств",
-          "dat_plur": "пра́вительствам",
-          "acc_plur": "пра́вительства",
-          "ins_plur": "пра́вительствами",
-          "pre_plur": "пра́вительствах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "проблема",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Сложный вопрос.",
-        "antonyms": [
-          "решение"
-        ],
-        "cases": {
-          "nom_sing": "пробле́ма",
-          "gen_sing": "пробле́мы",
-          "dat_sing": "пробле́ме",
-          "acc_sing": "пробле́му",
-          "ins_sing": "пробле́мой",
-          "pre_sing": "пробле́ме",
-          "nom_plur": "пробле́мы",
-          "gen_plur": "пробле́м",
-          "dat_plur": "пробле́мам",
-          "acc_plur": "пробле́мы",
-          "ins_plur": "пробле́мами",
-          "pre_plur": "пробле́мах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "программа",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A2",
-        "definition": "План действий или телепередача.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "програ́мма",
-          "gen_sing": "програ́ммы",
-          "dat_sing": "програ́мме",
-          "acc_sing": "програ́мму",
-          "ins_sing": "програ́ммой",
-          "pre_sing": "програ́мме",
-          "nom_plur": "програ́ммы",
-          "gen_plur": "програ́мм",
-          "dat_plur": "програ́ммам",
-          "acc_plur": "програ́ммы",
-          "ins_plur": "програ́ммами",
-          "pre_plur": "програ́ммах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "простуда",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A2",
-        "definition": "Острое респираторное заболевание.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "просту́да",
-          "gen_sing": "просту́ды",
-          "dat_sing": "просту́де",
-          "acc_sing": "просту́ду",
-          "ins_sing": "просту́дой",
-          "pre_sing": "просту́де",
-          "nom_plur": "просту́ды",
-          "gen_plur": "просту́д",
-          "dat_plur": "просту́дам",
-          "acc_plur": "просту́ды",
-          "ins_plur": "просту́дами",
-          "pre_plur": "просту́дах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "птица",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Покрытое перьями теплокровное животное.",
-        "antonyms": [
-          "рыба"
-        ],
-        "cases": {
-          "nom_sing": "пти́ца",
-          "gen_sing": "пти́цы",
-          "dat_sing": "пти́це",
-          "acc_sing": "пти́цу",
-          "ins_sing": "пти́цей",
-          "pre_sing": "пти́це",
-          "nom_plur": "пти́цы",
-          "gen_plur": "птиц",
-          "dat_plur": "пти́цам",
-          "acc_plur": "птиц",
-          "ins_plur": "пти́цами",
-          "pre_plur": "пти́цах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "пустыня",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Обширная сухая и засушливая территория со скудной растительностью.",
-        "antonyms": [
-          "лес"
-        ],
-        "cases": {
-          "nom_sing": "пусты́ня",
-          "gen_sing": "пусты́ни",
-          "dat_sing": "пусты́не",
-          "acc_sing": "пусты́ню",
-          "ins_sing": "пусты́ней",
-          "pre_sing": "пусты́не",
-          "nom_plur": "пусты́ни",
-          "gen_plur": "пусты́нь",
-          "dat_plur": "пусты́ням",
-          "acc_plur": "пусты́ни",
-          "ins_plur": "пусты́нями",
-          "pre_plur": "пусты́нях"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "путь",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Полоса земли или пространство для передвижения.",
-        "antonyms": [
-          "тупик"
-        ],
-        "cases": {
-          "nom_sing": "путь",
-          "gen_sing": "пути́",
-          "dat_sing": "пути́",
-          "acc_sing": "путь",
-          "ins_sing": "путём",
-          "pre_sing": "пути́",
-          "nom_plur": "пути́",
-          "gen_plur": "путей",
-          "dat_plur": "путя́м",
-          "acc_plur": "пути́",
-          "ins_plur": "путя́ми",
-          "pre_plur": "путя́х"
-        },
-        "grammar_rule": "💡 REMEMBER: Мужской род, но склоняется как существительное III склонения во всех падежах, кроме творительного (путём).",
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "падать",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "падать",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "падал",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "падала",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "падало",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "падали",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "падай",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "падайте",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "падаю",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "падаешь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она падает",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "падаем",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "падаете",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "падают",
           "features": [
             "V",
             "PRS",
@@ -4630,7 +771,7 @@
           ]
         },
         {
-          "form": "он/она печёт",
+          "form": "печёт",
           "features": [
             "V",
             "PRS",
@@ -4752,7 +893,7 @@
           ]
         },
         {
-          "form": "он/она пишет",
+          "form": "пишет",
           "features": [
             "V",
             "PRS",
@@ -4790,6 +931,39 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "письмо",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "A1",
+        "definition": "Написанный текст для отправки кому-либо.",
+        "antonyms": [
+          "звонок"
+        ],
+        "cases": {
+          "nom_sing": "письмо́",
+          "gen_sing": "письма́",
+          "dat_sing": "письму́",
+          "acc_sing": "письмо́",
+          "ins_sing": "письмо́м",
+          "pre_sing": "письме́",
+          "nom_plur": "пи́сьма",
+          "gen_plur": "пи́сем",
+          "dat_plur": "пи́сьмам",
+          "acc_plur": "пи́сьма",
+          "ins_plur": "пи́сьмами",
+          "pre_plur": "пи́сьмах"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "пить",
@@ -4874,7 +1048,7 @@
           ]
         },
         {
-          "form": "он/она пьёт",
+          "form": "пьёт",
           "features": [
             "V",
             "PRS",
@@ -4996,7 +1170,7 @@
           ]
         },
         {
-          "form": "он/она плавает",
+          "form": "плавает",
           "features": [
             "V",
             "PRS",
@@ -5024,6 +1198,438 @@
         },
         {
           "form": "плавают",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "плакать",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "плакать",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "плакал",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "плакала",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "плакало",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "плакали",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "плачь",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "плачьте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "плачу",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "плачешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "плачет",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "плачем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "плачете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "плачут",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "платить",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "платить",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "платил",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "платила",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "платило",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "платили",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "плати",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "платите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "плачу",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "платишь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "платит",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "платим",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "платите",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "платят",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "платье",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "A1",
+        "definition": "Женская одежда из слитного верха и юбки.",
+        "antonyms": [
+          "брюки"
+        ],
+        "cases": {
+          "nom_sing": "пла́тье",
+          "gen_sing": "пла́тья",
+          "dat_sing": "пла́тью",
+          "acc_sing": "пла́тье",
+          "ins_sing": "пла́тьем",
+          "pre_sing": "пла́тье",
+          "nom_plur": "пла́тья",
+          "gen_plur": "пла́тьев",
+          "dat_plur": "пла́тьям",
+          "acc_plur": "пла́тья",
+          "ins_plur": "пла́тьями",
+          "pre_plur": "пла́тьях"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "площадь",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Открытое ровное место в городе.",
+        "antonyms": [
+          "улица"
+        ],
+        "cases": {
+          "nom_sing": "пло́щадь",
+          "gen_sing": "пло́щади",
+          "dat_sing": "пло́щади",
+          "acc_sing": "пло́щадь",
+          "ins_sing": "пло́щадью",
+          "pre_sing": "пло́щади",
+          "nom_plur": "пло́щади",
+          "gen_plur": "площаде́й",
+          "dat_plur": "площадя́м",
+          "acc_plur": "пло́щади",
+          "ins_plur": "площадя́ми",
+          "pre_plur": "площадя́х"
+        },
+        "irregular": false,
+        "declension": "3-е",
+        "group": "3-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "плыть",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "плыть",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "плыл",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "плыла",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "плыло",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "плыли",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "плыви",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "плывите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "плыву",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "плывёшь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "плывёт",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "плывём",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "плывёте",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "плывут",
           "features": [
             "V",
             "PRS",
@@ -5118,7 +1724,7 @@
           ]
         },
         {
-          "form": "он/она побегает",
+          "form": "побегает",
           "features": [
             "V",
             "FUT",
@@ -5240,7 +1846,7 @@
           ]
         },
         {
-          "form": "он/она побежит",
+          "form": "побежит",
           "features": [
             "V",
             "FUT",
@@ -5362,7 +1968,7 @@
           ]
         },
         {
-          "form": "он/она побоится",
+          "form": "побоится",
           "features": [
             "V",
             "FUT",
@@ -5484,7 +2090,7 @@
           ]
         },
         {
-          "form": "он/она побреет",
+          "form": "побреет",
           "features": [
             "V",
             "FUT",
@@ -5606,7 +2212,7 @@
           ]
         },
         {
-          "form": "он/она побывает",
+          "form": "побывает",
           "features": [
             "V",
             "FUT",
@@ -5728,7 +2334,7 @@
           ]
         },
         {
-          "form": "он/она побудет",
+          "form": "побудет",
           "features": [
             "V",
             "FUT",
@@ -5766,6 +2372,40 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "повар",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Специалист по приготовлению пищи.",
+        "antonyms": [
+          "официант"
+        ],
+        "cases": {
+          "nom_sing": "по́вар",
+          "gen_sing": "по́вара",
+          "dat_sing": "по́вару",
+          "acc_sing": "по́вара",
+          "ins_sing": "по́варом",
+          "pre_sing": "по́варе",
+          "nom_plur": "повара́",
+          "gen_plur": "поваро́в",
+          "dat_plur": "повара́м",
+          "acc_plur": "поваро́в",
+          "ins_plur": "повара́ми",
+          "pre_plur": "повара́х"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Грамматически мужской род. Разговорная женская форма 'повариха' имеет сниженный или устаревший оттенок, в литературном языке говорят 'шеф-повар' или 'повар'.",
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Одушевлённое"
+      }
     },
     {
       "lemma": "повезти",
@@ -5850,7 +2490,7 @@
           ]
         },
         {
-          "form": "он/она повезёт",
+          "form": "повезёт",
           "features": [
             "V",
             "FUT",
@@ -5972,7 +2612,7 @@
           ]
         },
         {
-          "form": "он/она поверит",
+          "form": "поверит",
           "features": [
             "V",
             "FUT",
@@ -6094,7 +2734,7 @@
           ]
         },
         {
-          "form": "он/она повесит",
+          "form": "повесит",
           "features": [
             "V",
             "FUT",
@@ -6216,7 +2856,7 @@
           ]
         },
         {
-          "form": "он/она поведёт",
+          "form": "поведёт",
           "features": [
             "V",
             "FUT",
@@ -6338,7 +2978,7 @@
           ]
         },
         {
-          "form": "он/она повторит",
+          "form": "повторит",
           "features": [
             "V",
             "FUT",
@@ -6460,7 +3100,7 @@
           ]
         },
         {
-          "form": "он/она повторяет",
+          "form": "повторяет",
           "features": [
             "V",
             "PRS",
@@ -6582,7 +3222,7 @@
           ]
         },
         {
-          "form": "он/она погладит",
+          "form": "погладит",
           "features": [
             "V",
             "FUT",
@@ -6704,7 +3344,7 @@
           ]
         },
         {
-          "form": "он/она погонит",
+          "form": "погонит",
           "features": [
             "V",
             "FUT",
@@ -6742,6 +3382,41 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "погода",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Состояние атмосферы.",
+        "antonyms": [
+          "климат"
+        ],
+        "cases": {
+          "nom_sing": "пого́да",
+          "gen_sing": "пого́ды",
+          "dat_sing": "пого́де",
+          "acc_sing": "пого́ду",
+          "ins_sing": "пого́дой",
+          "pre_sing": "пого́де",
+          "nom_plur": "—",
+          "gen_plur": "—",
+          "dat_plur": "—",
+          "acc_plur": "—",
+          "ins_plur": "—",
+          "pre_plur": "—"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое",
+        "singularOnly": true,
+        "grammar_rule": "Абстрактное существительное — только единственное число."
+      }
     },
     {
       "lemma": "погрести",
@@ -6826,7 +3501,7 @@
           ]
         },
         {
-          "form": "он/она погребёт",
+          "form": "погребёт",
           "features": [
             "V",
             "FUT",
@@ -6948,7 +3623,7 @@
           ]
         },
         {
-          "form": "он/она погрустит",
+          "form": "погрустит",
           "features": [
             "V",
             "FUT",
@@ -7070,7 +3745,7 @@
           ]
         },
         {
-          "form": "он/она погуляет",
+          "form": "погуляет",
           "features": [
             "V",
             "FUT",
@@ -7192,7 +3867,7 @@
           ]
         },
         {
-          "form": "он/она подарит",
+          "form": "подарит",
           "features": [
             "V",
             "FUT",
@@ -7314,7 +3989,7 @@
           ]
         },
         {
-          "form": "он/она подвинет",
+          "form": "подвинет",
           "features": [
             "V",
             "FUT",
@@ -7436,7 +4111,7 @@
           ]
         },
         {
-          "form": "он/она подежурит",
+          "form": "подежурит",
           "features": [
             "V",
             "FUT",
@@ -7558,7 +4233,7 @@
           ]
         },
         {
-          "form": "он/она подержит",
+          "form": "подержит",
           "features": [
             "V",
             "FUT",
@@ -7680,7 +4355,7 @@
           ]
         },
         {
-          "form": "он/она подождёт",
+          "form": "подождёт",
           "features": [
             "V",
             "FUT",
@@ -7802,7 +4477,7 @@
           ]
         },
         {
-          "form": "он/она подумает",
+          "form": "подумает",
           "features": [
             "V",
             "FUT",
@@ -7830,6 +4505,128 @@
         },
         {
           "form": "подумают",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "подчеркнуть",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "подчеркнуть",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "подчеркнул",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "подчеркнула",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "подчеркнуло",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "подчеркнули",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "подчеркни",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "подчеркните",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "подчеркну",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "подчеркнёшь",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "подчеркнёт",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "подчеркнём",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "подчеркнёте",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "подчеркнут",
           "features": [
             "V",
             "FUT",
@@ -7924,7 +4721,7 @@
           ]
         },
         {
-          "form": "он/она подчёркивает",
+          "form": "подчёркивает",
           "features": [
             "V",
             "PRS",
@@ -7955,128 +4752,6 @@
           "features": [
             "V",
             "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "подчеркнуть",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "подчеркнуть",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "подчеркнул",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "подчеркнула",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "подчеркнуло",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "подчеркнули",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "подчеркни",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "подчеркните",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "подчеркну",
-          "features": [
-            "V",
-            "FUT",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "подчеркнёшь",
-          "features": [
-            "V",
-            "FUT",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она подчеркнёт",
-          "features": [
-            "V",
-            "FUT",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "подчеркнём",
-          "features": [
-            "V",
-            "FUT",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "подчеркнёте",
-          "features": [
-            "V",
-            "FUT",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "подчеркнут",
-          "features": [
-            "V",
-            "FUT",
             "3",
             "PL"
           ]
@@ -8168,7 +4843,7 @@
           ]
         },
         {
-          "form": "он/она подышит",
+          "form": "подышит",
           "features": [
             "V",
             "FUT",
@@ -8206,6 +4881,39 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "поезд",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Состав сцепленных железнодорожных вагонов.",
+        "antonyms": [
+          "самолёт"
+        ],
+        "cases": {
+          "nom_sing": "по́езд",
+          "gen_sing": "по́езда",
+          "dat_sing": "по́езду",
+          "acc_sing": "по́езд",
+          "ins_sing": "по́ездом",
+          "pre_sing": "по́езде",
+          "nom_plur": "поезда́",
+          "gen_plur": "поездо́в",
+          "dat_plur": "поезда́м",
+          "acc_plur": "поезда́",
+          "ins_plur": "поезда́ми",
+          "pre_plur": "поезда́х"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "поехать",
@@ -8290,7 +4998,7 @@
           ]
         },
         {
-          "form": "он/она поедет",
+          "form": "поедет",
           "features": [
             "V",
             "FUT",
@@ -8412,7 +5120,7 @@
           ]
         },
         {
-          "form": "он/она пожалеет",
+          "form": "пожалеет",
           "features": [
             "V",
             "FUT",
@@ -8534,7 +5242,7 @@
           ]
         },
         {
-          "form": "он/она пожалуется",
+          "form": "пожалуется",
           "features": [
             "V",
             "FUT",
@@ -8656,7 +5364,7 @@
           ]
         },
         {
-          "form": "он/она пожарит",
+          "form": "пожарит",
           "features": [
             "V",
             "FUT",
@@ -8778,7 +5486,7 @@
           ]
         },
         {
-          "form": "он/она пожелает",
+          "form": "пожелает",
           "features": [
             "V",
             "FUT",
@@ -8900,7 +5608,7 @@
           ]
         },
         {
-          "form": "он/она поживёт",
+          "form": "поживёт",
           "features": [
             "V",
             "FUT",
@@ -9022,7 +5730,7 @@
           ]
         },
         {
-          "form": "он/она позавидует",
+          "form": "позавидует",
           "features": [
             "V",
             "FUT",
@@ -9144,7 +5852,7 @@
           ]
         },
         {
-          "form": "он/она позавтракает",
+          "form": "позавтракает",
           "features": [
             "V",
             "FUT",
@@ -9266,7 +5974,7 @@
           ]
         },
         {
-          "form": "он/она позанимается",
+          "form": "позанимается",
           "features": [
             "V",
             "FUT",
@@ -9388,7 +6096,7 @@
           ]
         },
         {
-          "form": "он/она позовёт",
+          "form": "позовёт",
           "features": [
             "V",
             "FUT",
@@ -9510,7 +6218,7 @@
           ]
         },
         {
-          "form": "он/она позвонит",
+          "form": "позвонит",
           "features": [
             "V",
             "FUT",
@@ -9632,7 +6340,7 @@
           ]
         },
         {
-          "form": "он/она познакомит",
+          "form": "познакомит",
           "features": [
             "V",
             "FUT",
@@ -9754,7 +6462,7 @@
           ]
         },
         {
-          "form": "он/она поиграет",
+          "form": "поиграет",
           "features": [
             "V",
             "FUT",
@@ -9876,7 +6584,7 @@
           ]
         },
         {
-          "form": "он/она поищет",
+          "form": "поищет",
           "features": [
             "V",
             "FUT",
@@ -9904,6 +6612,128 @@
         },
         {
           "form": "поищут",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "пойти",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "пойти",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "пошёл",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "пошла",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "пошло",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "пошли",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "пойди",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "пойдите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "пойду",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "пойдёшь",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "пойдёт",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "пойдём",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "пойдёте",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "пойдут",
           "features": [
             "V",
             "FUT",
@@ -9998,7 +6828,7 @@
           ]
         },
         {
-          "form": "он/она покажет",
+          "form": "покажет",
           "features": [
             "V",
             "FUT",
@@ -10120,7 +6950,7 @@
           ]
         },
         {
-          "form": "он/она показывает",
+          "form": "показывает",
           "features": [
             "V",
             "PRS",
@@ -10160,18 +6990,18 @@
       "source_url": "https://cosylanguages.github.io/COSYdata/"
     },
     {
-      "lemma": "покататься на лыжах",
+      "lemma": "покататься",
       "pos": "V",
       "forms": [
         {
-          "form": "покататься на лыжах",
+          "form": "покататься",
           "features": [
             "V",
             "NFIN"
           ]
         },
         {
-          "form": "покатался на лыжах",
+          "form": "покатался",
           "features": [
             "V",
             "PST",
@@ -10180,7 +7010,7 @@
           ]
         },
         {
-          "form": "покаталась на лыжах",
+          "form": "покаталась",
           "features": [
             "V",
             "PST",
@@ -10189,7 +7019,7 @@
           ]
         },
         {
-          "form": "покаталось на лыжах",
+          "form": "покаталось",
           "features": [
             "V",
             "PST",
@@ -10198,7 +7028,7 @@
           ]
         },
         {
-          "form": "покатались на лыжах",
+          "form": "покатались",
           "features": [
             "V",
             "PST",
@@ -10206,7 +7036,7 @@
           ]
         },
         {
-          "form": "покатайся на лыжах",
+          "form": "покатайся",
           "features": [
             "V",
             "IMP",
@@ -10215,7 +7045,7 @@
           ]
         },
         {
-          "form": "покатайтесь на лыжах",
+          "form": "покатайтесь",
           "features": [
             "V",
             "IMP",
@@ -10224,7 +7054,7 @@
           ]
         },
         {
-          "form": "покатаюсь на лыжах",
+          "form": "покатаюсь",
           "features": [
             "V",
             "FUT",
@@ -10233,7 +7063,7 @@
           ]
         },
         {
-          "form": "покатаешься на лыжах",
+          "form": "покатаешься",
           "features": [
             "V",
             "FUT",
@@ -10242,7 +7072,7 @@
           ]
         },
         {
-          "form": "он/она покатается на лыжах",
+          "form": "покатается",
           "features": [
             "V",
             "FUT",
@@ -10251,7 +7081,7 @@
           ]
         },
         {
-          "form": "покатаемся на лыжах",
+          "form": "покатаемся",
           "features": [
             "V",
             "FUT",
@@ -10260,7 +7090,7 @@
           ]
         },
         {
-          "form": "покатаетесь на лыжах",
+          "form": "покатаетесь",
           "features": [
             "V",
             "FUT",
@@ -10269,7 +7099,7 @@
           ]
         },
         {
-          "form": "покатаются на лыжах",
+          "form": "покатаются",
           "features": [
             "V",
             "FUT",
@@ -10364,7 +7194,7 @@
           ]
         },
         {
-          "form": "он/она покашляет",
+          "form": "покашляет",
           "features": [
             "V",
             "FUT",
@@ -10486,7 +7316,7 @@
           ]
         },
         {
-          "form": "он/она покормит",
+          "form": "покормит",
           "features": [
             "V",
             "FUT",
@@ -10608,7 +7438,7 @@
           ]
         },
         {
-          "form": "он/она покрасит",
+          "form": "покрасит",
           "features": [
             "V",
             "FUT",
@@ -10730,7 +7560,7 @@
           ]
         },
         {
-          "form": "он/она покричит",
+          "form": "покричит",
           "features": [
             "V",
             "FUT",
@@ -10852,7 +7682,7 @@
           ]
         },
         {
-          "form": "он/она покупает",
+          "form": "покупает",
           "features": [
             "V",
             "PRS",
@@ -10974,7 +7804,7 @@
           ]
         },
         {
-          "form": "он/она покурит",
+          "form": "покурит",
           "features": [
             "V",
             "FUT",
@@ -11012,6 +7842,39 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "поле",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "A1",
+        "definition": "Безлесный участок земли.",
+        "antonyms": [
+          "лес"
+        ],
+        "cases": {
+          "nom_sing": "по́ле",
+          "gen_sing": "по́ля",
+          "dat_sing": "по́лю",
+          "acc_sing": "по́ле",
+          "ins_sing": "по́лем",
+          "pre_sing": "по́ле",
+          "nom_plur": "поля́",
+          "gen_plur": "поле́й",
+          "dat_plur": "поля́м",
+          "acc_plur": "поля́",
+          "ins_plur": "поля́ми",
+          "pre_plur": "поля́х"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "полежать",
@@ -11096,7 +7959,7 @@
           ]
         },
         {
-          "form": "он/она полежит",
+          "form": "полежит",
           "features": [
             "V",
             "FUT",
@@ -11218,7 +8081,7 @@
           ]
         },
         {
-          "form": "он/она полетает",
+          "form": "полетает",
           "features": [
             "V",
             "FUT",
@@ -11340,7 +8203,7 @@
           ]
         },
         {
-          "form": "он/она полижет",
+          "form": "полижет",
           "features": [
             "V",
             "FUT",
@@ -11378,6 +8241,71 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "полицейский",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Служащий правоохранительных органов.",
+        "antonyms": [
+          "преступник"
+        ],
+        "cases": {
+          "nom_sing": "полице́йский",
+          "gen_sing": "полице́йского",
+          "dat_sing": "полице́йскому",
+          "acc_sing": "полице́йского",
+          "ins_sing": "полице́йским",
+          "pre_sing": "полице́йском",
+          "nom_plur": "полице́йские",
+          "gen_plur": "полице́йских",
+          "dat_plur": "полице́йским",
+          "acc_plur": "полице́йских",
+          "ins_plur": "полице́йскими",
+          "pre_plur": "полице́йских"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Субстантивированное прилагательное. В официальной речи употребляется в мужском роде и для женщин ('она полицейский').",
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Одушевлённое"
+      }
+    },
+    {
+      "lemma": "полка",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Горизонтальная доска для хранения книг или предметов.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "по́лка",
+          "gen_sing": "по́лки",
+          "dat_sing": "по́лке",
+          "acc_sing": "по́лку",
+          "ins_sing": "по́лкой",
+          "pre_sing": "по́лке",
+          "nom_plur": "по́лки",
+          "gen_plur": "поло́к",
+          "dat_plur": "по́лкам",
+          "acc_plur": "по́лки",
+          "ins_plur": "по́лками",
+          "pre_plur": "по́лках"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "положить",
@@ -11462,7 +8390,7 @@
           ]
         },
         {
-          "form": "он/она положит",
+          "form": "положит",
           "features": [
             "V",
             "FUT",
@@ -11584,7 +8512,7 @@
           ]
         },
         {
-          "form": "он/она получает",
+          "form": "получает",
           "features": [
             "V",
             "PRS",
@@ -11706,7 +8634,7 @@
           ]
         },
         {
-          "form": "он/она получит",
+          "form": "получит",
           "features": [
             "V",
             "FUT",
@@ -11828,7 +8756,7 @@
           ]
         },
         {
-          "form": "он/она полюбит",
+          "form": "полюбит",
           "features": [
             "V",
             "FUT",
@@ -11950,7 +8878,7 @@
           ]
         },
         {
-          "form": "он/она помажет",
+          "form": "помажет",
           "features": [
             "V",
             "FUT",
@@ -12072,7 +9000,7 @@
           ]
         },
         {
-          "form": "он/она поменяет",
+          "form": "поменяет",
           "features": [
             "V",
             "FUT",
@@ -12194,7 +9122,7 @@
           ]
         },
         {
-          "form": "он/она помечтает",
+          "form": "помечтает",
           "features": [
             "V",
             "FUT",
@@ -12316,7 +9244,7 @@
           ]
         },
         {
-          "form": "он/она помешает",
+          "form": "помешает",
           "features": [
             "V",
             "FUT",
@@ -12438,7 +9366,7 @@
           ]
         },
         {
-          "form": "он/она помнит",
+          "form": "помнит",
           "features": [
             "V",
             "PRS",
@@ -12560,7 +9488,7 @@
           ]
         },
         {
-          "form": "он/она помогает",
+          "form": "помогает",
           "features": [
             "V",
             "PRS",
@@ -12682,7 +9610,7 @@
           ]
         },
         {
-          "form": "он/она поможет",
+          "form": "поможет",
           "features": [
             "V",
             "FUT",
@@ -12804,7 +9732,7 @@
           ]
         },
         {
-          "form": "он/она помоет",
+          "form": "помоет",
           "features": [
             "V",
             "FUT",
@@ -12926,7 +9854,7 @@
           ]
         },
         {
-          "form": "он/она понадеется",
+          "form": "понадеется",
           "features": [
             "V",
             "FUT",
@@ -13048,7 +9976,7 @@
           ]
         },
         {
-          "form": "он/она понастаивает",
+          "form": "понастаивает",
           "features": [
             "V",
             "FUT",
@@ -13170,7 +10098,7 @@
           ]
         },
         {
-          "form": "он/она понесёт",
+          "form": "понесёт",
           "features": [
             "V",
             "FUT",
@@ -13292,7 +10220,7 @@
           ]
         },
         {
-          "form": "он/она понимает",
+          "form": "понимает",
           "features": [
             "V",
             "PRS",
@@ -13399,7 +10327,7 @@
           "form": "понуждаюсь",
           "features": [
             "V",
-            "FUT",
+            "PRS",
             "1",
             "SG"
           ]
@@ -13408,16 +10336,16 @@
           "form": "понуждаешься",
           "features": [
             "V",
-            "FUT",
+            "PRS",
             "2",
             "SG"
           ]
         },
         {
-          "form": "он/она понуждается",
+          "form": "понуждается",
           "features": [
             "V",
-            "FUT",
+            "PRS",
             "3",
             "SG"
           ]
@@ -13426,7 +10354,7 @@
           "form": "понуждаемся",
           "features": [
             "V",
-            "FUT",
+            "PRS",
             "1",
             "PL"
           ]
@@ -13435,7 +10363,7 @@
           "form": "понуждаетесь",
           "features": [
             "V",
-            "FUT",
+            "PRS",
             "2",
             "PL"
           ]
@@ -13444,7 +10372,7 @@
           "form": "понуждаются",
           "features": [
             "V",
-            "FUT",
+            "PRS",
             "3",
             "PL"
           ]
@@ -13536,7 +10464,7 @@
           ]
         },
         {
-          "form": "он/она поймёт",
+          "form": "поймёт",
           "features": [
             "V",
             "FUT",
@@ -13658,7 +10586,7 @@
           ]
         },
         {
-          "form": "он/она пообедает",
+          "form": "пообедает",
           "features": [
             "V",
             "FUT",
@@ -13780,7 +10708,7 @@
           ]
         },
         {
-          "form": "он/она пообещает",
+          "form": "пообещает",
           "features": [
             "V",
             "FUT",
@@ -13902,7 +10830,7 @@
           ]
         },
         {
-          "form": "он/она поплавает",
+          "form": "поплавает",
           "features": [
             "V",
             "FUT",
@@ -14024,7 +10952,7 @@
           ]
         },
         {
-          "form": "он/она поплачет",
+          "form": "поплачет",
           "features": [
             "V",
             "FUT",
@@ -14146,7 +11074,7 @@
           ]
         },
         {
-          "form": "он/она поплывёт",
+          "form": "поплывёт",
           "features": [
             "V",
             "FUT",
@@ -14268,7 +11196,7 @@
           ]
         },
         {
-          "form": "он/она попробует",
+          "form": "попробует",
           "features": [
             "V",
             "FUT",
@@ -14390,7 +11318,7 @@
           ]
         },
         {
-          "form": "он/она попросит",
+          "form": "попросит",
           "features": [
             "V",
             "FUT",
@@ -14512,7 +11440,7 @@
           ]
         },
         {
-          "form": "он/она попрыгает",
+          "form": "попрыгает",
           "features": [
             "V",
             "FUT",
@@ -14634,7 +11562,7 @@
           ]
         },
         {
-          "form": "он/она попутешествует",
+          "form": "попутешествует",
           "features": [
             "V",
             "FUT",
@@ -14756,7 +11684,7 @@
           ]
         },
         {
-          "form": "он/она поработает",
+          "form": "поработает",
           "features": [
             "V",
             "FUT",
@@ -14878,7 +11806,7 @@
           ]
         },
         {
-          "form": "он/она порежет",
+          "form": "порежет",
           "features": [
             "V",
             "FUT",
@@ -15000,7 +11928,7 @@
           ]
         },
         {
-          "form": "он/она послушает",
+          "form": "послушает",
           "features": [
             "V",
             "FUT",
@@ -15122,7 +12050,7 @@
           ]
         },
         {
-          "form": "он/она посмеётся",
+          "form": "посмеётся",
           "features": [
             "V",
             "FUT",
@@ -15244,7 +12172,7 @@
           ]
         },
         {
-          "form": "он/она посмотрит",
+          "form": "посмотрит",
           "features": [
             "V",
             "FUT",
@@ -15366,7 +12294,7 @@
           ]
         },
         {
-          "form": "он/она поспит",
+          "form": "поспит",
           "features": [
             "V",
             "FUT",
@@ -15488,7 +12416,7 @@
           ]
         },
         {
-          "form": "он/она поспешит",
+          "form": "поспешит",
           "features": [
             "V",
             "FUT",
@@ -15610,7 +12538,7 @@
           ]
         },
         {
-          "form": "он/она поспорит",
+          "form": "поспорит",
           "features": [
             "V",
             "FUT",
@@ -15732,7 +12660,7 @@
           ]
         },
         {
-          "form": "он/она поссорится",
+          "form": "поссорится",
           "features": [
             "V",
             "FUT",
@@ -15854,7 +12782,7 @@
           ]
         },
         {
-          "form": "он/она поставит",
+          "form": "поставит",
           "features": [
             "V",
             "FUT",
@@ -15976,7 +12904,7 @@
           ]
         },
         {
-          "form": "он/она постелет",
+          "form": "постелет",
           "features": [
             "V",
             "FUT",
@@ -16098,7 +13026,7 @@
           ]
         },
         {
-          "form": "он/она постережёт",
+          "form": "постережёт",
           "features": [
             "V",
             "FUT",
@@ -16220,7 +13148,7 @@
           ]
         },
         {
-          "form": "он/она постоит",
+          "form": "постоит",
           "features": [
             "V",
             "FUT",
@@ -16342,7 +13270,7 @@
           ]
         },
         {
-          "form": "он/она построит",
+          "form": "построит",
           "features": [
             "V",
             "FUT",
@@ -16464,7 +13392,7 @@
           ]
         },
         {
-          "form": "он/она посчитает",
+          "form": "посчитает",
           "features": [
             "V",
             "FUT",
@@ -16586,7 +13514,7 @@
           ]
         },
         {
-          "form": "он/она потанцует",
+          "form": "потанцует",
           "features": [
             "V",
             "FUT",
@@ -16708,7 +13636,7 @@
           ]
         },
         {
-          "form": "он/она потеряет",
+          "form": "потеряет",
           "features": [
             "V",
             "FUT",
@@ -16830,7 +13758,7 @@
           ]
         },
         {
-          "form": "он/она потребует",
+          "form": "потребует",
           "features": [
             "V",
             "FUT",
@@ -16952,7 +13880,7 @@
           ]
         },
         {
-          "form": "он/она поужинает",
+          "form": "поужинает",
           "features": [
             "V",
             "FUT",
@@ -17074,7 +14002,7 @@
           ]
         },
         {
-          "form": "он/она почистит",
+          "form": "почистит",
           "features": [
             "V",
             "FUT",
@@ -17112,6 +14040,39 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "почта",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Учреждение связи.",
+        "antonyms": [
+          "банк"
+        ],
+        "cases": {
+          "nom_sing": "по́чта",
+          "gen_sing": "по́чты",
+          "dat_sing": "по́чте",
+          "acc_sing": "по́чту",
+          "ins_sing": "по́чтой",
+          "pre_sing": "по́чте",
+          "nom_plur": "по́чты",
+          "gen_plur": "по́чт",
+          "dat_plur": "по́чтам",
+          "acc_plur": "по́чты",
+          "ins_plur": "по́чтами",
+          "pre_plur": "по́чтах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "почувствовать",
@@ -17196,7 +14157,7 @@
           ]
         },
         {
-          "form": "он/она почувствует",
+          "form": "почувствует",
           "features": [
             "V",
             "FUT",
@@ -17318,7 +14279,7 @@
           ]
         },
         {
-          "form": "он/она почует",
+          "form": "почует",
           "features": [
             "V",
             "FUT",
@@ -17440,7 +14401,7 @@
           ]
         },
         {
-          "form": "он/она пошепчет",
+          "form": "пошепчет",
           "features": [
             "V",
             "FUT",
@@ -17562,7 +14523,7 @@
           ]
         },
         {
-          "form": "он/она пошумит",
+          "form": "пошумит",
           "features": [
             "V",
             "FUT",
@@ -17600,6 +14561,70 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "правда",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "То, что соответствует действительности.",
+        "antonyms": [
+          "ложь"
+        ],
+        "cases": {
+          "nom_sing": "пра́вда",
+          "gen_sing": "пра́вды",
+          "dat_sing": "пра́вде",
+          "acc_sing": "пра́вду",
+          "ins_sing": "пра́вдой",
+          "pre_sing": "пра́вде",
+          "nom_plur": "пра́вды",
+          "gen_plur": "пра́вд",
+          "dat_plur": "пра́вдам",
+          "acc_plur": "пра́вды",
+          "ins_plur": "пра́вдами",
+          "pre_plur": "пра́вдах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "правительство",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "B1",
+        "definition": "Высший исполнительный орган государственной власти.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "прави́тельство",
+          "gen_sing": "прави́тельства",
+          "dat_sing": "прави́тельству",
+          "acc_sing": "прави́тельство",
+          "ins_sing": "прави́тельством",
+          "pre_sing": "прави́тельстве",
+          "nom_plur": "прави́тельства",
+          "gen_plur": "прави́тельств",
+          "dat_plur": "прави́тельствам",
+          "acc_plur": "прави́тельства",
+          "ins_plur": "прави́тельствами",
+          "pre_plur": "прави́тельствах"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "предлагать",
@@ -17684,7 +14709,7 @@
           ]
         },
         {
-          "form": "он/она предлагает",
+          "form": "предлагает",
           "features": [
             "V",
             "PRS",
@@ -17806,7 +14831,7 @@
           ]
         },
         {
-          "form": "он/она предложит",
+          "form": "предложит",
           "features": [
             "V",
             "FUT",
@@ -17928,7 +14953,7 @@
           ]
         },
         {
-          "form": "он/она предполагает",
+          "form": "предполагает",
           "features": [
             "V",
             "PRS",
@@ -18050,7 +15075,7 @@
           ]
         },
         {
-          "form": "он/она предположит",
+          "form": "предположит",
           "features": [
             "V",
             "FUT",
@@ -18172,7 +15197,7 @@
           ]
         },
         {
-          "form": "он/она предпочитает",
+          "form": "предпочитает",
           "features": [
             "V",
             "PRS",
@@ -18294,7 +15319,7 @@
           ]
         },
         {
-          "form": "он/она представляет",
+          "form": "представляет",
           "features": [
             "V",
             "PRS",
@@ -18416,7 +15441,7 @@
           ]
         },
         {
-          "form": "он/она предусматривает",
+          "form": "предусматривает",
           "features": [
             "V",
             "PRS",
@@ -18538,7 +15563,7 @@
           ]
         },
         {
-          "form": "он/она предусмотрит",
+          "form": "предусмотрит",
           "features": [
             "V",
             "FUT",
@@ -18660,7 +15685,7 @@
           ]
         },
         {
-          "form": "он/она приготовит",
+          "form": "приготовит",
           "features": [
             "V",
             "FUT",
@@ -18782,7 +15807,7 @@
           ]
         },
         {
-          "form": "он/она приготовится",
+          "form": "приготовится",
           "features": [
             "V",
             "FUT",
@@ -18904,7 +15929,7 @@
           ]
         },
         {
-          "form": "он/она приезжает",
+          "form": "приезжает",
           "features": [
             "V",
             "PRS",
@@ -18935,6 +15960,128 @@
           "features": [
             "V",
             "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "прийти",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "прийти",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "пришёл",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "пришла",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "пришло",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "пришли",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "приди",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "придите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "приду",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "придёшь",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "придёт",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "придём",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "придёте",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "придут",
+          "features": [
+            "V",
+            "FUT",
             "3",
             "PL"
           ]
@@ -19026,7 +16173,7 @@
           ]
         },
         {
-          "form": "он/она принадлежит",
+          "form": "принадлежит",
           "features": [
             "V",
             "PRS",
@@ -19148,7 +16295,7 @@
           ]
         },
         {
-          "form": "он/она приходит",
+          "form": "приходит",
           "features": [
             "V",
             "PRS",
@@ -19186,6 +16333,39 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "проблема",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Сложный вопрос.",
+        "antonyms": [
+          "решение"
+        ],
+        "cases": {
+          "nom_sing": "пробле́ма",
+          "gen_sing": "пробле́мы",
+          "dat_sing": "пробле́ме",
+          "acc_sing": "пробле́му",
+          "ins_sing": "пробле́мой",
+          "pre_sing": "пробле́ме",
+          "nom_plur": "пробле́мы",
+          "gen_plur": "пробле́м",
+          "dat_plur": "пробле́мам",
+          "acc_plur": "пробле́мы",
+          "ins_plur": "пробле́мами",
+          "pre_plur": "пробле́мах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "пробовать",
@@ -19270,7 +16450,7 @@
           ]
         },
         {
-          "form": "он/она пробует",
+          "form": "пробует",
           "features": [
             "V",
             "PRS",
@@ -19310,18 +16490,18 @@
       "source_url": "https://cosylanguages.github.io/COSYdata/"
     },
     {
-      "lemma": "провести переговоры",
+      "lemma": "провести",
       "pos": "V",
       "forms": [
         {
-          "form": "провести переговоры",
+          "form": "провести",
           "features": [
             "V",
             "NFIN"
           ]
         },
         {
-          "form": "провёл переговоры",
+          "form": "провёл",
           "features": [
             "V",
             "PST",
@@ -19330,7 +16510,7 @@
           ]
         },
         {
-          "form": "провела переговоры",
+          "form": "провела",
           "features": [
             "V",
             "PST",
@@ -19339,7 +16519,7 @@
           ]
         },
         {
-          "form": "провело переговоры",
+          "form": "провело",
           "features": [
             "V",
             "PST",
@@ -19348,7 +16528,7 @@
           ]
         },
         {
-          "form": "провели переговоры",
+          "form": "провели",
           "features": [
             "V",
             "PST",
@@ -19356,7 +16536,7 @@
           ]
         },
         {
-          "form": "проведи переговоры",
+          "form": "проведи",
           "features": [
             "V",
             "IMP",
@@ -19365,7 +16545,7 @@
           ]
         },
         {
-          "form": "проведите переговоры",
+          "form": "проведите",
           "features": [
             "V",
             "IMP",
@@ -19374,7 +16554,7 @@
           ]
         },
         {
-          "form": "проведу переговоры",
+          "form": "проведу",
           "features": [
             "V",
             "FUT",
@@ -19383,7 +16563,7 @@
           ]
         },
         {
-          "form": "проведёшь переговоры",
+          "form": "проведёшь",
           "features": [
             "V",
             "FUT",
@@ -19392,7 +16572,7 @@
           ]
         },
         {
-          "form": "он/она проведёт переговоры",
+          "form": "проведёт",
           "features": [
             "V",
             "FUT",
@@ -19401,7 +16581,7 @@
           ]
         },
         {
-          "form": "проведём переговоры",
+          "form": "проведём",
           "features": [
             "V",
             "FUT",
@@ -19410,7 +16590,7 @@
           ]
         },
         {
-          "form": "проведёте переговоры",
+          "form": "проведёте",
           "features": [
             "V",
             "FUT",
@@ -19419,7 +16599,7 @@
           ]
         },
         {
-          "form": "проведут переговоры",
+          "form": "проведут",
           "features": [
             "V",
             "FUT",
@@ -19514,7 +16694,7 @@
           ]
         },
         {
-          "form": "он/она проводит",
+          "form": "проводит",
           "features": [
             "V",
             "FUT",
@@ -19636,7 +16816,7 @@
           ]
         },
         {
-          "form": "он/она провожает",
+          "form": "провожает",
           "features": [
             "V",
             "PRS",
@@ -19674,6 +16854,37 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "программа",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A2",
+        "definition": "План действий или телепередача.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "програ́мма",
+          "gen_sing": "програ́ммы",
+          "dat_sing": "програ́мме",
+          "acc_sing": "програ́мму",
+          "ins_sing": "програ́ммой",
+          "pre_sing": "програ́мме",
+          "nom_plur": "програ́ммы",
+          "gen_plur": "програ́мм",
+          "dat_plur": "програ́ммам",
+          "acc_plur": "програ́ммы",
+          "ins_plur": "програ́ммами",
+          "pre_plur": "програ́ммах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "продавать",
@@ -19758,7 +16969,7 @@
           ]
         },
         {
-          "form": "он/она продаёт",
+          "form": "продаёт",
           "features": [
             "V",
             "PRS",
@@ -19880,7 +17091,7 @@
           ]
         },
         {
-          "form": "он/она продаст",
+          "form": "продаст",
           "features": [
             "V",
             "FUT",
@@ -20002,7 +17213,7 @@
           ]
         },
         {
-          "form": "он/она просит",
+          "form": "просит",
           "features": [
             "V",
             "PRS",
@@ -20040,6 +17251,37 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "простуда",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A2",
+        "definition": "Острое респираторное заболевание.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "просту́да",
+          "gen_sing": "просту́ды",
+          "dat_sing": "просту́де",
+          "acc_sing": "просту́ду",
+          "ins_sing": "просту́дой",
+          "pre_sing": "просту́де",
+          "nom_plur": "просту́ды",
+          "gen_plur": "просту́д",
+          "dat_plur": "просту́дам",
+          "acc_plur": "просту́ды",
+          "ins_plur": "просту́дами",
+          "pre_plur": "просту́дах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "просыпаться",
@@ -20124,7 +17366,7 @@
           ]
         },
         {
-          "form": "он/она просыпается",
+          "form": "просыпается",
           "features": [
             "V",
             "PRS",
@@ -20246,7 +17488,7 @@
           ]
         },
         {
-          "form": "он/она прочитает",
+          "form": "прочитает",
           "features": [
             "V",
             "FUT",
@@ -20286,18 +17528,18 @@
       "source_url": "https://cosylanguages.github.io/COSYdata/"
     },
     {
-      "lemma": "пойти",
+      "lemma": "прыгать",
       "pos": "V",
       "forms": [
         {
-          "form": "пойти",
+          "form": "прыгать",
           "features": [
             "V",
             "NFIN"
           ]
         },
         {
-          "form": "пошёл",
+          "form": "прыгал",
           "features": [
             "V",
             "PST",
@@ -20306,7 +17548,7 @@
           ]
         },
         {
-          "form": "пошла",
+          "form": "прыгала",
           "features": [
             "V",
             "PST",
@@ -20315,7 +17557,7 @@
           ]
         },
         {
-          "form": "пошло",
+          "form": "прыгало",
           "features": [
             "V",
             "PST",
@@ -20324,7 +17566,7 @@
           ]
         },
         {
-          "form": "пошли",
+          "form": "прыгали",
           "features": [
             "V",
             "PST",
@@ -20332,7 +17574,7 @@
           ]
         },
         {
-          "form": "пойди",
+          "form": "прыгай",
           "features": [
             "V",
             "IMP",
@@ -20341,7 +17583,7 @@
           ]
         },
         {
-          "form": "пойдите",
+          "form": "прыгайте",
           "features": [
             "V",
             "IMP",
@@ -20350,7 +17592,473 @@
           ]
         },
         {
-          "form": "пойду",
+          "form": "прыгаю",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "прыгаешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "прыгает",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "прыгаем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "прыгаете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "прыгают",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "прятать",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "прятать",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "прятал",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "прятала",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "прятало",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "прятали",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "прячь",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "прячьте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "прячу",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "прячешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "прячет",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "прячем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "прячете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "прячут",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "птица",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Покрытое перьями теплокровное животное.",
+        "antonyms": [
+          "рыба"
+        ],
+        "cases": {
+          "nom_sing": "пти́ца",
+          "gen_sing": "пти́цы",
+          "dat_sing": "пти́це",
+          "acc_sing": "пти́цу",
+          "ins_sing": "пти́цей",
+          "pre_sing": "пти́це",
+          "nom_plur": "пти́цы",
+          "gen_plur": "птиц",
+          "dat_plur": "пти́цам",
+          "acc_plur": "птиц",
+          "ins_plur": "пти́цами",
+          "pre_plur": "пти́цах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Одушевлённое"
+      }
+    },
+    {
+      "lemma": "пустыня",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Обширная сухая и засушливая территория со скудной растительностью.",
+        "antonyms": [
+          "лес"
+        ],
+        "cases": {
+          "nom_sing": "пусты́ня",
+          "gen_sing": "пусты́ни",
+          "dat_sing": "пусты́не",
+          "acc_sing": "пусты́ню",
+          "ins_sing": "пусты́ней",
+          "pre_sing": "пусты́не",
+          "nom_plur": "пусты́ни",
+          "gen_plur": "пусты́нь",
+          "dat_plur": "пусты́ням",
+          "acc_plur": "пусты́ни",
+          "ins_plur": "пусты́нями",
+          "pre_plur": "пусты́нях"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "путешествовать",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "путешествовать",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "путешествовал",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "путешествовала",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "путешествовало",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "путешествовали",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "путешествуй",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "путешествуйте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "путешествую",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "путешествуешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "путешествует",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "путешествуем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "путешествуете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "путешествуют",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "путь",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Полоса земли или пространство для передвижения.",
+        "antonyms": [
+          "тупик"
+        ],
+        "cases": {
+          "nom_sing": "путь",
+          "gen_sing": "пути́",
+          "dat_sing": "пути́",
+          "acc_sing": "путь",
+          "ins_sing": "путём",
+          "pre_sing": "пути́",
+          "nom_plur": "пути́",
+          "gen_plur": "путе́й",
+          "dat_plur": "путя́м",
+          "acc_plur": "пути́",
+          "ins_plur": "путя́ми",
+          "pre_plur": "путя́х"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Мужской род, но склоняется как существительное III склонения во всех падежах, кроме творительного (путём).",
+        "irregular": true,
+        "declension": "разносклоняемое",
+        "group": "Разносклоняемое",
+        "pattern": "разносклоняемое",
+        "regular": false,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "перевести",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "перевести",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "перевёл",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "перевела",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "перевело",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "перевели",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "переведи",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "переведите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "переведу",
           "features": [
             "V",
             "FUT",
@@ -20359,7 +18067,7 @@
           ]
         },
         {
-          "form": "пойдёшь",
+          "form": "переведёшь",
           "features": [
             "V",
             "FUT",
@@ -20368,7 +18076,7 @@
           ]
         },
         {
-          "form": "он/она пойдёт",
+          "form": "переведёт",
           "features": [
             "V",
             "FUT",
@@ -20377,7 +18085,7 @@
           ]
         },
         {
-          "form": "пойдём",
+          "form": "переведём",
           "features": [
             "V",
             "FUT",
@@ -20386,7 +18094,7 @@
           ]
         },
         {
-          "form": "пойдёте",
+          "form": "переведёте",
           "features": [
             "V",
             "FUT",
@@ -20395,7 +18103,7 @@
           ]
         },
         {
-          "form": "пойдут",
+          "form": "переведут",
           "features": [
             "V",
             "FUT",
@@ -20408,18 +18116,18 @@
       "source_url": "https://cosylanguages.github.io/COSYdata/"
     },
     {
-      "lemma": "прийти",
+      "lemma": "подвести",
       "pos": "V",
       "forms": [
         {
-          "form": "прийти",
+          "form": "подвести",
           "features": [
             "V",
             "NFIN"
           ]
         },
         {
-          "form": "пришёл",
+          "form": "подвёл",
           "features": [
             "V",
             "PST",
@@ -20428,7 +18136,7 @@
           ]
         },
         {
-          "form": "пришла",
+          "form": "подвела",
           "features": [
             "V",
             "PST",
@@ -20437,7 +18145,7 @@
           ]
         },
         {
-          "form": "пришло",
+          "form": "подвело",
           "features": [
             "V",
             "PST",
@@ -20446,7 +18154,7 @@
           ]
         },
         {
-          "form": "пришли",
+          "form": "подвели",
           "features": [
             "V",
             "PST",
@@ -20454,7 +18162,7 @@
           ]
         },
         {
-          "form": "приди",
+          "form": "подведи",
           "features": [
             "V",
             "IMP",
@@ -20463,7 +18171,7 @@
           ]
         },
         {
-          "form": "придите",
+          "form": "подведите",
           "features": [
             "V",
             "IMP",
@@ -20472,7 +18180,7 @@
           ]
         },
         {
-          "form": "приду",
+          "form": "подведу",
           "features": [
             "V",
             "FUT",
@@ -20481,7 +18189,7 @@
           ]
         },
         {
-          "form": "придёшь",
+          "form": "подведёшь",
           "features": [
             "V",
             "FUT",
@@ -20490,7 +18198,7 @@
           ]
         },
         {
-          "form": "он/она придёт",
+          "form": "подведёт",
           "features": [
             "V",
             "FUT",
@@ -20499,7 +18207,7 @@
           ]
         },
         {
-          "form": "придём",
+          "form": "подведём",
           "features": [
             "V",
             "FUT",
@@ -20508,7 +18216,7 @@
           ]
         },
         {
-          "form": "придёте",
+          "form": "подведёте",
           "features": [
             "V",
             "FUT",
@@ -20517,10 +18225,986 @@
           ]
         },
         {
-          "form": "придут",
+          "form": "подведут",
           "features": [
             "V",
             "FUT",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "привести",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "привести",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "привёл",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "привела",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "привело",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "привели",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "приведи",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "приведите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "приведу",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "приведёшь",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "приведёт",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "приведём",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "приведёте",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "приведут",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "произвести",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "произвести",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "произвёл",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "произвела",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "произвело",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "произвели",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "произведи",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "произведите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "произведу",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "произведёшь",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "произведёт",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "произведём",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "произведёте",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "произведут",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "продолжать",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "продолжать",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "продолжал",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "продолжала",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "продолжало",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "продолжали",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "продолжай",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "продолжайте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "продолжаю",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "продолжаешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "продолжает",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "продолжаем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "продолжаете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "продолжают",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "продолжить",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "продолжить",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "продолжил",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "продолжила",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "продолжило",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "продолжили",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "продолжи",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "продолжите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "продолжу",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "продолжишь",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "продолжит",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "продолжим",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "продолжите",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "продолжат",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "поздравлять",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "поздравлять",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "поздравлял",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "поздравляла",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "поздравляло",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "поздравляли",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "поздравляй",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "поздравляйте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "поздравляю",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "поздравляешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "поздравляет",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "поздравляем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "поздравляете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "поздравляют",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "поздравить",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "поздравить",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "поздравил",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "поздравила",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "поздравило",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "поздравили",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "поздравь",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "поздравьте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "поздравлю",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "поздравишь",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "поздравит",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "поздравим",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "поздравите",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "поздравят",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "показаться",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "показаться",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "показался",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "показалась",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "показалось",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "показались",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "покажись",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "покажитесь",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "покажусь",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "покажешься",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "покажется",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "покажемся",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "покажетесь",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "покажутся",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "показываться",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "показываться",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "показывался",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "показывалась",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "показывалось",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "показывались",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "показывайся",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "показывайтесь",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "показываюсь",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "показываешься",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "показывается",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "показываемся",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "показываетесь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "показываются",
+          "features": [
+            "V",
+            "PRS",
             "3",
             "PL"
           ]

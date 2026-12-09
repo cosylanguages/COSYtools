@@ -3,806 +3,6 @@
   "letter": "л",
   "units": [
     {
-      "lemma": "лечить",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "лечить",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "лечил",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "лечила",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "лечило",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "лечили",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "лечи",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "лечите",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "лечу",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "лечишь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она лечит",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "лечим",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "лечите",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "лечат",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "лизать",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "лизать",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "лизал",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "лизала",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "лизало",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "лизали",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "лижи",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "лижите",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "лижу",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "лижешь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она лижет",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "лижем",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "лижете",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "лижут",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "лечить",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "лечить"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "лечить"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "лечить"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "лечить"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "лечить"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "лечить"
-          ]
-        },
-        {
-          "form": "леча",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        },
-        {
-          "form": "лечащий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "леченный",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PST"
-          ]
-        },
-        {
-          "form": "лечив",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "лечивший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "лечимый",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "лампа",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "ламп",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "лампа",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "лампам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "лампами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "лампах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "лампе",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "лампе",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "лампой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "лампу",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "лампы",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "лампы",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "лекарство",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "лекарств",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "лекарства",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "лекарства",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "лекарствам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "лекарствами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "лекарствах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "лекарстве",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "лекарство",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "лекарство",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "лекарством",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "лекарству",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "лизать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "лизать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "лизать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "лизать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "лизать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "лизать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "лизать"
-          ]
-        },
-        {
-          "form": "лижа",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        },
-        {
-          "form": "лижущий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "лизав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "лизавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "лизанный",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PST"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "ложка",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "ложек",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "ложка",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "ложкам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "ложками",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "ложках",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "ложке",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "ложке",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "ложки",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "ложки",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "ложкой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "ложку",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "любопытство",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "любопытств",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "любопытства",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "любопытства",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "любопытствам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "любопытствами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "любопытствах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "любопытстве",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "любопытство",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "любопытство",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "любопытством",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "любопытству",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
       "lemma": "лампа",
       "kind": "nouns",
       "source": "tools/ru/rod-padezhi/data/nouns.json",
@@ -825,229 +25,12 @@
           "ins_plur": "ла́мпами",
           "pre_plur": "ла́мпах"
         },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "лёд",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Замёрзшая вода в твёрдом состоянии.",
-        "antonyms": [
-          "огонь"
-        ],
-        "cases": {
-          "nom_sing": "лёд",
-          "gen_sing": "льда",
-          "dat_sing": "льду",
-          "acc_sing": "лёд",
-          "ins_sing": "льдом",
-          "pre_sing": "льде",
-          "nom_plur": "льды",
-          "gen_plur": "льдов",
-          "dat_plur": "льдам",
-          "acc_plur": "льды",
-          "ins_plur": "льдами",
-          "pre_plur": "льдах"
-        },
-        "grammar_rule": "💡 REMEMBER: Существительное с беглой гласной 'ё' в косых падежах (лёд — льда, льду, льдом).",
-        "irregular": true
-      }
-    },
-    {
-      "lemma": "лекарство",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "A2",
-        "definition": "Средство для лечения болезни.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "лека́рство",
-          "gen_sing": "лека́рства",
-          "dat_sing": "лека́рству",
-          "acc_sing": "лека́рство",
-          "ins_sing": "лека́рством",
-          "pre_sing": "лека́рстве",
-          "nom_plur": "лека́рства",
-          "gen_plur": "лека́рств",
-          "dat_plur": "лека́рствам",
-          "acc_plur": "лека́рства",
-          "ins_plur": "лека́рствами",
-          "pre_plur": "лека́рствах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "лес",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Пространство, заросшее деревьями.",
-        "antonyms": [
-          "поле"
-        ],
-        "cases": {
-          "nom_sing": "лес",
-          "gen_sing": "ле́са",
-          "dat_sing": "ле́су",
-          "acc_sing": "лес",
-          "ins_sing": "ле́сом",
-          "pre_sing": "лесу́",
-          "nom_plur": "леса́",
-          "gen_plur": "лесо́в",
-          "dat_plur": "леса́м",
-          "acc_plur": "леса́",
-          "ins_plur": "леса́ми",
-          "pre_plur": "леса́х"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "лето",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "A1",
-        "definition": "Самое тёплое время года.",
-        "antonyms": [
-          "зима"
-        ],
-        "cases": {
-          "nom_sing": "ле́то",
-          "gen_sing": "ле́та",
-          "dat_sing": "ле́ту",
-          "acc_sing": "ле́то",
-          "ins_sing": "ле́том",
-          "pre_sing": "ле́те",
-          "nom_plur": "ле́та",
-          "gen_plur": "лет",
-          "dat_plur": "ле́там",
-          "acc_plur": "ле́та",
-          "ins_plur": "ле́тами",
-          "pre_plur": "ле́тах"
-        },
-        "grammar_rule": "💡 REMEMBER: Существительные, обозначающие времена года, имеют разный род: весна (ж.р.), лето (ср.р.), осень (ж.р.), зима (ж.р.).",
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "лицо",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "A1",
-        "definition": "Передняя часть головы человека.",
-        "antonyms": [
-          "затылок"
-        ],
-        "cases": {
-          "nom_sing": "лицо́",
-          "gen_sing": "лица́",
-          "dat_sing": "лицу́",
-          "acc_sing": "лицо́",
-          "ins_sing": "лицо́м",
-          "pre_sing": "лице́",
-          "nom_plur": "ли́ца",
-          "gen_plur": "лиц",
-          "dat_plur": "ли́цам",
-          "acc_plur": "ли́ца",
-          "ins_plur": "ли́цами",
-          "pre_plur": "ли́цах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "ложка",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Столовый прибор для жидкой пищи.",
-        "antonyms": "вилка",
-        "cases": {
-          "nom_sing": "ло́жка",
-          "gen_sing": "ло́жки",
-          "dat_sing": "ло́жке",
-          "acc_sing": "ло́жку",
-          "ins_sing": "ло́жкой",
-          "pre_sing": "ло́жке",
-          "nom_plur": "ло́жки",
-          "gen_plur": "ло́жек",
-          "dat_plur": "ло́жкам",
-          "acc_plur": "ло́жки",
-          "ins_plur": "ло́жками",
-          "pre_plur": "ло́жках"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "луна",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Спутник Земли.",
-        "antonyms": [
-          "солнце"
-        ],
-        "cases": {
-          "nom_sing": "луна́",
-          "gen_sing": "луны́",
-          "dat_sing": "луне́",
-          "acc_sing": "луну́",
-          "ins_sing": "луно́й",
-          "pre_sing": "луне́",
-          "nom_plur": "лу́ны",
-          "gen_plur": "лун",
-          "dat_plur": "лу́нам",
-          "acc_plur": "лу́ны",
-          "ins_plur": "лу́нами",
-          "pre_plur": "лу́нах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "любопытство",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "A1",
-        "definition": "Стремление узнать что-то новое.",
-        "antonyms": [
-          "безразличие"
-        ],
-        "cases": {
-          "nom_sing": "любопы́тство",
-          "gen_sing": "любопы́тства",
-          "dat_sing": "любопы́тству",
-          "acc_sing": "любопы́тство",
-          "ins_sing": "любопы́тством",
-          "pre_sing": "любопы́тстве",
-          "nom_plur": "любопы́тства",
-          "gen_plur": "любопы́тств",
-          "dat_plur": "любопы́тствам",
-          "acc_plur": "любопы́тства",
-          "ins_plur": "любопы́тствами",
-          "pre_plur": "любопы́тствах"
-        },
-        "irregular": false
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
       }
     },
     {
@@ -1133,7 +116,7 @@
           ]
         },
         {
-          "form": "он/она лежит",
+          "form": "лежит",
           "features": [
             "V",
             "PRS",
@@ -1171,6 +154,70 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "лекарство",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "A2",
+        "definition": "Средство для лечения болезни.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "лека́рство",
+          "gen_sing": "лека́рства",
+          "dat_sing": "лека́рству",
+          "acc_sing": "лека́рство",
+          "ins_sing": "лека́рством",
+          "pre_sing": "лека́рстве",
+          "nom_plur": "лека́рства",
+          "gen_plur": "лека́рств",
+          "dat_plur": "лека́рствам",
+          "acc_plur": "лека́рства",
+          "ins_plur": "лека́рствами",
+          "pre_plur": "лека́рствах"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "лес",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Пространство, заросшее деревьями.",
+        "antonyms": [
+          "поле"
+        ],
+        "cases": {
+          "nom_sing": "лес",
+          "gen_sing": "ле́са",
+          "dat_sing": "ле́су",
+          "acc_sing": "лес",
+          "ins_sing": "ле́сом",
+          "pre_sing": "лесу́",
+          "nom_plur": "леса́",
+          "gen_plur": "лесо́в",
+          "dat_plur": "леса́м",
+          "acc_plur": "леса́",
+          "ins_plur": "леса́ми",
+          "pre_plur": "леса́х"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "летать",
@@ -1255,7 +302,7 @@
           ]
         },
         {
-          "form": "он/она летает",
+          "form": "летает",
           "features": [
             "V",
             "PRS",
@@ -1283,6 +330,162 @@
         },
         {
           "form": "летают",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "лето",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "A1",
+        "definition": "Самое тёплое время года.",
+        "antonyms": [
+          "зима"
+        ],
+        "cases": {
+          "nom_sing": "ле́то",
+          "gen_sing": "ле́та",
+          "dat_sing": "ле́ту",
+          "acc_sing": "ле́то",
+          "ins_sing": "ле́том",
+          "pre_sing": "ле́те",
+          "nom_plur": "лета́",
+          "gen_plur": "лет",
+          "dat_plur": "лета́м",
+          "acc_plur": "лета́",
+          "ins_plur": "лета́ми",
+          "pre_plur": "лета́х"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Существительные, обозначающие времена года, имеют разный род: весна (ж.р.), лето (ср.р.), осень (ж.р.), зима (ж.р.).",
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "лечить",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "лечить",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "лечил",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "лечила",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "лечило",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "лечили",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "лечи",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "лечите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "лечу",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "лечишь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "лечит",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "лечим",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "лечите",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "лечат",
           "features": [
             "V",
             "PRS",
@@ -1377,7 +580,7 @@
           ]
         },
         {
-          "form": "он/она ляжет",
+          "form": "ляжет",
           "features": [
             "V",
             "FUT",
@@ -1415,6 +618,161 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "лизать",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "лизать",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "лизал",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "лизала",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "лизало",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "лизали",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "лижи",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "лижите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "лижу",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "лижешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "лижет",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "лижем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "лижете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "лижут",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "лицо",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "A1",
+        "definition": "Передняя часть головы человека.",
+        "antonyms": [
+          "затылок"
+        ],
+        "cases": {
+          "nom_sing": "лицо́",
+          "gen_sing": "лица́",
+          "dat_sing": "лицу́",
+          "acc_sing": "лицо́",
+          "ins_sing": "лицо́м",
+          "pre_sing": "лице́",
+          "nom_plur": "ли́ца",
+          "gen_plur": "лиц",
+          "dat_plur": "ли́цам",
+          "acc_plur": "ли́ца",
+          "ins_plur": "ли́цами",
+          "pre_plur": "ли́цах"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "ложиться",
@@ -1499,7 +857,7 @@
           ]
         },
         {
-          "form": "он/она ложится",
+          "form": "ложится",
           "features": [
             "V",
             "PRS",
@@ -1537,6 +895,39 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "ложка",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Столовый прибор для жидкой пищи.",
+        "antonyms": [
+          "вилка"
+        ],
+        "cases": {
+          "nom_sing": "ло́жка",
+          "gen_sing": "ло́жки",
+          "dat_sing": "ло́жке",
+          "acc_sing": "ло́жку",
+          "ins_sing": "ло́жкой",
+          "pre_sing": "ло́жке",
+          "nom_plur": "ло́жки",
+          "gen_plur": "ло́жек",
+          "dat_plur": "ло́жкам",
+          "acc_plur": "ло́жки",
+          "ins_plur": "ло́жками",
+          "pre_plur": "ло́жках"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "ломать",
@@ -1621,7 +1012,7 @@
           ]
         },
         {
-          "form": "он/она ломает",
+          "form": "ломает",
           "features": [
             "V",
             "PRS",
@@ -1659,6 +1050,39 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "луна",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Спутник Земли.",
+        "antonyms": [
+          "солнце"
+        ],
+        "cases": {
+          "nom_sing": "луна́",
+          "gen_sing": "луны́",
+          "dat_sing": "луне́",
+          "acc_sing": "луну́",
+          "ins_sing": "луно́й",
+          "pre_sing": "луне́",
+          "nom_plur": "лу́ны",
+          "gen_plur": "лун",
+          "dat_plur": "лу́нам",
+          "acc_plur": "лу́ны",
+          "ins_plur": "лу́нами",
+          "pre_plur": "лу́нах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "любить",
@@ -1743,7 +1167,7 @@
           ]
         },
         {
-          "form": "он/она любит",
+          "form": "любит",
           "features": [
             "V",
             "PRS",
@@ -1781,6 +1205,75 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "любопытство",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "A1",
+        "definition": "Стремление узнать что-то новое.",
+        "antonyms": [
+          "безразличие"
+        ],
+        "cases": {
+          "nom_sing": "любопы́тство",
+          "gen_sing": "любопы́тства",
+          "dat_sing": "любопы́тству",
+          "acc_sing": "любопы́тство",
+          "ins_sing": "любопы́тством",
+          "pre_sing": "любопы́тстве",
+          "nom_plur": "—",
+          "gen_plur": "—",
+          "dat_plur": "—",
+          "acc_plur": "—",
+          "ins_plur": "—",
+          "pre_plur": "—"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое",
+        "singularOnly": true,
+        "grammar_rule": "Абстрактное существительное — только единственное число."
+      }
+    },
+    {
+      "lemma": "лёд",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Замёрзшая вода в твёрдом состоянии.",
+        "antonyms": [
+          "огонь"
+        ],
+        "cases": {
+          "nom_sing": "лёд",
+          "gen_sing": "льда",
+          "dat_sing": "льду",
+          "acc_sing": "лёд",
+          "ins_sing": "льдом",
+          "pre_sing": "льде",
+          "nom_plur": "льды",
+          "gen_plur": "льдов",
+          "dat_plur": "льдам",
+          "acc_plur": "льды",
+          "ins_plur": "льда́ми",
+          "pre_plur": "льдах"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное с беглой гласной 'ё' в косых падежах (лёд — льда, льду, льдом).",
+        "irregular": true,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "беглая гласная",
+        "regular": false,
+        "animacy": "Неодушевлённое"
+      }
     }
   ]
 }

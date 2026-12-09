@@ -3,6 +3,39 @@
   "letter": "т",
   "units": [
     {
+      "lemma": "такси",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "A1",
+        "definition": "Автомобиль с оплатой по счетчику.",
+        "antonyms": [
+          "метро"
+        ],
+        "cases": {
+          "nom_sing": "такси́",
+          "gen_sing": "такси́",
+          "dat_sing": "такси́",
+          "acc_sing": "такси́",
+          "ins_sing": "такси́",
+          "pre_sing": "такси́",
+          "nom_plur": "такси́",
+          "gen_plur": "такси́",
+          "dat_plur": "такси́",
+          "acc_plur": "такси́",
+          "ins_plur": "такси́",
+          "pre_plur": "такси́"
+        },
+        "irregular": true,
+        "declension": "несклоняемое",
+        "group": "Несклоняемое",
+        "pattern": "несклоняемое",
+        "regular": false,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
       "lemma": "танцевать",
       "pos": "V",
       "forms": [
@@ -85,7 +118,7 @@
           ]
         },
         {
-          "form": "он/она танцует",
+          "form": "танцует",
           "features": [
             "V",
             "PRS",
@@ -125,1546 +158,6 @@
       "source_url": "https://cosylanguages.github.io/COSYdata/"
     },
     {
-      "lemma": "танцевать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "танцевать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "танцевать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "танцевать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "танцевать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "танцевать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "танцевать"
-          ]
-        },
-        {
-          "form": "танцевав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "танцевавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "танцованный",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PST"
-          ]
-        },
-        {
-          "form": "танцуемый",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PRS"
-          ]
-        },
-        {
-          "form": "танцующий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "танцуя",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "тарелка",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "тарелка",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "тарелкам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "тарелками",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "тарелках",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "тарелке",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "тарелке",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "тарелки",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "тарелки",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "тарелкой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "тарелку",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "тарелок",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "театр",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "театр",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "театр",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "театра",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "театрам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "театрами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "театрах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "театре",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "театров",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "театром",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "театру",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "театры",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "текст",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "текст",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "текст",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "текста",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "текстам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "текстами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "текстах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "тексте",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "текстов",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "текстом",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "тексту",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "тексты",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "телефон",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "телефон",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "телефон",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "телефона",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "телефонам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "телефонами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "телефонах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "телефоне",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "телефонов",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "телефоном",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "телефону",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "телефоны",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "температура",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "температур",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "температура",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "температурам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "температурами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "температурах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "температуре",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "температуре",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "температурой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "температуру",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "температуры",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "температуры",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "терпение",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "терпение",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "терпение",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "терпением",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "терпении",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "терпений",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "терпению",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "терпения",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "терпения",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "терпениям",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "терпениями",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "терпениях",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "тетрадь",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "тетрадей",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "тетради",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "тетради",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "тетради",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "тетради",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "тетрадь",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "тетрадь",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "тетрадью",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "тетрадям",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "тетрадями",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "тетрадях",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "теория",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "великого",
-          "features": [
-            "объединения"
-          ]
-        },
-        {
-          "form": "вероятности",
-          "features": [
-            "теорией"
-          ]
-        },
-        {
-          "form": "вероятности",
-          "features": [
-            "теории"
-          ]
-        },
-        {
-          "form": "вероятности",
-          "features": [
-            "теорий"
-          ]
-        },
-        {
-          "form": "вероятности",
-          "features": [
-            "теорию"
-          ]
-        },
-        {
-          "form": "вероятности",
-          "features": [
-            "теория"
-          ]
-        },
-        {
-          "form": "вероятности",
-          "features": [
-            "теориям"
-          ]
-        },
-        {
-          "form": "вероятности",
-          "features": [
-            "теориями"
-          ]
-        },
-        {
-          "form": "вероятности",
-          "features": [
-            "теориях"
-          ]
-        },
-        {
-          "form": "заговора",
-          "features": [
-            "теорией"
-          ]
-        },
-        {
-          "form": "заговора",
-          "features": [
-            "теории"
-          ]
-        },
-        {
-          "form": "заговора",
-          "features": [
-            "теорий"
-          ]
-        },
-        {
-          "form": "заговора",
-          "features": [
-            "теорию"
-          ]
-        },
-        {
-          "form": "заговора",
-          "features": [
-            "теория"
-          ]
-        },
-        {
-          "form": "заговора",
-          "features": [
-            "теориям"
-          ]
-        },
-        {
-          "form": "заговора",
-          "features": [
-            "теориями"
-          ]
-        },
-        {
-          "form": "заговора",
-          "features": [
-            "теориях"
-          ]
-        },
-        {
-          "form": "множеств",
-          "features": [
-            "теорией"
-          ]
-        },
-        {
-          "form": "множеств",
-          "features": [
-            "теории"
-          ]
-        },
-        {
-          "form": "множеств",
-          "features": [
-            "теорий"
-          ]
-        },
-        {
-          "form": "множеств",
-          "features": [
-            "теорию"
-          ]
-        },
-        {
-          "form": "множеств",
-          "features": [
-            "теориями"
-          ]
-        },
-        {
-          "form": "множеств",
-          "features": [
-            "теориям"
-          ]
-        },
-        {
-          "form": "множеств",
-          "features": [
-            "теория"
-          ]
-        },
-        {
-          "form": "множеств",
-          "features": [
-            "теориях"
-          ]
-        },
-        {
-          "form": "относительности",
-          "features": [
-            "теорией"
-          ]
-        },
-        {
-          "form": "относительности",
-          "features": [
-            "теории"
-          ]
-        },
-        {
-          "form": "относительности",
-          "features": [
-            "теорий"
-          ]
-        },
-        {
-          "form": "относительности",
-          "features": [
-            "теорию"
-          ]
-        },
-        {
-          "form": "относительности",
-          "features": [
-            "теориями"
-          ]
-        },
-        {
-          "form": "относительности",
-          "features": [
-            "теориям"
-          ]
-        },
-        {
-          "form": "относительности",
-          "features": [
-            "теория"
-          ]
-        },
-        {
-          "form": "относительности",
-          "features": [
-            "теориях"
-          ]
-        },
-        {
-          "form": "хаоса",
-          "features": [
-            "теорией"
-          ]
-        },
-        {
-          "form": "хаоса",
-          "features": [
-            "теории"
-          ]
-        },
-        {
-          "form": "хаоса",
-          "features": [
-            "теорий"
-          ]
-        },
-        {
-          "form": "хаоса",
-          "features": [
-            "теорию"
-          ]
-        },
-        {
-          "form": "хаоса",
-          "features": [
-            "теориями"
-          ]
-        },
-        {
-          "form": "хаоса",
-          "features": [
-            "теориям"
-          ]
-        },
-        {
-          "form": "хаоса",
-          "features": [
-            "теория"
-          ]
-        },
-        {
-          "form": "хаоса",
-          "features": [
-            "теориях"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "троюродный",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "брат",
-          "features": [
-            "троюродного"
-          ]
-        },
-        {
-          "form": "брат",
-          "features": [
-            "троюродном"
-          ]
-        },
-        {
-          "form": "брат",
-          "features": [
-            "троюродному"
-          ]
-        },
-        {
-          "form": "брат",
-          "features": [
-            "троюродные"
-          ]
-        },
-        {
-          "form": "брат",
-          "features": [
-            "троюродный"
-          ]
-        },
-        {
-          "form": "брат",
-          "features": [
-            "троюродным"
-          ]
-        },
-        {
-          "form": "брат",
-          "features": [
-            "троюродными"
-          ]
-        },
-        {
-          "form": "брат",
-          "features": [
-            "троюродных"
-          ]
-        },
-        {
-          "form": "внук",
-          "features": [
-            "троюродного"
-          ]
-        },
-        {
-          "form": "внук",
-          "features": [
-            "троюродном"
-          ]
-        },
-        {
-          "form": "внук",
-          "features": [
-            "троюродному"
-          ]
-        },
-        {
-          "form": "внук",
-          "features": [
-            "троюродные"
-          ]
-        },
-        {
-          "form": "внук",
-          "features": [
-            "троюродный"
-          ]
-        },
-        {
-          "form": "внук",
-          "features": [
-            "троюродным"
-          ]
-        },
-        {
-          "form": "внук",
-          "features": [
-            "троюродными"
-          ]
-        },
-        {
-          "form": "внук",
-          "features": [
-            "троюродных"
-          ]
-        },
-        {
-          "form": "дядя",
-          "features": [
-            "троюродного"
-          ]
-        },
-        {
-          "form": "дядя",
-          "features": [
-            "троюродном"
-          ]
-        },
-        {
-          "form": "дядя",
-          "features": [
-            "троюродному"
-          ]
-        },
-        {
-          "form": "дядя",
-          "features": [
-            "троюродные"
-          ]
-        },
-        {
-          "form": "дядя",
-          "features": [
-            "троюродный"
-          ]
-        },
-        {
-          "form": "дядя",
-          "features": [
-            "троюродным"
-          ]
-        },
-        {
-          "form": "дядя",
-          "features": [
-            "троюродными"
-          ]
-        },
-        {
-          "form": "дядя",
-          "features": [
-            "троюродных"
-          ]
-        },
-        {
-          "form": "племянник",
-          "features": [
-            "троюродного"
-          ]
-        },
-        {
-          "form": "племянник",
-          "features": [
-            "троюродном"
-          ]
-        },
-        {
-          "form": "племянник",
-          "features": [
-            "троюродному"
-          ]
-        },
-        {
-          "form": "племянник",
-          "features": [
-            "троюродные"
-          ]
-        },
-        {
-          "form": "племянник",
-          "features": [
-            "троюродный"
-          ]
-        },
-        {
-          "form": "племянник",
-          "features": [
-            "троюродными"
-          ]
-        },
-        {
-          "form": "племянник",
-          "features": [
-            "троюродным"
-          ]
-        },
-        {
-          "form": "племянник",
-          "features": [
-            "троюродных"
-          ]
-        },
-        {
-          "form": "правнук",
-          "features": [
-            "троюродного"
-          ]
-        },
-        {
-          "form": "правнук",
-          "features": [
-            "троюродном"
-          ]
-        },
-        {
-          "form": "правнук",
-          "features": [
-            "троюродному"
-          ]
-        },
-        {
-          "form": "правнук",
-          "features": [
-            "троюродные"
-          ]
-        },
-        {
-          "form": "правнук",
-          "features": [
-            "троюродный"
-          ]
-        },
-        {
-          "form": "правнук",
-          "features": [
-            "троюродными"
-          ]
-        },
-        {
-          "form": "правнук",
-          "features": [
-            "троюродным"
-          ]
-        },
-        {
-          "form": "правнук",
-          "features": [
-            "троюродных"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "туз",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "бубен",
-          "features": [
-            "туза"
-          ]
-        },
-        {
-          "form": "бубен",
-          "features": [
-            "тузам"
-          ]
-        },
-        {
-          "form": "бубен",
-          "features": [
-            "тузами"
-          ]
-        },
-        {
-          "form": "бубен",
-          "features": [
-            "тузах"
-          ]
-        },
-        {
-          "form": "бубен",
-          "features": [
-            "туз"
-          ]
-        },
-        {
-          "form": "бубен",
-          "features": [
-            "тузе"
-          ]
-        },
-        {
-          "form": "бубен",
-          "features": [
-            "тузов"
-          ]
-        },
-        {
-          "form": "бубен",
-          "features": [
-            "тузом"
-          ]
-        },
-        {
-          "form": "бубен",
-          "features": [
-            "тузу"
-          ]
-        },
-        {
-          "form": "бубен",
-          "features": [
-            "тузы"
-          ]
-        },
-        {
-          "form": "пик",
-          "features": [
-            "тузами"
-          ]
-        },
-        {
-          "form": "пик",
-          "features": [
-            "тузам"
-          ]
-        },
-        {
-          "form": "пик",
-          "features": [
-            "туза"
-          ]
-        },
-        {
-          "form": "пик",
-          "features": [
-            "тузах"
-          ]
-        },
-        {
-          "form": "пик",
-          "features": [
-            "тузе"
-          ]
-        },
-        {
-          "form": "пик",
-          "features": [
-            "тузов"
-          ]
-        },
-        {
-          "form": "пик",
-          "features": [
-            "тузом"
-          ]
-        },
-        {
-          "form": "пик",
-          "features": [
-            "туз"
-          ]
-        },
-        {
-          "form": "пик",
-          "features": [
-            "тузу"
-          ]
-        },
-        {
-          "form": "пик",
-          "features": [
-            "тузы"
-          ]
-        },
-        {
-          "form": "треф",
-          "features": [
-            "тузами"
-          ]
-        },
-        {
-          "form": "треф",
-          "features": [
-            "тузам"
-          ]
-        },
-        {
-          "form": "треф",
-          "features": [
-            "туза"
-          ]
-        },
-        {
-          "form": "треф",
-          "features": [
-            "тузах"
-          ]
-        },
-        {
-          "form": "треф",
-          "features": [
-            "тузе"
-          ]
-        },
-        {
-          "form": "треф",
-          "features": [
-            "тузов"
-          ]
-        },
-        {
-          "form": "треф",
-          "features": [
-            "тузом"
-          ]
-        },
-        {
-          "form": "треф",
-          "features": [
-            "туз"
-          ]
-        },
-        {
-          "form": "треф",
-          "features": [
-            "тузу"
-          ]
-        },
-        {
-          "form": "треф",
-          "features": [
-            "тузы"
-          ]
-        },
-        {
-          "form": "червей",
-          "features": [
-            "тузами"
-          ]
-        },
-        {
-          "form": "червей",
-          "features": [
-            "тузам"
-          ]
-        },
-        {
-          "form": "червей",
-          "features": [
-            "тузах"
-          ]
-        },
-        {
-          "form": "червей",
-          "features": [
-            "туза"
-          ]
-        },
-        {
-          "form": "червей",
-          "features": [
-            "тузе"
-          ]
-        },
-        {
-          "form": "червей",
-          "features": [
-            "тузов"
-          ]
-        },
-        {
-          "form": "червей",
-          "features": [
-            "тузом"
-          ]
-        },
-        {
-          "form": "червей",
-          "features": [
-            "тузу"
-          ]
-        },
-        {
-          "form": "червей",
-          "features": [
-            "туз"
-          ]
-        },
-        {
-          "form": "червей",
-          "features": [
-            "тузы"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "такси",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "A1",
-        "definition": "Автомобиль с оплатой по счетчику.",
-        "antonyms": [
-          "метро"
-        ],
-        "cases": {
-          "nom_sing": "такси́",
-          "gen_sing": "такси́",
-          "dat_sing": "такси́",
-          "acc_sing": "такси́",
-          "ins_sing": "такси́",
-          "pre_sing": "такси́",
-          "nom_plur": "такси́",
-          "gen_plur": "такси́",
-          "dat_plur": "такси́",
-          "acc_plur": "такси́",
-          "ins_plur": "такси́",
-          "pre_plur": "такси́"
-        },
-        "irregular": true
-      }
-    },
-    {
       "lemma": "тарелка",
       "kind": "nouns",
       "source": "tools/ru/rod-padezhi/data/nouns.json",
@@ -1689,7 +182,12 @@
           "ins_plur": "таре́лками",
           "pre_plur": "таре́лках"
         },
-        "irregular": false
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
       }
     },
     {
@@ -1717,7 +215,12 @@
           "ins_plur": "теа́трами",
           "pre_plur": "теа́трах"
         },
-        "irregular": false
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
       }
     },
     {
@@ -1745,7 +248,12 @@
           "ins_plur": "те́кстами",
           "pre_plur": "те́кстах"
         },
-        "irregular": false
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
       }
     },
     {
@@ -1773,7 +281,12 @@
           "ins_plur": "телефо́нами",
           "pre_plur": "телефо́нах"
         },
-        "irregular": false
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
       }
     },
     {
@@ -1799,7 +312,12 @@
           "ins_plur": "температу́рами",
           "pre_plur": "температу́рах"
         },
-        "irregular": false
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
       }
     },
     {
@@ -1814,20 +332,27 @@
           "холод"
         ],
         "cases": {
-          "nom_sing": "тепло",
-          "gen_sing": "тепла",
-          "dat_sing": "теплу",
-          "acc_sing": "тепло",
-          "ins_sing": "теплом",
-          "pre_sing": "тепле",
-          "nom_plur": "тепла",
-          "gen_plur": "тепл",
-          "dat_plur": "теплам",
-          "acc_plur": "тепла",
-          "ins_plur": "теплами",
-          "pre_plur": "теплах"
+          "nom_sing": "тепло́",
+          "gen_sing": "тепла́",
+          "dat_sing": "теплу́",
+          "acc_sing": "тепло́",
+          "ins_sing": "тепло́м",
+          "pre_sing": "тепле́",
+          "nom_plur": "—",
+          "gen_plur": "—",
+          "dat_plur": "—",
+          "acc_plur": "—",
+          "ins_plur": "—",
+          "pre_plur": "—"
         },
-        "irregular": false
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое",
+        "singularOnly": true,
+        "grammar_rule": "Абстрактное существительное — только единственное число."
       }
     },
     {
@@ -1848,124 +373,21 @@
           "acc_sing": "терпе́ние",
           "ins_sing": "терпе́нием",
           "pre_sing": "терпе́нии",
-          "nom_plur": "терпе́ния",
-          "gen_plur": "терпе́ний",
-          "dat_plur": "терпе́ниям",
-          "acc_plur": "терпе́ния",
-          "ins_plur": "терпе́ниями",
-          "pre_plur": "терпе́ниях"
+          "nom_plur": "—",
+          "gen_plur": "—",
+          "dat_plur": "—",
+          "acc_plur": "—",
+          "ins_plur": "—",
+          "pre_plur": "—"
         },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "тетрадь",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Сшитые листы бумаги для записей.",
-        "antonyms": [
-          "книга"
-        ],
-        "cases": {
-          "nom_sing": "тетра́дь",
-          "gen_sing": "тетра́ди",
-          "dat_sing": "тетра́ди",
-          "acc_sing": "тетра́дь",
-          "ins_sing": "тетра́дью",
-          "pre_sing": "тетра́ди",
-          "nom_plur": "тетра́ди",
-          "gen_plur": "тетра́дей",
-          "dat_plur": "тетра́дям",
-          "acc_plur": "тетра́ди",
-          "ins_plur": "тетра́дями",
-          "pre_plur": "тетра́дях"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "тетя",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Сестра отца или матери.",
-        "antonyms": [
-          "дядя"
-        ],
-        "cases": {
-          "nom_sing": "тетя",
-          "gen_sing": "тети",
-          "dat_sing": "тете",
-          "acc_sing": "тетю",
-          "ins_sing": "тетей",
-          "pre_sing": "тете",
-          "nom_plur": "тети",
-          "gen_plur": "тетей",
-          "dat_plur": "тетям",
-          "acc_plur": "тетей",
-          "ins_plur": "тетями",
-          "pre_plur": "тетях"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "туман",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Скопление мелких капель воды в воздухе у поверхности земли.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "тума́н",
-          "gen_sing": "тума́на",
-          "dat_sing": "тума́ну",
-          "acc_sing": "тума́н",
-          "ins_sing": "тума́ном",
-          "pre_sing": "тума́не",
-          "nom_plur": "тума́ны",
-          "gen_plur": "тума́нов",
-          "dat_plur": "тума́нам",
-          "acc_plur": "тума́ны",
-          "ins_plur": "тума́нами",
-          "pre_plur": "тума́нах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "тьма",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Отсутствие света.",
-        "antonyms": [
-          "свет"
-        ],
-        "cases": {
-          "nom_sing": "тьма",
-          "gen_sing": "тьмы",
-          "dat_sing": "тьме",
-          "acc_sing": "тьму",
-          "ins_sing": "тьмой",
-          "pre_sing": "тьме",
-          "nom_plur": "тьмы",
-          "gen_plur": "тем",
-          "dat_plur": "тьмам",
-          "acc_plur": "тьмы",
-          "ins_plur": "тьмами",
-          "pre_plur": "тьмах"
-        },
-        "irregular": false
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое",
+        "singularOnly": true,
+        "grammar_rule": "Абстрактное существительное — только единственное число."
       }
     },
     {
@@ -2051,7 +473,7 @@
           ]
         },
         {
-          "form": "он/она теряет",
+          "form": "теряет",
           "features": [
             "V",
             "PRS",
@@ -2079,6 +501,194 @@
         },
         {
           "form": "теряют",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "тетрадь",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Сшитые листы бумаги для записей.",
+        "antonyms": [
+          "книга"
+        ],
+        "cases": {
+          "nom_sing": "тетра́дь",
+          "gen_sing": "тетра́ди",
+          "dat_sing": "тетра́ди",
+          "acc_sing": "тетра́дь",
+          "ins_sing": "тетра́дью",
+          "pre_sing": "тетра́ди",
+          "nom_plur": "тетра́ди",
+          "gen_plur": "тетра́дей",
+          "dat_plur": "тетра́дям",
+          "acc_plur": "тетра́ди",
+          "ins_plur": "тетра́дями",
+          "pre_plur": "тетра́дях"
+        },
+        "irregular": false,
+        "declension": "3-е",
+        "group": "3-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "тетя",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Сестра отца или матери.",
+        "antonyms": [
+          "дядя"
+        ],
+        "cases": {
+          "nom_sing": "тётя",
+          "gen_sing": "тёти",
+          "dat_sing": "тёте",
+          "acc_sing": "тётю",
+          "ins_sing": "тётей",
+          "pre_sing": "тёте",
+          "nom_plur": "тёти",
+          "gen_plur": "тётей",
+          "dat_plur": "тётям",
+          "acc_plur": "тётей",
+          "ins_plur": "тётями",
+          "pre_plur": "тётях"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Одушевлённое"
+      }
+    },
+    {
+      "lemma": "тратить",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "тратить",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "тратил",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "тратила",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "тратило",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "тратили",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "трать",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "тратьте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "трачу",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "тратишь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "тратит",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "тратим",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "тратите",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "тратят",
           "features": [
             "V",
             "PRS",
@@ -2173,7 +783,7 @@
           ]
         },
         {
-          "form": "он/она требует",
+          "form": "требует",
           "features": [
             "V",
             "PRS",
@@ -2213,126 +823,70 @@
       "source_url": "https://cosylanguages.github.io/COSYdata/"
     },
     {
-      "lemma": "тратить",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "тратить",
-          "features": [
-            "V",
-            "NFIN"
-          ]
+      "lemma": "туман",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Скопление мелких капель воды в воздухе у поверхности земли.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "тума́н",
+          "gen_sing": "тума́на",
+          "dat_sing": "тума́ну",
+          "acc_sing": "тума́н",
+          "ins_sing": "тума́ном",
+          "pre_sing": "тума́не",
+          "nom_plur": "тума́ны",
+          "gen_plur": "тума́нов",
+          "dat_plur": "тума́нам",
+          "acc_plur": "тума́ны",
+          "ins_plur": "тума́нами",
+          "pre_plur": "тума́нах"
         },
-        {
-          "form": "тратил",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "тьма",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Отсутствие света.",
+        "antonyms": [
+          "свет"
+        ],
+        "cases": {
+          "nom_sing": "тьма",
+          "gen_sing": "тьмы",
+          "dat_sing": "тьме",
+          "acc_sing": "тьму",
+          "ins_sing": "тьмой",
+          "pre_sing": "тьме",
+          "nom_plur": "—",
+          "gen_plur": "—",
+          "dat_plur": "—",
+          "acc_plur": "—",
+          "ins_plur": "—",
+          "pre_plur": "—"
         },
-        {
-          "form": "тратила",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "тратило",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "тратили",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "трать",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "тратьте",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "трачу",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "тратишь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она тратит",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "тратим",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "тратите",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "тратят",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое",
+        "singularOnly": true,
+        "grammar_rule": "В значении «отсутствие света» — только единственное число."
+      }
     }
   ]
 }

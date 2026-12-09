@@ -19,7 +19,36 @@ OUT = SRC
 
 ACCENTS = ('\u0300', '\u0301')
 VOWELS = set('аеёиоуыэюя')
-RENAME = {'поити': 'пойти', 'выити': 'выйти', 'наити': 'найти', 'приити': 'прийти'}
+RENAME = {
+    'поити': 'пойти', 'выити': 'выйти', 'наити': 'найти', 'приити': 'прийти',
+    'кататься на лыжах': 'кататься',
+    'покататься на лыжах': 'покататься',
+    'провести переговоры': 'провести',
+}
+# Phrase-like entries are not separate vocabulary units; the head verb is kept.
+DROP = {'вести переговоры', 'чувствовать себя', 'работать над'}
+MIXED = {'хотеть', 'захотеть', 'бежать', 'побежать'}
+SPECIAL = {'есть', 'съесть', 'дать', 'отдать', 'продать', 'быть'}
+CONJ_LABEL = {
+    'I': 'I спряжение',
+    'II': 'II спряжение',
+    'разноспрягаемое': 'Разноспрягаемое',
+    'особое': 'Особое спряжение',
+}
+META_OVERRIDE = {
+    'кататься': {
+        'definition': 'Двигаться на лыжах, коньках или санках.',
+        'usage_hint': 'на + предложный падеж (на чём?)',
+    },
+    'покататься': {
+        'definition': 'Провести некоторое время, катаясь.',
+        'usage_hint': 'на + предложный падеж (на чём?)',
+    },
+    'провести': {
+        'definition': 'Осуществить, выполнить; провести время.',
+        'usage_hint': '+ винительный падеж (что?)',
+    },
+}
 
 # Past-tense stress that the general infinitive-anchor rule cannot predict.
 FULL_PAST_OVERRIDE = {
@@ -44,6 +73,7 @@ ENDING_STRESS = {
 # Imperative stress that neither the infinitive anchor nor the accent dictionary
 # resolves reliably (homographs such as по́беги / побеги́).
 IMPERATIVE_OVERRIDE = {
+    'догнать': ('догони́', 'догони́те'),
     'класть': ('клади́', 'клади́те'),
     'печь': ('пеки́', 'пеки́те'),
     'беречь': ('береги́', 'береги́те'),
@@ -73,6 +103,24 @@ IMPERATIVE_OVERRIDE = {
     'посмеяться': ('посме́йся', 'посме́йтесь'),
     'ехать': ('поезжа́й', 'поезжа́йте'),
 }
+
+# These verbs really do stress the 2nd person plural differently from the 2nd singular.
+SECOND_PLURAL_STRESS_EXCEPTIONS = {'дать', 'есть', 'съесть', 'продать', 'отдать', 'хотеть', 'захотеть'}
+
+
+def align_second_plural(forms, lemma):
+    """Use the 2sg stress for the 2pl finite form; the accent dictionary resolves
+    homographs such as посмотри́те (imperative) instead of посмо́трите (future)."""
+    if lemma in SECOND_PLURAL_STRESS_EXCEPTIONS or not forms or len(forms) < 5:
+        return forms
+    second, plural = strip_pronoun(forms[1]), strip_pronoun(forms[4])
+    if not second or not plural or 'ё' in plural.lower():
+        return forms
+    got = transfer(second, plural)
+    if got:
+        forms[4] = 'вы ' + got
+    return forms
+
 
 # Perfective futures whose pymorphy3 paradigm is non-standard (стелить is I).
 FUTURE_OVERRIDE = {
@@ -203,6 +251,30 @@ def strip_tail(form, t):
 
 def strip_pronoun(form):
     return re.sub(r'^(я|ты|он/она́|он/она|он|она́|она|оно́|оно|мы|вы|они́|они)\s+', '', form.strip())
+
+
+def normalize_pair(pair):
+    if not pair:
+        return pair
+    return strip_accents(pair.split(' ', 1)[0])
+
+
+def conjugation_of(lemma, tenses, t, aspect):
+    if lemma in MIXED:
+        return 'разноспрягаемое'
+    if lemma in SPECIAL:
+        return 'особое'
+    forms = tenses.get('pres') if aspect == 'НСВ' else tenses.get('fut')
+    if not forms or len(forms) < 2:
+        return 'особое'
+    second = strip_pronoun(strip_tail(strip_accents(forms[1]), t)).strip()
+    if second.endswith(('ся', 'сь')):
+        second = second[:-2]
+    if second.endswith('ишь'):
+        return 'II'
+    if second.endswith(('ешь', 'ёшь')):
+        return 'I'
+    return 'особое'
 
 
 def verb_parse(lemma, perf):
@@ -375,9 +447,8 @@ def dump_json(path, data):
 
 def write_derived(data):
     base = os.path.dirname(OUT)
-    special = {'есть', 'хотеть', 'дышать', 'гнать', 'стелить', 'брить', 'бежать', 'быть'}
-    irr = {k: v for k, v in data.items() if v.get('irregular') or k in special}
-    second = {k: v for k, v in data.items() if k not in irr and v['group'].startswith('II спряжение')}
+    irr = {k: v for k, v in data.items() if v.get('irregular')}
+    second = {k: v for k, v in data.items() if k not in irr and v.get('conjugation') == 'II'}
     first = {k: v for k, v in data.items() if k not in irr and k not in second}
     dump_json(os.path.join(base, 'by-group', 'irregular.json'), irr)
     dump_json(os.path.join(base, 'by-group', '2nd_conjugation.json'), second)
@@ -391,11 +462,24 @@ def main():
     out = {}
     issues = []
     for key, data in src.items():
+        if key in DROP:
+            continue
         lemma = RENAME.get(key, key)
         h = head(lemma)
         t = tail(lemma)
+        old_tail = tail(key)
+        if old_tail:
+            for tense_key, forms in data.get('tenses', {}).items():
+                if isinstance(forms, list):
+                    data['tenses'][tense_key] = [
+                        strip_tail(form, old_tail) if isinstance(form, str) else form
+                        for form in forms
+                    ]
         reflexive = h.endswith(('ся', 'сь'))
-        perf = data.get('group', '').startswith('Совершенный')
+        aspect = data.get('aspect')
+        if not aspect:
+            aspect = 'СВ' if (data.get('group', '').startswith('Совершенный') or '(СВ)' in data.get('group', '')) else 'НСВ'
+        perf = aspect == 'СВ'
         p = verb_parse(h, perf)
         if p is None:
             issues.append((lemma, 'no parse'))
@@ -428,6 +512,7 @@ def main():
                         form = pronouns[i] + ' ' + form
                     pres.append(ensure_stress(form) if form else '')
                 tenses['pres'] = [(x + (' ' + t if t and x else '')) for x in pres]
+        align_second_plural(tenses['pres'], lemma)
 
         # ---- past ----
         ex_past = data.get('tenses', {}).get('past', [])
@@ -462,6 +547,7 @@ def main():
                 fut = [x + (' ' + t if t and x else '') for x in fut]
                 pronouns = ['я', 'ты', 'он/она', 'мы', 'вы', 'они']
                 tenses['fut'] = [f'{pronouns[i]} {fut[i]}'.strip() for i in range(6)]
+                align_second_plural(tenses['fut'], lemma)
         elif lemma == 'быть':
             tenses['fut'] = ['я бу́ду', 'ты бу́дешь', 'он/она бу́дет', 'мы бу́дем', 'вы бу́дете', 'они бу́дут']
         else:
@@ -495,7 +581,7 @@ def main():
         # ---- participles / gerunds ----
         prt = participle_forms(p)
         grd = gerund_forms(p)
-        present_ref = strip_tail(tenses['pres'][5], t) if not perf and tenses.get('pres') else None
+        present_ref = strip_pronoun(tenses['pres'][5]) if not perf and tenses.get('pres') else None
         past_ref = strip_tail(strip_pronoun(tenses['past'][0]), t)
         part_pres = derive_pres_participle(present_ref) if present_ref else ''
         if lemma == 'мочь':
@@ -508,35 +594,32 @@ def main():
         tenses['ger'] = [ger_pres + suffixes if ger_pres else '', ger_past + suffixes if ger_past else '']
 
         # ---- group label ----
-        if perf:
-            group = 'Совершенный вид (СВ)'
-        elif lemma == 'хотеть':
-            group = 'разноспрягаемое'
-        elif lemma == 'есть':
-            group = 'особое спряжение'
-        elif lemma == 'бежать':
-            group = 'разноспрягаемое'
-        else:
-            s2 = strip_accents(strip_tail(tenses['pres'][1], t)) if tenses.get('pres') and tenses['pres'][1] else ''
-            if s2.endswith(('ся', 'сь')):
-                s2 = s2[:-2]
-            group = 'II спряжение (НСВ)' if s2.endswith('ишь') else 'I спряжение (НСВ)'
+        conjugation = conjugation_of(lemma, tenses, t, aspect)
+        group = f'{CONJ_LABEL[conjugation]} ({aspect})'
 
+        override = META_OVERRIDE.get(lemma, {})
+        raw_pair = data.get('pair_infinitive') or data.get('pair')
         new = {
+            'aspect': aspect,
+            'conjugation': conjugation,
             'group': group,
-            'pair': data.get('pair'),
+            'pair': normalize_pair(data.get('pair')),
             'level': data.get('level', 'A1'),
-            'definition': data.get('definition', ''),
+            'definition': override.get('definition', data.get('definition', '')),
             'antonyms': data.get('antonyms', []),
             'tenses': tenses,
         }
-        if data.get('usage_hint'):
-            new['usage_hint'] = data['usage_hint']
+        if raw_pair and raw_pair != '—':
+            new['pair_infinitive'] = ensure_stress(raw_pair.split(' ', 1)[0])
+        usage_hint = override.get('usage_hint', data.get('usage_hint'))
+        if usage_hint:
+            new['usage_hint'] = usage_hint
         if lemma == 'быть':
             new['grammar_rule'] = 'У глагола быть нет форм настоящего времени; в настоящем времени употребляется форма «есть».'
         elif data.get('grammar_rule'):
             new['grammar_rule'] = data['grammar_rule'].replace('REMEMBER:', 'ЗАПОМНИТЕ:')
-        new['irregular'] = bool(data.get('irregular', False))
+        new['infinitive'] = ensure_stress(lemma)
+        new['irregular'] = bool(conjugation in ('разноспрягаемое', 'особое') or data.get('irregular', False))
         out[lemma] = new
 
     dump_json(OUT, out)

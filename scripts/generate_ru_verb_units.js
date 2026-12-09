@@ -21,7 +21,7 @@ const oldSpellings = new Set(['поити', 'выити', 'наити', 'при�
 
 const stripAccents = (s) => s.replace(/[\u0300-\u036f]/g, '');
 const bare = (s) => stripAccents(s)
-    .replace(/^(я|ты|он\/она́|он|она|оно́|оно|мы|вы|они́|они)\s+/i, '')
+    .replace(/^(я|ты|он\/она́?|он|она́?|оно́?|мы|вы|они́?)\s+/i, '')
     .replace(/!$/, '')
     .trim();
 
@@ -71,10 +71,15 @@ for (const letter of letters) {
 }
 
 const emitted = new Set();
+const dropped = new Set();
 for (const [letter, shard] of shards) {
     const next = [];
     for (const unit of shard.units) {
         if (oldSpellings.has(unit.lemma)) continue;
+        if (unit.pos === 'V' && !verbLemmas.has(unit.lemma)) {
+            dropped.add(unit.lemma);
+            continue;
+        }
         if (verbLemmas.has(unit.lemma) && (unit.pos === 'V' || unit.pos == null)) {
             if (!emitted.has(unit.lemma)) {
                 next.push(verbUnit(unit.lemma, verbs[unit.lemma]));
@@ -99,7 +104,7 @@ for (const [letter, shard] of shards) {
     fs.writeFileSync(path.join(SHARDS_DIR, `${letter}.json`), `${JSON.stringify(shard, null, 2)}\n`, 'utf8');
 }
 
-const headwords = new Set(index.headwords.filter((word) => !oldSpellings.has(word)));
+const headwords = new Set(index.headwords.filter((word) => !oldSpellings.has(word) && !dropped.has(word)));
 for (const lemma of verbLemmas) headwords.add(lemma);
 index.headwords = [...headwords].sort();
 fs.writeFileSync(INDEX_PATH, `${JSON.stringify(index, null, 2)}\n`, 'utf8');

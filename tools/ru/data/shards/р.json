@@ -3,6 +3,39 @@
   "letter": "р",
   "units": [
     {
+      "lemma": "работа",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Трудовая деятельность.",
+        "antonyms": [
+          "отдых"
+        ],
+        "cases": {
+          "nom_sing": "рабо́та",
+          "gen_sing": "рабо́ты",
+          "dat_sing": "рабо́те",
+          "acc_sing": "рабо́ту",
+          "ins_sing": "рабо́той",
+          "pre_sing": "рабо́те",
+          "nom_plur": "рабо́ты",
+          "gen_plur": "рабо́т",
+          "dat_plur": "рабо́там",
+          "acc_plur": "рабо́ты",
+          "ins_plur": "рабо́тами",
+          "pre_plur": "рабо́тах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
       "lemma": "работать",
       "pos": "V",
       "forms": [
@@ -85,7 +118,7 @@
           ]
         },
         {
-          "form": "он/она работает",
+          "form": "работает",
           "features": [
             "V",
             "PRS",
@@ -113,1790 +146,6 @@
         },
         {
           "form": "работают",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "резать",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "резать",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "резал",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "резала",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "резало",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "резали",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "режь",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "режьте",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "режу",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "режешь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она режет",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "режем",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "режете",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "режут",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "рисовать",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "рисовать",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "рисовал",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "рисовала",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "рисовало",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "рисовали",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "рисуй",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "рисуйте",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "рисую",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "рисуешь",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она рисует",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "рисуем",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "рисуете",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "рисуют",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "PL"
-          ]
-        }
-      ],
-      "source": "COSYdata",
-      "source_url": "https://cosylanguages.github.io/COSYdata/"
-    },
-    {
-      "lemma": "разочарование",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "разочарование",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "разочарование",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "разочарованием",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "разочаровании",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "разочарований",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "разочарованию",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "разочарования",
-          "features": [
-            "N",
-            "ACC",
-            "PL"
-          ]
-        },
-        {
-          "form": "разочарования",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "разочарования",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "разочарованиям",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "разочарованиями",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "разочарованиях",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "резать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "резать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "резать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "резать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "резать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "резать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "резать"
-          ]
-        },
-        {
-          "form": "режа",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        },
-        {
-          "form": "режемый",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PRS"
-          ]
-        },
-        {
-          "form": "режущий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "резав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "резавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "резанный",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PST"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "рисовать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "рисовать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "рисовать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "рисовать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "рисовать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "рисовать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "рисовать"
-          ]
-        },
-        {
-          "form": "рисовав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "рисовавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "рисованный",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PST"
-          ]
-        },
-        {
-          "form": "рисуемый",
-          "features": [
-            "V.PTCP",
-            "PASS",
-            "PRS"
-          ]
-        },
-        {
-          "form": "рисующий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "рисуя",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "работа",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "работ",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "работа",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "работам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "работами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "работах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "работе",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "работе",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "работой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "работу",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "работы",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "работы",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "реклама",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "реклам",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "реклама",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "рекламам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "рекламами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "рекламах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "рекламе",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "рекламе",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "рекламой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "рекламу",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "рекламы",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "рекламы",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "ресторан",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "ресторан",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "ресторан",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "ресторана",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "ресторанам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "ресторанами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "ресторанах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "ресторане",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "ресторанов",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "рестораном",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "ресторану",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "рестораны",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "рис",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "рис",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "рис",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "риса",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "рисам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "рисами",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "рисах",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "рисе",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "рисов",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "рисом",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "рису",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "рисы",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "рубашка",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "рубашек",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "рубашка",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "рубашкам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "рубашками",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "рубашках",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "рубашке",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "рубашке",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "рубашки",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "рубашки",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "рубашкой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "рубашку",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "ручка",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "ручек",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "ручка",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "ручкам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "ручками",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "ручках",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "ручке",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "ручке",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "ручки",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "ручки",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "ручкой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "ручку",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "рынок",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "рынка",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "рынкам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "рынками",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "рынках",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "рынке",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "рынки",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "рынков",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        },
-        {
-          "form": "рынком",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "рынку",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "рынок",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "рынок",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "работать",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "будем",
-          "features": [
-            "работать"
-          ]
-        },
-        {
-          "form": "будет",
-          "features": [
-            "работать"
-          ]
-        },
-        {
-          "form": "будете",
-          "features": [
-            "работать"
-          ]
-        },
-        {
-          "form": "будешь",
-          "features": [
-            "работать"
-          ]
-        },
-        {
-          "form": "буду",
-          "features": [
-            "работать"
-          ]
-        },
-        {
-          "form": "будут",
-          "features": [
-            "работать"
-          ]
-        },
-        {
-          "form": "работав",
-          "features": [
-            "V.CVB",
-            "PST"
-          ]
-        },
-        {
-          "form": "работавший",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PST"
-          ]
-        },
-        {
-          "form": "работающий",
-          "features": [
-            "V.PTCP",
-            "ACT",
-            "PRS"
-          ]
-        },
-        {
-          "form": "работая",
-          "features": [
-            "V.CVB",
-            "PRS"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "работа",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Трудовая деятельность.",
-        "antonyms": [
-          "отдых"
-        ],
-        "cases": {
-          "nom_sing": "рабо́та",
-          "gen_sing": "рабо́ты",
-          "dat_sing": "рабо́те",
-          "acc_sing": "рабо́ту",
-          "ins_sing": "рабо́той",
-          "pre_sing": "рабо́те",
-          "nom_plur": "рабо́ты",
-          "gen_plur": "рабо́т",
-          "dat_plur": "рабо́там",
-          "acc_plur": "рабо́ты",
-          "ins_plur": "рабо́тами",
-          "pre_plur": "рабо́тах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "работы",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Трудовая деятельность.",
-        "antonyms": [
-          "отдых"
-        ],
-        "cases": {
-          "nom_sing": "рабо́та",
-          "gen_sing": "рабо́ты",
-          "dat_sing": "рабо́те",
-          "acc_sing": "рабо́ту",
-          "ins_sing": "рабо́той",
-          "pre_sing": "рабо́те",
-          "nom_plur": "рабо́ты",
-          "gen_plur": "рабо́т",
-          "dat_plur": "рабо́там",
-          "acc_plur": "рабо́ты",
-          "ins_plur": "рабо́тами",
-          "pre_plur": "рабо́тах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "разочарование",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Средний",
-        "level": "B1",
-        "definition": "Чувство неудовлетворённости от несбывшихся надежд.",
-        "antonyms": [
-          "восторг"
-        ],
-        "cases": {
-          "nom_sing": "разочарова́ние",
-          "gen_sing": "разочарова́ния",
-          "dat_sing": "разочарова́нию",
-          "acc_sing": "разочарова́ние",
-          "ins_sing": "разочарова́нием",
-          "pre_sing": "разочарова́нии",
-          "nom_plur": "разочарова́ния",
-          "gen_plur": "разочарова́ний",
-          "dat_plur": "разочарова́ниям",
-          "acc_plur": "разочарова́ния",
-          "ins_plur": "разочарова́ниями",
-          "pre_plur": "разочарова́ниях"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "река",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Постоянный водный поток.",
-        "antonyms": [
-          "суша"
-        ],
-        "cases": {
-          "nom_sing": "река́",
-          "gen_sing": "реки́",
-          "dat_sing": "реке́",
-          "acc_sing": "реку́",
-          "ins_sing": "реко́й",
-          "pre_sing": "реке́",
-          "nom_plur": "ре́ки",
-          "gen_plur": "рек",
-          "dat_plur": "ре́кам",
-          "acc_plur": "ре́ки",
-          "ins_plur": "ре́ками",
-          "pre_plur": "ре́ках"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "реклама",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A2",
-        "definition": "Информация для привлечения внимания к товару.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "рекла́ма",
-          "gen_sing": "рекла́мы",
-          "dat_sing": "рекла́ме",
-          "acc_sing": "рекла́му",
-          "ins_sing": "рекла́мой",
-          "pre_sing": "рекла́ме",
-          "nom_plur": "рекла́мы",
-          "gen_plur": "рекла́м",
-          "dat_plur": "рекла́мам",
-          "acc_plur": "рекла́мы",
-          "ins_plur": "рекла́мами",
-          "pre_plur": "рекла́мах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "ресторан",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Предприятие общественного питания.",
-        "antonyms": [
-          "дом"
-        ],
-        "cases": {
-          "nom_sing": "рестора́н",
-          "gen_sing": "рестора́на",
-          "dat_sing": "рестора́ну",
-          "acc_sing": "рестора́н",
-          "ins_sing": "рестора́ном",
-          "pre_sing": "рестора́не",
-          "nom_plur": "рестора́ны",
-          "gen_plur": "рестора́нов",
-          "dat_plur": "рестора́нам",
-          "acc_plur": "рестора́ны",
-          "ins_plur": "рестора́нами",
-          "pre_plur": "рестора́нах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "рис",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Зерновая культура с белыми зернами, употребляемая в пищу.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "рис",
-          "gen_sing": "ри́са",
-          "dat_sing": "ри́су",
-          "acc_sing": "рис",
-          "ins_sing": "ри́сом",
-          "pre_sing": "ри́се",
-          "nom_plur": "ри́сы",
-          "gen_plur": "ри́сов",
-          "dat_plur": "ри́сам",
-          "acc_plur": "ри́сы",
-          "ins_plur": "ри́сами",
-          "pre_plur": "ри́сах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "розовый",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Светлый цвет, получаемый смешиванием красного и белого.",
-        "antonyms": [],
-        "cases": {
-          "nom_sing": "ро́зовый",
-          "gen_sing": "ро́зового",
-          "dat_sing": "ро́зовому",
-          "acc_sing": "ро́зовый",
-          "ins_sing": "ро́зовым",
-          "pre_sing": "ро́зовом",
-          "nom_plur": "ро́зовые",
-          "gen_plur": "ро́зовых",
-          "dat_plur": "ро́зовым",
-          "acc_plur": "ро́зовые",
-          "ins_plur": "ро́зовыми",
-          "pre_plur": "ро́зовых"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "рот",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Орган приема пищи и речи на лице.",
-        "antonyms": [
-          "нос"
-        ],
-        "cases": {
-          "nom_sing": "рот",
-          "gen_sing": "рта",
-          "dat_sing": "рту",
-          "acc_sing": "рот",
-          "ins_sing": "ртом",
-          "pre_sing": "рте",
-          "nom_plur": "рты",
-          "gen_plur": "ртов",
-          "dat_plur": "ртам",
-          "acc_plur": "рты",
-          "ins_plur": "ртами",
-          "pre_plur": "ртах"
-        },
-        "grammar_rule": "💡 REMEMBER: Существительное с беглой гласной 'о' в косых падежах (рот — рта, рту, ртом, рты).",
-        "irregular": true
-      }
-    },
-    {
-      "lemma": "рубашка",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Одежда для верхней части тела с застёжкой.",
-        "antonyms": [
-          "брюки"
-        ],
-        "cases": {
-          "nom_sing": "руба́шка",
-          "gen_sing": "руба́шки",
-          "dat_sing": "руба́шке",
-          "acc_sing": "руба́шку",
-          "ins_sing": "руба́шкой",
-          "pre_sing": "руба́шке",
-          "nom_plur": "руба́шки",
-          "gen_plur": "руба́шек",
-          "dat_plur": "руба́шкам",
-          "acc_plur": "руба́шки",
-          "ins_plur": "руба́шками",
-          "pre_plur": "руба́шках"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "рука",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Верхняя конечность.",
-        "antonyms": [
-          "нога"
-        ],
-        "cases": {
-          "nom_sing": "рука",
-          "gen_sing": "руки",
-          "dat_sing": "руке",
-          "acc_sing": "руку",
-          "ins_sing": "рукой",
-          "pre_sing": "руке",
-          "nom_plur": "руки",
-          "gen_plur": "рук",
-          "dat_plur": "рукам",
-          "acc_plur": "руки",
-          "ins_plur": "руками",
-          "pre_plur": "руках"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "ручка",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Письменный принадлежность.",
-        "antonyms": [
-          "карандаш"
-        ],
-        "cases": {
-          "nom_sing": "ру́чка",
-          "gen_sing": "ру́чки",
-          "dat_sing": "ру́чке",
-          "acc_sing": "ру́чку",
-          "ins_sing": "ру́чкой",
-          "pre_sing": "ру́чке",
-          "nom_plur": "ру́чки",
-          "gen_plur": "ру́чек",
-          "dat_plur": "ру́чкам",
-          "acc_plur": "ру́чки",
-          "ins_plur": "ру́чками",
-          "pre_plur": "ру́чках"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "рыба",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Женский",
-        "level": "A1",
-        "definition": "Позвоночное водное животное.",
-        "antonyms": [
-          "птица"
-        ],
-        "cases": {
-          "nom_sing": "ры́ба",
-          "gen_sing": "ры́бы",
-          "dat_sing": "ры́бе",
-          "acc_sing": "ры́бу",
-          "ins_sing": "ры́бой",
-          "pre_sing": "ры́бе",
-          "nom_plur": "ры́бы",
-          "gen_plur": "рыб",
-          "dat_plur": "ры́бам",
-          "acc_plur": "рыб",
-          "ins_plur": "ры́бами",
-          "pre_plur": "ры́бах"
-        },
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "рынок",
-      "kind": "nouns",
-      "source": "tools/ru/rod-padezhi/data/nouns.json",
-      "data": {
-        "gender": "Мужской",
-        "level": "A1",
-        "definition": "Место для торговли продуктами и товарами.",
-        "antonyms": [
-          "магазин"
-        ],
-        "cases": {
-          "nom_sing": "ры́нок",
-          "gen_sing": "ры́нка",
-          "dat_sing": "ры́нку",
-          "acc_sing": "ры́нок",
-          "ins_sing": "ры́нком",
-          "pre_sing": "ры́нке",
-          "nom_plur": "ры́нки",
-          "gen_plur": "ры́нков",
-          "dat_plur": "ры́нкам",
-          "acc_plur": "ры́нки",
-          "ins_plur": "ры́нками",
-          "pre_plur": "ры́нках"
-        },
-        "grammar_rule": "💡 REMEMBER: Существительное с беглой гласной 'о' в косых падежах (рынок — рынка, рынку, рынком).",
-        "irregular": false
-      }
-    },
-    {
-      "lemma": "работать над",
-      "pos": "V",
-      "forms": [
-        {
-          "form": "работать над",
-          "features": [
-            "V",
-            "NFIN"
-          ]
-        },
-        {
-          "form": "работал над",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "MASC"
-          ]
-        },
-        {
-          "form": "работала над",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "FEM"
-          ]
-        },
-        {
-          "form": "работало над",
-          "features": [
-            "V",
-            "PST",
-            "SG",
-            "NEUT"
-          ]
-        },
-        {
-          "form": "работали над",
-          "features": [
-            "V",
-            "PST",
-            "PL"
-          ]
-        },
-        {
-          "form": "работай над",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "работайте над",
-          "features": [
-            "V",
-            "IMP",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "работаю над",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "SG"
-          ]
-        },
-        {
-          "form": "работаешь над",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "SG"
-          ]
-        },
-        {
-          "form": "он/она работает над",
-          "features": [
-            "V",
-            "PRS",
-            "3",
-            "SG"
-          ]
-        },
-        {
-          "form": "работаем над",
-          "features": [
-            "V",
-            "PRS",
-            "1",
-            "PL"
-          ]
-        },
-        {
-          "form": "работаете над",
-          "features": [
-            "V",
-            "PRS",
-            "2",
-            "PL"
-          ]
-        },
-        {
-          "form": "работают над",
           "features": [
             "V",
             "PRS",
@@ -1991,7 +240,7 @@
           ]
         },
         {
-          "form": "он/она радуется",
+          "form": "радуется",
           "features": [
             "V",
             "PRS",
@@ -2113,7 +362,7 @@
           ]
         },
         {
-          "form": "он/она разбудит",
+          "form": "разбудит",
           "features": [
             "V",
             "FUT",
@@ -2151,6 +400,161 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "разговаривать",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "разговаривать",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "разговаривал",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "разговаривала",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "разговаривало",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "разговаривали",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "разговаривай",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "разговаривайте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "разговариваю",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "разговариваешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "разговаривает",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "разговариваем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "разговариваете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "разговаривают",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "разочарование",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "B1",
+        "definition": "Чувство неудовлетворённости от несбывшихся надежд.",
+        "antonyms": [
+          "восторг"
+        ],
+        "cases": {
+          "nom_sing": "разочарова́ние",
+          "gen_sing": "разочарова́ния",
+          "dat_sing": "разочарова́нию",
+          "acc_sing": "разочарова́ние",
+          "ins_sing": "разочарова́нием",
+          "pre_sing": "разочарова́нии",
+          "nom_plur": "разочарова́ния",
+          "gen_plur": "разочарова́ний",
+          "dat_plur": "разочарова́ниям",
+          "acc_plur": "разочарова́ния",
+          "ins_plur": "разочарова́ниями",
+          "pre_plur": "разочарова́ниях"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "разрушать",
@@ -2235,7 +639,7 @@
           ]
         },
         {
-          "form": "он/она разрушает",
+          "form": "разрушает",
           "features": [
             "V",
             "PRS",
@@ -2357,7 +761,7 @@
           ]
         },
         {
-          "form": "он/она разрушит",
+          "form": "разрушит",
           "features": [
             "V",
             "FUT",
@@ -2479,7 +883,7 @@
           ]
         },
         {
-          "form": "он/она расскажет",
+          "form": "расскажет",
           "features": [
             "V",
             "FUT",
@@ -2601,7 +1005,7 @@
           ]
         },
         {
-          "form": "он/она рассказывает",
+          "form": "рассказывает",
           "features": [
             "V",
             "PRS",
@@ -2723,7 +1127,7 @@
           ]
         },
         {
-          "form": "он/она растёт",
+          "form": "растёт",
           "features": [
             "V",
             "PRS",
@@ -2845,7 +1249,7 @@
           ]
         },
         {
-          "form": "он/она расцветёт",
+          "form": "расцветёт",
           "features": [
             "V",
             "FUT",
@@ -2883,6 +1287,192 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "резать",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "резать",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "резал",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "резала",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "резало",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "резали",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "режь",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "режьте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "режу",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "режешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "режет",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "режем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "режете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "режут",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "река",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Постоянный водный поток.",
+        "antonyms": [
+          "суша"
+        ],
+        "cases": {
+          "nom_sing": "река́",
+          "gen_sing": "реки́",
+          "dat_sing": "реке́",
+          "acc_sing": "реку́",
+          "ins_sing": "реко́й",
+          "pre_sing": "реке́",
+          "nom_plur": "ре́ки",
+          "gen_plur": "рек",
+          "dat_plur": "ре́кам",
+          "acc_plur": "ре́ки",
+          "ins_plur": "ре́ками",
+          "pre_plur": "ре́ках"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "реклама",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A2",
+        "definition": "Информация для привлечения внимания к товару.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "рекла́ма",
+          "gen_sing": "рекла́мы",
+          "dat_sing": "рекла́ме",
+          "acc_sing": "рекла́му",
+          "ins_sing": "рекла́мой",
+          "pre_sing": "рекла́ме",
+          "nom_plur": "рекла́мы",
+          "gen_plur": "рекла́м",
+          "dat_plur": "рекла́мам",
+          "acc_plur": "рекла́мы",
+          "ins_plur": "рекла́мами",
+          "pre_plur": "рекла́мах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "ремонтировать",
@@ -2967,7 +1557,7 @@
           ]
         },
         {
-          "form": "он/она ремонтирует",
+          "form": "ремонтирует",
           "features": [
             "V",
             "PRS",
@@ -3005,6 +1595,39 @@
       ],
       "source": "COSYdata",
       "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "ресторан",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Предприятие общественного питания.",
+        "antonyms": [
+          "дом"
+        ],
+        "cases": {
+          "nom_sing": "рестора́н",
+          "gen_sing": "рестора́на",
+          "dat_sing": "рестора́ну",
+          "acc_sing": "рестора́н",
+          "ins_sing": "рестора́ном",
+          "pre_sing": "рестора́не",
+          "nom_plur": "рестора́ны",
+          "gen_plur": "рестора́нов",
+          "dat_plur": "рестора́нам",
+          "acc_plur": "рестора́ны",
+          "ins_plur": "рестора́нами",
+          "pre_plur": "рестора́нах"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
     },
     {
       "lemma": "решать",
@@ -3089,7 +1712,7 @@
           ]
         },
         {
-          "form": "он/она решает",
+          "form": "решает",
           "features": [
             "V",
             "PRS",
@@ -3211,7 +1834,7 @@
           ]
         },
         {
-          "form": "он/она решит",
+          "form": "решит",
           "features": [
             "V",
             "FUT",
@@ -3251,18 +1874,49 @@
       "source_url": "https://cosylanguages.github.io/COSYdata/"
     },
     {
-      "lemma": "разговаривать",
+      "lemma": "рис",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Зерновая культура с белыми зернами, употребляемая в пищу.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "рис",
+          "gen_sing": "ри́са",
+          "dat_sing": "ри́су",
+          "acc_sing": "рис",
+          "ins_sing": "ри́сом",
+          "pre_sing": "ри́се",
+          "nom_plur": "ри́сы",
+          "gen_plur": "ри́сов",
+          "dat_plur": "ри́сам",
+          "acc_plur": "ри́сы",
+          "ins_plur": "ри́сами",
+          "pre_plur": "ри́сах"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "рисовать",
       "pos": "V",
       "forms": [
         {
-          "form": "разговаривать",
+          "form": "рисовать",
           "features": [
             "V",
             "NFIN"
           ]
         },
         {
-          "form": "разговаривал",
+          "form": "рисовал",
           "features": [
             "V",
             "PST",
@@ -3271,7 +1925,7 @@
           ]
         },
         {
-          "form": "разговаривала",
+          "form": "рисовала",
           "features": [
             "V",
             "PST",
@@ -3280,7 +1934,7 @@
           ]
         },
         {
-          "form": "разговаривало",
+          "form": "рисовало",
           "features": [
             "V",
             "PST",
@@ -3289,7 +1943,7 @@
           ]
         },
         {
-          "form": "разговаривали",
+          "form": "рисовали",
           "features": [
             "V",
             "PST",
@@ -3297,7 +1951,7 @@
           ]
         },
         {
-          "form": "разговаривай",
+          "form": "рисуй",
           "features": [
             "V",
             "IMP",
@@ -3306,7 +1960,7 @@
           ]
         },
         {
-          "form": "разговаривайте",
+          "form": "рисуйте",
           "features": [
             "V",
             "IMP",
@@ -3315,7 +1969,7 @@
           ]
         },
         {
-          "form": "разговариваю",
+          "form": "рисую",
           "features": [
             "V",
             "PRS",
@@ -3324,7 +1978,7 @@
           ]
         },
         {
-          "form": "разговариваешь",
+          "form": "рисуешь",
           "features": [
             "V",
             "PRS",
@@ -3333,7 +1987,7 @@
           ]
         },
         {
-          "form": "он/она разговаривает",
+          "form": "рисует",
           "features": [
             "V",
             "PRS",
@@ -3342,7 +1996,7 @@
           ]
         },
         {
-          "form": "разговариваем",
+          "form": "рисуем",
           "features": [
             "V",
             "PRS",
@@ -3351,7 +2005,7 @@
           ]
         },
         {
-          "form": "разговариваете",
+          "form": "рисуете",
           "features": [
             "V",
             "PRS",
@@ -3360,10 +2014,332 @@
           ]
         },
         {
-          "form": "разговаривают",
+          "form": "рисуют",
           "features": [
             "V",
             "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "рот",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Орган приема пищи и речи на лице.",
+        "antonyms": [
+          "нос"
+        ],
+        "cases": {
+          "nom_sing": "рот",
+          "gen_sing": "рта",
+          "dat_sing": "рту",
+          "acc_sing": "рот",
+          "ins_sing": "ртом",
+          "pre_sing": "рте",
+          "nom_plur": "рты",
+          "gen_plur": "ртов",
+          "dat_plur": "ртам",
+          "acc_plur": "рты",
+          "ins_plur": "рта́ми",
+          "pre_plur": "ртах"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное с беглой гласной 'о' в косых падежах (рот — рта, рту, ртом, рты).",
+        "irregular": true,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "беглая гласная",
+        "regular": false,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "рубашка",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Одежда для верхней части тела с застёжкой.",
+        "antonyms": [
+          "брюки"
+        ],
+        "cases": {
+          "nom_sing": "руба́шка",
+          "gen_sing": "руба́шки",
+          "dat_sing": "руба́шке",
+          "acc_sing": "руба́шку",
+          "ins_sing": "руба́шкой",
+          "pre_sing": "руба́шке",
+          "nom_plur": "руба́шки",
+          "gen_plur": "руба́шек",
+          "dat_plur": "руба́шкам",
+          "acc_plur": "руба́шки",
+          "ins_plur": "руба́шками",
+          "pre_plur": "руба́шках"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "рука",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Верхняя конечность.",
+        "antonyms": [
+          "нога"
+        ],
+        "cases": {
+          "nom_sing": "рука́",
+          "gen_sing": "руки́",
+          "dat_sing": "руке́",
+          "acc_sing": "ру́ку",
+          "ins_sing": "руко́й",
+          "pre_sing": "руке́",
+          "nom_plur": "ру́ки",
+          "gen_plur": "рук",
+          "dat_plur": "рука́м",
+          "acc_plur": "ру́ки",
+          "ins_plur": "рука́ми",
+          "pre_plur": "рука́х"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "ручка",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Письменный принадлежность.",
+        "antonyms": [
+          "карандаш"
+        ],
+        "cases": {
+          "nom_sing": "ру́чка",
+          "gen_sing": "ру́чки",
+          "dat_sing": "ру́чке",
+          "acc_sing": "ру́чку",
+          "ins_sing": "ру́чкой",
+          "pre_sing": "ру́чке",
+          "nom_plur": "ру́чки",
+          "gen_plur": "ру́чек",
+          "dat_plur": "ру́чкам",
+          "acc_plur": "ру́чки",
+          "ins_plur": "ру́чками",
+          "pre_plur": "ру́чках"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "рыба",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Позвоночное водное животное.",
+        "antonyms": [
+          "птица"
+        ],
+        "cases": {
+          "nom_sing": "ры́ба",
+          "gen_sing": "ры́бы",
+          "dat_sing": "ры́бе",
+          "acc_sing": "ры́бу",
+          "ins_sing": "ры́бой",
+          "pre_sing": "ры́бе",
+          "nom_plur": "ры́бы",
+          "gen_plur": "рыб",
+          "dat_plur": "ры́бам",
+          "acc_plur": "рыб",
+          "ins_plur": "ры́бами",
+          "pre_plur": "ры́бах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Одушевлённое"
+      }
+    },
+    {
+      "lemma": "рынок",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Место для торговли продуктами и товарами.",
+        "antonyms": [
+          "магазин"
+        ],
+        "cases": {
+          "nom_sing": "ры́нок",
+          "gen_sing": "ры́нка",
+          "dat_sing": "ры́нку",
+          "acc_sing": "ры́нок",
+          "ins_sing": "ры́нком",
+          "pre_sing": "ры́нке",
+          "nom_plur": "ры́нки",
+          "gen_plur": "ры́нков",
+          "dat_plur": "ры́нкам",
+          "acc_plur": "ры́нки",
+          "ins_plur": "ры́нками",
+          "pre_plur": "ры́нках"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное с беглой гласной 'о' в косых падежах (рынок — рынка, рынку, рынком).",
+        "irregular": true,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "беглая гласная",
+        "regular": false,
+        "animacy": "Неодушевлённое"
+      }
+    },
+    {
+      "lemma": "развести",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "развести",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "развёл",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "развела",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "развело",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "развели",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "разведи",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "разведите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "разведу",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "разведёшь",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "разведёт",
+          "features": [
+            "V",
+            "FUT",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "разведём",
+          "features": [
+            "V",
+            "FUT",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "разведёте",
+          "features": [
+            "V",
+            "FUT",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "разведут",
+          "features": [
+            "V",
+            "FUT",
             "3",
             "PL"
           ]

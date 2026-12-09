@@ -1,14 +1,171 @@
+const RU_VERB_FAMILY_PREFIXES = [
+    'произ', 'противо', 'пере', 'пред', 'под', 'над', 'об', 'от', 'до', 'за',
+    'на', 'по', 'при', 'про', 'раз', 'рас', 'воз', 'вос', 'из', 'ис', 'низ',
+    'нис', 'без', 'бес', 'вз', 'вс', 'вы', 'у', 'с', 'в', 'о', 'пре', 'сверх',
+    'через', 'меж', 'недо', 'полу', 'само', 'взо', 'изо', 'ото', 'подо',
+    'разо', 'со', 'во', 'обо', 'надо', 'низо'
+].sort((a, b) => b.length - a.length);
+
+const RU_VERB_FAMILY_ALIASES = {
+    'пойти': { base: 'идти', prefix: 'по' },
+    'прийти': { base: 'идти', prefix: 'при' },
+    'уйти': { base: 'идти', prefix: 'у' },
+    'войти': { base: 'идти', prefix: 'в' },
+    'выйти': { base: 'идти', prefix: 'вы' },
+    'дойти': { base: 'идти', prefix: 'до' },
+    'зайти': { base: 'идти', prefix: 'за' },
+    'перейти': { base: 'идти', prefix: 'пере' },
+    'подойти': { base: 'идти', prefix: 'под' },
+    'отойти': { base: 'идти', prefix: 'от' },
+    'пройти': { base: 'идти', prefix: 'про' },
+    'сойти': { base: 'идти', prefix: 'со' },
+    'обойти': { base: 'идти', prefix: 'об' },
+    'найти': { base: 'идти', prefix: 'на' },
+    'разойтись': { base: 'идти', prefix: 'раз' },
+    'сойтись': { base: 'идти', prefix: 'со' },
+    'загордиться': { base: 'гордиться', prefix: 'за' },
+    'заинтересоваться': { base: 'интересоваться', prefix: 'за' }
+};
+
+const RU_VERB_FAMILY_FALSE_BASES = new Set(['сесть']);
+
 class RussianConjugationEngine extends ConjugatorEngineBase {
     constructor() {
-        super({ storeKey: 'cosy-ru-spryazhenie' });
+        super({
+            storeKey: 'cosy-ru-spryazhenie',
+            practiceOptions: {
+                conjugateTenses: ['pres', 'fut', 'past'],
+                labels: {
+                    typeBadge: 'Спряжение',
+                    practiceTitle: 'Практика',
+                    level: 'Уровень',
+                    round: 'Раунд',
+                    of: 'из',
+                    conjugatePrompt: '✍️ Проспрягайте глагол',
+                    tense: 'Время',
+                    placeholder: 'Введите форму...',
+                    form: 'форма',
+                    submit: 'Проверить все формы ➔',
+                    continue: 'Продолжить ➔',
+                    correct: 'Верно',
+                    incorrectExpected: 'Неверно, ожидалось:',
+                    perfect: '🎉 Отлично! Все формы верны!',
+                    roundResults: '📊 Результат:',
+                    formsCorrect: 'форм верно',
+                    mastery: '⭐ Освоение',
+                    masteryLevel: 'Уровень',
+                    completeTitle: 'Раунд завершён!',
+                    completeText: 'Отлично! Верных ответов:',
+                    outOf: 'из',
+                    correctly: '',
+                    points: 'Очки',
+                    mastered: 'Освоено',
+                    streak: 'Серия дней',
+                    reviewWeak: '🔁 Повторить слабые места',
+                    done: '✅ На сегодня всё',
+                    tenseNames: {
+                        pres: 'Настоящее время',
+                        past: 'Прошедшее время',
+                        fut: 'Будущее время',
+                        cond: 'Условное наклонение',
+                        impv: 'Повелительное наклонение',
+                        part: 'Причастие',
+                        ger: 'Деепричастие'
+                    },
+                    pronouns: {
+                        6: ['я', 'ты', 'он/она', 'мы', 'вы', 'они'],
+                        4: ['он', 'она', 'оно', 'они']
+                    }
+                }
+            }
+        });
+        this.verbFilters = { conjugation: 'all', aspect: 'all' };
+        this.familyRootCache = new Map();
+        const basePoolProvider = this.practice && this.practice.poolProvider;
+        if (basePoolProvider) {
+            this.practice.poolProvider = (level, type, weakSpot, extra) =>
+                basePoolProvider(level, type, weakSpot, extra).filter((item) =>
+                    this.matchesVerbFilters(item.entry || item.data)
+                );
+        }
+    }
+
+    async init() {
+        await super.init();
+        this.bindVerbFilters();
+    }
+
+    matchesVerbFilters(data) {
+        if (!data) return false;
+        if (this.verbFilters.conjugation !== 'all' && data.conjugation !== this.verbFilters.conjugation) return false;
+        if (this.verbFilters.aspect !== 'all' && data.aspect !== this.verbFilters.aspect) return false;
+        return true;
+    }
+
+    bindVerbFilters() {
+        const bind = (id, key) => {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.value = this.verbFilters[key];
+            el.addEventListener('change', () => {
+                this.verbFilters[key] = el.value;
+                if (this.isGameActive && this.practice) this.practice.startSession();
+            });
+        };
+        bind('verb-conjugation-filter', 'conjugation');
+        bind('verb-aspect-filter', 'aspect');
+    }
+
+    handleInput(query) {
+        const norm = (value, foldYo = true) => {
+            const text = value.trim().toLowerCase().replace(/[\u0300-\u036f]/g, '');
+            return foldYo ? text.replace(/ё/g, 'е') : text;
+        };
+        const normForm = (value, foldYo = true) => norm(String(value).replace(/^(я|ты|он\/она|он|она|оно|мы|вы|они)\s+/i, '').replace(/!$/, ''), foldYo);
+        const foldYo = !norm(query, false).includes('ё');
+        const q = norm(query, foldYo);
+        const box = document.getElementById('search-suggestions');
+        if (!q) { box.innerHTML = ''; box.style.display = 'none'; return; }
+        const keys = Object.keys(this.verbDb);
+        const match = (value) => {
+            const text = norm(value, foldYo);
+            return text.startsWith(q) || (!foldYo && text.includes(q));
+        };
+        const matchForm = (value) => {
+            const text = normForm(value, foldYo);
+            return text.startsWith(q) || (!foldYo && text.includes(q));
+        };
+        const baseMatches = keys.filter(match);
+        const formMatches = baseMatches.length ? [] : keys.filter((v) =>
+            Object.values(this.verbDb[v].tenses || {}).flat().some(matchForm));
+        const matches = [...new Set([...baseMatches, ...formMatches])].slice(0, 6);
+        if (!matches.length) { box.innerHTML = ''; box.style.display = 'none'; return; }
+        const esc = COSYEscape.escapeHtml;
+        box.innerHTML = matches.map((v) => `
+                <button type="button" class="suggestion-item" data-key="${esc(v)}">
+                    <span><strong>${esc(v)}</strong></span>
+                    <span>${esc(this.formatGroup(this.verbDb[v].group))}</span>
+                </button>
+            `).join('');
+        box.style.display = 'block';
     }
 
     searchVerb(query) {
-        const q = query.trim().toLowerCase();
+        const norm = (value, foldYo = true) => {
+            const text = value.trim().toLowerCase().replace(/[\u0300-\u036f]/g, '');
+            return foldYo ? text.replace(/ё/g, 'е') : text;
+        };
+        const normForm = (value, foldYo = true) => norm(String(value).replace(/^(я|ты|он\/она|он|она|оно|мы|вы|они)\s+/i, '').replace(/!$/, ''), foldYo);
+        const foldYo = !norm(query, false).includes('ё');
+        const q = norm(query, foldYo);
         const box = document.getElementById('search-suggestions');
         if (box) box.style.display = 'none';
-        if (this.verbDb[q]) {
-            this.renderVerb(q, this.verbDb[q]);
+        const keys = Object.keys(this.verbDb);
+        const key = keys.find((v) => norm(v, foldYo) === q)
+            || keys.find((v) => Object.values(this.verbDb[v].tenses || {}).flat().some((form) => normForm(form, foldYo) === q))
+            || keys.find((v) => norm(v, foldYo).startsWith(q));
+        if (key) {
+            this.renderVerb(key, this.verbDb[key]);
         } else if (q) {
             this.renderVerb(q, {
                 group: 'не найден',
@@ -44,12 +201,107 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         return words.join(' ');
     }
 
+    familyBaseInfo(verb) {
+        if (RU_VERB_FAMILY_ALIASES[verb]) return RU_VERB_FAMILY_ALIASES[verb];
+        if (RU_VERB_FAMILY_FALSE_BASES.has(verb)) return null;
+        const bare = verb.endsWith('ся') ? verb.slice(0, -2) : verb;
+        for (const prefix of RU_VERB_FAMILY_PREFIXES) {
+            for (const variant of [prefix, `${prefix}ъ`]) {
+                if (!bare.startsWith(variant) || bare.length <= variant.length) continue;
+                const candidate = bare.slice(variant.length);
+                if (candidate === verb || !Object.prototype.hasOwnProperty.call(this.verbDb, candidate)) continue;
+                // Prefixes ending in a consonant take ъ before е/ё/ю/я (съесть, въехать).
+                if (/^[еёюя]/i.test(candidate) && /[бвгджзклмнпрстфхцчшщ]$/i.test(variant.replace(/ъ$/, '')) && !variant.endsWith('ъ')) continue;
+                return { base: candidate, prefix: variant.replace(/ъ$/, '') };
+            }
+        }
+        return null;
+    }
+
+    familyRoot(verb) {
+        if (this.familyRootCache.has(verb)) return this.familyRootCache.get(verb);
+        const seen = new Set([verb]);
+        let current = verb;
+        while (true) {
+            const info = this.familyBaseInfo(current);
+            if (!info || seen.has(info.base)) break;
+            current = info.base;
+            seen.add(current);
+        }
+        const root = current === verb ? '' : current;
+        this.familyRootCache.set(verb, root);
+        return root;
+    }
+
+    familyMembers(root) {
+        return Object.keys(this.verbDb)
+            .filter((verb) => verb !== root && this.familyRoot(verb) === root)
+            .sort((a, b) => a.localeCompare(b, 'ru'));
+    }
+
+    familyPrefix(verb, root) {
+        const info = this.familyBaseInfo(verb);
+        if (info && info.prefix) return info.prefix;
+        const bare = verb.endsWith('ся') ? verb.slice(0, -2) : verb;
+        if (bare.endsWith(root)) return bare.slice(0, bare.length - root.length).replace(/ъ$/, '');
+        return '';
+    }
+
+    renderVerbFamily(verb, data) {
+        const container = document.getElementById('verb-family-container');
+        const note = document.getElementById('verb-family-note');
+        const pills = document.getElementById('verb-family-pills');
+        if (!container || !note || !pills) return;
+
+        let root = this.familyRoot(verb);
+        if (!root) {
+            const derived = this.familyMembers(verb);
+            if (derived.length) root = verb;
+        }
+
+        if (!root) {
+            note.textContent = 'В базе пока нет однокоренных глаголов с приставками.';
+            pills.innerHTML = '';
+            container.style.display = 'flex';
+            return;
+        }
+
+        const members = [root, ...this.familyMembers(root)];
+        const rootGroup = this.verbDb[root]?.group ? ` — ${this.formatGroup(this.verbDb[root].group)}` : '';
+        note.textContent = `Общая основа: «${root}»${rootGroup}. Приставки меняют значение, но спряжение сохраняется.`;
+        const esc = COSYEscape.escapeHtml;
+        pills.innerHTML = members.map((member) => {
+            const current = member === verb;
+            const prefix = member === root ? 'основа' : `${this.familyPrefix(member, root)}-`;
+            return `<button type="button" class="family-pill${current ? ' is-current' : ''}" data-key="${esc(member)}" aria-current="${current ? 'true' : 'false'}" onclick="appEngine.searchVerb(this.dataset.key)">
+                <span class="family-prefix">${esc(prefix)}</span>
+                <span class="family-form">${esc(member)}</span>
+            </button>`;
+        }).join('');
+        container.style.display = 'flex';
+    }
+
+    formatGroup(group) {
+        return String(group || '').replace(/^II\b/, '2-е').replace(/^I\b/, '1-е');
+    }
+
     renderVerb(verb, data) {
         document.getElementById('empty-state').style.display = 'none';
         document.getElementById('verb-result-container').style.display = 'block';
-        document.getElementById('verb-infinitive').textContent = verb;
-        document.getElementById('verb-group-badge').textContent = data.group;
-        document.getElementById('verb-aspect-badge').textContent = `Пара: ${data.pair || '—'}`;
+        document.getElementById('verb-infinitive').textContent = data.infinitive || verb;
+        const verbSpeak = document.getElementById('verb-speak-btn');
+        if (verbSpeak) verbSpeak.dataset.speak = data.infinitive || verb;
+        document.getElementById('verb-group-badge').textContent = this.formatGroup(data.group);
+        document.getElementById('verb-aspect-badge').textContent = `Пара: ${data.pair_infinitive || data.pair || '—'}`;
+
+        let regBadge = document.getElementById('verb-regularity-badge');
+        if (!regBadge) {
+            regBadge = document.createElement('span');
+            regBadge.id = 'verb-regularity-badge';
+            document.getElementById('verb-aspect-badge').insertAdjacentElement('afterend', regBadge);
+        }
+        regBadge.textContent = data.irregular ? 'Неправильный' : 'Правильный';
+        regBadge.className = `badge ${data.irregular ? 'irregular-badge' : 'regular-badge'}`;
 
         let levelBadge = document.getElementById('verb-cefr-badge');
         if (!levelBadge) {
@@ -86,8 +338,16 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         const antonymsBox = document.getElementById('antonyms-pills');
         if (data.antonyms && data.antonyms.length > 0) {
             document.getElementById('antonyms-container').style.display = 'flex';
-            antonymsBox.innerHTML = data.antonyms.map(a => `<button class="antonym-pill" onclick="appEngine.searchVerb('${a}')">↔ ${a}</button>`).join('');
+            const norm = (value) => value.trim().toLowerCase().replace(/[\u0300-\u036f]/g, '').replace(/ё/g, 'е');
+            antonymsBox.innerHTML = data.antonyms.map((a) => {
+                const exists = Object.keys(this.verbDb).some((v) => norm(v) === norm(a));
+                return exists
+                    ? `<button class="antonym-pill" onclick="appEngine.searchVerb('${a}')">↔ ${a}</button>`
+                    : `<span class="antonym-pill">↔ ${a}</span>`;
+            }).join('');
         } else document.getElementById('antonyms-container').style.display = 'none';
+
+        this.renderVerbFamily(verb, data);
 
         const pronounsPres = ['я', 'ты', 'он/она́', 'мы', 'вы', 'они́'];
         const pronounsPast = ['он', 'она́', 'оно́', 'они́'];
@@ -103,7 +363,7 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         if (listPres) {
             if (pres.length) {
                 listPres.innerHTML = pres.map((f, i) => {
-                    const cleanForm = stripPronoun(f, /^(я|ты|он\/она́|он|она|мы|вы|они́|они)\s+/i);
+                    const cleanForm = stripPronoun(f, /^(я|ты|он\/она́?|он|она|мы|вы|они́|они)\s+/i);
                     return `<li><span class="pronoun">${pronounsPres[i] || ''}</span> <span>${this.formatColorCoded(cleanForm, data.irregular)}</span></li>`;
                 }).join('');
             } else listPres.innerHTML = '';
@@ -127,7 +387,7 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         if (listFut) {
             if (fut.length) {
                 listFut.innerHTML = fut.map((f, i) => {
-                    const cleanForm = stripPronoun(f, /^(я|ты|он\/она́|он|она|мы|вы|они́|они)\s+/i);
+                    const cleanForm = stripPronoun(f, /^(я|ты|он\/она́?|он|она|мы|вы|они́|они)\s+/i);
                     return `<li><span class="pronoun">${pronounsPres[i] || ''}</span> <span>${COSYEscape.escapeHtml(cleanForm)}</span></li>`;
                 }).join('');
             } else listFut.innerHTML = '';
@@ -138,10 +398,20 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         const cond = data.tenses.cond || [];
         if (listCond) {
             if (cond.length) {
-                listCond.innerHTML = cond.map((f, i) => {
-                    const cleanForm = stripPronoun(f, /^(я|ты|он\/она́|он|она|мы|вы|они́|они)\s+/i);
-                    return `<li><span class="pronoun">${pronounsPres[i] || ''}</span> <span>${COSYEscape.escapeHtml(cleanForm)}</span></li>`;
-                }).join('');
+                const condRows = [];
+                cond.forEach((f, i) => {
+                    const parts = f.includes(' / ') ? f.split(' / ') : [f];
+                    parts.forEach((part) => {
+                        const match = part.match(/^(он|она́|она|оно́|оно|они́|они)\s+/i);
+                        condRows.push({
+                            pronoun: match ? match[1] : (pronounsPres[i] || ''),
+                            form: stripPronoun(part, /^(я|ты|он\/она́?|он|она|мы|вы|они́|они)\s+/i)
+                        });
+                    });
+                });
+                listCond.innerHTML = condRows.map(({ pronoun, form }) =>
+                    `<li><span class="pronoun">${pronoun}</span> <span>${COSYEscape.escapeHtml(form)}</span></li>`
+                ).join('');
             } else listCond.innerHTML = '';
             showCard(listCond, cond.length > 0);
         }
@@ -209,7 +479,7 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         const presForms = data.tenses.pres || [];
         const rawTarget = presForms[pIdx];
         if (!rawTarget) return;
-        const target = rawTarget.replace(/[\u0300-\u036f]/g, "").replace(/^(я|ты|он\/она́|мы|вы|они́)\s+/i, '').trim();
+        const target = rawTarget.replace(/[\u0300-\u036f]/g, "").replace(/^(я|ты|он\/она́?|мы|вы|они́)\s+/i, '').trim();
 
         this.currentQuestion = { verb: randomVerb, pronoun: pronouns[pIdx], expected: target };
         document.getElementById('game-verb-prompt').textContent = randomVerb;
@@ -239,7 +509,7 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         const pronouns = tenseKey === 'past' ? ['он', 'она', 'оно', 'они'] : ['я', 'ты', 'он/она', 'мы', 'вы', 'они'];
         const target = (forms[pIdx] || '')
             .replace(/[\u0300-\u036f]/g, '')
-            .replace(/^(я|ты|он\/она́|он|она́|она|оно́|оно|мы|вы|они́|они)\s+/i, '')
+            .replace(/^(я|ты|он\/она́?|он|она́|она|оно́|оно|мы|вы|они́|они)\s+/i, '')
             .trim();
 
         this.currentQuestion = { verb, pronoun: pronouns[pIdx] || 'они', expected: target };
@@ -253,10 +523,9 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
     }
 
     irregularFamily(data) {
-        if (data.group === 'разносклоняемое') return `Разносклоняемый · вид: ${data.pair || '—'}`;
-        if (data.group === 'разноспрягаемое') return `Разноспрягаемый · вид: ${data.pair || '—'}`;
-        if (data.group === 'особое спряжение') return `Особое спряжение · вид: ${data.pair || '—'}`;
-        return `Иррегулярный глагол · вид: ${data.pair || '—'}`;
+        if (data.conjugation === 'разноспрягаемое') return `Разноспрягаемый · вид: ${data.pair_infinitive || data.pair || '—'}`;
+        if (data.conjugation === 'особое') return `Особое спряжение · вид: ${data.pair_infinitive || data.pair || '—'}`;
+        return `Неправильный глагол · вид: ${data.pair_infinitive || data.pair || '—'}`;
     }
 
     sanitizeUsageHint(hint, verb) {
@@ -307,7 +576,7 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         this.currentQuestion = { verb: targetVerb, expected: correctHint, isGovernment: true };
 
         document.getElementById('game-verb-prompt').textContent = targetVerb;
-        document.getElementById('game-tense-badge').textContent = 'Управление & Предлоги';
+        document.getElementById('game-tense-badge').textContent = 'Управление и предлоги';
         document.getElementById('game-pronoun-prompt').textContent = 'Выберите верный вариант:';
 
         mcGroup.innerHTML = options.map(opt => `
@@ -338,12 +607,20 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         document.getElementById('game-next-btn').style.display = 'block';
     }
 
+    normalizeGameAnswer(value) {
+        return String(value || '')
+            .replace(/[\u0300-\u036f]/g, '')
+            .toLowerCase()
+            .replace(/^(я|ты|он\/она́?|он|она|оно|мы|вы|они́|они)\s+/i, '')
+            .trim();
+    }
+
     checkGameAnswer() {
         if (!this.currentQuestion) return;
-        const answer = document.getElementById('game-answer-input').value.trim().toLowerCase();
+        const answer = document.getElementById('game-answer-input').value.trim();
         const feedback = document.getElementById('game-feedback-box');
         feedback.style.display = 'block';
-        if (answer === this.currentQuestion.expected.toLowerCase()) {
+        if (this.normalizeGameAnswer(answer) === this.normalizeGameAnswer(this.currentQuestion.expected)) {
             this.gameScore += 10; this.gameStreak += 1;
             feedback.className = 'feedback-card correct';
             feedback.innerHTML = `✅ Отлично! <strong>${this.currentQuestion.pronoun} ${this.currentQuestion.expected}</strong> (+10 очков).`;

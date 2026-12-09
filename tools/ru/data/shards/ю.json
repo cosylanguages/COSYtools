@@ -4,164 +4,6 @@
   "units": [
     {
       "lemma": "юбка",
-      "pos": "N",
-      "forms": [
-        {
-          "form": "юбка",
-          "features": [
-            "N",
-            "NOM",
-            "SG"
-          ]
-        },
-        {
-          "form": "юбкам",
-          "features": [
-            "N",
-            "DAT",
-            "PL"
-          ]
-        },
-        {
-          "form": "юбками",
-          "features": [
-            "N",
-            "INS",
-            "PL"
-          ]
-        },
-        {
-          "form": "юбках",
-          "features": [
-            "N",
-            "ESS",
-            "PL"
-          ]
-        },
-        {
-          "form": "юбке",
-          "features": [
-            "N",
-            "DAT",
-            "SG"
-          ]
-        },
-        {
-          "form": "юбке",
-          "features": [
-            "N",
-            "ESS",
-            "SG"
-          ]
-        },
-        {
-          "form": "юбки",
-          "features": [
-            "N",
-            "GEN",
-            "SG"
-          ]
-        },
-        {
-          "form": "юбки",
-          "features": [
-            "N",
-            "NOM",
-            "PL"
-          ]
-        },
-        {
-          "form": "юбкой",
-          "features": [
-            "N",
-            "INS",
-            "SG"
-          ]
-        },
-        {
-          "form": "юбку",
-          "features": [
-            "N",
-            "ACC",
-            "SG"
-          ]
-        },
-        {
-          "form": "юбок",
-          "features": [
-            "N",
-            "GEN",
-            "PL"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "юбка",
-      "pos": "OTHER",
-      "forms": [
-        {
-          "form": "клёш",
-          "features": [
-            "юбка"
-          ]
-        },
-        {
-          "form": "клёш",
-          "features": [
-            "юбками"
-          ]
-        },
-        {
-          "form": "клёш",
-          "features": [
-            "юбкам"
-          ]
-        },
-        {
-          "form": "клёш",
-          "features": [
-            "юбках"
-          ]
-        },
-        {
-          "form": "клёш",
-          "features": [
-            "юбке"
-          ]
-        },
-        {
-          "form": "клёш",
-          "features": [
-            "юбки"
-          ]
-        },
-        {
-          "form": "клёш",
-          "features": [
-            "юбкой"
-          ]
-        },
-        {
-          "form": "клёш",
-          "features": [
-            "юбку"
-          ]
-        },
-        {
-          "form": "клёш",
-          "features": [
-            "юбок"
-          ]
-        }
-      ],
-      "source": "UniMorph",
-      "source_url": "https://github.com/unimorph/rus"
-    },
-    {
-      "lemma": "юбка",
       "kind": "nouns",
       "source": "tools/ru/rod-padezhi/data/nouns.json",
       "data": {
@@ -185,7 +27,12 @@
           "ins_plur": "ю́бками",
           "pre_plur": "ю́бках"
         },
-        "irregular": false
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое"
       }
     }
   ]
