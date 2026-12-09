@@ -106,7 +106,8 @@
             </div>
             <div class="tools-hero-chips" role="group" aria-label="Tool types">
               <button type="button" class="tools-chip" data-jump-type="conjugation" data-i18n="type_conjugation">Verb conjugation</button>
-              <button type="button" class="tools-chip" data-jump-type="gender-case" data-i18n="type_gender_case">Gender &amp; cases</button>
+              <button type="button" class="tools-chip" data-jump-type="gender" data-i18n="type_gender">Noun gender</button>
+              <button type="button" class="tools-chip" data-jump-type="case" data-i18n="type_case">Noun cases</button>
               <button type="button" class="tools-chip" data-jump-type="syntax" data-i18n="type_syntax">Prepositions &amp; syntax</button>
               <button type="button" class="tools-chip" data-jump-type="speaking" data-i18n="type_speaking">Speaking practice</button>
             </div>
@@ -159,6 +160,8 @@
               <span class="filter-label" id="hub-type-label" data-i18n="filter_type_label">Tool type:</span>
               <button type="button" class="fpill active" data-filter-type="all" data-i18n="filter_all_types" aria-pressed="true">All types</button>
             <button type="button" class="fpill" data-filter-type="conjugation" data-i18n="type_conjugation" aria-pressed="false">Verb conjugation</button>
+            <button type="button" class="fpill" data-filter-type="gender" data-i18n="type_gender" aria-pressed="false">Noun gender</button>
+            <button type="button" class="fpill" data-filter-type="case" data-i18n="type_case" aria-pressed="false">Noun cases</button>
             <button type="button" class="fpill" data-filter-type="gender-case" data-i18n="type_gender_case" aria-pressed="false">Gender &amp; cases</button>
             <button type="button" class="fpill" data-filter-type="syntax" data-i18n="type_syntax" aria-pressed="false">Prepositions &amp; syntax</button>
             <button type="button" class="fpill" data-filter-type="speaking" data-i18n="type_speaking" aria-pressed="false">Speaking practice</button>
@@ -551,10 +554,10 @@
           </div>
         </section>
 
-        <section class="hub-section" data-section="gender-case" aria-labelledby="sec-gender-case">
-          <div class="category-header" id="sec-gender-case" role="heading" aria-level="2"><span class="cosy-icon icon-scale" aria-hidden="true"></span> <span data-i18n="type_gender_case">Gender &amp; cases</span></div>
+        <section class="hub-section" data-section="gender" aria-labelledby="sec-gender">
+          <div class="category-header" id="sec-gender" role="heading" aria-level="2"><span class="cosy-icon icon-scale" aria-hidden="true"></span> <span data-i18n="type_gender">Noun gender</span></div>
           <div class="engines-grid">
-          <a href="tools/fr/genre/" class="engine-card" data-tool="fr-genre" data-lang="fr" data-type="gender-case" data-status="stable" data-search="français french fr gender-case gender-case gender &amp; cases genre des noms et pluriels en français vérificateur de genre des noms français, terminaisons et règles du pluriel. french fr français gender genre nouns articles plurals">
+          <a href="tools/fr/genre/" class="engine-card" data-tool="fr-genre" data-lang="fr" data-type="gender" data-status="stable" data-search="français french fr gender gender noun gender genre des noms et pluriels en français vérificateur de genre des noms français, terminaisons et règles du pluriel. french fr français gender genre nouns articles plurals">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">FR</div>
@@ -562,7 +565,7 @@
                   <h3>Genre des Noms et Pluriels en Français</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Français (French)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span>
                     
                   </div>
                 </div>
@@ -572,7 +575,7 @@
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
 
-          <a href="tools/it/genere/" class="engine-card" data-tool="it-genere" data-lang="it" data-type="gender-case" data-status="stable" data-search="italiano italian it gender-case gender-case gender &amp; cases genere dei nomi e articoli italiani guida al genere dei nomi italiani, regole ed eccezioni. italian it italiano genere gender nouns articles">
+          <a href="tools/it/genere/" class="engine-card" data-tool="it-genere" data-lang="it" data-type="gender" data-status="stable" data-search="italiano italian it gender gender noun gender genere dei nomi e articoli italiani guida al genere dei nomi italiani, regole ed eccezioni. italian it italiano genere gender nouns articles">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">IT</div>
@@ -580,7 +583,7 @@
                   <h3>Genere dei Nomi e Articoli Italiani</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Italiano (Italian)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span>
                     
                   </div>
                 </div>
@@ -590,6 +593,178 @@
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
 
+          <a href="tools/es/genre/" class="engine-card" data-tool="es-genre" data-lang="es" data-type="gender" data-status="beta" data-search="español spanish es gender gender noun gender género de sustantivos en español reglas de género masculino y femenino para sustantivos en español. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">ES</div>
+                <div class="engine-title-area">
+                  <h3>Género de Sustantivos en Español</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Español (Spanish)</span>
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span>
+                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Reglas de género masculino y femenino para sustantivos en español.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/de/genus/" class="engine-card" data-tool="de-genus" data-lang="de" data-type="gender" data-status="beta" data-search="deutsch german de gender gender noun gender genus der substantive &amp; artikel regeln für der, die, das und genusbestimmung deutscher nomen. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">DE</div>
+                <div class="engine-title-area">
+                  <h3>Genus der Substantive &amp; Artikel</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Deutsch (German)</span>
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span>
+                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Regeln für der, die, das und Genusbestimmung deutscher Nomen.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/pt/genre/" class="engine-card" data-tool="pt-genre" data-lang="pt" data-type="gender" data-status="beta" data-search="português portuguese pt gender gender noun gender gênero dos substantivos em português regras de gênero gramatical e uso de artigos em português. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">PT</div>
+                <div class="engine-title-area">
+                  <h3>Gênero dos Substantivos em Português</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Português (Portuguese)</span>
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span>
+                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Regras de gênero gramatical e uso de artigos em português.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/br/genre/" class="engine-card" data-tool="br-genre" data-lang="br" data-type="gender" data-status="stub" data-search="brezhoneg breton br gender gender noun gender rizh an anvioù brezhonek reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">BR</div>
+                <div class="engine-title-area">
+                  <h3>Rizh an Anvioù Brezhonek</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Brezhoneg (Breton)</span>
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span>
+                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+          </div>
+        </section>
+
+        <section class="hub-section" data-section="case" aria-labelledby="sec-case">
+          <div class="category-header" id="sec-case" role="heading" aria-level="2"><span class="cosy-icon icon-scale" aria-hidden="true"></span> <span data-i18n="type_case">Noun cases</span></div>
+          <div class="engines-grid">
+          <a href="tools/hy/cases/" class="engine-card" data-tool="hy-cases" data-lang="hy" data-type="case" data-status="stub" data-search="հայերեն armenian hy case case noun cases հայերեն հոլովումներ գոյականների հոլովման աղյուսակներ և վերջավորություններ: ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">HY</div>
+                <div class="engine-title-area">
+                  <h3>Հայերեն հոլովումներ</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Հայերեն (Armenian)</span>
+                    <span class="card-type-tag" data-i18n="type_case">Noun cases</span>
+                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Գոյականների հոլովման աղյուսակներ և վերջավորություններ:</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/ka/cases/" class="engine-card" data-tool="ka-cases" data-lang="ka" data-type="case" data-status="stub" data-search="ქართული georgian ka case case noun cases ქართული ბრუნება არსებითი სახელების ბრუნების ცხრილები და ნიშნები. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">KA</div>
+                <div class="engine-title-area">
+                  <h3>ქართული ბრუნება</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">ქართული (Georgian)</span>
+                    <span class="card-type-tag" data-i18n="type_case">Noun cases</span>
+                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">არსებითი სახელების ბრუნების ცხრილები და ნიშნები.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/tt/cases/" class="engine-card" data-tool="tt-cases" data-lang="tt" data-type="case" data-status="stub" data-search="татарча tatar tt case case noun cases татар килешләре татар теле исемнәренең килеш аффикслары таблицасы. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">TT</div>
+                <div class="engine-title-area">
+                  <h3>Татар килешләре</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Татарча (Tatar)</span>
+                    <span class="card-type-tag" data-i18n="type_case">Noun cases</span>
+                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Татар теле исемнәренең килеш аффикслары таблицасы.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/ba/cases/" class="engine-card" data-tool="ba-cases" data-lang="ba" data-type="case" data-status="stub" data-search="башҡортса bashkir ba case case noun cases башҡорт килештәре башҡорт теле исемдәренең килеш ялғауҙары таблицаһы. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">BA</div>
+                <div class="engine-title-area">
+                  <h3>Башҡорт килештәре</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Башҡортса (Bashkir)</span>
+                    <span class="card-type-tag" data-i18n="type_case">Noun cases</span>
+                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Башҡорт теле исемдәренең килеш ялғауҙары таблицаһы.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/cv/cases/" class="engine-card" data-tool="cv-cases" data-lang="cv" data-type="case" data-status="stub" data-search="чӑвашла chuvash cv case case noun cases чӑваш ятсен падежĕсем чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">CV</div>
+                <div class="engine-title-area">
+                  <h3>Чӑваш ятсен падежĕсем</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Чӑвашла (Chuvash)</span>
+                    <span class="card-type-tag" data-i18n="type_case">Noun cases</span>
+                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+          </div>
+        </section>
+
+        <section class="hub-section" data-section="gender-case" aria-labelledby="sec-gender-case">
+          <div class="category-header" id="sec-gender-case" role="heading" aria-level="2"><span class="cosy-icon icon-scale" aria-hidden="true"></span> <span data-i18n="type_gender_case">Gender &amp; cases</span></div>
+          <div class="engines-grid">
           <a href="tools/ru/rod-padezhi/" class="engine-card" data-tool="ru-rod-padezhi" data-lang="ru" data-type="gender-case" data-status="stable" data-search="русский russian ru gender-case gender-case gender &amp; cases род и 6 падежей имен существительных определитель рода и таблица 6 падежей существительных русского языка. russian ru русский gender cases rod padezhi declension 6 cases">
             <div>
               <div class="engine-card-top">
@@ -622,168 +797,6 @@
                 </div>
               </div>
               <p class="engine-desc">Οδηγός γένους και κλίσης ουσιαστικών στις 4 πτώσεις.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/es/genre/" class="engine-card" data-tool="es-genre" data-lang="es" data-type="gender-case" data-status="beta" data-search="español spanish es gender-case gender-case gender &amp; cases género de sustantivos en español reglas de género masculino y femenino para sustantivos en español. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">ES</div>
-                <div class="engine-title-area">
-                  <h3>Género de Sustantivos en Español</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Español (Spanish)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Reglas de género masculino y femenino para sustantivos en español.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/de/genus/" class="engine-card" data-tool="de-genus" data-lang="de" data-type="gender-case" data-status="beta" data-search="deutsch german de gender-case gender-case gender &amp; cases genus der substantive &amp; artikel regeln für der, die, das und genusbestimmung deutscher nomen. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">DE</div>
-                <div class="engine-title-area">
-                  <h3>Genus der Substantive &amp; Artikel</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Deutsch (German)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Regeln für der, die, das und Genusbestimmung deutscher Nomen.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/pt/genre/" class="engine-card" data-tool="pt-genre" data-lang="pt" data-type="gender-case" data-status="beta" data-search="português portuguese pt gender-case gender-case gender &amp; cases gênero dos substantivos em português regras de gênero gramatical e uso de artigos em português. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">PT</div>
-                <div class="engine-title-area">
-                  <h3>Gênero dos Substantivos em Português</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Português (Portuguese)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Regras de gênero gramatical e uso de artigos em português.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/hy/cases/" class="engine-card" data-tool="hy-cases" data-lang="hy" data-type="gender-case" data-status="stub" data-search="հայերեն armenian hy gender-case gender-case gender &amp; cases հայերեն հոլովումներ գոյականների հոլովման աղյուսակներ և վերջավորություններ: ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">HY</div>
-                <div class="engine-title-area">
-                  <h3>Հայերեն հոլովումներ</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Հայերեն (Armenian)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Գոյականների հոլովման աղյուսակներ և վերջավորություններ:</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/ka/cases/" class="engine-card" data-tool="ka-cases" data-lang="ka" data-type="gender-case" data-status="stub" data-search="ქართული georgian ka gender-case gender-case gender &amp; cases ქართული ბრუნება არსებითი სახელების ბრუნების ცხრილები და ნიშნები. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">KA</div>
-                <div class="engine-title-area">
-                  <h3>ქართული ბრუნება</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">ქართული (Georgian)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">არსებითი სახელების ბრუნების ცხრილები და ნიშნები.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/tt/cases/" class="engine-card" data-tool="tt-cases" data-lang="tt" data-type="gender-case" data-status="stub" data-search="татарча tatar tt gender-case gender-case gender &amp; cases татар килешләре татар теле исемнәренең килеш аффикслары таблицасы. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">TT</div>
-                <div class="engine-title-area">
-                  <h3>Татар килешләре</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Татарча (Tatar)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Татар теле исемнәренең килеш аффикслары таблицасы.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/ba/cases/" class="engine-card" data-tool="ba-cases" data-lang="ba" data-type="gender-case" data-status="stub" data-search="башҡортса bashkir ba gender-case gender-case gender &amp; cases башҡорт килештәре башҡорт теле исемдәренең килеш ялғауҙары таблицаһы. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">BA</div>
-                <div class="engine-title-area">
-                  <h3>Башҡорт килештәре</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Башҡортса (Bashkir)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Башҡорт теле исемдәренең килеш ялғауҙары таблицаһы.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/br/genre/" class="engine-card" data-tool="br-genre" data-lang="br" data-type="gender-case" data-status="stub" data-search="brezhoneg breton br gender-case gender-case gender &amp; cases rizh an anvioù brezhonek reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">BR</div>
-                <div class="engine-title-area">
-                  <h3>Rizh an Anvioù Brezhonek</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Brezhoneg (Breton)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/cv/cases/" class="engine-card" data-tool="cv-cases" data-lang="cv" data-type="gender-case" data-status="stub" data-search="чӑвашла chuvash cv gender-case gender-case gender &amp; cases чӑваш ятсен падежĕсем чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">CV</div>
-                <div class="engine-title-area">
-                  <h3>Чӑваш ятсен падежĕсем</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Чӑвашла (Chuvash)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем.</p>
             </div>
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>

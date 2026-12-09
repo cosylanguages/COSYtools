@@ -113,7 +113,7 @@ The dataset is a JSON object where each top-level key is the verb's infinitive o
 
 ---
 
-### 2.2 Noun Gender & Declension Schema (`nouns.json`)
+### 2.2 Noun Gender & Case Schema (`nouns.json`)
 
 Keyed by the nominative singular noun form.
 
@@ -142,8 +142,16 @@ Keyed by the nominative singular noun form.
 }
 ```
 
-- **Required Fields**: `gender`, `level`, `definition`.
+- **Required Fields**: `level`, `definition`, plus the fields for the tool's grammatical scope:
+
+| Tool `type` | Required noun fields | Use when |
+| :--- | :--- | :--- |
+| `gender` | `gender` | The tool teaches noun gender only. |
+| `case` | `cases` | The tool teaches noun cases only. |
+| `gender-case` | `gender`, `cases` | The tool teaches both gender and cases. |
+
 - **Optional Fields**: `article`, `plural`, `cases`, `irregular`, `needs_review`, `review_status` (`unreviewed` | `needs_review` | `reviewed` | `verified_native`), `source`, `reviewer`, `last_reviewed`, `review_notes`.
+- **Scope Rule**: Do not add `gender` to a case-only tool or `cases` to a gender-only tool. If a language has no grammatical gender or no grammatical case, the corresponding field is omitted; the COSYdata dictionary is the source of truth for those forms.
 - **Declension Key Naming Convention**: MUST use `_sing` and `_plur` suffixes (`nom_sing`, `gen_sing`, `dat_sing`, `acc_sing`, `ins_sing`, `pre_sing`, `loc_sing`, `voc_sing`, `nom_plur`, `gen_plur`, `acc_plur`).
 
 ---

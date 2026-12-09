@@ -47,7 +47,7 @@ function testDeepLinkParsing() {
     { query: '?q=el%20ni%C3%B1o', keys: ['q', 'search'], expected: 'el niño' },
     { query: '?search=der%20B%C3%A4r', keys: ['q', 'search'], expected: 'der Bär' },
     { query: '?verb=', keys: ['verb'], expected: '' },
-    { query: '?lang=fr&type=gender-case&q=chat&dev=1', keys: ['q'], expected: 'chat' }
+    { query: '?lang=fr&type=gender&q=chat&dev=1', keys: ['q'], expected: 'chat' }
   ];
 
   let passed = 0;
