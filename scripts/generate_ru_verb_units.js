@@ -58,6 +58,8 @@ function verbUnit(lemma, data) {
         lemma,
         pos: 'V',
         forms,
+        cosydata_id: data.cosydata_id,
+        cosydata_id_secondary: data.cosydata_id_secondary,
         source: 'COSYdata',
         source_url: 'https://cosylanguages.github.io/COSYdata/'
     };
