@@ -117,8 +117,8 @@ function main() {
               totalWarnings++;
             }
           }
-        } else if (toolType === 'gender-case') {
-          // Noun gender and case checks
+        } else if (toolType === 'gender' || toolType === 'case' || toolType === 'gender-case') {
+          // Noun gender and case checks. A tool may cover gender, cases or both.
           if (lang === 'de') {
             if (entry.gender && !['masculine', 'feminine', 'neuter', 'maskulinum', 'femininum', 'neutrum', 'm', 'f', 'n', 'der', 'die', 'das'].includes(String(entry.gender).toLowerCase())) {
               console.error(`❌ [${relPath}] German noun "${lemma}": Invalid gender "${entry.gender}".`);

@@ -47,7 +47,7 @@ The central inventory is maintained in `catalog.json`. Each entry defines:
 | :--- | :--- | :--- |
 | `id` | `string` | Unique tool identifier (e.g. `fr-conjugeur`, `ru-rod-padezhi`). |
 | `language` | `string` | Two-letter ISO 639-1 language code (e.g. `fr`, `ru`, `de`). |
-| `type` | `string` | Task category: `conjugation`, `gender-case`, `syntax`, or `speaking`. |
+| `type` | `string` | Task category: `conjugation`, `gender`, `case`, `gender-case`, `prepositions`, `syntax`, or `speaking`. Use `gender` for gender-only tools, `case` for case-only tools, and `gender-case` only when the tool covers both. |
 | `status` | `string` | Maturity level: `stable`, `beta`, or `stub`. |
 | `title` | `string` | Native-language display title. |
 | `description` | `string` | Native-language summary of features. |
