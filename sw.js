@@ -13,7 +13,7 @@
  * Bump VERSION when a strategy or cache layout changes. Editing this file (including the precache
  * list) makes browsers install the new worker; old caches are removed on activation.
  */
-const VERSION = 'v15';
+const VERSION = 'v24';
 const PRECACHE = `cosytools-precache-${VERSION}`;
 const RUNTIME = `cosytools-runtime-${VERSION}`;
 const MAX_RUNTIME_ENTRIES = 300;
@@ -51,6 +51,7 @@ const PRECACHE_URLS = [
   './shared/js/daily-feed.js',
   './shared/js/daily-tools.js',
   './shared/js/escape.js',
+  './shared/js/greek-search.js',
   './shared/js/hero-chips.js',
   './shared/js/hub-filter.js',
   './shared/js/hub-i18n.js',

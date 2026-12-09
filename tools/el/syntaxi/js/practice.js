@@ -22,7 +22,7 @@ class PracticeManager extends PracticeEngine {
     formatGovPattern(data) {
         if (!data || !data.government) return 'αιτιατική';
         const govStrings = data.government.map(g => {
-            const caseGreek = g.case === 'genitive' ? 'Γενική' : 'Αιτιατική';
+            const caseGreek = g.case === 'γενική' ? 'Γενική' : (g.case === 'αιτιατική' ? 'Αιτιατική' : (g.case === 'ονομαστική' ? 'Ονομαστική' : g.case));
             return g.preposition ? `${g.preposition} + ${caseGreek}` : `${caseGreek} (χωρίς πρόθεση)`;
         });
         return govStrings.join(' / ');

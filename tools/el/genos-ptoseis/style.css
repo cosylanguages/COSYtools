@@ -2,6 +2,7 @@
 .gender-masc { background-color: var(--blue-light); color: var(--cosy-ink-blue); }
 .gender-fem { background-color: var(--rose-light); color: var(--cosy-ink-rose); }
 .gender-neut { background-color: var(--navy-light); color: var(--cosy-ink-navy); }
+.gender-dual { background-color: var(--sage-light, #e6f2f0); color: var(--sage-dark, #1f4d49); }
 .cases-layout { margin-top: 1.5rem; }
 .cases-layout h3 { color: var(--cosy-ink-sage); margin-bottom: 1rem; }
 .cases-table { width: 100%; border-collapse: collapse; background: var(--cream-card); border-radius: 12px; overflow: hidden; }

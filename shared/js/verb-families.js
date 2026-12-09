@@ -142,7 +142,7 @@
                 <span class="verb-family-base">${escapeHtml(labels.prefix)} + <strong>${escapeHtml(family.base)}</strong></span>
             </div>
             <p class="verb-family-intro">${escapeHtml(labels.intro)}</p>
-            <div class="verb-family-list" role="list">${members}</div>
+            <div class="verb-family-list" role="group">${members}</div>
         `;
 
         section.querySelectorAll('.verb-family-pill').forEach(button => {

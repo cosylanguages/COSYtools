@@ -1,6 +1,120 @@
+function foldGreek(value) {
+    return typeof COSYGreekSearch !== 'undefined' ? COSYGreekSearch.fold(value) : String(value || '').toLowerCase();
+}
+
 class GreekConjugationEngine extends ConjugatorEngineBase {
     constructor() {
         super({ storeKey: 'cosy-el-klisi-rimaton' });
+        this.emptyStateDefaults = null;
+    }
+
+    bindEvents() {
+        super.bindEvents();
+        this.captureEmptyState();
+
+        const clearBtn = document.getElementById('clear-search-btn');
+        const input = document.getElementById('verb-search-input');
+        if (clearBtn && clearBtn.dataset.bound !== 'true') {
+            clearBtn.dataset.bound = 'true';
+            clearBtn.addEventListener('click', () => {
+                if (input) {
+                    input.value = '';
+                    this.handleInput('');
+                    input.focus();
+                }
+                this.resetDisplay();
+            });
+        }
+
+        const ttsBtn = document.getElementById('speak-verb-btn');
+        if (ttsBtn && ttsBtn.dataset.bound !== 'true') {
+            ttsBtn.dataset.bound = 'true';
+            ttsBtn.addEventListener('click', () => this.speakCurrentVerb());
+        }
+    }
+
+    captureEmptyState() {
+        const empty = document.getElementById('empty-state');
+        if (!empty) return;
+        const title = empty.querySelector('h3');
+        const body = empty.querySelector('p');
+        this.emptyStateDefaults = {
+            title: title ? title.textContent : '',
+            body: body ? body.innerHTML : ''
+        };
+    }
+
+    restoreEmptyState() {
+        const empty = document.getElementById('empty-state');
+        if (!empty || !this.emptyStateDefaults) return;
+        const title = empty.querySelector('h3');
+        const body = empty.querySelector('p');
+        if (title) title.textContent = this.emptyStateDefaults.title;
+        if (body) body.innerHTML = this.emptyStateDefaults.body;
+    }
+
+    resetDisplay() {
+        const result = document.getElementById('verb-result-container');
+        const empty = document.getElementById('empty-state');
+        if (result) result.style.display = 'none';
+        if (empty) empty.style.display = this.isGameActive ? 'none' : 'block';
+        this.restoreEmptyState();
+    }
+
+    showNotFound(term) {
+        const result = document.getElementById('verb-result-container');
+        const empty = document.getElementById('empty-state');
+        if (result) result.style.display = 'none';
+        if (empty) {
+            empty.style.display = 'block';
+            const title = empty.querySelector('h3');
+            const body = empty.querySelector('p');
+            if (title) title.textContent = `Δεν βρέθηκε ρήμα «${term}»`;
+            if (body) body.textContent = 'Δοκιμάστε άλλη γραφή ή επιλέξτε ένα από τα προτεινόμενα ρήματα.';
+        }
+    }
+
+    findVerbKey(query) {
+        const target = foldGreek(query);
+        return Object.keys(this.verbDb).find(key => foldGreek(key) === target) || null;
+    }
+
+    handleInput(query) {
+        const clearBtn = document.getElementById('clear-search-btn');
+        if (clearBtn) clearBtn.style.display = query ? 'block' : 'none';
+        const box = document.getElementById('search-suggestions');
+        const q = foldGreek(query);
+        if (!box) return;
+        if (!q) {
+            box.style.display = 'none';
+            return;
+        }
+        const matches = Object.keys(this.verbDb).filter(key => foldGreek(key).startsWith(q));
+        if (matches.length === 0) {
+            box.style.display = 'none';
+            return;
+        }
+        box.innerHTML = matches.slice(0, 6).map(key => `
+            <button type="button" class="suggestion-item" data-key="${COSYEscape.escapeHtml(key)}">
+                <span><strong>${COSYEscape.escapeHtml(key)}</strong></span>
+                <span>${COSYEscape.escapeHtml(this.verbDb[key].group || '')}</span>
+            </button>
+        `).join('');
+        box.style.display = 'block';
+    }
+
+    speak(text) {
+        if (!text || !('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'el-GR';
+        utterance.rate = 0.9;
+        window.speechSynthesis.speak(utterance);
+    }
+
+    speakCurrentVerb() {
+        const title = document.getElementById('verb-infinitive');
+        this.speak(title ? title.textContent.trim() : '');
     }
 
     handlePreset(params) {
@@ -17,36 +131,22 @@ class GreekConjugationEngine extends ConjugatorEngineBase {
             this.toggleGameMode();
         }
         if (this.practice && window.COSYTopVerbs) {
-            const pool = window.COSYTopVerbs.getTopVerbsPool('el', this.verbDb);
+            const pool = window.COSYTopVerbs.getTopVerbsPool('el', this.getPracticeDb());
             this.practice.startSession('all', 'all', false, { presetPool: pool });
         }
     }
 
     searchVerb(query) {
+        const clearBtn = document.getElementById('clear-search-btn');
+        if (clearBtn) clearBtn.style.display = query ? 'block' : 'none';
         const q = query.trim().toLowerCase();
         const box = document.getElementById('search-suggestions');
         if (box) box.style.display = 'none';
-        if (this.verbDb[q]) {
-            this.renderVerb(q, this.verbDb[q]);
+        const key = this.findVerbKey(q);
+        if (key) {
+            this.renderVerb(key, this.verbDb[key]);
         } else if (q) {
-            let stem = q.slice(0, -1);
-            this.renderVerb(q, {
-                group: 'Τύπος Α\' (-ω)',
-                voice: 'Ενεργητική Φωνή',
-                definition: `Ρήμα (${q}).`,
-                usage_hint: `${q} + αιτιατική (άμεσο αντικείμενο)`,
-                antonyms: [],
-                tenses: {
-                    pres: [`εγώ ${stem}ω`, `εσύ ${stem}εις`, `αυτός ${stem}ει`, `εμείς ${stem}ουμε`, `εσείς ${stem}ετε`, `αυτοί ${stem}ουν`],
-                    imp: [`εγώ έ${stem}α`, `εσύ έ${stem}ες`, `αυτός έ${stem}ε`, `εμείς ${stem}αμε`, `εσείς ${stem}ατε`, `αυτοί έ${stem}αν`],
-                    aor: [`εγώ έ${stem}α`, `εσύ έ${stem}ες`, `αυτός έ${stem}ε`, `εμείς ${stem}αμε`, `εσείς ${stem}ατε`, `αυτοί έ${stem}αν`],
-                    fut: [`εγώ θα ${stem}ω`, `εσύ θα ${stem}εις`, `αυτός θα ${stem}ει`, `εμείς θα ${stem}ουμε`, `εσείς θα ${stem}ετε`, `αυτοί θα ${stem}ουν`],
-                    perf: [`εγώ έχω ${stem}ει`, `εσύ έχεις ${stem}ει`, `αυτός έχει ${stem}ει`, `εμείς έχουμε ${stem}ει`, `εσείς έχετε ${stem}ει`, `αυτοί έχουν ${stem}ει`],
-                    subj: [`να ${stem}ω`, `να ${stem}εις`, `να ${stem}ει`, `να ${stem}ουμε`, `να ${stem}ετε`, `να ${stem}ουν`],
-                    cond: [`θα έ${stem}α`, `θα έ${stem}ες`, `θα έ${stem}ε`, `θα ${stem}αμε`, `θα ${stem}ατε`, `θα έ${stem}αν`],
-                    impv: [`${stem}ε!`, `${stem}τε!`]
-                }
-            });
+            this.showNotFound(q);
         }
     }
 
@@ -70,7 +170,8 @@ class GreekConjugationEngine extends ConjugatorEngineBase {
     }
 
     renderVerb(verb, data) {
-        for (const id of ['pres', 'imp', 'aor', 'fut', 'perf', 'subj', 'cond', 'impv']) {
+        this.restoreEmptyState();
+        for (const id of ['pres', 'imp', 'aor', 'fut', 'perf', 'subj', 'cond', 'impv', 'impv_imperfective', 'impv_perfective']) {
             const list = document.getElementById(`tense-${id}`);
             if (list) list.innerHTML = '';
         }
@@ -91,6 +192,7 @@ class GreekConjugationEngine extends ConjugatorEngineBase {
         if (levelBadge) levelBadge.textContent = `Επίπεδο : ${data.level || 'A1'}`;
 
         document.getElementById('verb-definition').textContent = data.definition;
+        if (window.COSYVerbFamilies) COSYVerbFamilies.render('el', verb, document.querySelector('#verb-result-container .lexical-box'), next => this.searchVerb(next));
 
         const usageBox = document.getElementById('usage-container');
         const usageHintEl = document.getElementById('verb-usage-hint');
@@ -119,23 +221,28 @@ class GreekConjugationEngine extends ConjugatorEngineBase {
         this.renderVerbFamily(verb, data);
 
         const pronouns = ['εγώ', 'εσύ', 'αυτός/αυτή', 'εμείς', 'εσείς', 'αυτοί/αυτές'];
-        const tenseIdList = ['pres', 'imp', 'aor', 'fut', 'perf', 'subj', 'cond', 'impv'];
+        const tenseIdList = ['pres', 'imp', 'aor', 'fut', 'perf', 'subj', 'cond', 'impv_imperfective', 'impv_perfective'];
+        const impersonal = data.group === 'Απρόσωπο';
 
         for (let t of tenseIdList) {
             const list = document.getElementById(`tense-${t}`);
             if (list && data.tenses && data.tenses[t]) {
-                list.innerHTML = data.tenses[t].map((f, i) => {
+                const forms = impersonal && !t.startsWith('impv')
+                    ? [...new Set(data.tenses[t])]
+                    : data.tenses[t];
+                const listPronouns = t.startsWith('impv') ? ['εσύ', 'εσείς'] : (impersonal ? [''] : pronouns);
+                list.innerHTML = forms.map((f, i) => {
                     const cleanForm = f.replace(/^(εγώ|εσύ|αυτός\/αυτή|αυτός|αυτή|εμείς|εσείς|αυτοί\/αυτές|αυτοί|αυτές)\s+/i, '').trim();
-                    return `<li><span class="pronoun">${pronouns[i] || ''}</span> <span>${this.formatColorCoded(cleanForm, data.irregular)}</span></li>`;
+                    return `<li><span class="pronoun">${listPronouns[i] || ''}</span> <span>${this.formatColorCoded(cleanForm, data.irregular)}</span></li>`;
                 }).join('');
             }
+            const cardId = t === 'impv_imperfective' ? 'card-impv-imp' : t === 'impv_perfective' ? 'card-impv-perf' : `card-${t}`;
+            const card = document.getElementById(cardId);
+            if (card && data.tenses && data.tenses[t]) {
+                const visible = data.tenses[t].some(f => f && f !== '—');
+                card.style.display = visible ? '' : 'none';
+            }
         }
-        for (const id of ['pres', 'imp', 'aor', 'fut', 'perf', 'subj', 'cond', 'impv']) {
-            const list = document.getElementById(`tense-${id}`);
-            const card = list && list.closest('.tense-card');
-            if (card) card.hidden = !list.children.length;
-        }
-        if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('el', verb, document.getElementById('verb-result-container'), v => this.searchVerb(v));
     }
 
     setPracticeMode(mode) {

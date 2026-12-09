@@ -29,7 +29,7 @@ function getDataKind(filePath) {
 const only = process.argv[2];
 for (const entry of fs.readdirSync(toolsRoot, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;
-    if (onlyLanguage && entry.name !== onlyLanguage) continue;
+    if (only && entry.name !== only) continue;
 
     const language = entry.name;
     if (only && language !== only) continue;
