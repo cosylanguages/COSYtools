@@ -74,7 +74,9 @@
       },
       "examples": [
         "Comemos una paella deliciosa los domingos."
-      ]
+      ],
+      "en_lemma": "eat",
+      "regularity": "regular"
     },
     "leer": {
       "group": "2do grupo (-er)",
@@ -149,7 +151,9 @@
       },
       "examples": [
         "Leo las noticias todos los días."
-      ]
+      ],
+      "en_lemma": "read",
+      "regularity": "regular"
     },
     "aprender": {
       "group": "2do grupo (-er)",
@@ -224,7 +228,8 @@
       },
       "examples": [
         "Aprendo español con mucho entusiasmo."
-      ]
+      ],
+      "regularity": "regular"
     },
     "vender": {
       "group": "2do grupo (-er)",
@@ -299,7 +304,8 @@
       },
       "examples": [
         "Vende su coche antiguo a buen precio."
-      ]
+      ],
+      "regularity": "regular"
     },
     "correr": {
       "group": "2do grupo (-er)",
@@ -374,7 +380,8 @@
       },
       "examples": [
         "Corro en el parque antes de trabajar."
-      ]
+      ],
+      "regularity": "regular"
     },
     "romper": {
       "group": "2do grupo (-er)",
@@ -449,7 +456,8 @@
       },
       "examples": [
         "A veces se rompe un plato al lavarlo."
-      ]
+      ],
+      "regularity": "regular"
     },
     "responder": {
       "group": "2do grupo (-er)",
@@ -524,7 +532,9 @@
       },
       "examples": [
         "Respondo a todas las preguntas del examen."
-      ]
+      ],
+      "en_lemma": "answer",
+      "regularity": "regular"
     },
     "creer": {
       "group": "2do grupo (-er)",
@@ -599,7 +609,8 @@
       },
       "examples": [
         "Creo que mañana va a hacer sol."
-      ]
+      ],
+      "regularity": "regular"
     },
     "beber": {
       "group": "2do grupo (-er)",
@@ -674,7 +685,9 @@
       },
       "examples": [
         "Debes beber suficiente agua todos los días."
-      ]
+      ],
+      "en_lemma": "drink",
+      "regularity": "regular"
     },
     "comprender": {
       "group": "2do grupo (-er)",
@@ -749,7 +762,8 @@
       },
       "examples": [
         "Ahora comprendo perfectamente tu punto de vista."
-      ]
+      ],
+      "regularity": "regular"
     },
     "entender": {
       "group": "2do grupo (-er)",
@@ -824,7 +838,9 @@
       },
       "examples": [
         "¿Entiendes lo que te estoy explicando?"
-      ]
+      ],
+      "en_lemma": "understand",
+      "regularity": "regular"
     },
     "deber": {
       "group": "2do grupo (-er)",
@@ -899,7 +915,9 @@
       },
       "examples": [
         "Debes estudiar más para el examen."
-      ]
+      ],
+      "en_lemma": "must",
+      "regularity": "regular"
     },
     "resolver": {
       "group": "2do grupo (-er)",
@@ -922,13 +940,59 @@
           "resolvimos",
           "resolvisteis",
           "resolvieron"
+        ],
+        "preterito_imperfecto": [
+          "resolvía",
+          "resolvías",
+          "resolvía",
+          "resolvíamos",
+          "resolvíais",
+          "resolvían"
+        ],
+        "preterito_perfecto_compuesto": [
+          "he resuelto",
+          "has resuelto",
+          "ha resuelto",
+          "hemos resuelto",
+          "habéis resuelto",
+          "han resuelto"
+        ],
+        "futuro_simple": [
+          "resolveré",
+          "resolverás",
+          "resolverá",
+          "resolveremos",
+          "resolveréis",
+          "resolverán"
+        ],
+        "condicional_simple": [
+          "resolvería",
+          "resolverías",
+          "resolvería",
+          "resolveríamos",
+          "resolveríais",
+          "resolverían"
+        ],
+        "subjuntivo_presente": [
+          "resuelva",
+          "resuelvas",
+          "resuelva",
+          "resolvamos",
+          "resolváis",
+          "resuelvan"
+        ],
+        "imperativo": [
+          "resuelve!",
+          "resuelva!",
+          "resolved!",
+          "resuelvan!"
         ]
       },
       "examples": [
         "Resuelvo el problema."
       ],
       "en_lemma": "solve",
-      "needs_review": true
+      "regularity": "regular"
     }
   }
 }

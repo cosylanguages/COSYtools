@@ -30,7 +30,7 @@
 </head>
 <body data-product="professional">
     <!-- Shared Ecosystem Strip -->
-<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="it"><button id="cosy-theme-toggle" class="cosy-theme-toggle-btn" aria-label="Cambia tema" style="background:none; cursor:pointer;">Dark</button></div>
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="it"><button id="cosy-theme-toggle" class="cosy-theme-toggle-btn" aria-label="Cambia tema" style="background:none; cursor:pointer;">Chiaro</button></div>
 <!-- /Shared Ecosystem Strip -->
     <div class="app-container">
         <header class="app-header">
@@ -52,8 +52,8 @@
             <section id="search-section-container" class="search-section">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="noun-search-input" placeholder="Cerca un sostantivo (es: sole, luna, libro)..." autocomplete="off" autofocus aria-label="Search noun">
-                    <button id="clear-search-btn" class="clear-btn" aria-label="Clear search">&times;</button>
+                    <input type="text" id="noun-search-input" placeholder="Cerca un sostantivo (es: sole, luna, libro)..." autocomplete="off" autofocus aria-label="Cerca un sostantivo">
+                    <button id="clear-search-btn" class="clear-btn" aria-label="Cancella la ricerca">&times;</button>
                 </div>
                 <div id="search-suggestions" class="suggestions-list"></div>
             </section>
@@ -62,7 +62,14 @@
                 <div class="game-header">
                     <div class="game-title">
                         <h2>🎮 Gioco: Il o La?</h2>
-                        <div class="game-mode-selector" style="margin-top: 6px;"><button id="mode-gender-btn" class="badge active-mode" onclick="appEngine.setPracticeMode('gender')">🏷️ Genere</button> <button id="mode-ending-btn" class="badge" onclick="appEngine.setPracticeMode('ending')">🔤 Desinenze</button> <button id="mode-cases-btn" class="badge" onclick="appEngine.setPracticeMode('articles')">📌 Articoli &amp; Plurali</button></div>
+                        <div class="game-mode-selector" style="margin-top: 6px;"><button id="mode-gender-btn" class="badge active-mode" onclick="appEngine.setPracticeMode('gender')">🏷️ Genere</button> <button id="mode-ending-btn" class="badge" onclick="appEngine.setPracticeMode('ending')">🔤 Desinenze</button> <button id="mode-cases-btn" class="badge" onclick="appEngine.setPracticeMode('articles')">📌 Articoli &amp; Plurali</button> <button id="mode-plural-btn" class="badge" onclick="appEngine.setPracticeMode('plural')">🔁 Plurali</button></div>
+                        <label for="game-regularity-filter" style="display:inline-flex; gap:.35rem; align-items:center; margin-top:8px; font-weight:700; font-size:.9rem;">Tipo:
+                            <select id="game-regularity-filter" style="padding:.35rem .5rem; border-radius:.5rem; border:1px solid var(--cosy-line, #d8d1c5); background:var(--cosy-color-surface, #fff); color:inherit;">
+                                <option value="all">Tutti i nomi</option>
+                                <option value="regular">Regolari</option>
+                                <option value="irregular">Irregolari</option>
+                            </select>
+                        </label>
                     </div>
                     <div class="score-badge">
                         <span>Punteggio: <strong id="game-score">0</strong></span>
@@ -85,13 +92,21 @@
                 <div class="noun-header">
                     <div class="noun-title-group">
                         <h2 id="noun-title">sole</h2>
+                        <span id="noun-transcription" class="ipa-badge" aria-label="Trascrizione fonetica"></span>
+                        <button id="speak-noun-btn" class="tts-btn" type="button" title="Ascolta la pronuncia">🔊 Ascolta</button>
+                        <span id="noun-form-hint" class="badge form-hint" style="display:none;"></span>
                         <span id="gender-badge" class="badge gender-masc">♂️ Maschile (Il / Un)</span>
                         <span id="gender-pattern-badge" class="badge">Classe di desinenza</span>
+                        <span id="noun-regularity-badge" class="badge">Regolare</span>
                     </div>
                     <div class="lexical-box">
                         <div class="def-block">
                             <span class="lexical-label">📖 Definizione:</span>
                             <span id="noun-definition" class="def-text">Stella al centro del sistema solare.</span>
+                        </div>
+                        <div id="noun-examples-container" class="examples-block" style="display:none;">
+                            <span class="lexical-label">💬 Frasi di esempio:</span>
+                            <ul id="noun-examples-list" class="examples-list"></ul>
                         </div>
                         <div id="grammar-rule-container" class="grammar-rule-block">
                             <span class="lexical-label">📌 Regola Grammaticale:</span>
@@ -132,8 +147,8 @@
     <!-- Shared Shell Footer -->
 <footer class="app-footer cosy-footer">
   <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
-    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
-    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+    <p><strong>COSYtools</strong> — Strumenti di consultazione linguistica in 14 lingue. 100% lato client e privato.</p>
+    <p><small>© COSYlanguages. Strumenti di consultazione linguistica aperti.</small></p>
   </div>
 </footer>
     </div>

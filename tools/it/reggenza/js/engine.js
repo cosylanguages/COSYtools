@@ -44,7 +44,7 @@ class ItalianReggenzaEngine {
             this.handleInitialQueryParams();
             if (!location.search) this.setAppMode('practice');
         } catch (err) {
-            console.error("Failed to load Italian prepositions database:", err);
+            console.error("Impossibile caricare il database delle preposizioni italiane:", err);
         }
     }
 
@@ -321,7 +321,7 @@ class ItalianReggenzaEngine {
             const fallbackData = {
                 word_type: this.currentWordType.slice(0, -1),
                 prepositions: ["none"],
-                pronominal: cleanQuery.startsWith("si ") || cleanQuery.startsWith("sc"),
+                pronominal: cleanQuery.startsWith("si ") || /(arsi|ersi|irsi|orsi)$/.test(cleanQuery),
                 pattern: `${cleanQuery} [complemento]`,
                 level: "A2",
                 definition: `Azione o concetto legato a « ${cleanQuery} ».`,
@@ -346,6 +346,12 @@ class ItalianReggenzaEngine {
         resultCard.style.display = 'block';
 
         document.getElementById('verb-title').textContent = verbKey;
+
+        const transcription = document.getElementById('verb-transcription');
+        if (transcription) {
+            transcription.textContent = data.transcription || '';
+            transcription.style.display = data.transcription ? '' : 'none';
+        }
 
         const proBadge = document.getElementById('pronominal-badge');
         if (data.pronominal) {
@@ -488,6 +494,8 @@ class ItalianReggenzaEngine {
         document.getElementById('empty-state').style.display = 'block';
     }
 }
+
+if (typeof window !== 'undefined') window.ItalianReggenzaEngine = ItalianReggenzaEngine;
 
 let appEngine;
 document.addEventListener('DOMContentLoaded', () => {

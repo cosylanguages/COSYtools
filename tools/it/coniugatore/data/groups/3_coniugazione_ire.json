@@ -1,10 +1,14 @@
 {
-  "group_name": "3a coniugazione",
+  "group_name": "3ª coniugazione (-ire)",
   "verbs": {
     "partire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Andarsene da un luogo.",
+      "transcription": "/parˈtiː.re/",
+      "examples": [
+        "Partiamo per le vacanze domani mattina presto."
+      ],
       "antonyms": [
         "arrivare"
       ],
@@ -104,16 +108,46 @@
           "siamo partiti",
           "siete partiti",
           "sono partiti"
+        ],
+        "subj_trap": [
+          "fossi partito",
+          "fossi partito",
+          "fosse partito",
+          "fossimo partiti",
+          "foste partiti",
+          "fossero partiti"
+        ],
+        "pass_rem": [
+          "partii",
+          "partisti",
+          "partì",
+          "partimmo",
+          "partiste",
+          "partirono"
+        ],
+        "trap_rem": [
+          "fui partito",
+          "fosti partito",
+          "fu partito",
+          "fummo partiti",
+          "foste partiti",
+          "furono partiti"
         ]
       },
       "usage_hint": "intransitivo: partire per (destinazione) / da (luogo)",
       "auxiliary": "essere",
-      "irregular": false
+      "irregular": false,
+      "vocabulary_id": "it:partire:verb",
+      "regularity": "regular"
     },
     "sentire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Percepire con l'udito.",
+      "transcription": "/senˈtiː.re/",
+      "examples": [
+        "Sento il suono della campana della chiesa."
+      ],
       "antonyms": [
         "ignorare"
       ],
@@ -213,16 +247,46 @@
           "abbiamo sentito",
           "avete sentito",
           "hanno sentito"
+        ],
+        "subj_trap": [
+          "avessi sentito",
+          "avessi sentito",
+          "avesse sentito",
+          "avessimo sentito",
+          "aveste sentito",
+          "avessero sentito"
+        ],
+        "pass_rem": [
+          "sentii",
+          "sentisti",
+          "sentì",
+          "sentimmo",
+          "sentiste",
+          "sentirono"
+        ],
+        "trap_rem": [
+          "ebbi sentito",
+          "avesti sentito",
+          "ebbe sentito",
+          "avemmo sentito",
+          "aveste sentito",
+          "ebbero sentito"
         ]
       },
       "usage_hint": "+ oggetto diretto / sentire parlare di",
       "auxiliary": "avere",
-      "irregular": false
+      "irregular": false,
+      "vocabulary_id": "it:sentire:verb",
+      "regularity": "regular"
     },
     "pulire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Rendere pulito.",
+      "transcription": "/puˈliː.re/",
+      "examples": [
+        "Pulisco la mia camera da letto il sabato mattina."
+      ],
       "antonyms": [
         "sporcare"
       ],
@@ -260,17 +324,17 @@
           "pulirebbero"
         ],
         "subj": [
-          "che io pula",
-          "che tu pula",
-          "che egli pula",
+          "che io pulisca",
+          "che tu pulisca",
+          "che egli pulisca",
           "che noi puliamo",
           "che voi puliate",
-          "che essi pulano"
+          "che essi puliscano"
         ],
         "impv": [
-          "puli!",
-          "puliamo!",
-          "pulite!"
+          "pulisci",
+          "puliamo",
+          "pulite"
         ],
         "part": [
           "pulito"
@@ -322,16 +386,46 @@
           "abbiamo pulito",
           "avete pulito",
           "hanno pulito"
+        ],
+        "subj_trap": [
+          "avessi pulito",
+          "avessi pulito",
+          "avesse pulito",
+          "avessimo pulito",
+          "aveste pulito",
+          "avessero pulito"
+        ],
+        "pass_rem": [
+          "pulii",
+          "pulisti",
+          "pulì",
+          "pulimmo",
+          "puliste",
+          "pulirono"
+        ],
+        "trap_rem": [
+          "ebbi pulito",
+          "avesti pulito",
+          "ebbe pulito",
+          "avemmo pulito",
+          "aveste pulito",
+          "ebbero pulito"
         ]
       },
       "usage_hint": "+ oggetto diretto (pulire la casa)",
       "auxiliary": "avere",
-      "irregular": false
+      "irregular": false,
+      "vocabulary_id": "it:pulire:verb",
+      "regularity": "regular"
     },
     "capire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Comprendere il significato.",
+      "transcription": "/kaˈpiː.re/",
+      "examples": [
+        "Ora capisco benissimo la spiegazione del professore."
+      ],
       "antonyms": [
         "fraintendere"
       ],
@@ -369,17 +463,17 @@
           "capirebbero"
         ],
         "subj": [
-          "che io capa",
-          "che tu capa",
-          "che egli capa",
+          "che io capisca",
+          "che tu capisca",
+          "che egli capisca",
           "che noi capiamo",
           "che voi capiate",
-          "che essi capano"
+          "che essi capiscano"
         ],
         "impv": [
-          "capi!",
-          "capiamo!",
-          "capite!"
+          "capisci",
+          "capiamo",
+          "capite"
         ],
         "part": [
           "capito"
@@ -431,16 +525,46 @@
           "abbiamo capito",
           "avete capito",
           "hanno capito"
+        ],
+        "subj_trap": [
+          "avessi capito",
+          "avessi capito",
+          "avesse capito",
+          "avessimo capito",
+          "aveste capito",
+          "avessero capito"
+        ],
+        "pass_rem": [
+          "capii",
+          "capisti",
+          "capì",
+          "capimmo",
+          "capiste",
+          "capirono"
+        ],
+        "trap_rem": [
+          "ebbi capito",
+          "avesti capito",
+          "ebbe capito",
+          "avemmo capito",
+          "aveste capito",
+          "ebbero capito"
         ]
       },
       "usage_hint": "+ oggetto diretto (capire la lezione)",
       "auxiliary": "avere",
-      "irregular": false
+      "irregular": false,
+      "vocabulary_id": "it:capire:verb",
+      "regularity": "regular"
     },
     "finire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Portare a termine.",
+      "transcription": "/fiˈniː.re/",
+      "examples": [
+        "Finisco i compiti di scuola prima di cena."
+      ],
       "antonyms": [
         "cominciare"
       ],
@@ -478,17 +602,17 @@
           "finirebbero"
         ],
         "subj": [
-          "che io fina",
-          "che tu fina",
-          "che egli fina",
+          "che io finisca",
+          "che tu finisca",
+          "che egli finisca",
           "che noi finiamo",
           "che voi finiate",
-          "che essi finano"
+          "che essi finiscano"
         ],
         "impv": [
-          "fini!",
-          "finiamo!",
-          "finite!"
+          "finisci",
+          "finiamo",
+          "finite"
         ],
         "part": [
           "finito"
@@ -540,6 +664,30 @@
           "abbiamo finito",
           "avete finito",
           "hanno finito"
+        ],
+        "subj_trap": [
+          "avessi finito",
+          "avessi finito",
+          "avesse finito",
+          "avessimo finito",
+          "aveste finito",
+          "avessero finito"
+        ],
+        "pass_rem": [
+          "finii",
+          "finisti",
+          "finì",
+          "finimmo",
+          "finiste",
+          "finirono"
+        ],
+        "trap_rem": [
+          "ebbi finito",
+          "avesti finito",
+          "ebbe finito",
+          "avemmo finito",
+          "aveste finito",
+          "ebbero finito"
         ]
       },
       "usage_hint": "finire di (fare qualcosa) / per",
@@ -554,23 +702,29 @@
           "condition": "Intransitivo (conclusione di evento)",
           "example": "Il film è finito tardi."
         }
-      }
+      },
+      "vocabulary_id": "it:finire:verb",
+      "regularity": "regular"
     },
     "offrire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Proporre o regalare.",
+      "transcription": "/ofˈfrire/",
+      "examples": [
+        "Vorrei offrire un caffè agli ospiti."
+      ],
       "antonyms": [
         "rifiutare"
       ],
       "tenses": {
         "pres": [
-          "offrisco",
-          "offrisci",
-          "offrisce",
+          "offro",
+          "offri",
+          "offre",
           "offriamo",
           "offrite",
-          "offriscono"
+          "offrono"
         ],
         "imp": [
           "offrivo",
@@ -659,27 +813,57 @@
           "abbiamo offerto",
           "avete offerto",
           "hanno offerto"
+        ],
+        "subj_trap": [
+          "avessi offerto",
+          "avessi offerto",
+          "avesse offerto",
+          "avessimo offerto",
+          "aveste offerto",
+          "avessero offerto"
+        ],
+        "pass_rem": [
+          "offrii",
+          "offristi",
+          "offrì",
+          "offrimmo",
+          "offriste",
+          "offrirono"
+        ],
+        "trap_rem": [
+          "ebbi offerto",
+          "avesti offerto",
+          "ebbe offerto",
+          "avemmo offerto",
+          "aveste offerto",
+          "ebbero offerto"
         ]
       },
       "usage_hint": "offrire (qualcosa) a (qualcuno)",
       "auxiliary": "avere",
-      "irregular": false
+      "irregular": true,
+      "vocabulary_id": "it:offrire:verb",
+      "regularity": "irregular"
     },
     "uscire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Andare fuori da un luogo.",
+      "transcription": "/uˈʃiː.re/",
+      "examples": [
+        "Esco di casa per andare al lavoro."
+      ],
       "antonyms": [
         "entrare"
       ],
       "tenses": {
         "pres": [
-          "usco",
-          "usci",
-          "usce",
+          "esco",
+          "esci",
+          "esce",
           "usciamo",
           "uscite",
-          "uscono"
+          "escono"
         ],
         "imp": [
           "uscivo",
@@ -706,17 +890,17 @@
           "uscirebbero"
         ],
         "subj": [
-          "che io usca",
-          "che tu usca",
-          "che egli usca",
+          "che io esca",
+          "che tu esca",
+          "che egli esca",
           "che noi usciamo",
           "che voi usciate",
-          "che essi uscano"
+          "che essi escano"
         ],
         "impv": [
-          "usci!",
-          "usciamo!",
-          "uscite!"
+          "esci",
+          "usciamo",
+          "uscite"
         ],
         "part": [
           "uscito"
@@ -768,28 +952,58 @@
           "siamo usciti",
           "siete usciti",
           "sono usciti"
+        ],
+        "subj_trap": [
+          "fossi uscito",
+          "fossi uscito",
+          "fosse uscito",
+          "fossimo usciti",
+          "foste usciti",
+          "fossero usciti"
+        ],
+        "pass_rem": [
+          "uscii",
+          "uscisti",
+          "uscì",
+          "uscimmo",
+          "usciste",
+          "uscirono"
+        ],
+        "trap_rem": [
+          "fui uscito",
+          "fosti uscito",
+          "fu uscito",
+          "fummo usciti",
+          "foste usciti",
+          "furono usciti"
         ]
       },
       "usage_hint": "intransitivo: uscire da (casa) / con (amici)",
       "grammar_rule": "💡 REMEMBER: Alternanza della radice al presente: esco, esci, esce, usciamo, uscite, escono.",
       "auxiliary": "essere",
-      "irregular": false
+      "irregular": true,
+      "vocabulary_id": "it:uscire:verb",
+      "regularity": "irregular"
     },
     "salire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Andare verso l'alto.",
+      "transcription": "/saˈlire/",
+      "examples": [
+        "Salgo sull'autobus."
+      ],
       "antonyms": [
         "scendere"
       ],
       "tenses": {
         "pres": [
-          "salo",
+          "salgo",
           "sali",
           "sale",
           "saliamo",
           "salite",
-          "salono"
+          "salgono"
         ],
         "imp": [
           "salivo",
@@ -816,12 +1030,12 @@
           "salirebbero"
         ],
         "subj": [
-          "che io sala",
-          "che tu sala",
-          "che egli sala",
+          "che io salga",
+          "che tu salga",
+          "che egli salga",
           "che noi saliamo",
           "che voi saliate",
-          "che essi salano"
+          "che essi salgano"
         ],
         "impv": [
           "sali!",
@@ -878,11 +1092,35 @@
           "abbiamo salito",
           "avete salito",
           "hanno salito"
+        ],
+        "subj_trap": [
+          "avessi salito",
+          "avessi salito",
+          "avesse salito",
+          "avessimo salito",
+          "aveste salito",
+          "avessero salito"
+        ],
+        "pass_rem": [
+          "salii",
+          "salisti",
+          "salì",
+          "salimmo",
+          "saliste",
+          "salirono"
+        ],
+        "trap_rem": [
+          "ebbi salito",
+          "avesti salito",
+          "ebbe salito",
+          "avemmo salito",
+          "aveste salito",
+          "ebbero salito"
         ]
       },
       "usage_hint": "intransitivo: salire su (treno) / in (auto)",
       "auxiliary": "both",
-      "irregular": false,
+      "irregular": true,
       "dual_auxiliary_rules": {
         "avere": {
           "condition": "Transitivo (+ Oggetto Diretto)",
@@ -892,12 +1130,18 @@
           "condition": "Intransitivo (movimento verso l'alto)",
           "example": "Sono salito sul treno."
         }
-      }
+      },
+      "vocabulary_id": "it:salire:verb",
+      "regularity": "irregular"
     },
     "venire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Spostarsi verso chi parla.",
+      "transcription": "/veˈniː.re/",
+      "examples": [
+        "Mio fratello viene a cena da noi stasera."
+      ],
       "antonyms": [
         "andare"
       ],
@@ -997,17 +1241,47 @@
           "siamo venuti",
           "siete venuti",
           "sono venuti"
+        ],
+        "subj_trap": [
+          "fossi venuto",
+          "fossi venuto",
+          "fosse venuto",
+          "fossimo venuti",
+          "foste venuti",
+          "fossero venuti"
+        ],
+        "pass_rem": [
+          "venni",
+          "venisti",
+          "venne",
+          "venimmo",
+          "veniste",
+          "vennero"
+        ],
+        "trap_rem": [
+          "fui venuto",
+          "fosti venuto",
+          "fu venuto",
+          "fummo venuti",
+          "foste venuti",
+          "furono venuti"
         ]
       },
       "usage_hint": "intransitivo: venire da (luogo) / con (persona)",
       "grammar_rule": "💡 REMEMBER: Usa l'ausiliare 'essere' ('sono venuto/a'). Presente: vengo, vieni, viene, veniamo, venite, vengono.",
       "auxiliary": "essere",
-      "irregular": true
+      "irregular": true,
+      "vocabulary_id": "it:venire:verb",
+      "regularity": "irregular"
     },
     "dire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Esprimere a parole.",
+      "transcription": "/ˈdiː.re/",
+      "examples": [
+        "Dico sempre la verità ai miei genitori."
+      ],
       "antonyms": [
         "tacere"
       ],
@@ -1053,9 +1327,9 @@
           "che essi dicano"
         ],
         "impv": [
-          "dici!",
-          "diciamo!",
-          "dite!"
+          "di'",
+          "diciamo",
+          "dite"
         ],
         "part": [
           "detto"
@@ -1107,17 +1381,47 @@
           "abbiamo detto",
           "avete detto",
           "hanno detto"
+        ],
+        "subj_trap": [
+          "avessi detto",
+          "avessi detto",
+          "avesse detto",
+          "avessimo detto",
+          "aveste detto",
+          "avessero detto"
+        ],
+        "pass_rem": [
+          "dissi",
+          "dicesti",
+          "disse",
+          "dicemmo",
+          "diceste",
+          "dissero"
+        ],
+        "trap_rem": [
+          "ebbi detto",
+          "avesti detto",
+          "ebbe detto",
+          "avemmo detto",
+          "aveste detto",
+          "ebbero detto"
         ]
       },
       "usage_hint": "dire (qualcosa) a (qualcuno)",
-      "grammar_rule": "💡 REMEMBER: Deriva dal latino 'dicere'. Participio passato: 'detto'. Imperativo singolare: 'dall' / 'di''.",
+      "grammar_rule": "💡 REMEMBER: Deriva dal latino 'dicere'. Participio passato: 'detto'. L'imperativo singolare è «dì» (o «di'»), non «dici».",
       "auxiliary": "avere",
-      "irregular": true
+      "irregular": true,
+      "vocabulary_id": "it:dire:verb",
+      "regularity": "irregular"
     },
     "aprire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Rendere accessibile.",
+      "transcription": "/aˈpriː.re/",
+      "examples": [
+        "Apro la serratura della porta con la mia chiave."
+      ],
       "antonyms": [
         "chiudere"
       ],
@@ -1217,16 +1521,46 @@
           "abbiamo aperto",
           "avete aperto",
           "hanno aperto"
+        ],
+        "subj_trap": [
+          "avessi aperto",
+          "avessi aperto",
+          "avesse aperto",
+          "avessimo aperto",
+          "aveste aperto",
+          "avessero aperto"
+        ],
+        "pass_rem": [
+          "aprii",
+          "apristi",
+          "aprì",
+          "aprimmo",
+          "apriste",
+          "aprirono"
+        ],
+        "trap_rem": [
+          "ebbi aperto",
+          "avesti aperto",
+          "ebbe aperto",
+          "avemmo aperto",
+          "aveste aperto",
+          "ebbero aperto"
         ]
       },
       "usage_hint": "+ oggetto diretto (aprire la finestra)",
       "auxiliary": "avere",
-      "irregular": false
+      "irregular": true,
+      "vocabulary_id": "it:aprire-sbloccare:verb",
+      "regularity": "irregular"
     },
     "morire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A1",
       "definition": "Cessare di vivere.",
+      "transcription": "/moˈri.re/",
+      "examples": [
+        "Le piante muoiono senza acqua."
+      ],
       "antonyms": [
         "nascere"
       ],
@@ -1326,16 +1660,46 @@
           "siamo morti",
           "siete morti",
           "sono morti"
+        ],
+        "subj_trap": [
+          "fossi morto",
+          "fossi morto",
+          "fosse morto",
+          "fossimo morti",
+          "foste morti",
+          "fossero morti"
+        ],
+        "pass_rem": [
+          "morii",
+          "moristi",
+          "morì",
+          "morimmo",
+          "moriste",
+          "morirono"
+        ],
+        "trap_rem": [
+          "fui morto",
+          "fosti morto",
+          "fu morto",
+          "fummo morti",
+          "foste morti",
+          "furono morti"
         ]
       },
       "usage_hint": "morire di (malattia) / per",
       "auxiliary": "essere",
-      "irregular": true
+      "irregular": true,
+      "vocabulary_id": "it:morire:verb",
+      "regularity": "irregular"
     },
     "coprire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A2",
       "definition": "Mettere sopra per nascondere.",
+      "transcription": "/koˈprire/",
+      "examples": [
+        "Bisogna coprire la torta con la panna."
+      ],
       "antonyms": [
         "scoprire"
       ],
@@ -1435,16 +1799,46 @@
           "abbiamo coperto",
           "avete coperto",
           "hanno coperto"
+        ],
+        "subj_trap": [
+          "avessi coperto",
+          "avessi coperto",
+          "avesse coperto",
+          "avessimo coperto",
+          "aveste coperto",
+          "avessero coperto"
+        ],
+        "pass_rem": [
+          "coprii",
+          "copristi",
+          "coprì",
+          "coprimmo",
+          "copriste",
+          "coprirono"
+        ],
+        "trap_rem": [
+          "ebbi coperto",
+          "avesti coperto",
+          "ebbe coperto",
+          "avemmo coperto",
+          "aveste coperto",
+          "ebbero coperto"
         ]
       },
       "usage_hint": "coprire (qualcosa) con (qualcos'altro)",
       "auxiliary": "avere",
-      "irregular": false
+      "irregular": true,
+      "vocabulary_id": "it:coprire:verb",
+      "regularity": "irregular"
     },
     "costruire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A2",
       "definition": "Fabbricare un edificio.",
+      "transcription": "/kostruˈire/",
+      "examples": [
+        "Vogliono costruire una nuova scuola."
+      ],
       "antonyms": [
         "distruggere"
       ],
@@ -1482,17 +1876,17 @@
           "costruirebbero"
         ],
         "subj": [
-          "che io costrua",
-          "che tu costrua",
-          "che egli costrua",
+          "che io costruisca",
+          "che tu costruisca",
+          "che egli costruisca",
           "che noi costruiamo",
           "che voi costruiate",
-          "che essi costruano"
+          "che essi costruiscano"
         ],
         "impv": [
-          "costrui!",
-          "costruiamo!",
-          "costruite!"
+          "costruisci",
+          "costruiamo",
+          "costruite"
         ],
         "part": [
           "costruito"
@@ -1544,16 +1938,325 @@
           "abbiamo costruito",
           "avete costruito",
           "hanno costruito"
+        ],
+        "subj_trap": [
+          "avessi costruito",
+          "avessi costruito",
+          "avesse costruito",
+          "avessimo costruito",
+          "aveste costruito",
+          "avessero costruito"
+        ],
+        "pass_rem": [
+          "costruii",
+          "costruisti",
+          "costruì",
+          "costruimmo",
+          "costruiste",
+          "costruirono"
+        ],
+        "trap_rem": [
+          "ebbi costruito",
+          "avesti costruito",
+          "ebbe costruito",
+          "avemmo costruito",
+          "aveste costruito",
+          "ebbero costruito"
         ]
       },
       "usage_hint": "+ oggetto diretto (costruire una casa)",
       "auxiliary": "avere",
-      "irregular": false
+      "irregular": false,
+      "vocabulary_id": "it:costruire:verb",
+      "regularity": "regular"
+    },
+    "preferire": {
+      "group": "3ª coniugazione (-ire)",
+      "auxiliary": "avere",
+      "level": "A1",
+      "definition": "Avere maggiore gradimento.",
+      "transcription": "/pre.feˈri.re/",
+      "examples": [
+        "Preferisco il tè al caffè."
+      ],
+      "antonyms": [
+        "detestare"
+      ],
+      "tenses": {
+        "pres": [
+          "preferisco",
+          "preferisci",
+          "preferisce",
+          "preferiamo",
+          "preferite",
+          "preferiscono"
+        ],
+        "pc": [
+          "ho preferito",
+          "hai preferito",
+          "ha preferito",
+          "abbiamo preferito",
+          "avete preferito",
+          "hanno preferito"
+        ],
+        "fut": [
+          "preferirò",
+          "preferirai",
+          "preferirà",
+          "preferiremo",
+          "preferirete",
+          "preferiranno"
+        ],
+        "cond": [
+          "preferirei",
+          "preferiresti",
+          "preferirebbe",
+          "preferiremmo",
+          "preferireste",
+          "preferirebbero"
+        ],
+        "subj": [
+          "che io preferisca",
+          "che tu preferisca",
+          "che egli preferisca",
+          "che noi preferiamo",
+          "che voi preferiate",
+          "che essi preferiscano"
+        ],
+        "impv": [
+          "preferisci",
+          "preferiamo",
+          "preferite"
+        ],
+        "part": [
+          "preferito"
+        ],
+        "cond_pass": [
+          "avrei preferito",
+          "avresti preferito",
+          "avrebbe preferito",
+          "avremmo preferito",
+          "avreste preferito",
+          "avrebbero preferito"
+        ],
+        "subj_pass": [
+          "abbia preferito",
+          "abbia preferito",
+          "abbia preferito",
+          "abbiamo preferito",
+          "abbiate preferito",
+          "abbiano preferito"
+        ],
+        "subj_imp": [
+          "preferissi",
+          "preferissi",
+          "preferisse",
+          "preferissimo",
+          "preferiste",
+          "preferissero"
+        ],
+        "trap_pass": [
+          "avevo preferito",
+          "avevi preferito",
+          "aveva preferito",
+          "avevamo preferito",
+          "avevate preferito",
+          "avevano preferito"
+        ],
+        "fut_ant": [
+          "avrò preferito",
+          "avrai preferito",
+          "avrà preferito",
+          "avremo preferito",
+          "avrete preferito",
+          "avranno preferito"
+        ],
+        "imp": [
+          "preferivo",
+          "preferivi",
+          "preferiva",
+          "preferivamo",
+          "preferivate",
+          "preferivano"
+        ],
+        "subj_trap": [
+          "avessi preferito",
+          "avessi preferito",
+          "avesse preferito",
+          "avessimo preferito",
+          "aveste preferito",
+          "avessero preferito"
+        ],
+        "pass_rem": [
+          "preferii",
+          "preferisti",
+          "preferì",
+          "preferimmo",
+          "preferiste",
+          "preferirono"
+        ],
+        "trap_rem": [
+          "ebbi preferito",
+          "avesti preferito",
+          "ebbe preferito",
+          "avemmo preferito",
+          "aveste preferito",
+          "ebbero preferito"
+        ]
+      },
+      "usage_hint": "preferire + oggetto diretto / preferire A a B",
+      "irregular": false,
+      "vocabulary_id": "it:preferire:verb",
+      "regularity": "regular"
+    },
+    "scoprire": {
+      "group": "3ª coniugazione (-ire)",
+      "auxiliary": "avere",
+      "level": "A2",
+      "definition": "Trovare ciò che è celato.",
+      "transcription": "/skoˈpriː.re/",
+      "examples": [
+        "I ricercatori hanno scoperto una nuova cura medica."
+      ],
+      "antonyms": [
+        "nascondere"
+      ],
+      "tenses": {
+        "pres": [
+          "scopro",
+          "scopri",
+          "scopre",
+          "scopriamo",
+          "scoprite",
+          "scoprono"
+        ],
+        "pc": [
+          "ho scoperto",
+          "hai scoperto",
+          "ha scoperto",
+          "abbiamo scoperto",
+          "avete scoperto",
+          "hanno scoperto"
+        ],
+        "fut": [
+          "scoprirò",
+          "scoprirai",
+          "scoprirà",
+          "scopriremo",
+          "scoprirete",
+          "scopriranno"
+        ],
+        "cond": [
+          "scoprirei",
+          "scopriresti",
+          "scoprirebbe",
+          "scopriremmo",
+          "scoprireste",
+          "scoprirebbero"
+        ],
+        "subj": [
+          "che io scopra",
+          "che tu scopra",
+          "che egli scopra",
+          "che noi scopriamo",
+          "che voi scopriate",
+          "che essi scoprano"
+        ],
+        "impv": [
+          "scopri",
+          "scopriamo",
+          "scoprite"
+        ],
+        "part": [
+          "scoperto"
+        ],
+        "cond_pass": [
+          "avrei scoperto",
+          "avresti scoperto",
+          "avrebbe scoperto",
+          "avremmo scoperto",
+          "avreste scoperto",
+          "avrebbero scoperto"
+        ],
+        "subj_pass": [
+          "abbia scoperto",
+          "abbia scoperto",
+          "abbia scoperto",
+          "abbiamo scoperto",
+          "abbiate scoperto",
+          "abbiano scoperto"
+        ],
+        "subj_imp": [
+          "scoprissi",
+          "scoprissi",
+          "scoprisse",
+          "scoprissimo",
+          "scopriste",
+          "scoprissero"
+        ],
+        "trap_pass": [
+          "avevo scoperto",
+          "avevi scoperto",
+          "aveva scoperto",
+          "avevamo scoperto",
+          "avevate scoperto",
+          "avevano scoperto"
+        ],
+        "fut_ant": [
+          "avrò scoperto",
+          "avrai scoperto",
+          "avrà scoperto",
+          "avremo scoperto",
+          "avrete scoperto",
+          "avranno scoperto"
+        ],
+        "imp": [
+          "scoprivo",
+          "scoprivi",
+          "scopriva",
+          "scoprivamo",
+          "scoprivate",
+          "scoprivano"
+        ],
+        "subj_trap": [
+          "avessi scoperto",
+          "avessi scoperto",
+          "avesse scoperto",
+          "avessimo scoperto",
+          "aveste scoperto",
+          "avessero scoperto"
+        ],
+        "pass_rem": [
+          "scoprii",
+          "scopristi",
+          "scoprì",
+          "scoprimmo",
+          "scopriste",
+          "scoprirono"
+        ],
+        "trap_rem": [
+          "ebbi scoperto",
+          "avesti scoperto",
+          "ebbe scoperto",
+          "avemmo scoperto",
+          "aveste scoperto",
+          "ebbero scoperto"
+        ]
+      },
+      "usage_hint": "+ oggetto diretto",
+      "irregular": true,
+      "vocabulary_id": "it:scoprire:verb",
+      "regularity": "irregular"
     },
     "tossire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A2",
       "definition": "Espellere aria dai polmoni con un colpo.",
+      "transcription": "/tosˈsire/",
+      "examples": [
+        "Lui tossisce perché ha il raffreddore.",
+        "Smetti di tossire!"
+      ],
       "antonyms": [],
       "auxiliary": "avere",
       "usage_hint": "tossire per il raffreddore",
@@ -1653,14 +2356,44 @@
           "abbiamo tossito",
           "avete tossito",
           "hanno tossito"
+        ],
+        "subj_trap": [
+          "avessi tossito",
+          "avessi tossito",
+          "avesse tossito",
+          "avessimo tossito",
+          "aveste tossito",
+          "avessero tossito"
+        ],
+        "pass_rem": [
+          "tossii",
+          "tossisti",
+          "tossì",
+          "tossimmo",
+          "tossiste",
+          "tossirono"
+        ],
+        "trap_rem": [
+          "ebbi tossito",
+          "avesti tossito",
+          "ebbe tossito",
+          "avemmo tossito",
+          "aveste tossito",
+          "ebbero tossito"
         ]
       },
-      "irregular": false
+      "irregular": false,
+      "vocabulary_id": "it:tossire:verb",
+      "regularity": "regular"
     },
     "guarire": {
-      "group": "3a coniugazione",
+      "group": "3ª coniugazione (-ire)",
       "level": "A2",
       "definition": "Ritornare in buona salute dopo una malattia.",
+      "transcription": "/gwaˈriː.re/",
+      "examples": [
+        "Il bambino è guarito ed è tornato a scuola contento."
+      ],
       "antonyms": [
         "ammalarsi"
       ],
@@ -1762,9 +2495,310 @@
           "siamo guariti",
           "siete guariti",
           "sono guariti"
+        ],
+        "subj_trap": [
+          "fossi guarito",
+          "fossi guarito",
+          "fosse guarito",
+          "fossimo guariti",
+          "foste guariti",
+          "fossero guariti"
+        ],
+        "pass_rem": [
+          "guarii",
+          "guaristi",
+          "guarì",
+          "guarimmo",
+          "guariste",
+          "guarirono"
+        ],
+        "trap_rem": [
+          "fui guarito",
+          "fosti guarito",
+          "fu guarito",
+          "fummo guariti",
+          "foste guariti",
+          "furono guariti"
         ]
       },
-      "irregular": false
+      "irregular": false,
+      "vocabulary_id": "it:guarire:verb",
+      "regularity": "regular"
+    },
+    "dormire": {
+      "group": "3ª coniugazione (-ire)",
+      "level": "A1",
+      "definition": "Riposare il corpo e la mente con il sonno.",
+      "transcription": "/dorˈmiː.re/",
+      "examples": [
+        "Dormo otto ore ogni notte per stare in forma."
+      ],
+      "antonyms": [
+        "svegliarsi"
+      ],
+      "tenses": {
+        "pres": [
+          "dormo",
+          "dormi",
+          "dorme",
+          "dormiamo",
+          "dormite",
+          "dormono"
+        ],
+        "imp": [
+          "dormivo",
+          "dormivi",
+          "dormiva",
+          "dormivamo",
+          "dormivate",
+          "dormivano"
+        ],
+        "fut": [
+          "dormirò",
+          "dormirai",
+          "dormirà",
+          "dormiremo",
+          "dormirete",
+          "dormiranno"
+        ],
+        "cond": [
+          "dormirei",
+          "dormiresti",
+          "dormirebbe",
+          "dormiremmo",
+          "dormireste",
+          "dormirebbero"
+        ],
+        "subj": [
+          "che io dorma",
+          "che tu dorma",
+          "che egli dorma",
+          "che noi dormiamo",
+          "che voi dormiate",
+          "che essi dormano"
+        ],
+        "impv": [
+          "dormi!",
+          "dormiamo!",
+          "dormite!"
+        ],
+        "part": [
+          "dormito"
+        ],
+        "cond_pass": [
+          "avrei dormito",
+          "avresti dormito",
+          "avrebbe dormito",
+          "avremmo dormito",
+          "avreste dormito",
+          "avrebbero dormito"
+        ],
+        "subj_pass": [
+          "abbia dormito",
+          "abbia dormito",
+          "abbia dormito",
+          "abbiamo dormito",
+          "abbiate dormito",
+          "abbiano dormito"
+        ],
+        "subj_imp": [
+          "dormissi",
+          "dormissi",
+          "dormisse",
+          "dormissimo",
+          "dormiste",
+          "dormissero"
+        ],
+        "trap_pass": [
+          "avevo dormito",
+          "avevi dormito",
+          "aveva dormito",
+          "avevamo dormito",
+          "avevate dormito",
+          "avevano dormito"
+        ],
+        "fut_ant": [
+          "avrò dormito",
+          "avrai dormito",
+          "avrà dormito",
+          "avremo dormito",
+          "avrete dormito",
+          "avranno dormito"
+        ],
+        "pc": [
+          "ho dormito",
+          "hai dormito",
+          "ha dormito",
+          "abbiamo dormito",
+          "avete dormito",
+          "hanno dormito"
+        ],
+        "subj_trap": [
+          "avessi dormito",
+          "avessi dormito",
+          "avesse dormito",
+          "avessimo dormito",
+          "aveste dormito",
+          "avessero dormito"
+        ],
+        "pass_rem": [
+          "dormii",
+          "dormisti",
+          "dormì",
+          "dormimmo",
+          "dormiste",
+          "dormirono"
+        ],
+        "trap_rem": [
+          "ebbi dormito",
+          "avesti dormito",
+          "ebbe dormito",
+          "avemmo dormito",
+          "aveste dormito",
+          "ebbero dormito"
+        ]
+      },
+      "auxiliary": "avere",
+      "irregular": false,
+      "vocabulary_id": "it:dormire:verb",
+      "regularity": "regular"
+    },
+    "smentire": {
+      "group": "3ª coniugazione (-ire)",
+      "level": "C2",
+      "definition": "Negare o contraddire qualcosa.",
+      "transcription": "/zmenˈti.re/",
+      "examples": [
+        "È difficile smentire le prove presentate dal comitato."
+      ],
+      "antonyms": [],
+      "tenses": {
+        "pres": [
+          "smentisco",
+          "smentisci",
+          "smentisce",
+          "smentiamo",
+          "smentite",
+          "smentiscono"
+        ],
+        "imp": [
+          "smentivo",
+          "smentivi",
+          "smentiva",
+          "smentivamo",
+          "smentivate",
+          "smentivano"
+        ],
+        "pass_rem": [
+          "smentii",
+          "smentisti",
+          "smentì",
+          "smentimmo",
+          "smentiste",
+          "smentirono"
+        ],
+        "fut": [
+          "smentirò",
+          "smentirai",
+          "smentirà",
+          "smentiremo",
+          "smentirete",
+          "smentiranno"
+        ],
+        "cond": [
+          "smentirei",
+          "smentiresti",
+          "smentirebbe",
+          "smentiremmo",
+          "smentireste",
+          "smentirebbero"
+        ],
+        "subj": [
+          "smentisca",
+          "smentisca",
+          "smentisca",
+          "smentiamo",
+          "smentiate",
+          "smentiscano"
+        ],
+        "subj_imp": [
+          "smentissi",
+          "smentissi",
+          "smentisse",
+          "smentissimo",
+          "smentiste",
+          "smentissero"
+        ],
+        "impv": [
+          "smentisci!",
+          "smentiamo!",
+          "smentite!"
+        ],
+        "part": [
+          "smentito"
+        ],
+        "pc": [
+          "ho smentito",
+          "hai smentito",
+          "ha smentito",
+          "abbiamo smentito",
+          "avete smentito",
+          "hanno smentito"
+        ],
+        "trap_pass": [
+          "avevo smentito",
+          "avevi smentito",
+          "aveva smentito",
+          "avevamo smentito",
+          "avevate smentito",
+          "avevano smentito"
+        ],
+        "fut_ant": [
+          "avrò smentito",
+          "avrai smentito",
+          "avrà smentito",
+          "avremo smentito",
+          "avrete smentito",
+          "avranno smentito"
+        ],
+        "cond_pass": [
+          "avrei smentito",
+          "avresti smentito",
+          "avrebbe smentito",
+          "avremmo smentito",
+          "avreste smentito",
+          "avrebbero smentito"
+        ],
+        "subj_pass": [
+          "abbia smentito",
+          "abbia smentito",
+          "abbia smentito",
+          "abbiamo smentito",
+          "abbiate smentito",
+          "abbiano smentito"
+        ],
+        "subj_trap": [
+          "avessi smentito",
+          "avessi smentito",
+          "avesse smentito",
+          "avessimo smentito",
+          "aveste smentito",
+          "avessero smentito"
+        ],
+        "trap_rem": [
+          "ebbi smentito",
+          "avesti smentito",
+          "ebbe smentito",
+          "avemmo smentito",
+          "aveste smentito",
+          "ebbero smentito"
+        ]
+      },
+      "usage_hint": "+ oggetto diretto",
+      "auxiliary": "avere",
+      "irregular": false,
+      "vocabulary_id": "it:smentire:verb",
+      "regularity": "regular"
     }
   }
 }

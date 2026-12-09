@@ -101,7 +101,8 @@
         ]
       },
       "usage_hint": "aller à (ville/lieu) / en / chez (qqn)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "faire": {
       "group": "3e groupe",
@@ -203,7 +204,8 @@
         ]
       },
       "usage_hint": "faire + COD / faire de (sport/musique)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "dire": {
       "group": "3e groupe",
@@ -305,7 +307,8 @@
         ]
       },
       "usage_hint": "dire (qqch) à (qqn) / de (faire qqch)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "voir": {
       "group": "3e groupe",
@@ -408,7 +411,8 @@
       },
       "usage_hint": "+ COD (voir qqn/qqch)",
       "grammar_rule": "💡 REMEMBER: Futur et conditionnel à double 'r': 'je verrai'. Subjonctif: 'que je voie', 'que nous voyions'.",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "pouvoir": {
       "group": "3e groupe",
@@ -511,7 +515,8 @@
       },
       "usage_hint": "+ infinitif direct (pouvoir faire)",
       "grammar_rule": "💡 REMEMBER: Verbe modal — suivi directement d'un infinitif SANS préposition ('je peux aider'). Auxiliaire avoir.",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "vouloir": {
       "group": "3e groupe",
@@ -614,7 +619,8 @@
       },
       "usage_hint": "+ COD / + infinitif direct",
       "grammar_rule": "💡 REMEMBER: Exige TOUJOURS le Subjonctif dans les propositions subordonnées quand les sujets sont différents ('je veux que tu viennes').",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "prendre": {
       "group": "3e groupe",
@@ -716,7 +722,26 @@
         ]
       },
       "usage_hint": "prendre + COD / prendre soin de",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular",
+      "family": {
+        "root": "prendre",
+        "note": "Les dérivés gardent les formes irrégulières de prendre : je prends → j’apprends, je comprends.",
+        "members": [
+          {
+            "verb": "apprendre",
+            "prefix": "ap-",
+            "meaning": "apprendre quelque chose"
+          },
+          {
+            "verb": "comprendre",
+            "prefix": "com-",
+            "meaning": "comprendre quelque chose"
+          }
+        ],
+        "label": "🌱 Famille du verbe / dérivés :",
+        "compareLabel": "Mêmes terminaisons :"
+      }
     },
     "venir": {
       "group": "3e groupe",
@@ -819,7 +844,21 @@
       },
       "usage_hint": "venir de (origine/lieu) / avec (qqn)",
       "grammar_rule": "💡 REMEMBER: Auxiliaire être au passé composé ('il est venu'). Subjonctif: 'que je vienne', 'que nous venions'.",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular",
+      "family": {
+        "root": "venir",
+        "note": "prévenir suit venir : je viens → je préviens, je suis venu → je suis prévenu.",
+        "members": [
+          {
+            "verb": "prévenir",
+            "prefix": "pré-",
+            "meaning": "prévenir quelqu’un"
+          }
+        ],
+        "label": "🌱 Famille du verbe / dérivés :",
+        "compareLabel": "Mêmes terminaisons :"
+      }
     },
     "vendre": {
       "group": "3e groupe",
@@ -921,7 +960,8 @@
         ]
       },
       "usage_hint": "vendre (qqch) à (qqn)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "détruire": {
       "group": "3e groupe",
@@ -1023,7 +1063,8 @@
         ]
       },
       "usage_hint": "+ COD (détruire un bâtiment)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "prévoir": {
       "group": "3e groupe",
@@ -1125,7 +1166,8 @@
         ]
       },
       "usage_hint": "prévoir + COD (prévoir un événement)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "prévenir": {
       "group": "3e groupe",
@@ -1227,7 +1269,11 @@
         ]
       },
       "usage_hint": "prévenir (qqn) de (qqch)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular",
+      "family_root": "venir",
+      "family_prefix": "pré-",
+      "family_meaning": "prévenir quelqu’un"
     },
     "admettre": {
       "group": "3e groupe",
@@ -1329,7 +1375,8 @@
         ]
       },
       "usage_hint": "admettre + COD / que...",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "apprendre": {
       "group": "3e groupe",
@@ -1431,7 +1478,11 @@
         ]
       },
       "usage_hint": "apprendre (qqch) à (qqn) / apprendre à (faire)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular",
+      "family_root": "prendre",
+      "family_prefix": "ap-",
+      "family_meaning": "apprendre quelque chose"
     },
     "boire": {
       "group": "3e groupe",
@@ -1533,7 +1584,8 @@
         ]
       },
       "usage_hint": "+ COD (boire un verre)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "comprendre": {
       "group": "3e groupe",
@@ -1635,7 +1687,11 @@
         ]
       },
       "usage_hint": "+ COD (comprendre qqn/qqch)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular",
+      "family_root": "prendre",
+      "family_prefix": "com-",
+      "family_meaning": "comprendre quelque chose"
     },
     "construire": {
       "group": "3e groupe",
@@ -1737,7 +1793,8 @@
         ]
       },
       "usage_hint": "+ COD (construire un pont)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "courir": {
       "group": "3e groupe",
@@ -1840,7 +1897,8 @@
       },
       "usage_hint": "courir vers / dans / après (qqn)",
       "grammar_rule": "💡 REMEMBER: Participe passé 'couru'. Futur et conditionnel à double 'r': 'je courrai', 'je courrais'.",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "croire": {
       "group": "3e groupe",
@@ -1942,7 +2000,8 @@
         ]
       },
       "usage_hint": "croire à (qqch) / en (dieu) / + COD",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "défendre": {
       "group": "3e groupe",
@@ -2044,7 +2103,8 @@
         ]
       },
       "usage_hint": "défendre (qqn) contre (un danger) / de (faire)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "découvrir": {
       "group": "3e groupe",
@@ -2146,7 +2206,8 @@
         ]
       },
       "usage_hint": "découvrir + COD (découvrir un lieu)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "descendre": {
       "group": "3e groupe",
@@ -2258,7 +2319,8 @@
           "condition": "Intransitif (se déplacer vers le bas)",
           "example": "Je suis descendu dans la rue."
         }
-      }
+      },
+      "regularity": "irregular"
     },
     "devoir": {
       "group": "3e groupe",
@@ -2361,7 +2423,8 @@
       },
       "usage_hint": "+ infinitif direct (devoir faire)",
       "grammar_rule": "💡 REMEMBER: Verbe modal — suivi directement d'un infinitif SANS préposition ('je dois partir'). Participe passé 'dû' prend un accent circonflexe au masculin singulier.",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "dormir": {
       "group": "3e groupe",
@@ -2463,7 +2526,8 @@
         ]
       },
       "usage_hint": "dormir dans (un lit) / pendant",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "écrire": {
       "group": "3e groupe",
@@ -2565,7 +2629,8 @@
         ]
       },
       "usage_hint": "écrire (qqch) à (qqn)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "entendre": {
       "group": "3e groupe",
@@ -2667,7 +2732,8 @@
         ]
       },
       "usage_hint": "+ COD (entendre un bruit)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "éteindre": {
       "group": "3e groupe",
@@ -2769,7 +2835,8 @@
         ]
       },
       "usage_hint": "+ COD (éteindre le feu/la télé)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "falloir": {
       "group": "3e groupe",
@@ -2840,7 +2907,8 @@
       },
       "usage_hint": "il faut + infinitif / + nom",
       "grammar_rule": "💡 REMEMBER: Verbe impersonnel stictement utilisé à la 3e personne ('il faut'). Exige le Subjonctif ('il faut que nous partions').",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "lire": {
       "group": "3e groupe",
@@ -2942,7 +3010,8 @@
         ]
       },
       "usage_hint": "lire + COD (lire qqch) / à (qqn)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "mettre": {
       "group": "3e groupe",
@@ -3044,7 +3113,8 @@
         ]
       },
       "usage_hint": "mettre (qqch) sur / dans",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "mourir": {
       "group": "3e groupe",
@@ -3147,7 +3217,8 @@
       },
       "usage_hint": "mourir de (maladie/faim) / pour",
       "grammar_rule": "💡 REMEMBER: Auxiliaire être au passé composé ('il est mort'). Futur: 'je mourrai'. Subjonctif: 'que je meure'.",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "naître": {
       "group": "3e groupe",
@@ -3249,7 +3320,8 @@
         ]
       },
       "usage_hint": "naître à (ville) / en (année/pays)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "ouvrir": {
       "group": "3e groupe",
@@ -3351,7 +3423,8 @@
         ]
       },
       "usage_hint": "+ COD (ouvrir une fenêtre)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "partir": {
       "group": "3e groupe",
@@ -3453,7 +3526,8 @@
         ]
       },
       "usage_hint": "intransitif: partir de (lieu) / pour (destination)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "recevoir": {
       "group": "3e groupe",
@@ -3555,7 +3629,8 @@
         ]
       },
       "usage_hint": "recevoir (qqch) de (qqn)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "rendre": {
       "group": "3e groupe",
@@ -3657,7 +3732,8 @@
         ]
       },
       "usage_hint": "rendre (qqch) à (qqn) / rendre + adjectif",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "répondre": {
       "group": "3e groupe",
@@ -3759,7 +3835,8 @@
         ]
       },
       "usage_hint": "répondre à (qqn / qqch)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "sortir": {
       "group": "3e groupe",
@@ -3871,7 +3948,8 @@
           "condition": "Intransitif (aller dehors)",
           "example": "Je suis sorti avec des amis."
         }
-      }
+      },
+      "regularity": "irregular"
     },
     "suivre": {
       "group": "3e groupe",
@@ -3973,7 +4051,8 @@
         ]
       },
       "usage_hint": "+ COD (suivre qqn/qqch)",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "tenir": {
       "group": "3e groupe",
@@ -4076,7 +4155,21 @@
       },
       "usage_hint": "tenir à (qqn/qqch) / + COD",
       "grammar_rule": "💡 REMEMBER: Mêmes irrégularités que venir ('je tiens', 'nous tenons', 'ils tiennent', 'que je tienne').",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular",
+      "family": {
+        "root": "tenir",
+        "note": "obtenir suit tenir : je tiens → j’obtiens, j’ai tenu → j’ai obtenu.",
+        "members": [
+          {
+            "verb": "obtenir",
+            "prefix": "ob-",
+            "meaning": "obtenir quelque chose"
+          }
+        ],
+        "label": "🌱 Famille du verbe / dérivés :",
+        "compareLabel": "Mêmes terminaisons :"
+      }
     },
     "vivre": {
       "group": "3e groupe",
@@ -4178,7 +4271,8 @@
         ]
       },
       "usage_hint": "vivre à / en / avec / de",
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "savoir": {
       "group": "3e groupe",
@@ -4280,7 +4374,8 @@
           "qu'ils/elles aient su"
         ]
       },
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "convaincre": {
       "group": "3e groupe",
@@ -4382,7 +4477,8 @@
           "qu'ils/elles aient convaincu"
         ]
       },
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "compromettre": {
       "group": "3e groupe",
@@ -4484,7 +4580,8 @@
           "qu'ils/elles aient compromis"
         ]
       },
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "se plaindre": {
       "group": "3e groupe",
@@ -4586,209 +4683,8 @@
           "plaint"
         ]
       },
-      "irregular": true
-    },
-    "faire la vaisselle": {
-      "group": "3e groupe",
-      "level": "A2",
-      "definition": "Laver et essuyer les assiettes, verres et couverts après les repas.",
-      "antonyms": [],
-      "auxiliary": "avoir",
-      "usage_hint": "faire la vaisselle après le dîner",
-      "tenses": {
-        "indicatif_present": [
-          "je fais la vaisselle",
-          "tu fais la vaisselle",
-          "il/elle fait la vaisselle",
-          "nous faisons la vaisselle",
-          "vous faites la vaisselle",
-          "ils/elles font la vaisselle"
-        ],
-        "indicatif_imparfait": [
-          "je faisais la vaisselle",
-          "tu faisais la vaisselle",
-          "il/elle faisait la vaisselle",
-          "nous faisions la vaisselle",
-          "vous faisiez la vaisselle",
-          "ils/elles faisaient la vaisselle"
-        ],
-        "pc": [
-          "j'ai fait la vaisselle",
-          "tu as fait la vaisselle",
-          "il/elle a fait la vaisselle",
-          "nous avons fait la vaisselle",
-          "vous avez fait la vaisselle",
-          "ils/elles ont fait la vaisselle"
-        ],
-        "pqp": [
-          "j'avais fait la vaisselle",
-          "tu avais fait la vaisselle",
-          "il/elle avait fait la vaisselle",
-          "nous avions fait la vaisselle",
-          "vous aviez fait la vaisselle",
-          "ils/elles avaient fait la vaisselle"
-        ],
-        "indicatif_futur_simple": [
-          "je ferai la vaisselle",
-          "tu feras la vaisselle",
-          "il/elle fera la vaisselle",
-          "nous ferons la vaisselle",
-          "vous ferez la vaisselle",
-          "ils/elles feront la vaisselle"
-        ],
-        "fut_ant": [
-          "j'aurai fait la vaisselle",
-          "tu auras fait la vaisselle",
-          "il/elle aura fait la vaisselle",
-          "nous aurons fait la vaisselle",
-          "vous aurez fait la vaisselle",
-          "ils/elles auront fait la vaisselle"
-        ],
-        "conditionnel_present": [
-          "je ferais la vaisselle",
-          "tu ferais la vaisselle",
-          "il/elle ferait la vaisselle",
-          "nous ferions la vaisselle",
-          "vous feriez la vaisselle",
-          "ils/elles feraient la vaisselle"
-        ],
-        "cond_pass": [
-          "j'aurais fait la vaisselle",
-          "tu aurais fait la vaisselle",
-          "il/elle aurait fait la vaisselle",
-          "nous aurions fait la vaisselle",
-          "vous auriez fait la vaisselle",
-          "ils/elles auraient fait la vaisselle"
-        ],
-        "subjonctif_present": [
-          "que je fasse la vaisselle",
-          "que tu fasses la vaisselle",
-          "qu'il/elle fasse la vaisselle",
-          "que nous fassions la vaisselle",
-          "que vous fassiez la vaisselle",
-          "qu'ils/elles fassent la vaisselle"
-        ],
-        "subj_pass": [
-          "que j'aie fait la vaisselle",
-          "que tu aies fait la vaisselle",
-          "qu'il/elle ait fait la vaisselle",
-          "que nous ayons fait la vaisselle",
-          "que vous ayez fait la vaisselle",
-          "qu'ils/elles aient fait la vaisselle"
-        ],
-        "imperatif": [
-          "fais la vaisselle !",
-          "faisons la vaisselle !",
-          "faites la vaisselle !"
-        ],
-        "part": [
-          "faisant la vaisselle",
-          "fait la vaisselle"
-        ]
-      },
-      "irregular": true
-    },
-    "se souvenir de": {
-      "group": "3e groupe",
-      "level": "A1",
-      "definition": "Garder ou rappeler le souvenir de quelque chose ou quelqu'un.",
-      "antonyms": [
-        "oublier"
-      ],
-      "auxiliary": "être",
-      "usage_hint": "se souvenir de (qqch/qqn)",
-      "tenses": {
-        "indicatif_present": [
-          "je me souviens",
-          "tu te souviens",
-          "il/elle se souvient",
-          "nous nous souvenons",
-          "vous vous souvenez",
-          "ils/elles se souviennent"
-        ],
-        "indicatif_imparfait": [
-          "je me souvenais",
-          "tu te souvenais",
-          "il/elle se souvenait",
-          "nous nous souvenions",
-          "vous vous souveniez",
-          "ils/elles se souvenaient"
-        ],
-        "pc": [
-          "je me suis souvenu",
-          "tu t'es souvenu",
-          "il/elle s'est souvenu(e)",
-          "nous nous sommes souvenus",
-          "vous vous êtes souvenus",
-          "ils/elles se sont souvenu(e)s"
-        ],
-        "pqp": [
-          "je m'étais souvenu",
-          "tu t'étais souvenu",
-          "il/elle s'était souvenu",
-          "nous nous étions souvenus",
-          "vous vous étiez souvenus",
-          "ils/elles s'étaient souvenus"
-        ],
-        "indicatif_futur_simple": [
-          "je me souviendrai",
-          "tu te souviendras",
-          "il/elle se souviendra",
-          "nous nous souviendrons",
-          "vous vous souviendrez",
-          "ils/elles se souviendront"
-        ],
-        "fut_ant": [
-          "je me serai souvenu",
-          "tu te seras souvenu",
-          "il/elle se sera souvenu",
-          "nous nous serons souvenus",
-          "vous vous serez souvenus",
-          "ils/elles se seront souvenus"
-        ],
-        "conditionnel_present": [
-          "je me souviendrais",
-          "tu te souviendrais",
-          "il/elle se souviendrait",
-          "nous nous souviendrions",
-          "vous vous souviendriez",
-          "ils/elles se souviendraient"
-        ],
-        "cond_pass": [
-          "je me serais souvenu",
-          "tu te serais souvenu",
-          "il/elle se serait souvenu",
-          "nous nous serions souvenus",
-          "vous vous seriez souvenus",
-          "ils/elles se seraient souvenus"
-        ],
-        "subjonctif_present": [
-          "que je me souvienne",
-          "que tu te souviennes",
-          "qu'il/elle se souvienne",
-          "que nous nous souvenions",
-          "que vous vous souveniez",
-          "qu'ils/elles se souviennent"
-        ],
-        "subj_pass": [
-          "que je me sois souvenu",
-          "que tu te sois souvenu",
-          "qu'il/elle se soit souvenu",
-          "que nous nous soyons souvenus",
-          "que vous vous soyez souvenus",
-          "qu'ils/elles se soient souvenus"
-        ],
-        "imperatif": [
-          "souviens-toi !",
-          "souvenons-nous !",
-          "souvenez-vous !"
-        ],
-        "part": [
-          "se souvenant",
-          "souvenu"
-        ]
-      },
-      "irregular": true
+      "irregular": true,
+      "regularity": "irregular"
     },
     "connaître": {
       "group": "3e groupe",
@@ -4889,7 +4785,8 @@
           "que vous ayez connu",
           "qu'ils/elles aient connu"
         ]
-      }
+      },
+      "regularity": "irregular"
     },
     "obtenir": {
       "group": "3e groupe",
@@ -4990,7 +4887,11 @@
           "que vous ayez obtenu",
           "qu'ils/elles aient obtenu"
         ]
-      }
+      },
+      "regularity": "irregular",
+      "family_root": "tenir",
+      "family_prefix": "ob-",
+      "family_meaning": "obtenir quelque chose"
     },
     "attendre": {
       "group": "3e groupe",
@@ -5091,7 +4992,8 @@
           "que vous ayez attendu",
           "qu'ils/elles aient attendu"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "sentir": {
       "group": "3e groupe",
@@ -5111,7 +5013,8 @@
       },
       "usage_hint": "sentir (qqch) / se sentir + adjectif",
       "irregular": true,
-      "needs_review": true
+      "needs_review": true,
+      "regularity": "irregular"
     },
     "résoudre": {
       "group": "3e groupe",
@@ -5131,7 +5034,112 @@
       },
       "usage_hint": "résoudre un problème",
       "irregular": true,
-      "needs_review": true
+      "needs_review": true,
+      "regularity": "irregular"
+    },
+    "se souvenir": {
+      "group": "3e groupe",
+      "level": "A1",
+      "definition": "Garder ou rappeler le souvenir de quelque chose ou quelqu'un.",
+      "antonyms": [
+        "oublier"
+      ],
+      "auxiliary": "être",
+      "usage_hint": "se souvenir de (qqch/qqn)",
+      "tenses": {
+        "indicatif_present": [
+          "je me souviens",
+          "tu te souviens",
+          "il/elle se souvient",
+          "nous nous souvenons",
+          "vous vous souvenez",
+          "ils/elles se souviennent"
+        ],
+        "indicatif_imparfait": [
+          "je me souvenais",
+          "tu te souvenais",
+          "il/elle se souvenait",
+          "nous nous souvenions",
+          "vous vous souveniez",
+          "ils/elles se souvenaient"
+        ],
+        "pc": [
+          "je me suis souvenu",
+          "tu t'es souvenu",
+          "il/elle s'est souvenu(e)",
+          "nous nous sommes souvenus",
+          "vous vous êtes souvenus",
+          "ils/elles se sont souvenu(e)s"
+        ],
+        "pqp": [
+          "je m'étais souvenu",
+          "tu t'étais souvenu",
+          "il/elle s'était souvenu",
+          "nous nous étions souvenus",
+          "vous vous étiez souvenus",
+          "ils/elles s'étaient souvenus"
+        ],
+        "indicatif_futur_simple": [
+          "je me souviendrai",
+          "tu te souviendras",
+          "il/elle se souviendra",
+          "nous nous souviendrons",
+          "vous vous souviendrez",
+          "ils/elles se souviendront"
+        ],
+        "fut_ant": [
+          "je me serai souvenu",
+          "tu te seras souvenu",
+          "il/elle se sera souvenu",
+          "nous nous serons souvenus",
+          "vous vous serez souvenus",
+          "ils/elles se seront souvenus"
+        ],
+        "conditionnel_present": [
+          "je me souviendrais",
+          "tu te souviendrais",
+          "il/elle se souviendrait",
+          "nous nous souviendrions",
+          "vous vous souviendriez",
+          "ils/elles se souviendraient"
+        ],
+        "cond_pass": [
+          "je me serais souvenu",
+          "tu te serais souvenu",
+          "il/elle se serait souvenu",
+          "nous nous serions souvenus",
+          "vous vous seriez souvenus",
+          "ils/elles se seraient souvenus"
+        ],
+        "subjonctif_present": [
+          "que je me souvienne",
+          "que tu te souviennes",
+          "qu'il/elle se souvienne",
+          "que nous nous souvenions",
+          "que vous vous souveniez",
+          "qu'ils/elles se souviennent"
+        ],
+        "subj_pass": [
+          "que je me sois souvenu",
+          "que tu te sois souvenu",
+          "qu'il/elle se soit souvenu",
+          "que nous nous soyons souvenus",
+          "que vous vous soyez souvenus",
+          "qu'ils/elles se soient souvenus"
+        ],
+        "imperatif": [
+          "souviens-toi !",
+          "souvenons-nous !",
+          "souvenez-vous !"
+        ],
+        "part": [
+          "se souvenant",
+          "souvenu"
+        ]
+      },
+      "irregular": true,
+      "pair": null,
+      "regularity": "irregular"
     }
   }
 }

@@ -29,7 +29,35 @@
       "We have done all the work."
     ],
     "subgroup": "totally_irregular",
-    "vowel_pattern": "o-i-o"
+    "vowel_pattern": "o-i-o",
+    "family": {
+      "root": "do",
+      "label": "🌱 Verb family / derivatives:",
+      "compareLabel": "Same pattern:",
+      "note": "Prefixed forms keep the do / did / done pattern: undo → undid → undone.",
+      "members": [
+        {
+          "verb": "undo",
+          "prefix": "un-",
+          "meaning": "cancel an action"
+        },
+        {
+          "verb": "redo",
+          "prefix": "re-",
+          "meaning": "do again"
+        },
+        {
+          "verb": "outdo",
+          "prefix": "out-",
+          "meaning": "do better than"
+        },
+        {
+          "verb": "overdo",
+          "prefix": "over-",
+          "meaning": "do too much"
+        }
+      ]
+    }
   },
   "eat": {
     "base": "eat",
@@ -173,7 +201,10 @@
       "Damage cannot be easily undone."
     ],
     "subgroup": "did_done_family",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "family_root": "do",
+    "family_prefix": "un-",
+    "family_meaning": "cancel an action"
   },
   "overdo": {
     "base": "overdo",

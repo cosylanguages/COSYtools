@@ -116,6 +116,246 @@
       }
     },
     {
+      "lemma": "անել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Անկանոն",
+        "level": "A1",
+        "definition": "Գործողություն կատարել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "անում եմ",
+            "անում ես",
+            "անում է",
+            "անում ենք",
+            "անում եք",
+            "անում են"
+          ],
+          "past": [
+            "արեցի",
+            "արեցիր",
+            "արեց",
+            "արեցինք",
+            "արեցիք",
+            "արեցին"
+          ],
+          "future": [
+            "կանեմ",
+            "կանես",
+            "կանի",
+            "կանենք",
+            "կանեք",
+            "կանեն"
+          ]
+        },
+        "en_lemma": "do"
+      }
+    },
+    {
+      "lemma": "աշխատել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Աշխատանք կատարել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "աշխատում եմ",
+            "աշխատում ես",
+            "աշխատում է",
+            "աշխատում ենք",
+            "աշխատում եք",
+            "աշխատում են"
+          ]
+        },
+        "en_lemma": "work"
+      }
+    },
+    {
+      "lemma": "ապրել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Բնակվել, ողջ լինել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "ապրում եմ",
+            "ապրում ես",
+            "ապրում է",
+            "ապրում ենք",
+            "ապրում եք",
+            "ապրում են"
+          ],
+          "past": [
+            "ապրեցի",
+            "ապրեցիր",
+            "ապրեց",
+            "ապրեցինք",
+            "ապրեցիք",
+            "ապրեցին"
+          ],
+          "future": [
+            "կապրեմ",
+            "կապրես",
+            "կապրի",
+            "կապրենք",
+            "կապրեք",
+            "կապրեն"
+          ]
+        },
+        "en_lemma": "live"
+      }
+    },
+    {
+      "lemma": "ասել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Անկանոն",
+        "level": "A1",
+        "definition": "Խոսքով արտահայտել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "ասում եմ",
+            "ասում ես",
+            "ասում է",
+            "ասում ենք",
+            "ասում եք",
+            "ասում են"
+          ],
+          "past": [
+            "ասացի",
+            "ասացիր",
+            "ասաց",
+            "ասացինք",
+            "ասացիք",
+            "ասացին"
+          ],
+          "future": [
+            "կասեմ",
+            "կասես",
+            "կասի",
+            "կասենք",
+            "կասեք",
+            "կասեն"
+          ]
+        },
+        "en_lemma": "say"
+      }
+    },
+    {
+      "lemma": "ատել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Ատելություն զգալ:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "ատում եմ",
+            "ատում ես",
+            "ատում է",
+            "ատում ենք",
+            "ատում եք",
+            "ատում են"
+          ],
+          "past": [
+            "ատեցի",
+            "ատեցիր",
+            "ատեց",
+            "ատեցինք",
+            "ատեցիք",
+            "ատեցին"
+          ],
+          "future": [
+            "կատեմ",
+            "կատես",
+            "կատի",
+            "կատենք",
+            "կատեք",
+            "կատեն"
+          ]
+        },
+        "en_lemma": "hate"
+      }
+    },
+    {
+      "lemma": "գալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Անկանոն",
+        "level": "A1",
+        "definition": "Շարժվել դեպի խոսողի կողմը։",
+        "tenses": {
+          "present": [
+            "գալիս եմ",
+            "գալիս ես",
+            "գալիս է",
+            "գալիս ենք",
+            "գալիս եք",
+            "գալիս են"
+          ]
+        },
+        "en_lemma": "come",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "գնալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "II խոնարհում (-ալ)",
+        "level": "A1",
+        "definition": "Շարժվել մի տեղից մյուսը:",
+        "tenses": {
+          "pres": [
+            "գնում եմ",
+            "գնում ես",
+            "գնում է",
+            "գնում ենք",
+            "գնում եք",
+            "գնում են"
+          ]
+        },
+        "needs_review": true,
+        "en_lemma": "go"
+      }
+    },
+    {
+      "lemma": "գնել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Գումարով ձեռք բերել ինչ-որ բան։",
+        "tenses": {
+          "present": [
+            "գնում եմ",
+            "գնում ես",
+            "գնում է",
+            "գնում ենք",
+            "գնում եք",
+            "գնում են"
+          ]
+        },
+        "en_lemma": "buy",
+        "needs_review": true
+      }
+    },
+    {
       "lemma": "գրել",
       "kind": "verbs",
       "source": "tools/hy/conjugeur/data/verbs.json",
@@ -153,7 +393,365 @@
         },
         "examples": [
           "Ես նամակ եմ գրում ընկերոջս:"
+        ],
+        "en_lemma": "write"
+      }
+    },
+    {
+      "lemma": "դիտել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "watch",
+        "infinitive": "դիտել",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for watch",
+        "tenses": {
+          "present": [
+            "դիտել",
+            "դիտել",
+            "դիտել",
+            "դիտել",
+            "դիտել",
+            "դիտել"
+          ]
+        },
+        "examples": [
+          "Example sentence for դիտել."
         ]
+      }
+    },
+    {
+      "lemma": "դուր գալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "like",
+        "infinitive": "դուր գալ",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for like",
+        "tenses": {
+          "present": [
+            "դուր գալ",
+            "դուր գալ",
+            "դուր գալ",
+            "դուր գալ",
+            "դուր գալ",
+            "դուր գալ"
+          ]
+        },
+        "examples": [
+          "Example sentence for դուր գալ."
+        ]
+      }
+    },
+    {
+      "lemma": "զանգահարել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Հեռախոսով կապվել մեկի հետ։",
+        "tenses": {
+          "present": [
+            "զանգահարում եմ",
+            "զանգահարում ես",
+            "զանգահարում է",
+            "զանգահարում ենք",
+            "զանգահարում եք",
+            "զանգահարում են"
+          ]
+        },
+        "en_lemma": "call",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "զգալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Ապրել զգացում կամ զգացողություն։",
+        "tenses": {
+          "present": [
+            "զգում եմ",
+            "զգում ես",
+            "զգում է",
+            "զգում ենք",
+            "զգում եք",
+            "զգում են"
+          ]
+        },
+        "en_lemma": "feel",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "զրուցել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "talk",
+        "infinitive": "զրուցել",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for talk",
+        "tenses": {
+          "present": [
+            "զրուցել",
+            "զրուցել",
+            "զրուցել",
+            "զրուցել",
+            "զրուցել",
+            "զրուցել"
+          ]
+        },
+        "examples": [
+          "Example sentence for զրուցել."
+        ]
+      }
+    },
+    {
+      "lemma": "իմանալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "II խոնարհում (-ալ)",
+        "level": "A1",
+        "definition": "Իմանալ, տեղեկացված լինել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "իմանում եմ",
+            "իմանում ես",
+            "իմանում է",
+            "իմանում ենք",
+            "իմանում եք",
+            "իմանում են"
+          ],
+          "past": [
+            "իմացա",
+            "իմացար",
+            "իմացավ",
+            "իմացանք",
+            "իմացաք",
+            "իմացան"
+          ],
+          "future": [
+            "կիմանամ",
+            "կիմանաս",
+            "կիմանա",
+            "կիմանանք",
+            "կիմանաք",
+            "կիմանան"
+          ]
+        },
+        "en_lemma": "know"
+      }
+    },
+    {
+      "lemma": "իմացվել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "know",
+        "infinitive": "իմացվել",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for know",
+        "tenses": {
+          "present": [
+            "իմացվել",
+            "իմացվել",
+            "իմացվել",
+            "իմացվել",
+            "իմացվել",
+            "իմացվել"
+          ]
+        },
+        "examples": [
+          "Example sentence for իմացվել."
+        ]
+      }
+    },
+    {
+      "lemma": "լինել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Անկանոն",
+        "level": "A1",
+        "definition": "Գոյություն ունենալ:",
+        "tenses": {
+          "pres": [
+            "եմ",
+            "ես",
+            "է",
+            "ենք",
+            "եք",
+            "են"
+          ],
+          "past": [
+            "էի",
+            "էիր",
+            "էր",
+            "էինք",
+            "էիք",
+            "էին"
+          ]
+        },
+        "needs_review": true,
+        "en_lemma": "be"
+      }
+    },
+    {
+      "lemma": "լուծել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Խնդրի պատասխանը գտնել։",
+        "tenses": {
+          "present": [
+            "լուծում եմ",
+            "լուծում ես",
+            "լուծում է",
+            "լուծում ենք",
+            "լուծում եք",
+            "լուծում են"
+          ]
+        },
+        "en_lemma": "solve",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "լսել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Ականջ դնել, ձայն ընկալել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "լսում եմ",
+            "լսում ես",
+            "լսում է",
+            "լսում ենք",
+            "լսում եք",
+            "լսում են"
+          ],
+          "past": [
+            "լսեցի",
+            "լսեցիր",
+            "լսեց",
+            "լսեցինք",
+            "լսեցիք",
+            "լսեցին"
+          ],
+          "future": [
+            "կլսեմ",
+            "կլսես",
+            "կլսի",
+            "կլսենք",
+            "կլսեք",
+            "կլսեն"
+          ]
+        },
+        "en_lemma": "listen"
+      }
+    },
+    {
+      "lemma": "լսել (hear)",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Ականջ դնել, ձայն ընկալել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "լսում եմ",
+            "լսում ես",
+            "լսում է",
+            "լսում ենք",
+            "լսում եք",
+            "լսում են"
+          ],
+          "past": [
+            "լսեցի",
+            "լսեցիր",
+            "լսեց",
+            "լսեցինք",
+            "լսեցիք",
+            "լսեցին"
+          ],
+          "future": [
+            "կլսեմ",
+            "կլսես",
+            "կլսի",
+            "կլսենք",
+            "կլսեք",
+            "կլսեն"
+          ]
+        },
+        "en_lemma": "hear"
+      }
+    },
+    {
+      "lemma": "խաղալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "play",
+        "infinitive": "խաղալ",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for play",
+        "tenses": {
+          "present": [
+            "խաղալ",
+            "խաղալ",
+            "խաղալ",
+            "խաղալ",
+            "խաղալ",
+            "խաղալ"
+          ]
+        },
+        "examples": [
+          "Example sentence for խաղալ."
+        ]
+      }
+    },
+    {
+      "lemma": "խմել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Հեղուկ ընդունել:",
+        "tenses": {
+          "pres": [
+            "խմում եմ",
+            "խմում ես",
+            "խմում է",
+            "խմում ենք",
+            "խմում եք",
+            "խմում են"
+          ]
+        },
+        "needs_review": true,
+        "en_lemma": "drink"
       }
     },
     {
@@ -194,7 +792,30 @@
         },
         "examples": [
           "Ես խոսում եմ հայերեն ամեն օր:"
-        ]
+        ],
+        "en_lemma": "speak"
+      }
+    },
+    {
+      "lemma": "ծախսել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Գումար օգտագործել։",
+        "tenses": {
+          "present": [
+            "ծախսում եմ",
+            "ծախսում ես",
+            "ծախսում է",
+            "ծախսում ենք",
+            "ծախսում եք",
+            "ծախսում են"
+          ]
+        },
+        "en_lemma": "spend",
+        "needs_review": true
       }
     },
     {
@@ -235,7 +856,657 @@
         },
         "examples": [
           "Նա կարդում է նոր գիրք:"
+        ],
+        "en_lemma": "read"
+      }
+    },
+    {
+      "lemma": "կարիք ունենալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "need",
+        "infinitive": "կարիք ունենալ",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for need",
+        "tenses": {
+          "present": [
+            "կարիք ունենալ",
+            "կարիք ունենալ",
+            "կարիք ունենալ",
+            "կարիք ունենալ",
+            "կարիք ունենալ",
+            "կարիք ունենալ"
+          ]
+        },
+        "examples": [
+          "Example sentence for կարիք ունենալ."
         ]
+      }
+    },
+    {
+      "lemma": "կարողանալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "II խոնարհում (-ալ)",
+        "level": "A1",
+        "definition": "Ունակ լինել, կարողություն ունենալ:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "կարողանում եմ",
+            "կարողանում ես",
+            "կարողանում է",
+            "կարողանում ենք",
+            "կարողանում եք",
+            "կարողանում են"
+          ],
+          "past": [
+            "կարողացա",
+            "կարողացար",
+            "կարողացավ",
+            "կարողացանք",
+            "կարողացաք",
+            "կարողացան"
+          ],
+          "future": [
+            "կկարողանամ",
+            "կկարողանաս",
+            "կկարողանա",
+            "կկարողանանք",
+            "կկարողանաք",
+            "կկարողանան"
+          ]
+        },
+        "en_lemma": "can"
+      }
+    },
+    {
+      "lemma": "համաձայնել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Նույն կարծիքին լինել։",
+        "tenses": {
+          "present": [
+            "համաձայնում եմ",
+            "համաձայնում ես",
+            "համաձայնում է",
+            "համաձայնում ենք",
+            "համաձայնում եք",
+            "համաձայնում են"
+          ]
+        },
+        "en_lemma": "agree",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "հանդիպել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Տեսնել մեկին, հանդիպում ունենալ։",
+        "tenses": {
+          "present": [
+            "հանդիպում եմ",
+            "հանդիպում ես",
+            "հանդիպում է",
+            "հանդիպում ենք",
+            "հանդիպում եք",
+            "հանդիպում են"
+          ]
+        },
+        "en_lemma": "meet",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "հասկանալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "II խոնարհում (-ալ)",
+        "level": "A1",
+        "definition": "Իմաստն ըմբռնել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "հասկանում եմ",
+            "հասկանում ես",
+            "հասկանում է",
+            "հասկանում ենք",
+            "հասկանում եք",
+            "հասկանում են"
+          ],
+          "past": [
+            "հասկացա",
+            "հասկացար",
+            "հասկացավ",
+            "հասկացանք",
+            "հասկացաք",
+            "հասկացան"
+          ],
+          "future": [
+            "կհասկանամ",
+            "կհասկանաս",
+            "կհասկանա",
+            "կհասկանանք",
+            "կհասկանաք",
+            "կհասկանան"
+          ]
+        },
+        "en_lemma": "understand"
+      }
+    },
+    {
+      "lemma": "հարցնել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Հարց տալ:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "հարցնում եմ",
+            "հարցնում ես",
+            "հարցնում է",
+            "հարցնում ենք",
+            "հարցնում եք",
+            "հարցնում են"
+          ],
+          "past": [
+            "հարցրեցի",
+            "հարցրեցիր",
+            "հարցրեց",
+            "հարցրեցինք",
+            "հարցրեցիք",
+            "հարցրեցին"
+          ],
+          "future": [
+            "կհարցնեմ",
+            "կհարցնես",
+            "կհարցնի",
+            "կհարցնենք",
+            "կհարցնեք",
+            "կհարցնեն"
+          ]
+        },
+        "en_lemma": "ask"
+      }
+    },
+    {
+      "lemma": "հիշել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Պահել հիշողության մեջ։",
+        "tenses": {
+          "present": [
+            "հիշում եմ",
+            "հիշում ես",
+            "հիշում է",
+            "հիշում ենք",
+            "հիշում եք",
+            "հիշում են"
+          ]
+        },
+        "en_lemma": "remember",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "մեկնել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Հեռանալ մի վայրից։",
+        "tenses": {
+          "present": [
+            "մեկնում եմ",
+            "մեկնում ես",
+            "մեկնում է",
+            "մեկնում ենք",
+            "մեկնում եք",
+            "մեկնում են"
+          ]
+        },
+        "en_lemma": "leave",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "մոռանալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Չհիշել, հիշողությունից կորցնել։",
+        "tenses": {
+          "present": [
+            "մոռանում եմ",
+            "մոռանում ես",
+            "մոռանում է",
+            "մոռանում ենք",
+            "մոռանում եք",
+            "մոռանում են"
+          ]
+        },
+        "en_lemma": "forget",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "մտածել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Մտքեր ձևավորել, մտածել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "մտածում եմ",
+            "մտածում ես",
+            "մտածում է",
+            "մտածում ենք",
+            "մտածում եք",
+            "մտածում են"
+          ],
+          "past": [
+            "մտածեցի",
+            "մտածեցիր",
+            "մտածեց",
+            "մտածեցինք",
+            "մտածեցիք",
+            "մտածեցին"
+          ],
+          "future": [
+            "կմտածեմ",
+            "կմտածես",
+            "կմտածի",
+            "կմտածենք",
+            "կմտածեք",
+            "կմտածեն"
+          ]
+        },
+        "en_lemma": "think"
+      }
+    },
+    {
+      "lemma": "նայել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Աչքերով ուղղվել դեպի մի բան:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "նայում եմ",
+            "նայում ես",
+            "նայում է",
+            "նայում ենք",
+            "նայում եք",
+            "նայում են"
+          ],
+          "past": [
+            "նայեցի",
+            "նայեցիր",
+            "նայեց",
+            "նայեցինք",
+            "նայեցիք",
+            "նայեցին"
+          ],
+          "future": [
+            "կնայեմ",
+            "կնայես",
+            "կնայի",
+            "կնայենք",
+            "կնայեք",
+            "կնայեն"
+          ]
+        },
+        "en_lemma": "look"
+      }
+    },
+    {
+      "lemma": "որոշել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Ընտրություն կատարել։",
+        "tenses": {
+          "present": [
+            "որոշում եմ",
+            "որոշում ես",
+            "որոշում է",
+            "որոշում ենք",
+            "որոշում եք",
+            "որոշում են"
+          ]
+        },
+        "en_lemma": "decide",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "ուզել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Ցանկություն ունենալ:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "ուզում եմ",
+            "ուզում ես",
+            "ուզում է",
+            "ուզում ենք",
+            "ուզում եք",
+            "ուզում են"
+          ],
+          "past": [
+            "ուզեցի",
+            "ուզեցիր",
+            "ուզեց",
+            "ուզեցինք",
+            "ուզեցիք",
+            "ուզեցին"
+          ],
+          "future": [
+            "կուզեմ",
+            "կուզես",
+            "կուզի",
+            "կուզենք",
+            "կուզեք",
+            "կուզեն"
+          ]
+        },
+        "en_lemma": "want"
+      }
+    },
+    {
+      "lemma": "ուղարկել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Ուղարկել մեկին կամ ինչ-որ բան ինչ-որ տեղ։",
+        "tenses": {
+          "present": [
+            "ուղարկում եմ",
+            "ուղարկում ես",
+            "ուղարկում է",
+            "ուղարկում ենք",
+            "ուղարկում եք",
+            "ուղարկում են"
+          ]
+        },
+        "en_lemma": "send",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "ունենալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Անկանոն",
+        "level": "A1",
+        "definition": "Իր տիրապետության տակ ունենալ:",
+        "tenses": {
+          "pres": [
+            "ունեմ",
+            "ունես",
+            "ունի",
+            "ունենք",
+            "ունեք",
+            "ունեն"
+          ]
+        },
+        "needs_review": true,
+        "en_lemma": "have"
+      }
+    },
+    {
+      "lemma": "ուտել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Կերակուր ընդունել:",
+        "tenses": {
+          "pres": [
+            "ուտում եմ",
+            "ուտում ես",
+            "ուտում է",
+            "ուտում ենք",
+            "ուտում եք",
+            "ուտում են"
+          ]
+        },
+        "needs_review": true,
+        "en_lemma": "eat"
+      }
+    },
+    {
+      "lemma": "չհամաձայնել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Տարբեր կարծիքի լինել։",
+        "tenses": {
+          "present": [
+            "չեմ համաձայնում",
+            "չես համաձայնում",
+            "չի համաձայնում",
+            "չենք համաձայնում",
+            "չեք համաձայնում",
+            "չեն համաձայնում"
+          ]
+        },
+        "en_lemma": "disagree",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "չսիրել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "dislike",
+        "infinitive": "չսիրել",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for dislike",
+        "tenses": {
+          "present": [
+            "չսիրել",
+            "չսիրել",
+            "չսիրել",
+            "չսիրել",
+            "չսիրել",
+            "չսիրել"
+          ]
+        },
+        "examples": [
+          "Example sentence for չսիրել."
+        ]
+      }
+    },
+    {
+      "lemma": "պատասխանել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Պատասխան տալ:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "պատասխանում եմ",
+            "պատասխանում ես",
+            "պատասխանում է",
+            "պատասխանում ենք",
+            "պատասխանում եք",
+            "պատասխանում են"
+          ],
+          "past": [
+            "պատասխանեցի",
+            "պատասխանեցիր",
+            "պատասխանեց",
+            "պատասխանեցինք",
+            "պատասխանեցիք",
+            "պատասխանեցին"
+          ],
+          "future": [
+            "կպատասխանեմ",
+            "կպատասխանես",
+            "կպատասխանի",
+            "կպատասխանենք",
+            "կպատասխանեք",
+            "կպատասխանեն"
+          ]
+        },
+        "en_lemma": "answer"
+      }
+    },
+    {
+      "lemma": "պատմել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "tell",
+        "infinitive": "պատմել",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for tell",
+        "tenses": {
+          "present": [
+            "պատմել",
+            "պատմել",
+            "պատմել",
+            "պատմել",
+            "պատմել",
+            "պատմել"
+          ]
+        },
+        "examples": [
+          "Example sentence for պատմել."
+        ]
+      }
+    },
+    {
+      "lemma": "պատրաստել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "make",
+        "infinitive": "պատրաստել",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for make",
+        "tenses": {
+          "present": [
+            "պատրաստել",
+            "պատրաստել",
+            "պատրաստել",
+            "պատրաստել",
+            "պատրաստել",
+            "պատրաստել"
+          ]
+        },
+        "examples": [
+          "Example sentence for պատրաստել."
+        ]
+      }
+    },
+    {
+      "lemma": "պետք է",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "must",
+        "infinitive": "պետք է",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for must",
+        "tenses": {
+          "present": [
+            "պետք է",
+            "պետք է",
+            "պետք է",
+            "պետք է",
+            "պետք է",
+            "պետք է"
+          ]
+        },
+        "examples": [
+          "Example sentence for պետք է."
+        ]
+      }
+    },
+    {
+      "lemma": "սիրել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Սեր զգալ մեկի կամ մի բանի հանդեպ:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "սիրում եմ",
+            "սիրում ես",
+            "սիրում է",
+            "սիրում ենք",
+            "սիրում եք",
+            "սիրում են"
+          ],
+          "past": [
+            "սիրեցի",
+            "սիրեցիր",
+            "սիրեց",
+            "սիրեցինք",
+            "սիրեցիք",
+            "սիրեցին"
+          ],
+          "future": [
+            "կսիրեմ",
+            "կսիրես",
+            "կսիրի",
+            "կսիրենք",
+            "կսիրեք",
+            "կսիրեն"
+          ]
+        },
+        "en_lemma": "love"
       }
     },
     {
@@ -274,7 +1545,301 @@
         },
         "examples": [
           "Ես սովորում եմ հայերեն:"
+        ],
+        "en_lemma": "study"
+      }
+    },
+    {
+      "lemma": "սպասել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Սպասել մեկի կամ մի բանի:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "սպասում եմ",
+            "սպասում ես",
+            "սպասում է",
+            "սպասում ենք",
+            "սպասում եք",
+            "սպասում են"
+          ],
+          "past": [
+            "սպասեցի",
+            "սպասեցիր",
+            "սպասեց",
+            "սպասեցինք",
+            "սպասեցիք",
+            "սպասեցին"
+          ],
+          "future": [
+            "կսպասեմ",
+            "կսպասես",
+            "կսպասի",
+            "կսպասենք",
+            "կսպասեք",
+            "կսպասեն"
+          ]
+        },
+        "en_lemma": "wait"
+      }
+    },
+    {
+      "lemma": "ստանալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "II խոնարհում (-ալ)",
+        "level": "A1",
+        "definition": "Ընդունել, ձեռք բերել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "ստանում եմ",
+            "ստանում ես",
+            "ստանում է",
+            "ստանում ենք",
+            "ստանում եք",
+            "ստանում են"
+          ],
+          "past": [
+            "ստացա",
+            "ստացար",
+            "ստացավ",
+            "ստացանք",
+            "ստացաք",
+            "ստացան"
+          ],
+          "future": [
+            "կստանամ",
+            "կստանաս",
+            "կստանա",
+            "կստանանք",
+            "կստանաք",
+            "կստանան"
+          ]
+        },
+        "en_lemma": "get"
+      }
+    },
+    {
+      "lemma": "ստիպված լինել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "have to",
+        "infinitive": "ստիպված լինել",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for have to",
+        "tenses": {
+          "present": [
+            "ստիպված լինել",
+            "ստիպված լինել",
+            "ստիպված լինել",
+            "ստիպված լինել",
+            "ստիպված լինել",
+            "ստիպված լինել"
+          ]
+        },
+        "examples": [
+          "Example sentence for ստիպված լինել."
         ]
+      }
+    },
+    {
+      "lemma": "վատնել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Անտեղի կամ ավելորդ օգտագործել։",
+        "tenses": {
+          "present": [
+            "վատնում եմ",
+            "վատնում ես",
+            "վատնում է",
+            "վատնում ենք",
+            "վատնում եք",
+            "վատնում են"
+          ]
+        },
+        "en_lemma": "waste",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "վերցնել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A1",
+        "definition": "Ձեռքով վերցնել:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "վերցնում եմ",
+            "վերցնում ես",
+            "վերցնում է",
+            "վերցնում ենք",
+            "վերցնում եք",
+            "վերցնում են"
+          ],
+          "past": [
+            "վերցրեցի",
+            "վերցրեցիր",
+            "վերցրեց",
+            "վերցրեցինք",
+            "վերցրեցիք",
+            "վերցրեցին"
+          ],
+          "future": [
+            "կվերցնեմ",
+            "կվերցնես",
+            "կվերցնի",
+            "կվերցնենք",
+            "կվերցնեք",
+            "կվերցնեն"
+          ]
+        },
+        "en_lemma": "take"
+      }
+    },
+    {
+      "lemma": "վճարել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Գումար տալ ինչ-որ բանի դիմաց։",
+        "tenses": {
+          "present": [
+            "վճարում եմ",
+            "վճարում ես",
+            "վճարում է",
+            "վճարում ենք",
+            "վճարում եք",
+            "վճարում են"
+          ]
+        },
+        "en_lemma": "pay",
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "տալ",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Անկանոն",
+        "level": "A1",
+        "definition": "Փոխանցել մեկին:",
+        "needs_review": true,
+        "tenses": {
+          "present": [
+            "տալիս եմ",
+            "տալիս ես",
+            "տալիս է",
+            "տալիս ենք",
+            "տալիս եք",
+            "տալիս են"
+          ],
+          "past": [
+            "տվեցի",
+            "տվեցիր",
+            "տվեց",
+            "տվեցինք",
+            "տվեցիք",
+            "տվեցին"
+          ],
+          "future": [
+            "կտամ",
+            "կտաս",
+            "կտա",
+            "կտանք",
+            "կտաք",
+            "կտան"
+          ]
+        },
+        "en_lemma": "give"
+      }
+    },
+    {
+      "lemma": "տեսնել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "see",
+        "infinitive": "տեսնել",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for see",
+        "tenses": {
+          "present": [
+            "տեսնել",
+            "տեսնել",
+            "տեսնել",
+            "տեսնել",
+            "տեսնել",
+            "տեսնել"
+          ]
+        },
+        "examples": [
+          "Example sentence for տեսնել."
+        ]
+      }
+    },
+    {
+      "lemma": "տպել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "type",
+        "infinitive": "տպել",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Verb form for type",
+        "tenses": {
+          "present": [
+            "տպել",
+            "տպել",
+            "տպել",
+            "տպել",
+            "տպել",
+            "տպել"
+          ]
+        },
+        "examples": [
+          "Example sentence for տպել."
+        ]
+      }
+    },
+    {
+      "lemma": "օգնել",
+      "kind": "verbs",
+      "source": "tools/hy/conjugeur/data/verbs.json",
+      "data": {
+        "group": "I խոնարհում (-ել)",
+        "level": "A2",
+        "definition": "Օգնություն ցույց տալ։",
+        "tenses": {
+          "present": [
+            "օգնում եմ",
+            "օգնում ես",
+            "օգնում է",
+            "օգնում ենք",
+            "օգնում եք",
+            "օգնում են"
+          ]
+        },
+        "en_lemma": "help",
+        "needs_review": true
       }
     }
   ]
