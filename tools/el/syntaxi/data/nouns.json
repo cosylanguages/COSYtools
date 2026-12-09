@@ -1,13 +1,13 @@
 {
   "η ανάγκη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       },
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "από"
       }
     ],
@@ -29,17 +29,21 @@
     "antonyms": [
       "αφθονία",
       "πολυτέλεια"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:anagki:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αγάπη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       },
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "προς"
       }
     ],
@@ -61,27 +65,31 @@
     "antonyms": [
       "μίσος",
       "έχθρα"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:agapi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η σχέση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "με"
       }
     ],
     "pattern": "ουσιαστικό + με + αιτιατική",
     "level": "A1",
     "definition": "Δεσμός ή επικοινωνία μεταξύ προσώπων ή πραγμάτων.",
-    "grammar_rule": "Συντάσσεται πάντα με την πρόθεση 'με' + αιτιατική για να δηλωθεί το έτερο μέλος της σχέσης.",
+    "grammar_rule": "Συντάσσεται συνήθως με την πρόθεση 'με' + αιτιατική για να δηλωθεί το έτερο μέλος της σχέσης· επίσης 'μεταξύ' + γενική (η σχέση μεταξύ τους).",
     "related_forms": null,
     "linked_noun_keys": [],
     "examples": [
       "Έχει πολύ καλή σχέση με τους γονείς του.",
       "Η σχέση με τους συναδέλφους είναι αρμονική."
     ],
-    "common_mistake": "❌ Έχει σχέση για τους γονείς. ➜ ✅ Έχει σχέση με τους γγονείς.",
+    "common_mistake": "❌ Έχει σχέση για τους γονείς. ➜ ✅ Έχει σχέση με τους γονείς.",
     "synonyms": [
       "σύνδεσμος",
       "επαφή"
@@ -89,13 +97,17 @@
     "antonyms": [
       "διαμάχη",
       "απομόνωση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:schesi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "ο λόγος": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -116,13 +128,17 @@
     ],
     "antonyms": [
       "αποτέλεσμα"
-    ]
+    ],
+    "gender": "Αρσενικό",
+    "vocabulary_id": "el:logos:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η απάντηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -142,13 +158,17 @@
     ],
     "antonyms": [
       "ερώτηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:apantisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ελπίδα": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -162,7 +182,7 @@
       "Έχουμε πάντα την ελπίδα για ένα καλύτερο μέλλον.",
       "Υπάρχει ελπίδα για θεραπεία."
     ],
-    "common_mistake": "❌ Ελπίδα σε ένα καλύτερο μέλλον. ➜ ✅ Ελπίδα για ένα καλύτερο μέλλον.",
+    "common_mistake": "❌ Ελπίδα ένα καλύτερο μέλλον. ➜ ✅ Ελπίδα για ένα καλύτερο μέλλον.",
     "synonyms": [
       "προσδοκία",
       "αισιοδοξία"
@@ -170,13 +190,17 @@
     "antonyms": [
       "απελπισία",
       "απογοήτευση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:elpida:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η προσοχή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -190,7 +214,7 @@
       "Χρειάζεται μεγάλη προσοχή στο δρόμο.",
       "Δώσε προσοχή στις λεπτομέρειες."
     ],
-    "common_mistake": "❌ Προσοχή για το δρόμο. ➜ ✅ Προσοχή στο δρόμο.",
+    "common_mistake": "❌ Προσοχή σε το δρόμο. ➜ ✅ Προσοχή στο δρόμο.",
     "synonyms": [
       "επιμέλεια",
       "συγκέντρωση"
@@ -198,13 +222,17 @@
     "antonyms": [
       "απροσεξία",
       "αμέλεια"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:prosochi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το γράμμα": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -218,19 +246,23 @@
       "Έγραψα ένα γράμμα στον φίλο μου.",
       "Το γράμμα στον καθηγητή ήταν σύντομο."
     ],
-    "common_mistake": "❌ Γράμμα για τον φίλο. ➜ ✅ Γράμμα στον φίλο.",
+    "common_mistake": "❌ Γράμμα τον φίλο. ➜ ✅ Γράμμα στον φίλο.",
     "synonyms": [
       "επιστολή"
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:gramma:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η βοήθεια": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -244,7 +276,7 @@
       "Προσφέρει βοήθεια στους ηλικιωμένους.",
       "Ζήτησε βοήθεια στον φίλο του."
     ],
-    "common_mistake": "❌ Βοήθεια για τους ηλικιωμένους. ➜ ✅ Βοήθεια στους ηλικιωμένους.",
+    "common_mistake": "❌ Βοήθεια τους ηλικιωμένους. ➜ ✅ Βοήθεια στους ηλικιωμένους.",
     "synonyms": [
       "υποστήριξη",
       "συνδρομή"
@@ -252,13 +284,17 @@
     "antonyms": [
       "παρεμπόδιση",
       "βλάβη"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:voitheia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το δώρο": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -272,19 +308,23 @@
       "Έδωσα ένα δώρο στη μητέρα μου.",
       "Το δώρο στον γιο του ήταν ένα βιβλίο."
     ],
-    "common_mistake": "❌ Δώρο για τη μητέρα (when referring to recipient). ➜ ✅ Δώρο στη μητέρα.",
+    "common_mistake": "❌ Δώρο της μητέρας (ως αποδέκτης). ➜ ✅ Δώρο στη μητέρα.",
     "synonyms": [
       "προσφορά"
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:doro:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η πρόσκληση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -298,19 +338,23 @@
       "Έλαβα μια πρόσκληση στο πάρτι.",
       "Η πρόσκληση στον γάμο ήταν εντυπωσιακή."
     ],
-    "common_mistake": "❌ Πρόσκληση για το πάρτι. ➜ ✅ Πρόσκληση στο πάρτι.",
+    "common_mistake": "❌ Πρόσκληση το πάρτι. ➜ ✅ Πρόσκληση στο πάρτι.",
     "synonyms": [
       "κάλεσμα"
     ],
     "antonyms": [
       "αποπομπή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:prosklisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αγορά": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -330,13 +374,17 @@
     ],
     "antonyms": [
       "πώληση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:agora:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η πώληση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -356,13 +404,17 @@
     ],
     "antonyms": [
       "αγορά"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:polisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αρχή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -384,13 +436,17 @@
     "antonyms": [
       "τέλος",
       "λήξη"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:archi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το τέλος": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -412,13 +468,17 @@
     "antonyms": [
       "αρχή",
       "έναρξη"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:telos:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το ταξίδι": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -432,20 +492,24 @@
       "Το ταξίδι στην Ελλάδα ήταν αξέχαστο.",
       "Προγραμματίζουν ταξίδι στην Ιταλία."
     ],
-    "common_mistake": "❌ Ταξίδι για την Ελλάδα (when destination). ➜ ✅ Ταξίδι στην Ελλάδα.",
+    "common_mistake": "❌ Ταξίδι την Ελλάδα. ➜ ✅ Ταξίδι στην Ελλάδα.",
     "synonyms": [
       "μετακίνηση",
       "περιήγηση"
     ],
     "antonyms": [
       "διαμονή"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:taxidi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η βόλτα": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -459,19 +523,23 @@
       "Πάμε μια βόλτα στο πάρκο.",
       "Η κυριακάτικη βόλτα στη θάλασσα μας ξεκουράζει."
     ],
-    "common_mistake": "❌ Βόλτα για το πάρκο. ➜ ✅ Βόλτα στο πάρκο.",
+    "common_mistake": "❌ Βόλτα το πάρκο. ➜ ✅ Βόλτα στο πάρκο.",
     "synonyms": [
       "περίπατος"
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:volta:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το φαγητό": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "με"
       }
     ],
@@ -485,19 +553,23 @@
       "Είχαμε ένα ευχάριστο φαγητό με τους φίλους μας.",
       "Το φαγητό με την οικογένεια είναι σημαντικό."
     ],
-    "common_mistake": "❌ Φαγητό για τους φίλους (when eating together). ➜ ✅ Φαγητό με τους φίλους.",
+    "common_mistake": "❌ Φαγητό τους φίλους. ➜ ✅ Φαγητό με τους φίλους.",
     "synonyms": [
       "γεύμα"
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:fagito:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η συζήτηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -518,13 +590,17 @@
     ],
     "antonyms": [
       "σιωπή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:syzitisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το μήνυμα": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -538,19 +614,23 @@
       "Έστειλα ένα μήνυμα στον φίλο μου.",
       "Το μήνυμα στον αδελφό του ήταν σαφές."
     ],
-    "common_mistake": "❌ Μήνυμα για τον φίλο (recipient). ➜ ✅ Μήνυμα στον φίλο.",
+    "common_mistake": "❌ Μήνυμα για τον φίλο (παραλήπτης). ➜ ✅ Μήνυμα στον φίλο.",
     "synonyms": [
       "ειδοποίηση"
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:minima:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η συνάντηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "με"
       }
     ],
@@ -564,19 +644,23 @@
       "Έχω μια συνάντηση με τον διευθυντή.",
       "Η συνάντηση με τους πελάτες πήγε καλά."
     ],
-    "common_mistake": "❌ Συνάντηση για τον διευθυντή. ➜ ✅ Συνάντηση με τον διευθυντή.",
+    "common_mistake": "❌ Συνάντηση τον διευθυντή. ➜ ✅ Συνάντηση με τον διευθυντή.",
     "synonyms": [
       "ραντεβού"
     ],
     "antonyms": [
       "αποχωρισμός"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:synantisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η δουλειά": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -590,20 +674,24 @@
       "Βρήκε νέα δουλειά σε μια εταιρεία.",
       "Η δουλειά στο σχολείο είναι απαιτητική."
     ],
-    "common_mistake": "❌ Δουλειά με μια εταιρεία. ➜ ✅ Δουλειά σε μια εταιρεία.",
+    "common_mistake": "❌ Δουλειά μια εταιρεία. ➜ ✅ Δουλειά σε μια εταιρεία.",
     "synonyms": [
       "εργασία",
       "απασχόληση"
     ],
     "antonyms": [
       "ανεργία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:doulia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διαμονή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -617,19 +705,23 @@
       "Η διαμονή μας στο ξενοδοχείο ήταν ευχάριστη.",
       "Κανονίσαμε διαμονή στην Αθήνα."
     ],
-    "common_mistake": "❌ Διαμονή για το ξενοδοχείο. ➜ ✅ Διαμονή στο ξενοδοχείο.",
+    "common_mistake": "❌ Διαμονή το ξενοδοχείο. ➜ ✅ Διαμονή στο ξενοδοχείο.",
     "synonyms": [
       "παραμονή"
     ],
     "antonyms": [
       "αναχώρηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diamoni:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η άφιξη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -643,25 +735,29 @@
       "Η άφιξη στο αεροδρόμιο καθυστέρησε.",
       "Αναμένουμε την άφιξη στο σταθμό."
     ],
-    "common_mistake": "❌ Άφιξη για το αεροδρόμιο. ➜ ✅ Άφιξη στο αεροδρόμιο.",
+    "common_mistake": "❌ Άφιξη το αεροδρόμιο. ➜ ✅ Άφιξη στο αεροδρόμιο.",
     "synonyms": [
       "έλευση"
     ],
     "antonyms": [
       "αναχώρηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:afixi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αναχώρηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "από"
       }
     ],
     "pattern": "ουσιαστικό + από + αιτιατική",
     "level": "A1",
-    "definition": "Το φεύγω ή η εκκίνηση από έναν τόπο.",
+    "definition": "Η αναχώρηση ή η εκκίνηση από έναν τόπο.",
     "grammar_rule": "Συντάσσεται με 'από' + αιτιατική για το σημείο εκκίνησης, όπως και το ρήμα 'φεύγω'.",
     "related_forms": "⚡ Ουσιαστικό: 'η αναχώρηση' ➜ Ρήμα: 'φεύγω'",
     "linked_noun_keys": [],
@@ -675,13 +771,17 @@
     ],
     "antonyms": [
       "άφιξη"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:anachorisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η πληρωμή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -701,13 +801,17 @@
     ],
     "antonyms": [
       "είσπραξη"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:pliromi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η χαρά": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -729,13 +833,17 @@
     "antonyms": [
       "λύπη",
       "στεναχώρια"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:chara:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η λύπη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -757,13 +865,17 @@
     "antonyms": [
       "χαρά",
       "ευτυχία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:lypi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "ο φίλος": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -777,19 +889,23 @@
       "Ο φίλος του Γιάννη ήρθε επίσκεψη.",
       "Συνάντησα τους φίλους της Μαρίας."
     ],
-    "common_mistake": "❌ Ο φίλος με τον Γιάννη (when showing possession). ➜ ✅ Ο φίλος του Γιάννη.",
+    "common_mistake": "❌ Ο φίλος τον Γιάννη. ➜ ✅ Ο φίλος του Γιάννη.",
     "synonyms": [
       "εταιρος"
     ],
     "antonyms": [
       "εχθρός"
-    ]
+    ],
+    "gender": "Αρσενικό",
+    "vocabulary_id": "el:filos:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το σπίτι": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -803,19 +919,23 @@
       "Πήγαμε στο σπίτι του καθηγητή.",
       "Το σπίτι των γονιών μου είναι κοντά."
     ],
-    "common_mistake": "❌ Το σπίτι για τον καθηγητή (possession). ➜ ✅ Το σπίτι του καθηγητή.",
+    "common_mistake": "❌ Το σπίτι τον καθηγητή. ➜ ✅ Το σπίτι του καθηγητή.",
     "synonyms": [
       "κατοικία"
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:spiti:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η πόλη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -835,13 +955,17 @@
     ],
     "antonyms": [
       "χωριό"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:poli:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η φωτογραφία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -855,19 +979,23 @@
       "Δες τη φωτογραφία του τοπίου.",
       "Μου έδειξε τις φωτογραφίες των διακοπών."
     ],
-    "common_mistake": "❌ Φωτογραφία για το τοπίο. ➜ ✅ Φωτογραφία του τοπίου.",
+    "common_mistake": "❌ Φωτογραφία το τοπίο. ➜ ✅ Φωτογραφία του τοπίου.",
     "synonyms": [
       "εικόνα"
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:fotografia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η μουσική": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -875,7 +1003,7 @@
     "level": "A1",
     "definition": "Τέχνη των ήχων.",
     "grammar_rule": "Συντάσσεται με γενική για το είδος (π.χ. 'ακρόαση της μουσικής').",
-    "related_forms": "⚡ Ουσιαστικό: 'η μουσική' ➜ Ρήμα: 'ακούω_music'",
+    "related_forms": "⚡ Ουσιαστικό: 'η μουσική' ➜ Ρήμα: 'ακούω'",
     "linked_noun_keys": [],
     "examples": [
       "Η ακρόαση της μουσικής με χαλαρώνει.",
@@ -887,13 +1015,17 @@
     ],
     "antonyms": [
       "θόρυβος"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:mousiki:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ερώτηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -907,19 +1039,23 @@
       "Έκανε μια ερώτηση στον καθηγητή.",
       "Η ερώτηση στο γιατρό ήταν σημαντική."
     ],
-    "common_mistake": "❌ Ερώτηση για τον καθηγητή (recipient). ➜ ✅ Ερώτηση στον καθηγητή.",
+    "common_mistake": "❌ Ερώτηση τον καθηγητή. ➜ ✅ Ερώτηση στον καθηγητή.",
     "synonyms": [
       "απορία"
     ],
     "antonyms": [
       "απάντηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:erotisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το μάθημα": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -930,7 +1066,7 @@
     "related_forms": "⚡ Ουσιαστικό: 'το μάθημα' ➜ Ρήμα: 'διαβάζω'",
     "linked_noun_keys": [],
     "examples": [
-      "Η διάβασμα του μαθήματος απαιτεί συγκέντρωση.",
+      "Το διάβασμα του μαθήματος απαιτεί συγκέντρωση.",
       "Η ώρα του μαθήματος άλλαξε."
     ],
     "common_mistake": "❌ Το διάβασμα το μάθημα. ➜ ✅ Το διάβασμα του μαθήματος.",
@@ -939,13 +1075,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:mathima:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το ενδιαφέρον": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -966,17 +1106,21 @@
     ],
     "antonyms": [
       "αδιαφορία"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:endiaferon:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "ο φόβος": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       },
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "μπροστά σε"
       }
     ],
@@ -990,7 +1134,7 @@
       "Ο φόβος για το μέλλον τον αγχώνει.",
       "Ένιωσε φόβο μπροστά στον κίνδυνο."
     ],
-    "common_mistake": "❌ Φόβος από το μέλλον. ➜ ✅ Φόβος για το μέλλον.",
+    "common_mistake": "❌ Φόβος το μέλλον. ➜ ✅ Φόβος για το μέλλον.",
     "synonyms": [
       "τρόμος",
       "πανικός"
@@ -998,13 +1142,17 @@
     "antonyms": [
       "θάρρος",
       "ανδρεία"
-    ]
+    ],
+    "gender": "Αρσενικό",
+    "vocabulary_id": "el:fovos:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η επιρροή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -1018,24 +1166,28 @@
       "Έχει μεγάλη επιρροή στους νέους.",
       "Η επιρροή της τεχνολογίας στη ζωή μας είναι εμφανής."
     ],
-    "common_mistake": "❌ Επιρροή για τους νέους. ➜ ✅ Επιρροή στους νέους.",
+    "common_mistake": "❌ Επιρροή τους νέους. ➜ ✅ Επιρροή στους νέους.",
     "synonyms": [
       "επίδραση",
       "κύρος"
     ],
     "antonyms": [
       "αδυναμία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:epirroi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το δικαίωμα": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       },
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1049,20 +1201,24 @@
       "Όλοι έχουν δικαίωμα στην εκπαίδευση.",
       "Διεκδικεί το δικαίωμα για ίση μεταχείριση."
     ],
-    "common_mistake": "❌ Δικαίωμα με την εκπαίδευση. ➜ ✅ Δικαίωμα στην εκπαίδευση.",
+    "common_mistake": "❌ Δικαίωμα την εκπαίδευση. ➜ ✅ Δικαίωμα στην εκπαίδευση.",
     "synonyms": [
       "εξουσία",
       "αξίωση"
     ],
     "antonyms": [
       "υποχρέωση"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:dikaioma:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η συμμετοχή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -1076,24 +1232,28 @@
       "Η συμμετοχή στον διαγωνισμό ήταν μεγάλη.",
       "Ενθαρρύνουμε τη συμμετοχή στις κοινές δράσεις."
     ],
-    "common_mistake": "❌ Συμμετοχή με τον διαγωνισμό. ➜ ✅ Συμμετοχή στον διαγωνισμό.",
+    "common_mistake": "❌ Συμμετοχή τον διαγωνισμό. ➜ ✅ Συμμετοχή στον διαγωνισμό.",
     "synonyms": [
       "μετοχή",
       "συμμετοχικότητα"
     ],
     "antonyms": [
       "αποχή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:symmetochi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "ο σεβασμός": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       },
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "προς"
       }
     ],
@@ -1107,7 +1267,7 @@
       "Τρέφει αμέριστο σεβασμό προς τους ηλικιωμένους.",
       "Ο σεβασμός για τους νόμους είναι απαραίτητος."
     ],
-    "common_mistake": "❌ Σεβασμός στον νόμο (use προς/για). ➜ ✅ Σεβασμός προς τους νόμους.",
+    "common_mistake": "❌ Σεβασμός τον νόμο. ➜ ✅ Σεβασμός προς τον νόμο.",
     "synonyms": [
       "εκτίμηση",
       "υπόληψη"
@@ -1115,13 +1275,17 @@
     "antonyms": [
       "περιφρόνηση",
       "ανυποληψία"
-    ]
+    ],
+    "gender": "Αρσενικό",
+    "vocabulary_id": "el:sevasmos:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "ο θαυμασμός": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1142,13 +1306,17 @@
     ],
     "antonyms": [
       "περιφρόνηση"
-    ]
+    ],
+    "gender": "Αρσενικό",
+    "vocabulary_id": "el:thavmasmos:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ευκαιρία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1169,17 +1337,21 @@
     ],
     "antonyms": [
       "ατυχία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:efkairia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διαφορά": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "με"
       },
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "από"
       }
     ],
@@ -1201,13 +1373,17 @@
     "antonyms": [
       "ομοιότητα",
       "ταυτότητα"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diafora:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η συμφωνία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "με"
       }
     ],
@@ -1221,7 +1397,7 @@
       "Ήρθαν σε συμφωνία με την εταιρεία.",
       "Η συμφωνία με τους εταίρους υπογράφηκε."
     ],
-    "common_mistake": "❌ Συμφωνία για την εταιρεία (partners). ➜ ✅ Συμφωνία με την εταιρεία.",
+    "common_mistake": "❌ Συμφωνία την εταιρεία. ➜ ✅ Συμφωνία με την εταιρεία.",
     "synonyms": [
       "σύμβαση",
       "συναίνεση"
@@ -1229,13 +1405,17 @@
     "antonyms": [
       "διαφωνία",
       "ρήξη"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:symfonia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ανησυχία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1257,13 +1437,17 @@
     "antonyms": [
       "ηρεμία",
       "αταραξία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:anisychia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η φροντίδα": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -1285,13 +1469,17 @@
     "antonyms": [
       "αμέλεια",
       "εγκατάλειψη"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:frontida:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η πίστη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -1305,7 +1493,7 @@
       "Έχει ακλόνητη πίστη στον Θεό.",
       "Η πίστη στις δυνατότητές μας μας δίνει δύναμη."
     ],
-    "common_mistake": "❌ Πίστη για τον Θεό. ➜ ✅ Πίστη στον Θεό.",
+    "common_mistake": "❌ Πίστη σε τον Θεό. ➜ ✅ Πίστη στον Θεό.",
     "synonyms": [
       "πεποίθηση",
       "αφοσίωση"
@@ -1313,13 +1501,17 @@
     "antonyms": [
       "απιστία",
       "αμφιβολία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:pisti:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η προστασία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "από"
       }
     ],
@@ -1333,7 +1525,7 @@
       "Η προστασία από τον ήλιο είναι απαραίτητη.",
       "Παρέχει προστασία από το κρύο."
     ],
-    "common_mistake": "❌ Προστασία για τον ήλιο. ➜ ✅ Προστασία από τον ήλιο.",
+    "common_mistake": "❌ Προστασία σε τον ήλιο. ➜ ✅ Προστασία από τον ήλιο.",
     "synonyms": [
       "θωράκιση",
       "κάλυψη"
@@ -1341,13 +1533,17 @@
     "antonyms": [
       "έκθεση",
       "κίνδυνος"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:prostasia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "ο κίνδυνος": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -1361,19 +1557,23 @@
       "Υπάρχει κίνδυνος πυρκαγιάς στο δάσος.",
       "Ο κίνδυνος ατυχήματος είναι αυξημένος."
     ],
-    "common_mistake": "❌ Κίνδυνος από πυρκαγιά (use genitive). ➜ ✅ Κίνδυνος πυρκαγιάς.",
+    "common_mistake": "❌ Κίνδυνος πυρκαγιά. ➜ ✅ Κίνδυνος πυρκαγιάς.",
     "synonyms": [
       "απειλή"
     ],
     "antonyms": [
       "ασφάλεια"
-    ]
+    ],
+    "gender": "Αρσενικό",
+    "vocabulary_id": "el:kindynos:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η προειδοποίηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1394,13 +1594,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:proeidopoiisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η συμβουλή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1421,13 +1625,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:symvouli:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διαμαρτυρία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1449,13 +1657,17 @@
     "antonyms": [
       "αποδοχή",
       "συναίνεση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diamartyria:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αντίδραση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -1469,20 +1681,24 @@
       "Η αντίδρασή του στην απόφαση ήταν έντονη.",
       "Υπήρξε αντίδραση στις αλλαγές."
     ],
-    "common_mistake": "❌ Αντίδραση για την απόφαση. ➜ ✅ Αντίδραση στην απόφαση.",
+    "common_mistake": "❌ Αντίδραση την απόφαση. ➜ ✅ Αντίδραση στην απόφαση.",
     "synonyms": [
       "απάντηση",
       "αντίστασης"
     ],
     "antonyms": [
       "απάθεια"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:antidrasi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η υπόσχεση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1496,19 +1712,23 @@
       "Έδωσε υπόσχεση για βοήθεια.",
       "Η υπόσχεση για βελτίωση τηρήθηκε."
     ],
-    "common_mistake": "❌ Υπόσχεση σε βοήθεια. ➜ ✅ Υπόσχεση για βοήθεια.",
+    "common_mistake": "❌ Υπόσχεση βοήθεια. ➜ ✅ Υπόσχεση για βοήθεια.",
     "synonyms": [
       "δέσμευση"
     ],
     "antonyms": [
       "αθέτηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:yposchesi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η εξάρτηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "από"
       }
     ],
@@ -1529,13 +1749,17 @@
     "antonyms": [
       "ανεξαρτησία",
       "αυτονομία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:exartisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η συνήθεια": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -1556,13 +1780,17 @@
     ],
     "antonyms": [
       "καινοτομία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:synitheia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η κατηγορία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1584,13 +1812,17 @@
     "antonyms": [
       "απαλλαγή",
       "έπαινος"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:katigoria:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η συγχώρεση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -1612,13 +1844,17 @@
     "antonyms": [
       "τιμωρία",
       "εκδίκηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:sygchoresi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η τιμωρία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1640,13 +1876,17 @@
     "antonyms": [
       "αμοιβή",
       "έπαινος"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:timoria:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ενημέρωση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1666,13 +1906,17 @@
     ],
     "antonyms": [
       "παραπληροφόρηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:enimerosi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αλλαγή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -1686,7 +1930,7 @@
       "Παρατηρήθηκε αλλαγή στον καιρό.",
       "Έκανε σημαντικές αλλαγές στο πρόγραμμα."
     ],
-    "common_mistake": "❌ Αλλαγή για τον καιρό. ➜ ✅ Αλλαγή στον καιρό.",
+    "common_mistake": "❌ Αλλαγή τον καιρό. ➜ ✅ Αλλαγή στον καιρό.",
     "synonyms": [
       "μεταβολή",
       "τροποποίηση"
@@ -1694,13 +1938,17 @@
     "antonyms": [
       "σταθερότητα",
       "μονιμότητα"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:allagi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η προετοιμασία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1720,13 +1968,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:proetoimasia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η απόφαση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1747,13 +1999,17 @@
     ],
     "antonyms": [
       "αναβλητικότητα"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:apofasi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η προσπάθεια": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
@@ -1774,13 +2030,17 @@
     ],
     "antonyms": [
       "αδράνεια"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:prospatheia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διαλογή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -1801,13 +2061,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:dialogi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η κατασκευή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -1829,13 +2093,17 @@
     "antonyms": [
       "καταστροφή",
       "κατεδάφιση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:kataskevi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η επισκευή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -1856,13 +2124,17 @@
     ],
     "antonyms": [
       "φθορά"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:episkevi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η επιλογή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -1883,13 +2155,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:epilogi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η κάλυψη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -1910,40 +2186,48 @@
     ],
     "antonyms": [
       "έκθεση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:kalypsi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αιτία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
     "pattern": "ουσιαστικό + γενική",
     "level": "B1",
     "definition": "Ο παράγοντας που προκαλεί ένα αποτέλεσμα.",
-    "grammar_rule": "Συντάσσεται πάντα με γενική πτώση (π.χ. 'αιτία της δυστυχίας').",
+    "grammar_rule": "Συντάσσεται με γενική πτώση (π.χ. 'αιτία της δυστυχίας')· η πρόθεση 'για' + αιτιατική είναι επίσης δυνατή σε καθημερινό λόγο.",
     "related_forms": null,
     "linked_noun_keys": [],
     "examples": [
       "Ποια ήταν η αιτία του δυστυχήματος;",
       "Η αιτία της ασθένειας παραμένει άγνωστη."
     ],
-    "common_mistake": "❌ Η αιτία για το δυστύχημα (standard syntax uses genitive). ➜ ✅ Η αιτία του δυστυχήματος.",
+    "common_mistake": "❌ Η αιτία το δυστύχημα. ➜ ✅ Η αιτία του δυστυχήματος.",
     "synonyms": [
       "αφορμή",
       "λόγος"
     ],
     "antonyms": [
       "αποτέλεσμα"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:aitia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "το αποτέλεσμα": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -1957,7 +2241,7 @@
       "Το αποτέλεσμα των εξετάσεων ήταν εξαιρετικό.",
       "Αυτό είναι το αποτέλεσμα της σκληρής δουλειάς."
     ],
-    "common_mistake": "❌ Αποτέλεσμα από τις εξετάσεις (use genitive). ➜ ✅ Αποτέλεσμα των εξετάσεων.",
+    "common_mistake": "❌ Αποτέλεσμα τις εξετάσεις. ➜ ✅ Αποτέλεσμα των εξετάσεων.",
     "synonyms": [
       "συνέπεια",
       "έκβαση"
@@ -1965,13 +2249,17 @@
     "antonyms": [
       "αιτία",
       "αφορμή"
-    ]
+    ],
+    "gender": "Ουδέτερο",
+    "vocabulary_id": "el:apotelesma:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η πρόσβαση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -1985,20 +2273,24 @@
       "Όλοι οι πολίτες πρέπει να έχουν πρόσβαση στο διαδίκτυο.",
       "Η πρόσβαση στο κτίριο είναι ελεύθερη."
     ],
-    "common_mistake": "❌ Πρόσβαση για το διαδίκτυο. ➜ ✅ Πρόσβαση στο διαδίκτυο.",
+    "common_mistake": "❌ Πρόσβαση το διαδίκτυο. ➜ ✅ Πρόσβαση στο διαδίκτυο.",
     "synonyms": [
       "είσοδος",
       "προσπελασιμότητα"
     ],
     "antonyms": [
       "αποκλεισμός"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:prosvasi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η εμπιστοσύνη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -2020,13 +2312,17 @@
     "antonyms": [
       "δυσπιστία",
       "υποψία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:empistosyni:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η γνώση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2040,7 +2336,7 @@
       "Η γνώση της αγγλικής είναι απαραίτητη.",
       "Έχει βαθιά γνώση του αντικειμένου."
     ],
-    "common_mistake": "❌ Γνώση για την αγγλική (standard syntax uses genitive). ➜ ✅ Γνώση της αγγλικής.",
+    "common_mistake": "❌ Γνώση την αγγλική. ➜ ✅ Γνώση της αγγλικής.",
     "synonyms": [
       "μάθηση",
       "επίγνωση"
@@ -2048,13 +2344,17 @@
     "antonyms": [
       "άγνοια",
       "αμάθεια"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:gnosi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η μνήμη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2068,7 +2368,7 @@
       "Τέλεσαν μνημόσυνο στη μνήμη των θυμάτων.",
       "Η μνήμη του υπολογιστή είναι γεμάτη."
     ],
-    "common_mistake": "❌ Στη μνήμη για τα θύματα. ➜ ✅ Στη μνήμη των θυμάτων.",
+    "common_mistake": "❌ Στη μνήμη τα θύματα. ➜ ✅ Στη μνήμη των θυμάτων.",
     "synonyms": [
       "ανάμνηση",
       "θυμητικό"
@@ -2076,13 +2376,17 @@
     "antonyms": [
       "λήθη",
       "λησμονιά"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:mnimi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η κριτική": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2096,20 +2400,24 @@
       "Η κριτική του βιβλίου ήταν αυστηρή.",
       "Δέχτηκε την κριτική των συναδέλφων του."
     ],
-    "common_mistake": "❌ Η κριτική για το βιβλίο (formal genitive). ➜ ✅ Η κριτική του βιβλίου.",
+    "common_mistake": "❌ Η κριτική το βιβλίο. ➜ ✅ Η κριτική του βιβλίου.",
     "synonyms": [
       "αξιολόγηση",
       "σχολιασμός"
     ],
     "antonyms": [
       "έπαινος"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:kritiki:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "ο τρόπος": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2123,20 +2431,24 @@
       "Ο τρόπος σκέψης του είναι πρωτοποριακός.",
       "Ψάχνουμε τον τρόπο επίλυσης του προβλήματος."
     ],
-    "common_mistake": "❌ Ο τρόπος για σκέψη. ➜ ✅ Ο τρόπος σκέψης.",
+    "common_mistake": "❌ Ο τρόπος σκέψη. ➜ ✅ Ο τρόπος σκέψης.",
     "synonyms": [
       "μέθοδος",
       "μορφή"
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Αρσενικό",
+    "vocabulary_id": "el:tropos:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η απόλαυση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2157,13 +2469,17 @@
     ],
     "antonyms": [
       "ταλαιπωρία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:apolaysi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η απαγόρευση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2184,13 +2500,17 @@
     "antonyms": [
       "επιτροπή",
       "άδεια"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:apagorefsi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η συμβολή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -2204,20 +2524,24 @@
       "Η συμβολή του στην επιστήμη ήταν καθοριστική.",
       "Εκτιμούμε τη συμβολή σας στο έργο."
     ],
-    "common_mistake": "❌ Συμβολή για την επιστήμη. ➜ ✅ Συμβολή στην επιστήμη.",
+    "common_mistake": "❌ Συμβολή την επιστήμη. ➜ ✅ Συμβολή στην επιστήμη.",
     "synonyms": [
       "συνεισφορά",
       "συνδρομή"
     ],
     "antonyms": [
       "παρεμπόδιση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:symvoli:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η παραίτηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "από"
       }
     ],
@@ -2238,13 +2562,17 @@
     "antonyms": [
       "ανάλειψη",
       "διορισμός"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:paraitisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η επένδυση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -2258,19 +2586,23 @@
       "Η επένδυση στην παιδεία φέρνει αποτελέσματα.",
       "Σχεδιάζει επενδύσεις στην ενέργεια."
     ],
-    "common_mistake": "❌ Επένδυση για την παιδεία. ➜ ✅ Επένδυση στην παιδεία.",
+    "common_mistake": "❌ Επένδυση την παιδεία. ➜ ✅ Επένδυση στην παιδεία.",
     "synonyms": [
       "τοποθέτηση"
     ],
     "antonyms": [
       "αποεπένδυση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:ependysi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η εκμετάλλευση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2291,13 +2623,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:ekmetallevsi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η επιβολή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2317,13 +2653,17 @@
     ],
     "antonyms": [
       "άρση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:epivoli:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αποφυγή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2344,13 +2684,17 @@
     ],
     "antonyms": [
       "επιδίωξη"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:apofygi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η επιδίωξη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2371,13 +2715,17 @@
     ],
     "antonyms": [
       "παραίτηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:epidioxi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η πρόκληση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2398,13 +2746,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:proklisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η επιβεβαίωση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2426,13 +2778,17 @@
     "antonyms": [
       "διάψευση",
       "αμφισβήτηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:epivevaiosi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διάψευση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2452,13 +2808,17 @@
     ],
     "antonyms": [
       "επιβεβαίωση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diapsevsi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διασφάλιση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2479,13 +2839,17 @@
     ],
     "antonyms": [
       "διακινδύνευση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diasfalisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η εγγύηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2505,13 +2869,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:engyisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διεκδίκηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2532,13 +2900,17 @@
     ],
     "antonyms": [
       "παραίτηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diekdikisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ανάληψη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2558,13 +2930,17 @@
     ],
     "antonyms": [
       "αποποίηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:analipsi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αποδοχή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2585,13 +2961,17 @@
     ],
     "antonyms": [
       "απόρριψη"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:apodochi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η απόρριψη": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2612,13 +2992,17 @@
     "antonyms": [
       "αποδοχή",
       "έγκριση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:aporripsi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διαχείριση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2639,13 +3023,17 @@
     ],
     "antonyms": [
       "κακοδιαχείριση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diacheirisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διοίκηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2666,13 +3054,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:dioikisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διαμόρφωση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2693,13 +3085,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diamorfosi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διατήρηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2721,13 +3117,17 @@
     "antonyms": [
       "απώλεια",
       "καταστροφή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diatirisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η καταστροφή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2749,13 +3149,17 @@
     "antonyms": [
       "δημιουργία",
       "οικοδόμηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:katastrofi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η δημιουργία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2776,13 +3180,17 @@
     ],
     "antonyms": [
       "καταστροφή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:dimiourgia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η υπεράσπιση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2803,13 +3211,17 @@
     ],
     "antonyms": [
       "κατηγορία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:yperaspisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η υποταγή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -2823,7 +3235,7 @@
       "Η υποταγή στους νόμους εξασφαλίζει την τάξη.",
       "Αρνήθηκε την υποταγή στον εισβολέα."
     ],
-    "common_mistake": "❌ Υποταγή με τους νόμους. ➜ ✅ Υποταγή στους νόμους.",
+    "common_mistake": "❌ Υποταγή τους νόμους. ➜ ✅ Υποταγή στους νόμους.",
     "synonyms": [
       "υπακοή",
       "πειθαρχία"
@@ -2831,13 +3243,17 @@
     "antonyms": [
       "ανταρσία",
       "ανυπακοή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:ypotagi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η πειθαρχία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -2851,20 +3267,24 @@
       "Απαιτείται πειθαρχία στους κανόνες.",
       "Η πειθαρχία στο πρόγραμμα φέρνει αποτελέσματα."
     ],
-    "common_mistake": "❌ Πειθαρχία με τους κανόνες. ➜ ✅ Πειθαρχία στους κανόνες.",
+    "common_mistake": "❌ Πειθαρχία τους κανόνες. ➜ ✅ Πειθαρχία στους κανόνες.",
     "synonyms": [
       "υπακοή",
       "ευταξία"
     ],
     "antonyms": [
       "απειθαρχία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:peitharchia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η παραβίαση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2886,13 +3306,17 @@
     "antonyms": [
       "τήρηση",
       "σεβασμός"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:paraviasi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ηγεσία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2913,17 +3337,21 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:igesia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η κυριαρχία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       },
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2937,20 +3365,24 @@
       "Επιβεβαίωσε την κυριαρχία της στην αγορά.",
       "Η κυριαρχία των αιθέρων κρίθηκε νωρίς."
     ],
-    "common_mistake": "❌ Κυριαρχία για την αγορά. ➜ ✅ Κυριαρχία στην αγορά.",
+    "common_mistake": "❌ Κυριαρχία την αγορά. ➜ ✅ Κυριαρχία στην αγορά.",
     "synonyms": [
       "επικράτηση",
       "εξουσία"
     ],
     "antonyms": [
       "υποταγή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:kyriarchia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η καταγραφή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2971,13 +3403,17 @@
     ],
     "antonyms": [
       "διαγραφή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:katagrafi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διαγραφή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -2999,13 +3435,17 @@
     "antonyms": [
       "εγγραφή",
       "καταγραφή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diagrafi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η επεξεργασία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3026,13 +3466,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:epexergasia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ανάλυση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3053,13 +3497,17 @@
     ],
     "antonyms": [
       "σύνθεση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:analysi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η σύνθεση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3081,13 +3529,17 @@
     "antonyms": [
       "ανάλυση",
       "διάλυση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:synthesi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η συγκρότηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3108,13 +3560,17 @@
     ],
     "antonyms": [
       "διάλυση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:sygkrotisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διάλυση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3135,13 +3591,17 @@
     "antonyms": [
       "συγκρότηση",
       "σύσταση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:dialysi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αποσύνθεση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3162,13 +3622,17 @@
     ],
     "antonyms": [
       "σύνθεση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:aposynthesi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διάσπαση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3190,13 +3654,17 @@
     "antonyms": [
       "ένωση",
       "συγκρότηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diaspasi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ένωση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3218,13 +3686,17 @@
     "antonyms": [
       "διάσπαση",
       "διαχωρισμός"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:enosi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η σύνδεση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "με"
       }
     ],
@@ -3238,20 +3710,24 @@
       "Η σύνδεση με το δίκτυο διακόπηκε.",
       "Ερεύνησε τη σύνδεση της διατροφής με την υγεία."
     ],
-    "common_mistake": "❌ Σύνδεση για το δίκτυο. ➜ ✅ Σύνδεση με το δίκτυο.",
+    "common_mistake": "❌ Σύνδεση το δίκτυο. ➜ ✅ Σύνδεση με το δίκτυο.",
     "synonyms": [
       "ζεύξη",
       "συσχέτιση"
     ],
     "antonyms": [
       "αποσύνδεση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:syndesi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αποσύνδεση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "από"
       }
     ],
@@ -3271,13 +3747,17 @@
     ],
     "antonyms": [
       "σύνδεση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:aposyndesi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η διακοπή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3298,13 +3778,17 @@
     ],
     "antonyms": [
       "συνέχιση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:diakopi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η συνέχιση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3325,13 +3809,17 @@
     "antonyms": [
       "διακοπή",
       "παύση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:synechisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η επαλήθευση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3352,13 +3840,17 @@
     ],
     "antonyms": [
       "διάψευση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:epalithevsi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αμφισβήτηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3380,13 +3872,17 @@
     "antonyms": [
       "αποδοχή",
       "παραδοχή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:amfisvitisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η κατοχύρωση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3407,13 +3903,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:katochyrosi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η εξασφάλιση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3434,13 +3934,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:exasfalisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η απόσυρση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3462,19 +3966,23 @@
     "antonyms": [
       "εισαγωγή",
       "κυκλοφορία"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:aposyrsi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η εισαγωγή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
     "pattern": "ουσιαστικό + γενική",
     "level": "B2",
-    "definition": "Η φέρσιμη αγαθών ή ιδεών σε μια χώρα/σύστημα.",
+    "definition": "Η εισαγωγή αγαθών ή ιδεών σε μια χώρα/σύστημα.",
     "grammar_rule": "Συντάσσεται με γενική, ενώ το ρήμα 'εισάγω' παίρνει άμεση αιτιατική.",
     "related_forms": "⚡ Ουσιαστικό: 'η εισαγωγή' ➜ Ρήμα: 'εισάγω'",
     "linked_noun_keys": [],
@@ -3489,13 +3997,17 @@
     "antonyms": [
       "εξαγωγή",
       "απόσυρση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:eisagogi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η εξαγωγή": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3515,13 +4027,17 @@
     ],
     "antonyms": [
       "εισαγωγή"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:exagogi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "ο προσανατολισμός": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "accusative",
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
@@ -3535,20 +4051,24 @@
       "Ο επαγγελματικός προσανατολισμός βοηθά τους μαθητές.",
       "Έχει προσανατολισμό στην πράσινη ανάπτυξη."
     ],
-    "common_mistake": "❌ Προσανατολισμός για την ανάπτυξη. ➜ ✅ Προσανατολισμός στην ανάπτυξη.",
+    "common_mistake": "❌ Προσανατολισμός την ανάπτυξη. ➜ ✅ Προσανατολισμός στην ανάπτυξη.",
     "synonyms": [
       "κατεύθυνση",
       "στοχοθεσία"
     ],
     "antonyms": [
       "αποπροσανατολισμός"
-    ]
+    ],
+    "gender": "Αρσενικό",
+    "vocabulary_id": "el:prosanatolismos:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "ο αποπροσανατολισμός": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3569,13 +4089,17 @@
     ],
     "antonyms": [
       "προσανατολισμός"
-    ]
+    ],
+    "gender": "Αρσενικό",
+    "vocabulary_id": "el:apoprosanatolismos:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η εξέταση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3596,13 +4120,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:exetasi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αλλοίωση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3623,13 +4151,17 @@
     ],
     "antonyms": [
       "διατήρηση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:alloiosi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η παραμόρφωση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3650,13 +4182,17 @@
     ],
     "antonyms": [
       "αποκατάσταση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:paramorfosi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αμνηστία": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3677,13 +4213,17 @@
     ],
     "antonyms": [
       "καταδίκη"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:amnistia:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αναίρεση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3704,13 +4244,17 @@
     ],
     "antonyms": [
       "επιβεβαίωση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:anairesi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ανακαίνιση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3731,13 +4275,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:anakainisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ανάκτηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3757,13 +4305,17 @@
     ],
     "antonyms": [
       "απώλεια"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:anaktisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αναδιοργάνωση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3783,13 +4335,17 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:anadiorganosi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η ανασυγκρότηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3809,13 +4365,17 @@
     ],
     "antonyms": [
       "διάλυση"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:anasygkrotisi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "η αναθεώρηση": {
-    "word_type": "noun",
+    "word_type": "ουσιαστικό",
     "government": [
       {
-        "case": "genitive",
+        "case": "γενική",
         "preposition": null
       }
     ],
@@ -3836,6 +4396,10 @@
     ],
     "antonyms": [
       "—"
-    ]
+    ],
+    "gender": "Θηλυκό",
+    "vocabulary_id": "el:anatheorisi:noun",
+    "regularity": "regular",
+    "irregular": false
   }
 }
