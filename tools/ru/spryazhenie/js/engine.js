@@ -95,6 +95,7 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
             document.getElementById('antonyms-container').style.display = 'flex';
             antonymsBox.innerHTML = data.antonyms.map(a => `<button class="antonym-pill" onclick="appEngine.searchVerb('${a}')">↔ ${a}</button>`).join('');
         } else document.getElementById('antonyms-container').style.display = 'none';
+        this.renderVerbFamily(verb, data);
 
         const pronounsPres = ['я', 'ты', 'он/она́', 'мы', 'вы', 'они́'];
         const listPres = document.getElementById('tense-pres');
@@ -103,6 +104,8 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
                 const cleanForm = f.replace(/^(я|ты|он\/она́|он|она|мы|вы|они́|они)\s+/i, '').trim();
                 return `<li><span class="pronoun">${pronounsPres[i] || ''}</span> <span>${this.formatColorCoded(cleanForm, data.irregular)}</span></li>`;
             }).join('');
+            const card = listPres.closest('.tense-card');
+            if (card) card.style.display = data.tenses.pres.length ? '' : 'none';
         }
 
         const pronounsPast = ['он', 'она́', 'оно́', 'они́'];
@@ -177,7 +180,8 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         const mcGroup = document.getElementById('game-mc-options');
         if (inputGroup) inputGroup.style.display = 'flex';
         if (mcGroup) mcGroup.style.display = 'none';
-        const verbs = Object.keys(this.verbDb);
+        // Perfective derivatives have no present tense; practise only verbs with a present paradigm here.
+        const verbs = Object.keys(this.verbDb).filter((v) => (this.verbDb[v].tenses.pres || []).length);
         const randomVerb = verbs[Math.floor(Math.random() * verbs.length)];
         const data = this.verbDb[randomVerb];
         const pronouns = ['я', 'ты', 'он/она', 'мы', 'вы', 'они'];
@@ -206,7 +210,7 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
 
         const verb = verbs[Math.floor(Math.random() * verbs.length)];
         const data = this.verbDb[verb];
-        const tenseKey = Math.random() < 0.5 ? 'pres' : 'past';
+        const tenseKey = (data.tenses.pres || []).length && Math.random() < 0.5 ? 'pres' : 'past';
         const forms = data.tenses[tenseKey] || [];
         const pIdx = Math.floor(Math.random() * forms.length);
         const pronouns = tenseKey === 'past' ? ['он', 'она', 'оно', 'они'] : ['я', 'ты', 'он/она', 'мы', 'вы', 'они'];

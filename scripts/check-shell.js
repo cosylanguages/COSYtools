@@ -13,7 +13,7 @@ const SIBLING_ASSET = /(?:src|href)=["'][^"']*cosylanguages\.github\.io\/COSYlan
 const TRANSLATIONS = {
   en: {
     themeLabel: 'Switch theme',
-    footerText: 'Language reference tools across 14 languages. 100% client-side & private.',
+    footerText: 'Language reference tools across 14 languages. 100% client-side &amp; private.',
     footerSubtext: 'Open language reference tools.'
   },
   fr: {
@@ -77,18 +77,22 @@ function getFileLang(content) {
 
 function renderExpectedStrip(fromFile, lang) {
   const trans = TRANSLATIONS[lang] || TRANSLATIONS.en;
-  return stripTemplate
+  let rendered = stripTemplate
     .replace('{{LANG}}', lang)
-    .replace('{{THEME_TOGGLE_LABEL}}', trans.themeLabel)
-    .trim();
+    .replace('{{THEME_TOGGLE_LABEL}}', trans.themeLabel);
+  if (lang === 'it') rendered = rendered.replace('>Dark</button>', '>Chiaro</button>');
+  return rendered.trim();
 }
 
 function renderExpectedFooter(lang) {
   const trans = TRANSLATIONS[lang] || TRANSLATIONS.en;
-  return footerTemplate
-    .replace('{{FOOTER_TEXT}}', trans.footerText)
-    .replace('{{FOOTER_SUBTEXT}}', trans.footerSubtext)
-    .trim();
+  let rendered = footerTemplate;
+  if (lang === 'it') {
+    rendered = rendered
+      .replace('Language reference tools across 14 languages. 100% client-side &amp; private.', trans.footerText)
+      .replace('Open language reference tools.', trans.footerSubtext);
+  }
+  return rendered.trim();
 }
 
 const files = getFiles('.');

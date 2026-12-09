@@ -126,15 +126,40 @@
       }
     },
     {
+      "lemma": "ăнлав",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "understand",
+        "infinitive": "ăнланма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ăнланса илни.",
+        "tenses": {
+          "present": [
+            "ăнланатăп",
+            "ăнланатăн",
+            "ăнланать",
+            "ăнланатпăр",
+            "ăнланатăр",
+            "ăнланаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ сана ăнланатăп."
+        ]
+      }
+    },
+    {
       "lemma": "çырни",
       "kind": "verbs",
       "source": "tools/cv/conjugeur/data/verbs.json",
       "data": {
+        "en_lemma": "write",
+        "infinitive": "çырма",
         "group": "1-мĕш ушкăн",
         "level": "A1",
-        "definition": "Сăмахсене хут çинче палăртни.",
-        "needs_review": true,
-        "review_notes": "Standard Chuvash simple past and future forms derived; verb entries not directly present in morphology dataset",
+        "definition": "Çырса хуни.",
         "tenses": {
           "present": [
             "çыратăп",
@@ -143,22 +168,6 @@
             "çыратпăр",
             "çыратăр",
             "çыраççĕ"
-          ],
-          "past": [
-            "çыртăм",
-            "çыртăн",
-            "çырчĕ",
-            "çыртăмăр",
-            "çыртăр",
-            "çырчĕç"
-          ],
-          "future": [
-            "çырап",
-            "çыран",
-            "çырĕ",
-            "çырапăр",
-            "çырăр",
-            "çырĕç"
           ]
         },
         "examples": [
@@ -171,11 +180,11 @@
       "kind": "verbs",
       "source": "tools/cv/conjugeur/data/verbs.json",
       "data": {
+        "en_lemma": "work",
+        "infinitive": "ĕçлеме",
         "group": "1-мĕш ушкăн",
         "level": "A1",
-        "definition": "Ĕç туса пыни.",
-        "needs_review": true,
-        "review_notes": "Standard Chuvash simple past and future forms derived; verb entries not directly present in morphology dataset",
+        "definition": "Ĕç туни, ĕçлев.",
         "tenses": {
           "present": [
             "ĕçлетĕп",
@@ -184,26 +193,85 @@
             "ĕçлетпĕр",
             "ĕçлетĕр",
             "ĕçлеççĕ"
-          ],
-          "past": [
-            "ĕçлерĕм",
-            "ĕçлерĕн",
-            "ĕçлерĕ",
-            "ĕçлерĕмĕр",
-            "ĕçлерĕр",
-            "ĕçлерĕç"
-          ],
-          "future": [
-            "ĕçлем",
-            "ĕçлен",
-            "ĕçлĕ",
-            "ĕçлемĕр",
-            "ĕçлĕр",
-            "ĕçлĕç"
           ]
         },
         "examples": [
-          "Эпир пĕрле ĕçлетпĕр."
+          "Эпĕ заводра ĕçлетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "асарну",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "remember",
+        "infinitive": "асарнма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ăсра тытса тăрни.",
+        "tenses": {
+          "present": [
+            "асарнатăп",
+            "асарнатăн",
+            "асарнать",
+            "асарнатпăр",
+            "асарнатăр",
+            "асарнаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ куна асарнатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "ахаль тăкаклани",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "waste",
+        "infinitive": "ахаль тăкаклама",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Вăхăта ахаль пĕтерни.",
+        "tenses": {
+          "present": [
+            "яратăп",
+            "яратăн",
+            "ярать",
+            "яратпăр",
+            "яратăр",
+            "яраççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ вăхăта ахаль яратăп."
+        ]
+      }
+    },
+    {
+      "lemma": "вĕренни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "study",
+        "infinitive": "вĕренме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Пĕлӳ илни, вĕренни.",
+        "tenses": {
+          "present": [
+            "вĕренетĕп",
+            "вĕренетĕн",
+            "вĕренет",
+            "вĕренетпĕр",
+            "вĕренетĕр",
+            "вĕreneççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ шкулта вĕренетĕп."
         ]
       }
     },
@@ -212,11 +280,11 @@
       "kind": "verbs",
       "source": "tools/cv/conjugeur/data/verbs.json",
       "data": {
+        "en_lemma": "read",
+        "infinitive": "вулама",
         "group": "1-мĕш ушкăн",
         "level": "A1",
-        "definition": "Текст пĕлтерĕшне ăнланса илни.",
-        "needs_review": true,
-        "review_notes": "Standard Chuvash simple past and future forms derived; verb entries not directly present in morphology dataset",
+        "definition": "Текст вуласа пĕлни.",
         "tenses": {
           "present": [
             "вулатăп",
@@ -225,26 +293,335 @@
             "вулатпăр",
             "вулатăр",
             "вулаççĕ"
-          ],
-          "past": [
-            "вуларăм",
-            "вуларăн",
-            "вуларĕ",
-            "вуларăмăр",
-            "вуларăр",
-            "вуларĕç"
-          ],
-          "future": [
-            "вулам",
-            "вулан",
-            "вулĕ",
-            "вуламăр",
-            "вулăр",
-            "вулĕç"
           ]
         },
         "examples": [
-          "Эпĕ хаçат вулатăп."
+          "Эпĕ кĕнеке вулатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "выляни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "play",
+        "infinitive": "выляма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Вăйă выляни.",
+        "tenses": {
+          "present": [
+            "выляйтăп",
+            "выляйтăн",
+            "выляйть",
+            "выляйтпăр",
+            "выляйтăр",
+            "выляйççĕ"
+          ]
+        },
+        "examples": [
+          "Эпир футбол выляйтпăр."
+        ]
+      }
+    },
+    {
+      "lemma": "ӗҫни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "drink",
+        "infinitive": "ӗҫме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Шыв е ӗҫмек ӗҫни.",
+        "tenses": {
+          "present": [
+            "ӗҫетĕп",
+            "ӗҫетĕн",
+            "ӗҫет",
+            "ӗҫетпĕр",
+            "ӗҫетĕр",
+            "ӗҫеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ чей ӗҫетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "илни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "take",
+        "infinitive": "илме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Алса илни, илме.",
+        "tenses": {
+          "present": [
+            "илетĕп",
+            "илетĕн",
+            "илет",
+            "илетпĕр",
+            "илетĕр",
+            "илеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ çыру илетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "илни (get)",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "get",
+        "infinitive": "илме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Алса илни, илме.",
+        "tenses": {
+          "present": [
+            "илетĕп",
+            "илетĕн",
+            "илет",
+            "илетпĕр",
+            "илетĕр",
+            "илеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ çыру илетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "илтни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "hear",
+        "infinitive": "илтме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Хăлхапа илтни.",
+        "tenses": {
+          "present": [
+            "илтетĕп",
+            "илтетĕн",
+            "илтет",
+            "илтетпĕр",
+            "илтетĕр",
+            "илтеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ сасса илтетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "итлени",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "listen",
+        "infinitive": "итлеме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Хăлхапа итлени.",
+        "tenses": {
+          "present": [
+            "итлетĕп",
+            "итлетĕн",
+            "итлет",
+            "итлетпĕр",
+            "итлетĕр",
+            "итлеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ музыка итлетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "йĕркелесе татни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "decide",
+        "infinitive": "татма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Йĕркелесе татса пани.",
+        "tenses": {
+          "present": [
+            "йĕркелетĕп",
+            "йĕркелетĕн",
+            "йĕркелет",
+            "йĕркелетпĕр",
+            "йĕркелетĕр",
+            "йĕркелеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ кайса килме йĕркелетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "кăмăлламанни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "dislike",
+        "infinitive": "кăмăлламама",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Кăмăла кайманни.",
+        "tenses": {
+          "present": [
+            "кăмăлламастăп",
+            "кăмăлламастăн",
+            "кăмăлламаст",
+            "кăмăлламастпăр",
+            "кăмăлламастăр",
+            "кăмăлламаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ сивĕне кăмăлламастăп."
+        ]
+      }
+    },
+    {
+      "lemma": "кăмăллани",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "like",
+        "infinitive": "кăмăллама",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Кăмăла кайнăран пĕлтерни.",
+        "tenses": {
+          "present": [
+            "кăмăллатăп",
+            "кăмăллатăн",
+            "кăмăллать",
+            "кăмăллатпăр",
+            "кăмăллатăр",
+            "кăмăллаççĕ"
+          ]
+        },
+        "examples": [
+          "Ман ку кĕнеке кăмăллать."
+        ]
+      }
+    },
+    {
+      "lemma": "кĕтни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "wait",
+        "infinitive": "кĕтме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Урапапа кĕтсе тăни.",
+        "tenses": {
+          "present": [
+            "кĕтетĕп",
+            "кĕтетĕн",
+            "кĕтет",
+            "кĕтетпĕр",
+            "кĕтетĕр",
+            "кĕтеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ сана кĕтетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "кавашни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "want",
+        "infinitive": "ĕмĕтленме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ĕмĕтленни, телени.",
+        "tenses": {
+          "present": [
+            "телетĕп",
+            "телетĕн",
+            "телет",
+            "телетпĕр",
+            "телетĕр",
+            "телеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ шыв ĕçме телетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "кайни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "go",
+        "infinitive": "кайма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Бĕр вырăнтан тепĕр вырăна кайни.",
+        "tenses": {
+          "present": [
+            "кайтатăп",
+            "кайтатăн",
+            "кайтать",
+            "кайтатпăр",
+            "кайтатăр",
+            "кайтаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ киле кайтатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "калаçни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "talk",
+        "infinitive": "калаçма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Калаçу, калаçса ораштани.",
+        "tenses": {
+          "present": [
+            "калаçатăп",
+            "калаçатăн",
+            "калаçать",
+            "калаçатпăр",
+            "калаçатăр",
+            "калаçаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпир туспа калаçатпăр."
         ]
       }
     },
@@ -253,11 +630,61 @@
       "kind": "verbs",
       "source": "tools/cv/conjugeur/data/verbs.json",
       "data": {
+        "en_lemma": "speak",
+        "infinitive": "калама",
         "group": "1-мĕш ушкăн",
         "level": "A1",
-        "definition": "Сăмахсемпе пĕлтерни.",
-        "needs_review": true,
-        "review_notes": "Standard Chuvash simple past and future forms derived; verb entries not directly present in morphology dataset",
+        "definition": "Сăмахпа калаçни.",
+        "tenses": {
+          "present": [
+            "калаçатăп",
+            "калаçатăн",
+            "калаçать",
+            "калаçатпăр",
+            "калаçатăр",
+            "калаçаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ чăвашла калаçатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "каласа парни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "tell",
+        "infinitive": "каласа парма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Каласа парса ăнлантарни.",
+        "tenses": {
+          "present": [
+            "каласа паратам",
+            "каласа паратан",
+            "каласа парать",
+            "каласа паратпăр",
+            "каласа паратăр",
+            "каласа параççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ уна пурне та каласа паратам."
+        ]
+      }
+    },
+    {
+      "lemma": "кални",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "say",
+        "infinitive": "калама",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Каласа пани.",
         "tenses": {
           "present": [
             "калатăп",
@@ -266,26 +693,761 @@
             "калатпăр",
             "калатăр",
             "калаççĕ"
-          ],
-          "past": [
-            "каларăм",
-            "каларăн",
-            "каларĕ",
-            "каларăмăр",
-            "каларăр",
-            "каларĕç"
-          ],
-          "future": [
-            "калам",
-            "калан",
-            "калĕ",
-            "каламăр",
-            "калăр",
-            "калĕç"
           ]
         },
         "examples": [
-          "Вăл Чăвашла калать."
+          "Эпĕ тĕрĕсне калатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "килĕшменни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "disagree",
+        "infinitive": "килĕшмеме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Шухăшпа килĕшменни.",
+        "tenses": {
+          "present": [
+            "килĕшместĕп",
+            "килĕшместĕн",
+            "килĕшмест",
+            "килĕшместпĕр",
+            "килĕшместĕр",
+            "килĕшмеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ санпа килĕшместĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "килĕшни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "agree",
+        "infinitive": "килĕшме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Пĕр шухăша килни.",
+        "tenses": {
+          "present": [
+            "килĕшетĕп",
+            "килĕшетĕн",
+            "килĕшет",
+            "килĕшетпĕр",
+            "килĕшетĕр",
+            "килĕшеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ санпа килĕшетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "кирлĕ пулни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "need",
+        "infinitive": "кирлĕ пулма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Кирлĕ пулса тăни.",
+        "tenses": {
+          "present": [
+            "кирлĕ пулатăп",
+            "кирлĕ пулатăн",
+            "кирлĕ пулать",
+            "кирлĕ пулатпăр",
+            "кирлĕ пулатăр",
+            "кирлĕ пулаççĕ"
+          ]
+        },
+        "examples": [
+          "Ман ку кĕнеке кирлĕ пулать."
+        ]
+      }
+    },
+    {
+      "lemma": "куллама",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "type",
+        "infinitive": "куллама",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Клавиатурапа çырни.",
+        "tenses": {
+          "present": [
+            "пусатам",
+            "пусатан",
+            "пусать",
+            "пусатпăр",
+            "пусатăр",
+            "пусаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ текст пусатап."
+        ]
+      }
+    },
+    {
+      "lemma": "курни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "see",
+        "infinitive": "курма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Куçпа курасси.",
+        "tenses": {
+          "present": [
+            "куратăп",
+            "куратăн",
+            "курат",
+            "куратпăр",
+            "куратăр",
+            "кураççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ сана куратăп."
+        ]
+      }
+    },
+    {
+      "lemma": "манни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "forget",
+        "infinitive": "манма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ăсран кăларни.",
+        "tenses": {
+          "present": [
+            "манатăп",
+            "манатăн",
+            "манать",
+            "манатпăр",
+            "манатăр",
+            "манаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ ята манатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "пăхни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "look",
+        "infinitive": "пăхма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Куçпа пăхни.",
+        "tenses": {
+          "present": [
+            "пăхатăп",
+            "пăхатăн",
+            "пăхать",
+            "пăхатпăр",
+            "пăхатăр",
+            "пăхаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ кашакран пăхатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "пĕлни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "know",
+        "infinitive": "пĕлме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ăнлавпа пĕлни.",
+        "tenses": {
+          "present": [
+            "пĕлетĕп",
+            "пĕлетĕн",
+            "пĕлет",
+            "пĕлетпĕр",
+            "пĕлетĕр",
+            "пĕлеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ куна пĕлетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "парни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "give",
+        "infinitive": "парма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Парса пани.",
+        "tenses": {
+          "present": [
+            "паратам",
+            "паратан",
+            "парать",
+            "паратпăр",
+            "паратăр",
+            "параççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ уна кĕнеке паратам."
+        ]
+      }
+    },
+    {
+      "lemma": "пулни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "be",
+        "infinitive": "пулма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Пулса тăни, пурăнни.",
+        "tenses": {
+          "present": [
+            "пулатăп",
+            "пулатăн",
+            "пулать",
+            "пулатпăр",
+            "пулатăр",
+            "пулаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ вĕрентекен пулатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "пултару",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "can",
+        "infinitive": "пултарма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Пултарни, тума пĕлни.",
+        "tenses": {
+          "present": [
+            "пултартам",
+            "пултартан",
+            "пултарать",
+            "пултарпатпăр",
+            "пултартар",
+            "пултараççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ куна пултарпăр."
+        ]
+      }
+    },
+    {
+      "lemma": "пурнаҫ",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "live",
+        "infinitive": "пурнаçма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Пурăнни, пурнаç туни.",
+        "tenses": {
+          "present": [
+            "пурăнатăп",
+            "пурăнатăн",
+            "пурăнать",
+            "пурăнатпăр",
+            "пурăнатăр",
+            "пурăнаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ Шупашкарта пурăнатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "пурни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "have",
+        "infinitive": "пулма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Манăн бар (манан пур).",
+        "tenses": {
+          "present": [
+            "манăн пур",
+            "санăн пур",
+            "унăн пур",
+            "пирĕн пур",
+            "сирĕн пур",
+            "вĕсен пур"
+          ]
+        },
+        "examples": [
+          "Манăн кĕнеке пур."
+        ]
+      }
+    },
+    {
+      "lemma": "сăнани",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "watch",
+        "infinitive": "сăнама",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Сăнаса пăхса тăни.",
+        "tenses": {
+          "present": [
+            "сăнатăп",
+            "сăнатăн",
+            "сăнать",
+            "сăнатпăр",
+            "сăнатăр",
+            "сăнаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ телевизор пăхатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "ҫини",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "eat",
+        "infinitive": "ҫиме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Апат ҫини.",
+        "tenses": {
+          "present": [
+            "ҫиетĕп",
+            "ҫиетĕн",
+            "ҫиет",
+            "ҫиетпĕр",
+            "ҫиетĕр",
+            "ҫиеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ ирхи апат ҫиетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "тăкаклани",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "spend",
+        "infinitive": "тăкаклама",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Укçа я вăхăт пăчăртани.",
+        "tenses": {
+          "present": [
+            "тăкаклатăп",
+            "тăкаклатăн",
+            "тăкаклать",
+            "тăкаклатпăр",
+            "тăкаклатăр",
+            "тăкаклаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ укçа тăкаклатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "тĕлпулни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "meet",
+        "infinitive": "тĕлпулма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Бĕрлешсе тĕлпулни.",
+        "tenses": {
+          "present": [
+            "тĕлпулатăп",
+            "тĕлпулатăн",
+            "тĕлпулать",
+            "тĕлпулатпăр",
+            "тĕлпулатăр",
+            "тĕлпулаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпир туссемпе тĕлпулатпăр."
+        ]
+      }
+    },
+    {
+      "lemma": "тивĕç пулни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "must",
+        "infinitive": "тивĕç пулма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Мĕн тăвассин тивĕçлĕхĕ.",
+        "tenses": {
+          "present": [
+            "тивĕçпĕн",
+            "тивĕçсĕн",
+            "тивĕç",
+            "тивĕçпĕр",
+            "тивĕçсĕр",
+            "тивĕç"
+          ]
+        },
+        "examples": [
+          "Эпĕ ĕçлеме тивĕç."
+        ],
+        "needs_review": true
+      }
+    },
+    {
+      "lemma": "төлĕни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "pay",
+        "infinitive": "төлĕнме",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Укçа төлĕни.",
+        "tenses": {
+          "present": [
+            "төлĕнетĕп",
+            "төлĕнетĕн",
+            "төлĕнет",
+            "төлĕнетпĕр",
+            "төлĕнетĕр",
+            "төлĕнеççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ укçа төленетĕп."
+        ]
+      }
+    },
+    {
+      "lemma": "туйни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "feel",
+        "infinitive": "туйма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Чунпа туйса илни.",
+        "tenses": {
+          "present": [
+            "туятăп",
+            "туятăн",
+            "туять",
+            "туятпăр",
+            "туятăр",
+            "туяççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ савăнăҫ туятăп."
+        ]
+      }
+    },
+    {
+      "lemma": "туни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "do",
+        "infinitive": "тума",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ĕç туни.",
+        "tenses": {
+          "present": [
+            "тăватăп",
+            "тăватăн",
+            "тăвать",
+            "тăватпăр",
+            "тăватăр",
+            "тăваççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ хамăн ĕçе тăватăп."
+        ]
+      }
+    },
+    {
+      "lemma": "туса кăларни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "make",
+        "infinitive": "туса кăларма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ăсталаса туни.",
+        "tenses": {
+          "present": [
+            "кăларатăп",
+            "кăларатăн",
+            "кăларать",
+            "кăларатпăр",
+            "кăларатăр",
+            "кăлараççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ сĕтел туса кăларатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "туянни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "buy",
+        "infinitive": "туянма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Укçала туянса илни.",
+        "tenses": {
+          "present": [
+            "туянатăп",
+            "туянатăн",
+            "туянать",
+            "туянатпăр",
+            "туянатăр",
+            "туянаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ кĕнеке туянатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "уласси пулни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "have to",
+        "infinitive": "уласси пулма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ĕç тума тивĕç пулни.",
+        "tenses": {
+          "present": [
+            "тивĕç пулатăп",
+            "тивĕç пулатăн",
+            "тивĕç пулать",
+            "тивĕç пулатпăр",
+            "тивĕç пулатăр",
+            "тивĕç пулаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ кайса килме тивĕç пулатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "хуравлав",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "answer",
+        "infinitive": "хуравлама",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ыйтнă япалап хурав туни.",
+        "tenses": {
+          "present": [
+            "хуравлатăп",
+            "хуравлатăн",
+            "хуравлать",
+            "хуравлатпăр",
+            "хуравлатăр",
+            "хуравлаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ ыйту çинче хуравлатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "шухăшлани",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "think",
+        "infinitive": "шухăшлама",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ăс-хакăлпа шухăшлани.",
+        "tenses": {
+          "present": [
+            "шухăшлайтăп",
+            "шухăшлайтăн",
+            "шухăшлайть",
+            "шухăшлайтпăр",
+            "шухăшлайтăр",
+            "шухăшлайççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ ун çинчен шухăшлайтăп."
+        ]
+      }
+    },
+    {
+      "lemma": "ыйтни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "ask",
+        "infinitive": "ыйтма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Ыйту, ыйтса пĕлни.",
+        "tenses": {
+          "present": [
+            "ыйтатăп",
+            "ыйтатăн",
+            "ыйтать",
+            "ыйтатпăр",
+            "ыйтатăр",
+            "ыйтаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ вĕрентекенрен ыйтатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "юратни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "love",
+        "infinitive": "юратма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Чунтан юратни.",
+        "tenses": {
+          "present": [
+            "юрататăп",
+            "юрататăн",
+            "юратать",
+            "юрататпăр",
+            "юрататăр",
+            "юратаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ сана юрататăп."
+        ]
+      }
+    },
+    {
+      "lemma": "якшарса куранимални",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "hate",
+        "infinitive": "куранималма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Куранимални, курайманлăх.",
+        "tenses": {
+          "present": [
+            "куранималатăп",
+            "куранималатăн",
+            "куранималать",
+            "куранималатпăр",
+            "куранималатăр",
+            "куранималаççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ суяна куранималатăп."
+        ]
+      }
+    },
+    {
+      "lemma": "ярни",
+      "kind": "verbs",
+      "source": "tools/cv/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "send",
+        "infinitive": "ярнма",
+        "group": "1-мĕш ушкăн",
+        "level": "A1",
+        "definition": "Çыру я япала ярни.",
+        "tenses": {
+          "present": [
+            "яратăп",
+            "яратăн",
+            "ярать",
+            "яратпăр",
+            "яратăр",
+            "яраççĕ"
+          ]
+        },
+        "examples": [
+          "Эпĕ çыру яратăп."
         ]
       }
     }

@@ -242,7 +242,18 @@
                 // 4. Limit to 12 forms per row with "Show more" control
                 // 5. Title block "Imported forms (UniMorph)" / "Imported entries (Kaikki)" with source_url link
 
+                const lemmaOf = unit => String(unit.lemma || unit.headword || unit.word || '').normalize('NFC').toLowerCase().trim();
+                const curatedLemmas = new Set(
+                    matches
+                        .filter(unit => String(unit.source || '').startsWith('tools/'))
+                        .map(lemmaOf)
+                );
+
                 const filtered = matches.filter(unit => {
+                    // Curated tool data wins over imported duplicates for the same lemma.
+                    if (curatedLemmas.has(lemmaOf(unit)) && !String(unit.source || '').startsWith('tools/')) {
+                        return false;
+                    }
                     if (unit.pos === 'OTHER') {
                         // Check if forms are unrelated to headword
                         const hw = (unit.lemma || '').toLowerCase();
@@ -271,7 +282,12 @@
                     const linkHtml = sourceUrl !== '#' ? `<a href="${esc(sourceUrl)}" target="_blank" rel="noopener">${esc(sourceName)}<span style="${SR_ONLY}"> ${esc(t.newTab)}</span></a>` : esc(sourceName);
 
                     // Deduplicate forms and group by tag
-                    const rawForms = unit.forms || [];
+                    let rawForms = unit.forms || [];
+                    if (rawForms.length === 0 && unit.data && unit.data.tenses) {
+                        rawForms = Object.entries(unit.data.tenses).flatMap(([tense, forms]) =>
+                            (forms || []).map(form => ({ form, features: [tense] }))
+                        );
+                    }
                     const groupedByTag = new Map();
 
                     rawForms.forEach(f => {

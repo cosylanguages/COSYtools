@@ -51,9 +51,13 @@ class PracticeEngine {
                 const candidates = [];
                 const nowIso = new Date().toISOString();
                 const groupFilter = extraParams.group || 'all';
+                const engineFilter = this.engine && typeof this.engine.matchesPracticeFilter === 'function'
+                    ? this.engine.matchesPracticeFilter.bind(this.engine)
+                    : null;
                 for (const [verbKey, entry] of Object.entries(dbMap)) {
                     if (targetLevel !== 'all' && entry.level !== targetLevel) continue;
                     if (groupFilter !== 'all' && String(entry.group_id || '') !== String(groupFilter)) continue;
+                    if (engineFilter && !engineFilter(entry)) continue;
                     if (!entry.tenses) continue;
                     for (const [tenseName, forms] of Object.entries(entry.tenses)) {
                         if (!forms || forms.length === 0) continue;
@@ -206,6 +210,17 @@ class PracticeEngine {
         if (pool.length === 0 && !hasGroupFilter && this.srsStore && this.engine) {
             const dbMap = this.engine.dbMap || this.engine.verbDb;
             pool = this.srsStore.getDueCandidatePool(dbMap, 'all', 'all') || [];
+            if (this.engine && typeof this.engine.matchesPracticeFilter === 'function') {
+                pool = pool.filter((item) => this.engine.matchesPracticeFilter(item.entry || item.data || item));
+            }
+        }
+
+        if (pool.length === 0) {
+            const container = this.getContainer();
+            if (container) {
+                container.innerHTML = `<div class="empty-state-box"><p>${cosyEsc((this.engine && this.engine.emptyFilterMessage) || 'No practice items match the selected filter.')}</p></div>`;
+            }
+            return;
         }
 
         this.currentSession = pool.slice(0, this.sessionLength);
@@ -656,6 +671,8 @@ class PracticeEngine {
                 <div class="meta-info">
                     <span class="badge type-badge">CONJUGAISON</span>
                     ${data.level ? `<span class="badge cefr-badge">Level: ${data.level}</span>` : ''}
+                    ${data.group ? `<span class="badge">${cosyEsc(data.group)}</span>` : ''}
+                    ${data.regularity ? `<span class="badge">${cosyEsc(this.engine && typeof this.engine.regularityLabel === 'function' ? this.engine.regularityLabel(data.regularity) : (data.regularity === 'irregular' ? 'Irregular' : 'Regular'))}</span>` : ''}
                     <span class="progress-count">Round ${this.currentIndex + 1} of ${this.currentSession.length}</span>
                 </div>
             </div>
@@ -1312,6 +1329,9 @@ PracticeEngine.TENSE_NAMES = {
     'subj': 'Subjunctive / Congiuntivo / Υποτακτική',
     'subj_imp': 'Congiuntivo imperfetto',
     'trap_pass': 'Trapassato prossimo',
+    'pass_rem': 'Passato remoto / Preterite',
+    'trap_rem': 'Trapassato remoto',
+    'subj_trap': 'Congiuntivo trapassato',
     'past': 'Past / Прошедшее время',
     'aor': 'Aorist / Αόριστος',
     'perf': 'Perfect / Παρακείμενος',
