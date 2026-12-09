@@ -75,19 +75,22 @@ class PracticeManager extends PracticeEngine {
                     <p class="mistake-line">${data.common_mistake.split('➜')[0] || data.common_mistake}</p>
                 </div>
             `;
-        } else if ((format === 'blank' || format === 'type') && data.examples?.[0]) {
-            const ex = data.examples[0];
+        } else if ((format === 'blank' || format === 'type') && data.examples?.length) {
+            const prepRegex = primaryPrep !== 'none'
+                ? new RegExp(`\\b(${primaryPrep}|au|aux|du|des|à|de|sur|en|pour|avec)\\b`, 'i')
+                : null;
+            const ex = (prepRegex && data.examples.find(candidate => prepRegex.test(candidate))) || data.examples[0];
             let blankSentence = ex;
 
-            if (primaryPrep !== 'none') {
-                const prepRegex = new RegExp(`\\b(${primaryPrep}|au|aux|du|des|à|de|sur|en|pour|avec)\\b`, 'i');
+            if (prepRegex) {
                 blankSentence = ex.replace(prepRegex, '<strong class="blank-spot">[ ___ ]</strong>');
             } else {
                 blankSentence = ex.replace(new RegExp(`\\b${promptWord}\\b`, 'i'), `${promptWord} <strong class="blank-spot">[ ___ ]</strong>`);
             }
+            const hasBlank = blankSentence.includes('blank-spot');
             questionPromptHtml = `
                 <div class="blank-prompt">
-                    <span class="prompt-badge blank-badge">💡 Complétez la phrase</span>
+                    <span class="prompt-badge blank-badge">${hasBlank ? '💡 Complétez la phrase' : '💡 Choisissez la construction'}</span>
                     <h3>${promptWord}</h3>
                     <p class="sentence-box">"${blankSentence}"</p>
                 </div>

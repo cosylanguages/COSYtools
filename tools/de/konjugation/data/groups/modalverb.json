@@ -55,7 +55,8 @@
       },
       "examples": [
         "Ich mag frisches Obst und Gemüse."
-      ]
+      ],
+      "en_lemma": "like"
     },
     "wollen": {
       "group": "Modalverb",
@@ -110,7 +111,8 @@
       },
       "examples": [
         "Ich will morgen nach Berlin fahren."
-      ]
+      ],
+      "en_lemma": "want"
     },
     "können": {
       "group": "Modalverb",
@@ -164,7 +166,8 @@
       },
       "examples": [
         "Ich kann sehr gut Deutsch sprechen."
-      ]
+      ],
+      "en_lemma": "can"
     },
     "müssen": {
       "group": "Modalverb",
@@ -218,7 +221,118 @@
       },
       "examples": [
         "Ich muss jetzt zum Bahnhof gehen."
+      ],
+      "en_lemma": "must"
+    },
+    "nicht mögen": {
+      "en_lemma": "dislike",
+      "infinitive": "nicht mögen",
+      "group": "Modalverb",
+      "level": "A1",
+      "definition": "Etwas nicht gern haben.",
+      "tenses": {
+        "präsens": [
+          "ich mag nicht",
+          "du magst nicht",
+          "er/sie/es mag nicht",
+          "wir mögen nicht",
+          "ihr mögt nicht",
+          "sie mögen nicht"
+        ],
+        "präteritum": [
+          "ich mochte nicht",
+          "du mochtest nicht",
+          "er/sie/es mochte nicht",
+          "wir mochten nicht",
+          "ihr mochtet nicht",
+          "sie mochten nicht"
+        ],
+        "perfekt": [
+          "ich habe nicht gemocht",
+          "du hast nicht gemocht",
+          "er/sie/es hat nicht gemocht",
+          "wir haben nicht gemocht",
+          "ihr habt nicht gemocht",
+          "sie haben nicht gemocht"
+        ],
+        "futur_1": [
+          "ich werde nicht mögen",
+          "du wirst nicht mögen",
+          "er/sie/es wird nicht mögen",
+          "wir werden nicht mögen",
+          "ihr werdet nicht mögen",
+          "sie werden nicht mögen"
+        ],
+        "konjunktiv_2": [
+          "ich würde nicht mögen",
+          "du würdest nicht mögen",
+          "er/sie/es würde nicht mögen",
+          "wir würden nicht mögen",
+          "ihr würdet nicht mögen",
+          "sie würden nicht mögen"
+        ]
+      },
+      "examples": [
+        "Ich mag keinen Kaffee, ich trinke lieber Tee."
+      ],
+      "antonyms": [
+        "mögen"
       ]
+    },
+    "müssen (have to)": {
+      "group": "Modalverb",
+      "level": "A1",
+      "definition": "Aus Notwendigkeit oder Pflicht etwas tun müssen.",
+      "antonyms": [],
+      "tenses": {
+        "präsens": [
+          "ich muss",
+          "du musst",
+          "er/sie/es muss",
+          "wir müssen",
+          "ihr müsst",
+          "sie müssen"
+        ],
+        "präteritum": [
+          "ich musste",
+          "du musstest",
+          "er/sie/es musste",
+          "wir mussten",
+          "ihr musstet",
+          "sie mussten"
+        ],
+        "perfekt": [
+          "ich habe gemusst",
+          "du hast gemusst",
+          "er/sie/es hat gemusst",
+          "wir haben gemusst",
+          "ihr habt gemusst",
+          "sie haben gemusst"
+        ],
+        "futur_1": [
+          "ich werde müssen",
+          "du wirst müssen",
+          "er/sie/es wird müssen",
+          "wir werden müssen",
+          "ihr werdet müssen",
+          "sie werden müssen"
+        ],
+        "konjunktiv_2": [
+          "ich müsste",
+          "du müsstest",
+          "er/sie/es müsste",
+          "wir müssten",
+          "ihr müsstet",
+          "sie müssten"
+        ],
+        "imperativ": [
+          "muss!"
+        ]
+      },
+      "examples": [
+        "Ich muss jetzt zum Bahnhof gehen."
+      ],
+      "en_lemma": "have to"
     },
     "sollen": {
       "group": "Modalverb",

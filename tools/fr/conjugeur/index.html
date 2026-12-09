@@ -65,6 +65,13 @@
 
             <!-- Practice Game View Container -->
             <section id="game-container" class="game-card" style="display: none;">
+                <div class="practice-filter-bar" role="group" aria-label="Filtrer les verbes par groupe">
+                    <span class="practice-filter-label">Groupe :</span>
+                    <button id="practice-group-all" class="badge active-mode" onclick="appEngine.setGroupFilter('all')">Tous</button>
+                    <button id="practice-group-1" class="badge" onclick="appEngine.setGroupFilter('1')">1er groupe</button>
+                    <button id="practice-group-2" class="badge" onclick="appEngine.setGroupFilter('2')">2e groupe</button>
+                    <button id="practice-group-3" class="badge" onclick="appEngine.setGroupFilter('3')">3e groupe</button>
+                </div>
                 <div id="practice-card-content"></div>
             </section>
 
@@ -76,7 +83,7 @@
                         <h2 id="verb-infinitive">parler</h2>
                         <span id="verb-group-badge" class="badge">1er groupe (-er)</span>
                         <span id="verb-aux-badge" class="badge aux-badge">Auxiliaire : Avoir</span>
-                        <button id="practice-this-verb-btn" class="btn-primary" onclick="appEngine.launchPracticeForVerb()" style="font-size:0.82rem; padding:6px 14px; margin-left:auto;" aria-label="Practice this verb">🎯 Entraîner ce verbe</button>
+                        <button id="practice-this-verb-btn" class="btn-primary" onclick="appEngine.launchPracticeForVerb()" style="font-size:0.82rem; padding:6px 14px; margin-left:auto;" aria-label="Entraîner ce verbe">🎯 Entraîner ce verbe</button>
                         <button id="speak-verb-btn" class="tts-btn" title="Écouter la prononciation">🔊 Écouter</button>
                     </div>
 
@@ -114,6 +121,10 @@
                             <div class="tense-card">
                                 <h4 id="lbl-imp">Imparfait</h4>
                                 <ul id="tense-imp" class="conjugation-list" role="list" aria-labelledby="lbl-imp"></ul>
+                            </div>
+                            <div class="tense-card">
+                                <h4 id="lbl-ps">Passé simple</h4>
+                                <ul id="tense-ps" class="conjugation-list" role="list" aria-labelledby="lbl-ps"></ul>
                             </div>
                             <div class="tense-card">
                                 <h4 id="lbl-pc">Passé composé</h4>
@@ -162,6 +173,10 @@
                                 <h4>Participe</h4>
                                 <ul id="tense-part" class="conjugation-list"></ul>
                             </div>
+                            <div class="tense-card">
+                                <h4>Gérondif</h4>
+                                <ul id="tense-ger" class="conjugation-list"></ul>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -197,6 +212,7 @@
     <script src="../../../shared/engines/srs-store.js"></script>
     <script src="../../../shared/engines/practice-engine.js"></script>
     <script src="../../../shared/js/escape.js"></script>
+    <script src="../../../shared/js/verb-families.js"></script>
     <script src="js/engine.js"></script>
     <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>

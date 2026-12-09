@@ -551,8 +551,11 @@ class FrenchRegimeEngine {
         if (matches.length > 0 && suggestionsBox) {
             suggestionsBox.innerHTML = matches.slice(0, 6).map(key => {
                 const data = this.activeDb[key];
-                const preps = (data.prepositions || []).join(' / ');
-                const prepLabel = preps === 'none' ? 'Direct' : `Prép : ${preps}`;
+                const preps = data.prepositions || [];
+                const realPreps = preps.filter(p => p !== 'none');
+                const prepLabel = realPreps.length === 0
+                    ? 'Direct'
+                    : (preps.includes('none') ? `Direct / Prép : ${realPreps.join(' / ')}` : `Prép : ${realPreps.join(' / ')}`);
                 return `
                 <button type="button" class="suggestion-item" data-key="${String(key).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}" onclick="appEngine.selectSuggestion(this.dataset.key)">
                     <span><strong>${key}</strong></span>
@@ -648,12 +651,15 @@ class FrenchRegimeEngine {
         }
 
         const prepBadge = document.getElementById('prep-badge');
-        const prepList = (data.prepositions || []).join(' / ');
-        if (prepList === 'none') {
+        const preps = data.prepositions || [];
+        const realPreps = preps.filter(p => p !== 'none');
+        if (realPreps.length === 0) {
             prepBadge.textContent = 'Direct (sans préposition)';
             prepBadge.className = 'badge trans-vt';
         } else {
-            prepBadge.textContent = `Préposition : ${prepList}`;
+            prepBadge.textContent = preps.includes('none')
+                ? `Direct ou préposition : ${realPreps.join(' / ')}`
+                : `Préposition : ${realPreps.join(' / ')}`;
             prepBadge.className = 'badge prep-badge';
         }
 

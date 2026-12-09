@@ -35,6 +35,7 @@ class GenderEngineBase {
     this.gameStreak = 0;
     this.currentQuestion = null;
     this.gamePracticeMode = 'gender';
+    this.regularityFilter = 'all';
     this.strings = strings;
     this.dataUrl = dataUrl;
     this.srsStore = typeof SpacedRepetitionStore !== 'undefined' ? new SpacedRepetitionStore(storeKey) : null;
@@ -129,6 +130,31 @@ class GenderEngineBase {
     this.nextGameQuestion();
   }
 
+  regularityOf(noun) {
+    const data = this.nounDb[noun] || {};
+    return data.regularity || (data.irregular ? 'irregular' : 'regular');
+  }
+
+  getPracticeNouns() {
+    const nouns = Object.keys(this.nounDb);
+    if (this.regularityFilter === 'all') return nouns;
+    return nouns.filter((noun) => this.regularityOf(noun) === this.regularityFilter);
+  }
+
+  setRegularityFilter(value) {
+    this.regularityFilter = value;
+    const ids = {
+      all: 'regularity-all-btn',
+      regular: 'regularity-regular-btn',
+      irregular: 'regularity-irregular-btn',
+    };
+    for (const [filter, id] of Object.entries(ids)) {
+      const btn = document.getElementById(id);
+      if (btn) btn.className = filter === value ? 'badge active-mode' : 'badge';
+    }
+    if (this.isGameActive) this.nextGameQuestion();
+  }
+
   toggleGameMode() {
     this.isGameActive = !this.isGameActive;
     document.getElementById('game-container').style.display = this.isGameActive ? 'block' : 'none';
@@ -153,7 +179,8 @@ class GenderEngineBase {
     if (mcGroup) mcGroup.style.display = 'none';
     const label = document.querySelector('.prompt-label');
     if (label) label.textContent = this.strings.genderPrompt;
-    const nouns = Object.keys(this.nounDb);
+    const nouns = this.getPracticeNouns();
+    if (nouns.length === 0) return;
     const randomNoun = nouns[Math.floor(Math.random() * nouns.length)];
     this.currentQuestion = { noun: randomNoun, expectedGender: this.nounDb[randomNoun].gender };
     document.getElementById('game-noun-prompt').textContent = randomNoun;

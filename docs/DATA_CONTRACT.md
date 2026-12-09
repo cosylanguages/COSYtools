@@ -38,6 +38,7 @@ For multi-lingual reference views and aggregated matrices, consumer applications
 | **Shared Gender Lists** | `/shared/data/genders-<lang>.json` | `https://cosylanguages.github.io/COSYtools/shared/data/genders-it.json` |
 | **Case System Matrix** | `/shared/data/case-endings-<lang>.json` | `https://cosylanguages.github.io/COSYtools/shared/data/case-endings-ru.json` |
 | **Preposition Rules (Multi-lang)**| `/shared/data/preposition-rules.json` | `https://cosylanguages.github.io/COSYtools/shared/data/preposition-rules.json` |
+| **Verb Families** | `/shared/data/verb-families.json` | `https://cosylanguages.github.io/COSYtools/shared/data/verb-families.json` |
 
 ---
 

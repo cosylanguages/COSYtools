@@ -101,7 +101,10 @@
         ]
       },
       "usage_hint": "remplir (qqch) de (qqch d'autre)",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:remplir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "choisir": {
       "group": "2e groupe",
@@ -203,7 +206,10 @@
         ]
       },
       "usage_hint": "choisir + COD / de (faire qqch)",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:choisir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "finir": {
       "group": "2e groupe",
@@ -305,7 +311,10 @@
         ]
       },
       "usage_hint": "finir par (faire) / de (faire) / + COD",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:finir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "réussir": {
       "group": "2e groupe",
@@ -408,7 +417,10 @@
       },
       "usage_hint": "réussir à (faire qqch) / un examen (+ COD)",
       "grammar_rule": "💡 REMEMBER: Exige la préposition 'à' devant un infinitif ('réussir à faire').",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:reussir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "grandir": {
       "group": "2e groupe",
@@ -510,7 +522,10 @@
         ]
       },
       "usage_hint": "grandir en / dans",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:grandir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "réfléchir": {
       "group": "2e groupe",
@@ -612,7 +627,10 @@
         ]
       },
       "usage_hint": "réfléchir à (un problème / une décision)",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:reflechir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "obéir": {
       "group": "2e groupe",
@@ -714,7 +732,10 @@
         ]
       },
       "usage_hint": "obéir à (qqn / une règle)",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:obeir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "punir": {
       "group": "2e groupe",
@@ -816,7 +837,10 @@
         ]
       },
       "usage_hint": "punir (qqn) pour (une faute)",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:punir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "nourrir": {
       "group": "2e groupe",
@@ -918,7 +942,10 @@
         ]
       },
       "usage_hint": "+ COD / se nourrir de",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:nourrir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "vieillir": {
       "group": "2e groupe",
@@ -1020,7 +1047,10 @@
         ]
       },
       "usage_hint": "vieillir de (quelques années)",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:vieillir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "guérir": {
       "group": "2e groupe",
@@ -1122,7 +1152,10 @@
         ]
       },
       "usage_hint": "guérir de (une maladie)",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:guerir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
     },
     "bâtir": {
       "group": "2e groupe",
@@ -1224,7 +1257,2359 @@
         ]
       },
       "usage_hint": "+ COD (bâtir une maison)",
-      "irregular": false
+      "irregular": false,
+      "id": "fr:batir:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "haïr": {
+      "group": "2e groupe",
+      "level": "A2",
+      "definition": "Éprouver de la haine pour quelqu’un ou quelque chose.",
+      "antonyms": [
+        "aimer",
+        "adorer"
+      ],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je hais",
+          "tu hais",
+          "il/elle hait",
+          "nous haïssons",
+          "vous haïssez",
+          "ils/elles haïssent"
+        ],
+        "indicatif_imparfait": [
+          "je haïssais",
+          "tu haïssais",
+          "il/elle haïssait",
+          "nous haïssions",
+          "vous haïssiez",
+          "ils/elles haïssaient"
+        ],
+        "pc": [
+          "j'ai haï",
+          "tu as haï",
+          "il/elle a haï",
+          "nous avons haï",
+          "vous avez haï",
+          "ils/elles ont haï"
+        ],
+        "indicatif_futur_simple": [
+          "je haïrai",
+          "tu haïras",
+          "il/elle haïra",
+          "nous haïrons",
+          "vous haïrez",
+          "ils/elles haïront"
+        ],
+        "conditionnel_present": [
+          "je haïrais",
+          "tu haïrais",
+          "il/elle haïrait",
+          "nous haïrions",
+          "vous haïriez",
+          "ils/elles haïraient"
+        ],
+        "subjonctif_present": [
+          "que je haïsse",
+          "que tu haïsses",
+          "qu'il/elle haïsse",
+          "que nous haïssions",
+          "que vous haïssiez",
+          "qu'ils/elles haïssent"
+        ],
+        "imperatif": [
+          "hais !",
+          "haïssons !",
+          "haïssez !"
+        ],
+        "part": [
+          "haïssant",
+          "haï"
+        ],
+        "pqp": [
+          "j'avais haï",
+          "tu avais haï",
+          "il/elle avait haï",
+          "nous avions haï",
+          "vous aviez haï",
+          "ils/elles avaient haï"
+        ],
+        "fut_ant": [
+          "j'aurai haï",
+          "tu auras haï",
+          "il/elle aura haï",
+          "nous aurons haï",
+          "vous aurez haï",
+          "ils/elles auront haï"
+        ],
+        "cond_pass": [
+          "j'aurais haï",
+          "tu aurais haï",
+          "il/elle aurait haï",
+          "nous aurions haï",
+          "vous auriez haï",
+          "ils/elles auraient haï"
+        ],
+        "subj_pass": [
+          "que j'aie haï",
+          "que tu aies haï",
+          "qu'il/elle ait haï",
+          "que nous ayons haï",
+          "que vous ayez haï",
+          "qu'ils/elles aient haï"
+        ]
+      },
+      "irregular": true,
+      "id": "fr:hair:verb",
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "affranchir": {
+      "id": "fr:affranchir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "C1",
+      "definition": "Rendre libre ou délivrer d'une charge.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "j'affranchis",
+          "tu affranchis",
+          "il/elle affranchit",
+          "nous affranchissons",
+          "vous affranchissez",
+          "ils/elles affranchissent"
+        ],
+        "indicatif_imparfait": [
+          "j'affranchissais",
+          "tu affranchissais",
+          "il/elle affranchissait",
+          "nous affranchissions",
+          "vous affranchissiez",
+          "ils/elles affranchissaient"
+        ],
+        "pc": [
+          "j'ai affranchi",
+          "tu as affranchi",
+          "il/elle a affranchi",
+          "nous avons affranchi",
+          "vous avez affranchi",
+          "ils/elles ont affranchi"
+        ],
+        "indicatif_futur_simple": [
+          "j'affranchirai",
+          "tu affranchiras",
+          "il/elle affranchira",
+          "nous affranchirons",
+          "vous affranchirez",
+          "ils/elles affranchiront"
+        ],
+        "conditionnel_present": [
+          "j'affranchirais",
+          "tu affranchirais",
+          "il/elle affranchirait",
+          "nous affranchirions",
+          "vous affranchiriez",
+          "ils/elles affranchiraient"
+        ],
+        "subjonctif_present": [
+          "que j'affranchisse",
+          "que tu affranchisses",
+          "qu'il/elle affranchisse",
+          "que nous affranchissions",
+          "que vous affranchissiez",
+          "qu'ils/elles affranchissent"
+        ],
+        "pqp": [
+          "j'avais affranchi",
+          "tu avais affranchi",
+          "il/elle avait affranchi",
+          "nous avions affranchi",
+          "vous aviez affranchi",
+          "ils/elles avaient affranchi"
+        ],
+        "fut_ant": [
+          "j'aurai affranchi",
+          "tu auras affranchi",
+          "il/elle aura affranchi",
+          "nous aurons affranchi",
+          "vous aurez affranchi",
+          "ils/elles auront affranchi"
+        ],
+        "cond_pass": [
+          "j'aurais affranchi",
+          "tu aurais affranchi",
+          "il/elle aurait affranchi",
+          "nous aurions affranchi",
+          "vous auriez affranchi",
+          "ils/elles auraient affranchi"
+        ],
+        "subj_pass": [
+          "que j'aie affranchi",
+          "que tu aies affranchi",
+          "qu'il/elle ait affranchi",
+          "que nous ayons affranchi",
+          "que vous ayez affranchi",
+          "qu'ils/elles aient affranchi"
+        ],
+        "imperatif": [
+          "affranchis !",
+          "affranchissons !",
+          "affranchissez !"
+        ],
+        "part": [
+          "affranchissant",
+          "affranchi"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "bannir": {
+      "id": "fr:bannir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "C1",
+      "definition": "Exclure définitivement.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je bannis",
+          "tu bannis",
+          "il/elle bannit",
+          "nous bannissons",
+          "vous bannissez",
+          "ils/elles bannissent"
+        ],
+        "indicatif_imparfait": [
+          "je bannissais",
+          "tu bannissais",
+          "il/elle bannissait",
+          "nous bannissions",
+          "vous bannissiez",
+          "ils/elles bannissaient"
+        ],
+        "pc": [
+          "j'ai banni",
+          "tu as banni",
+          "il/elle a banni",
+          "nous avons banni",
+          "vous avez banni",
+          "ils/elles ont banni"
+        ],
+        "indicatif_futur_simple": [
+          "je bannirai",
+          "tu banniras",
+          "il/elle bannira",
+          "nous bannirons",
+          "vous bannirez",
+          "ils/elles banniront"
+        ],
+        "conditionnel_present": [
+          "je bannirais",
+          "tu bannirais",
+          "il/elle bannirait",
+          "nous bannirions",
+          "vous banniriez",
+          "ils/elles banniraient"
+        ],
+        "subjonctif_present": [
+          "que je bannisse",
+          "que tu bannisses",
+          "qu'il/elle bannisse",
+          "que nous bannissions",
+          "que vous bannissiez",
+          "qu'ils/elles bannissent"
+        ],
+        "pqp": [
+          "j'avais banni",
+          "tu avais banni",
+          "il/elle avait banni",
+          "nous avions banni",
+          "vous aviez banni",
+          "ils/elles avaient banni"
+        ],
+        "fut_ant": [
+          "j'aurai banni",
+          "tu auras banni",
+          "il/elle aura banni",
+          "nous aurons banni",
+          "vous aurez banni",
+          "ils/elles auront banni"
+        ],
+        "cond_pass": [
+          "j'aurais banni",
+          "tu aurais banni",
+          "il/elle aurait banni",
+          "nous aurions banni",
+          "vous auriez banni",
+          "ils/elles auraient banni"
+        ],
+        "subj_pass": [
+          "que j'aie banni",
+          "que tu aies banni",
+          "qu'il/elle ait banni",
+          "que nous ayons banni",
+          "que vous ayez banni",
+          "qu'ils/elles aient banni"
+        ],
+        "imperatif": [
+          "bannis !",
+          "bannissons !",
+          "bannissez !"
+        ],
+        "part": [
+          "bannissant",
+          "banni"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "rebondir": {
+      "id": "fr:rebondir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "A1",
+      "definition": "Remonter après avoir touché le sol.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je rebondis",
+          "tu rebondis",
+          "il/elle rebondit",
+          "nous rebondissons",
+          "vous rebondissez",
+          "ils/elles rebondissent"
+        ],
+        "indicatif_imparfait": [
+          "je rebondissais",
+          "tu rebondissais",
+          "il/elle rebondissait",
+          "nous rebondissions",
+          "vous rebondissiez",
+          "ils/elles rebondissaient"
+        ],
+        "pc": [
+          "j'ai rebondi",
+          "tu as rebondi",
+          "il/elle a rebondi",
+          "nous avons rebondi",
+          "vous avez rebondi",
+          "ils/elles ont rebondi"
+        ],
+        "indicatif_futur_simple": [
+          "je rebondirai",
+          "tu rebondiras",
+          "il/elle rebondira",
+          "nous rebondirons",
+          "vous rebondirez",
+          "ils/elles rebondiront"
+        ],
+        "conditionnel_present": [
+          "je rebondirais",
+          "tu rebondirais",
+          "il/elle rebondirait",
+          "nous rebondirions",
+          "vous rebondiriez",
+          "ils/elles rebondiraient"
+        ],
+        "subjonctif_present": [
+          "que je rebondisse",
+          "que tu rebondisses",
+          "qu'il/elle rebondisse",
+          "que nous rebondissions",
+          "que vous rebondissiez",
+          "qu'ils/elles rebondissent"
+        ],
+        "pqp": [
+          "j'avais rebondi",
+          "tu avais rebondi",
+          "il/elle avait rebondi",
+          "nous avions rebondi",
+          "vous aviez rebondi",
+          "ils/elles avaient rebondi"
+        ],
+        "fut_ant": [
+          "j'aurai rebondi",
+          "tu auras rebondi",
+          "il/elle aura rebondi",
+          "nous aurons rebondi",
+          "vous aurez rebondi",
+          "ils/elles auront rebondi"
+        ],
+        "cond_pass": [
+          "j'aurais rebondi",
+          "tu aurais rebondi",
+          "il/elle aurait rebondi",
+          "nous aurions rebondi",
+          "vous auriez rebondi",
+          "ils/elles auraient rebondi"
+        ],
+        "subj_pass": [
+          "que j'aie rebondi",
+          "que tu aies rebondi",
+          "qu'il/elle ait rebondi",
+          "que nous ayons rebondi",
+          "que vous ayez rebondi",
+          "qu'ils/elles aient rebondi"
+        ],
+        "imperatif": [
+          "rebondis !",
+          "rebondissons !",
+          "rebondissez !"
+        ],
+        "part": [
+          "rebondissant",
+          "rebondi"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "chérir": {
+      "id": "fr:cherir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B2",
+      "definition": "Aimer d'une affection tendre et constante.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je chéris",
+          "tu chéris",
+          "il/elle chérit",
+          "nous chérissons",
+          "vous chérissez",
+          "ils/elles chérissent"
+        ],
+        "indicatif_imparfait": [
+          "je chérissais",
+          "tu chérissais",
+          "il/elle chérissait",
+          "nous chérissions",
+          "vous chérissiez",
+          "ils/elles chérissaient"
+        ],
+        "pc": [
+          "j'ai chéri",
+          "tu as chéri",
+          "il/elle a chéri",
+          "nous avons chéri",
+          "vous avez chéri",
+          "ils/elles ont chéri"
+        ],
+        "indicatif_futur_simple": [
+          "je chérirai",
+          "tu chériras",
+          "il/elle chérira",
+          "nous chérirons",
+          "vous chérirez",
+          "ils/elles chériront"
+        ],
+        "conditionnel_present": [
+          "je chérirais",
+          "tu chérirais",
+          "il/elle chérirait",
+          "nous chéririons",
+          "vous chéririez",
+          "ils/elles chériraient"
+        ],
+        "subjonctif_present": [
+          "que je chérisse",
+          "que tu chérisses",
+          "qu'il/elle chérisse",
+          "que nous chérissions",
+          "que vous chérissiez",
+          "qu'ils/elles chérissent"
+        ],
+        "pqp": [
+          "j'avais chéri",
+          "tu avais chéri",
+          "il/elle avait chéri",
+          "nous avions chéri",
+          "vous aviez chéri",
+          "ils/elles avaient chéri"
+        ],
+        "fut_ant": [
+          "j'aurai chéri",
+          "tu auras chéri",
+          "il/elle aura chéri",
+          "nous aurons chéri",
+          "vous aurez chéri",
+          "ils/elles auront chéri"
+        ],
+        "cond_pass": [
+          "j'aurais chéri",
+          "tu aurais chéri",
+          "il/elle aurait chéri",
+          "nous aurions chéri",
+          "vous auriez chéri",
+          "ils/elles auraient chéri"
+        ],
+        "subj_pass": [
+          "que j'aie chéri",
+          "que tu aies chéri",
+          "qu'il/elle ait chéri",
+          "que nous ayons chéri",
+          "que vous ayez chéri",
+          "qu'ils/elles aient chéri"
+        ],
+        "imperatif": [
+          "chéris !",
+          "chérissons !",
+          "chérissez !"
+        ],
+        "part": [
+          "chérissant",
+          "chéri"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "frémir": {
+      "id": "fr:fremir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B2",
+      "definition": "Trembler de manière imperceptible sous le coup de l'émotion.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je frémis",
+          "tu frémis",
+          "il/elle frémit",
+          "nous frémissons",
+          "vous frémissez",
+          "ils/elles frémissent"
+        ],
+        "indicatif_imparfait": [
+          "je frémissais",
+          "tu frémissais",
+          "il/elle frémissait",
+          "nous frémissions",
+          "vous frémissiez",
+          "ils/elles frémissaient"
+        ],
+        "pc": [
+          "j'ai frémi",
+          "tu as frémi",
+          "il/elle a frémi",
+          "nous avons frémi",
+          "vous avez frémi",
+          "ils/elles ont frémi"
+        ],
+        "indicatif_futur_simple": [
+          "je frémirai",
+          "tu frémiras",
+          "il/elle frémira",
+          "nous frémirons",
+          "vous frémirez",
+          "ils/elles frémiront"
+        ],
+        "conditionnel_present": [
+          "je frémirais",
+          "tu frémirais",
+          "il/elle frémirait",
+          "nous frémirions",
+          "vous frémiriez",
+          "ils/elles frémiraient"
+        ],
+        "subjonctif_present": [
+          "que je frémisse",
+          "que tu frémisses",
+          "qu'il/elle frémisse",
+          "que nous frémissions",
+          "que vous frémissiez",
+          "qu'ils/elles frémissent"
+        ],
+        "pqp": [
+          "j'avais frémi",
+          "tu avais frémi",
+          "il/elle avait frémi",
+          "nous avions frémi",
+          "vous aviez frémi",
+          "ils/elles avaient frémi"
+        ],
+        "fut_ant": [
+          "j'aurai frémi",
+          "tu auras frémi",
+          "il/elle aura frémi",
+          "nous aurons frémi",
+          "vous aurez frémi",
+          "ils/elles auront frémi"
+        ],
+        "cond_pass": [
+          "j'aurais frémi",
+          "tu aurais frémi",
+          "il/elle aurait frémi",
+          "nous aurions frémi",
+          "vous auriez frémi",
+          "ils/elles auraient frémi"
+        ],
+        "subj_pass": [
+          "que j'aie frémi",
+          "que tu aies frémi",
+          "qu'il/elle ait frémi",
+          "que nous ayons frémi",
+          "que vous ayez frémi",
+          "qu'ils/elles aient frémi"
+        ],
+        "imperatif": [
+          "frémis !",
+          "frémissons !",
+          "frémissez !"
+        ],
+        "part": [
+          "frémissant",
+          "frémi"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "réjouir": {
+      "id": "fr:rejouir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B2",
+      "definition": "Rendre heureux.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je réjouis",
+          "tu réjouis",
+          "il/elle réjouit",
+          "nous réjouissons",
+          "vous réjouissez",
+          "ils/elles réjouissent"
+        ],
+        "indicatif_imparfait": [
+          "je réjouissais",
+          "tu réjouissais",
+          "il/elle réjouissait",
+          "nous réjouissions",
+          "vous réjouissiez",
+          "ils/elles réjouissaient"
+        ],
+        "pc": [
+          "j'ai réjoui",
+          "tu as réjoui",
+          "il/elle a réjoui",
+          "nous avons réjoui",
+          "vous avez réjoui",
+          "ils/elles ont réjoui"
+        ],
+        "indicatif_futur_simple": [
+          "je réjouirai",
+          "tu réjouiras",
+          "il/elle réjouira",
+          "nous réjouirons",
+          "vous réjouirez",
+          "ils/elles réjouiront"
+        ],
+        "conditionnel_present": [
+          "je réjouirais",
+          "tu réjouirais",
+          "il/elle réjouirait",
+          "nous réjouirions",
+          "vous réjouiriez",
+          "ils/elles réjouiraient"
+        ],
+        "subjonctif_present": [
+          "que je réjouisse",
+          "que tu réjouisses",
+          "qu'il/elle réjouisse",
+          "que nous réjouissions",
+          "que vous réjouissiez",
+          "qu'ils/elles réjouissent"
+        ],
+        "pqp": [
+          "j'avais réjoui",
+          "tu avais réjoui",
+          "il/elle avait réjoui",
+          "nous avions réjoui",
+          "vous aviez réjoui",
+          "ils/elles avaient réjoui"
+        ],
+        "fut_ant": [
+          "j'aurai réjoui",
+          "tu auras réjoui",
+          "il/elle aura réjoui",
+          "nous aurons réjoui",
+          "vous aurez réjoui",
+          "ils/elles auront réjoui"
+        ],
+        "cond_pass": [
+          "j'aurais réjoui",
+          "tu aurais réjoui",
+          "il/elle aurait réjoui",
+          "nous aurions réjoui",
+          "vous auriez réjoui",
+          "ils/elles auraient réjoui"
+        ],
+        "subj_pass": [
+          "que j'aie réjoui",
+          "que tu aies réjoui",
+          "qu'il/elle ait réjoui",
+          "que nous ayons réjoui",
+          "que vous ayez réjoui",
+          "qu'ils/elles aient réjoui"
+        ],
+        "imperatif": [
+          "réjouis !",
+          "réjouissons !",
+          "réjouissez !"
+        ],
+        "part": [
+          "réjouissant",
+          "réjoui"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "jouir": {
+      "id": "fr:jouir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B2",
+      "definition": "Avoir du plaisir.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je jouis",
+          "tu jouis",
+          "il/elle jouit",
+          "nous jouissons",
+          "vous jouissez",
+          "ils/elles jouissent"
+        ],
+        "indicatif_imparfait": [
+          "je jouissais",
+          "tu jouissais",
+          "il/elle jouissait",
+          "nous jouissions",
+          "vous jouissiez",
+          "ils/elles jouissaient"
+        ],
+        "pc": [
+          "j'ai joui",
+          "tu as joui",
+          "il/elle a joui",
+          "nous avons joui",
+          "vous avez joui",
+          "ils/elles ont joui"
+        ],
+        "indicatif_futur_simple": [
+          "je jouirai",
+          "tu jouiras",
+          "il/elle jouira",
+          "nous jouirons",
+          "vous jouirez",
+          "ils/elles jouiront"
+        ],
+        "conditionnel_present": [
+          "je jouirais",
+          "tu jouirais",
+          "il/elle jouirait",
+          "nous jouirions",
+          "vous jouiriez",
+          "ils/elles jouiraient"
+        ],
+        "subjonctif_present": [
+          "que je jouisse",
+          "que tu jouisses",
+          "qu'il/elle jouisse",
+          "que nous jouissions",
+          "que vous jouissiez",
+          "qu'ils/elles jouissent"
+        ],
+        "pqp": [
+          "j'avais joui",
+          "tu avais joui",
+          "il/elle avait joui",
+          "nous avions joui",
+          "vous aviez joui",
+          "ils/elles avaient joui"
+        ],
+        "fut_ant": [
+          "j'aurai joui",
+          "tu auras joui",
+          "il/elle aura joui",
+          "nous aurons joui",
+          "vous aurez joui",
+          "ils/elles auront joui"
+        ],
+        "cond_pass": [
+          "j'aurais joui",
+          "tu aurais joui",
+          "il/elle aurait joui",
+          "nous aurions joui",
+          "vous auriez joui",
+          "ils/elles auraient joui"
+        ],
+        "subj_pass": [
+          "que j'aie joui",
+          "que tu aies joui",
+          "qu'il/elle ait joui",
+          "que nous ayons joui",
+          "que vous ayez joui",
+          "qu'ils/elles aient joui"
+        ],
+        "imperatif": [
+          "jouis !",
+          "jouissons !",
+          "jouissez !"
+        ],
+        "part": [
+          "jouissant",
+          "joui"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "subir": {
+      "id": "fr:subir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B2",
+      "definition": "Supporter quelque chose de pénible.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je subis",
+          "tu subis",
+          "il/elle subit",
+          "nous subissons",
+          "vous subissez",
+          "ils/elles subissent"
+        ],
+        "indicatif_imparfait": [
+          "je subissais",
+          "tu subissais",
+          "il/elle subissait",
+          "nous subissions",
+          "vous subissiez",
+          "ils/elles subissaient"
+        ],
+        "pc": [
+          "j'ai subi",
+          "tu as subi",
+          "il/elle a subi",
+          "nous avons subi",
+          "vous avez subi",
+          "ils/elles ont subi"
+        ],
+        "indicatif_futur_simple": [
+          "je subirai",
+          "tu subiras",
+          "il/elle subira",
+          "nous subirons",
+          "vous subirez",
+          "ils/elles subiront"
+        ],
+        "conditionnel_present": [
+          "je subirais",
+          "tu subirais",
+          "il/elle subirait",
+          "nous subirions",
+          "vous subiriez",
+          "ils/elles subiraient"
+        ],
+        "subjonctif_present": [
+          "que je subisse",
+          "que tu subisses",
+          "qu'il/elle subisse",
+          "que nous subissions",
+          "que vous subissiez",
+          "qu'ils/elles subissent"
+        ],
+        "pqp": [
+          "j'avais subi",
+          "tu avais subi",
+          "il/elle avait subi",
+          "nous avions subi",
+          "vous aviez subi",
+          "ils/elles avaient subi"
+        ],
+        "fut_ant": [
+          "j'aurai subi",
+          "tu auras subi",
+          "il/elle aura subi",
+          "nous aurons subi",
+          "vous aurez subi",
+          "ils/elles auront subi"
+        ],
+        "cond_pass": [
+          "j'aurais subi",
+          "tu aurais subi",
+          "il/elle aurait subi",
+          "nous aurions subi",
+          "vous auriez subi",
+          "ils/elles auraient subi"
+        ],
+        "subj_pass": [
+          "que j'aie subi",
+          "que tu aies subi",
+          "qu'il/elle ait subi",
+          "que nous ayons subi",
+          "que vous ayez subi",
+          "qu'ils/elles aient subi"
+        ],
+        "imperatif": [
+          "subis !",
+          "subissons !",
+          "subissez !"
+        ],
+        "part": [
+          "subissant",
+          "subi"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "assujettir": {
+      "id": "fr:assujettir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "C2",
+      "definition": "Soumettre à une autorité ou à une règle.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "j'assujettis",
+          "tu assujettis",
+          "il/elle assujettit",
+          "nous assujettissons",
+          "vous assujettissez",
+          "ils/elles assujettissent"
+        ],
+        "indicatif_imparfait": [
+          "j'assujettissais",
+          "tu assujettissais",
+          "il/elle assujettissait",
+          "nous assujettissions",
+          "vous assujettissiez",
+          "ils/elles assujettissaient"
+        ],
+        "pc": [
+          "j'ai assujetti",
+          "tu as assujetti",
+          "il/elle a assujetti",
+          "nous avons assujetti",
+          "vous avez assujetti",
+          "ils/elles ont assujetti"
+        ],
+        "indicatif_futur_simple": [
+          "j'assujettirai",
+          "tu assujettiras",
+          "il/elle assujettira",
+          "nous assujettirons",
+          "vous assujettirez",
+          "ils/elles assujettiront"
+        ],
+        "conditionnel_present": [
+          "j'assujettirais",
+          "tu assujettirais",
+          "il/elle assujettirait",
+          "nous assujettirions",
+          "vous assujettiriez",
+          "ils/elles assujettiraient"
+        ],
+        "subjonctif_present": [
+          "que j'assujettisse",
+          "que tu assujettisses",
+          "qu'il/elle assujettisse",
+          "que nous assujettissions",
+          "que vous assujettissiez",
+          "qu'ils/elles assujettissent"
+        ],
+        "pqp": [
+          "j'avais assujetti",
+          "tu avais assujetti",
+          "il/elle avait assujetti",
+          "nous avions assujetti",
+          "vous aviez assujetti",
+          "ils/elles avaient assujetti"
+        ],
+        "fut_ant": [
+          "j'aurai assujetti",
+          "tu auras assujetti",
+          "il/elle aura assujetti",
+          "nous aurons assujetti",
+          "vous aurez assujetti",
+          "ils/elles auront assujetti"
+        ],
+        "cond_pass": [
+          "j'aurais assujetti",
+          "tu aurais assujetti",
+          "il/elle aurait assujetti",
+          "nous aurions assujetti",
+          "vous auriez assujetti",
+          "ils/elles auraient assujetti"
+        ],
+        "subj_pass": [
+          "que j'aie assujetti",
+          "que tu aies assujetti",
+          "qu'il/elle ait assujetti",
+          "que nous ayons assujetti",
+          "que vous ayez assujetti",
+          "qu'ils/elles aient assujetti"
+        ],
+        "imperatif": [
+          "assujettis !",
+          "assujettissons !",
+          "assujettissez !"
+        ],
+        "part": [
+          "assujettissant",
+          "assujetti"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "amoindrir": {
+      "id": "fr:amoindrir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "C2",
+      "definition": "Rendre plus faible ou plus petit.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "j'amoindris",
+          "tu amoindris",
+          "il/elle amoindrit",
+          "nous amoindrissons",
+          "vous amoindrissez",
+          "ils/elles amoindrissent"
+        ],
+        "indicatif_imparfait": [
+          "j'amoindrissais",
+          "tu amoindrissais",
+          "il/elle amoindrissait",
+          "nous amoindrissions",
+          "vous amoindrissiez",
+          "ils/elles amoindrissaient"
+        ],
+        "pc": [
+          "j'ai amoindri",
+          "tu as amoindri",
+          "il/elle a amoindri",
+          "nous avons amoindri",
+          "vous avez amoindri",
+          "ils/elles ont amoindri"
+        ],
+        "indicatif_futur_simple": [
+          "j'amoindrirai",
+          "tu amoindriras",
+          "il/elle amoindrira",
+          "nous amoindrirons",
+          "vous amoindrirez",
+          "ils/elles amoindriront"
+        ],
+        "conditionnel_present": [
+          "j'amoindrirais",
+          "tu amoindrirais",
+          "il/elle amoindrirait",
+          "nous amoindririons",
+          "vous amoindririez",
+          "ils/elles amoindriraient"
+        ],
+        "subjonctif_present": [
+          "que j'amoindrisse",
+          "que tu amoindrisses",
+          "qu'il/elle amoindrisse",
+          "que nous amoindrissions",
+          "que vous amoindrissiez",
+          "qu'ils/elles amoindrissent"
+        ],
+        "pqp": [
+          "j'avais amoindri",
+          "tu avais amoindri",
+          "il/elle avait amoindri",
+          "nous avions amoindri",
+          "vous aviez amoindri",
+          "ils/elles avaient amoindri"
+        ],
+        "fut_ant": [
+          "j'aurai amoindri",
+          "tu auras amoindri",
+          "il/elle aura amoindri",
+          "nous aurons amoindri",
+          "vous aurez amoindri",
+          "ils/elles auront amoindri"
+        ],
+        "cond_pass": [
+          "j'aurais amoindri",
+          "tu aurais amoindri",
+          "il/elle aurait amoindri",
+          "nous aurions amoindri",
+          "vous auriez amoindri",
+          "ils/elles auraient amoindri"
+        ],
+        "subj_pass": [
+          "que j'aie amoindri",
+          "que tu aies amoindri",
+          "qu'il/elle ait amoindri",
+          "que nous ayons amoindri",
+          "que vous ayez amoindri",
+          "qu'ils/elles aient amoindri"
+        ],
+        "imperatif": [
+          "amoindris !",
+          "amoindrissons !",
+          "amoindrissez !"
+        ],
+        "part": [
+          "amoindrissant",
+          "amoindri"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "anéantir": {
+      "id": "fr:aneantir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "C2",
+      "definition": "Détruire complètement.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "j'anéantis",
+          "tu anéantis",
+          "il/elle anéantit",
+          "nous anéantissons",
+          "vous anéantissez",
+          "ils/elles anéantissent"
+        ],
+        "indicatif_imparfait": [
+          "j'anéantissais",
+          "tu anéantissais",
+          "il/elle anéantissait",
+          "nous anéantissions",
+          "vous anéantissiez",
+          "ils/elles anéantissaient"
+        ],
+        "pc": [
+          "j'ai anéanti",
+          "tu as anéanti",
+          "il/elle a anéanti",
+          "nous avons anéanti",
+          "vous avez anéanti",
+          "ils/elles ont anéanti"
+        ],
+        "indicatif_futur_simple": [
+          "j'anéantirai",
+          "tu anéantiras",
+          "il/elle anéantira",
+          "nous anéantirons",
+          "vous anéantirez",
+          "ils/elles anéantiront"
+        ],
+        "conditionnel_present": [
+          "j'anéantirais",
+          "tu anéantirais",
+          "il/elle anéantirait",
+          "nous anéantirions",
+          "vous anéantiriez",
+          "ils/elles anéantiraient"
+        ],
+        "subjonctif_present": [
+          "que j'anéantisse",
+          "que tu anéantisses",
+          "qu'il/elle anéantisse",
+          "que nous anéantissions",
+          "que vous anéantissiez",
+          "qu'ils/elles anéantissent"
+        ],
+        "pqp": [
+          "j'avais anéanti",
+          "tu avais anéanti",
+          "il/elle avait anéanti",
+          "nous avions anéanti",
+          "vous aviez anéanti",
+          "ils/elles avaient anéanti"
+        ],
+        "fut_ant": [
+          "j'aurai anéanti",
+          "tu auras anéanti",
+          "il/elle aura anéanti",
+          "nous aurons anéanti",
+          "vous aurez anéanti",
+          "ils/elles auront anéanti"
+        ],
+        "cond_pass": [
+          "j'aurais anéanti",
+          "tu aurais anéanti",
+          "il/elle aurait anéanti",
+          "nous aurions anéanti",
+          "vous auriez anéanti",
+          "ils/elles auraient anéanti"
+        ],
+        "subj_pass": [
+          "que j'aie anéanti",
+          "que tu aies anéanti",
+          "qu'il/elle ait anéanti",
+          "que nous ayons anéanti",
+          "que vous ayez anéanti",
+          "qu'ils/elles aient anéanti"
+        ],
+        "imperatif": [
+          "anéantis !",
+          "anéantissons !",
+          "anéantissez !"
+        ],
+        "part": [
+          "anéantissant",
+          "anéanti"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "investir": {
+      "id": "fr:investir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "A2",
+      "definition": "Placer de l'argent dans quelque chose en attendant un retour futur.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "j'investis",
+          "tu investis",
+          "il/elle investit",
+          "nous investissons",
+          "vous investissez",
+          "ils/elles investissent"
+        ],
+        "indicatif_imparfait": [
+          "j'investissais",
+          "tu investissais",
+          "il/elle investissait",
+          "nous investissions",
+          "vous investissiez",
+          "ils/elles investissaient"
+        ],
+        "pc": [
+          "j'ai investi",
+          "tu as investi",
+          "il/elle a investi",
+          "nous avons investi",
+          "vous avez investi",
+          "ils/elles ont investi"
+        ],
+        "indicatif_futur_simple": [
+          "j'investirai",
+          "tu investiras",
+          "il/elle investira",
+          "nous investirons",
+          "vous investirez",
+          "ils/elles investiront"
+        ],
+        "conditionnel_present": [
+          "j'investirais",
+          "tu investirais",
+          "il/elle investirait",
+          "nous investirions",
+          "vous investiriez",
+          "ils/elles investiraient"
+        ],
+        "subjonctif_present": [
+          "que j'investisse",
+          "que tu investisses",
+          "qu'il/elle investisse",
+          "que nous investissions",
+          "que vous investissiez",
+          "qu'ils/elles investissent"
+        ],
+        "pqp": [
+          "j'avais investi",
+          "tu avais investi",
+          "il/elle avait investi",
+          "nous avions investi",
+          "vous aviez investi",
+          "ils/elles avaient investi"
+        ],
+        "fut_ant": [
+          "j'aurai investi",
+          "tu auras investi",
+          "il/elle aura investi",
+          "nous aurons investi",
+          "vous aurez investi",
+          "ils/elles auront investi"
+        ],
+        "cond_pass": [
+          "j'aurais investi",
+          "tu aurais investi",
+          "il/elle aurait investi",
+          "nous aurions investi",
+          "vous auriez investi",
+          "ils/elles auraient investi"
+        ],
+        "subj_pass": [
+          "que j'aie investi",
+          "que tu aies investi",
+          "qu'il/elle ait investi",
+          "que nous ayons investi",
+          "que vous ayez investi",
+          "qu'ils/elles aient investi"
+        ],
+        "imperatif": [
+          "investis !",
+          "investissons !",
+          "investissez !"
+        ],
+        "part": [
+          "investissant",
+          "investi"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "fournir": {
+      "id": "fr:fournir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "A2",
+      "definition": "Donner ou apporter quelque chose à quelqu'un.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je fournis",
+          "tu fournis",
+          "il/elle fournit",
+          "nous fournissons",
+          "vous fournissez",
+          "ils/elles fournissent"
+        ],
+        "indicatif_imparfait": [
+          "je fournissais",
+          "tu fournissais",
+          "il/elle fournissait",
+          "nous fournissions",
+          "vous fournissiez",
+          "ils/elles fournissaient"
+        ],
+        "pc": [
+          "j'ai fourni",
+          "tu as fourni",
+          "il/elle a fourni",
+          "nous avons fourni",
+          "vous avez fourni",
+          "ils/elles ont fourni"
+        ],
+        "indicatif_futur_simple": [
+          "je fournirai",
+          "tu fourniras",
+          "il/elle fournira",
+          "nous fournirons",
+          "vous fournirez",
+          "ils/elles fourniront"
+        ],
+        "conditionnel_present": [
+          "je fournirais",
+          "tu fournirais",
+          "il/elle fournirait",
+          "nous fournirions",
+          "vous fourniriez",
+          "ils/elles fourniraient"
+        ],
+        "subjonctif_present": [
+          "que je fournisse",
+          "que tu fournisses",
+          "qu'il/elle fournisse",
+          "que nous fournissions",
+          "que vous fournissiez",
+          "qu'ils/elles fournissent"
+        ],
+        "pqp": [
+          "j'avais fourni",
+          "tu avais fourni",
+          "il/elle avait fourni",
+          "nous avions fourni",
+          "vous aviez fourni",
+          "ils/elles avaient fourni"
+        ],
+        "fut_ant": [
+          "j'aurai fourni",
+          "tu auras fourni",
+          "il/elle aura fourni",
+          "nous aurons fourni",
+          "vous aurez fourni",
+          "ils/elles auront fourni"
+        ],
+        "cond_pass": [
+          "j'aurais fourni",
+          "tu aurais fourni",
+          "il/elle aurait fourni",
+          "nous aurions fourni",
+          "vous auriez fourni",
+          "ils/elles auraient fourni"
+        ],
+        "subj_pass": [
+          "que j'aie fourni",
+          "que tu aies fourni",
+          "qu'il/elle ait fourni",
+          "que nous ayons fourni",
+          "que vous ayez fourni",
+          "qu'ils/elles aient fourni"
+        ],
+        "imperatif": [
+          "fournis !",
+          "fournissons !",
+          "fournissez !"
+        ],
+        "part": [
+          "fournissant",
+          "fourni"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "agir": {
+      "id": "fr:agir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "A2",
+      "definition": "Faire quelque chose.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "j'agis",
+          "tu agis",
+          "il/elle agit",
+          "nous agissons",
+          "vous agissez",
+          "ils/elles agissent"
+        ],
+        "indicatif_imparfait": [
+          "j'agissais",
+          "tu agissais",
+          "il/elle agissait",
+          "nous agissions",
+          "vous agissiez",
+          "ils/elles agissaient"
+        ],
+        "pc": [
+          "j'ai agi",
+          "tu as agi",
+          "il/elle a agi",
+          "nous avons agi",
+          "vous avez agi",
+          "ils/elles ont agi"
+        ],
+        "indicatif_futur_simple": [
+          "j'agirai",
+          "tu agiras",
+          "il/elle agira",
+          "nous agirons",
+          "vous agirez",
+          "ils/elles agiront"
+        ],
+        "conditionnel_present": [
+          "j'agirais",
+          "tu agirais",
+          "il/elle agirait",
+          "nous agirions",
+          "vous agiriez",
+          "ils/elles agiraient"
+        ],
+        "subjonctif_present": [
+          "que j'agisse",
+          "que tu agisses",
+          "qu'il/elle agisse",
+          "que nous agissions",
+          "que vous agissiez",
+          "qu'ils/elles agissent"
+        ],
+        "pqp": [
+          "j'avais agi",
+          "tu avais agi",
+          "il/elle avait agi",
+          "nous avions agi",
+          "vous aviez agi",
+          "ils/elles avaient agi"
+        ],
+        "fut_ant": [
+          "j'aurai agi",
+          "tu auras agi",
+          "il/elle aura agi",
+          "nous aurons agi",
+          "vous aurez agi",
+          "ils/elles auront agi"
+        ],
+        "cond_pass": [
+          "j'aurais agi",
+          "tu aurais agi",
+          "il/elle aurait agi",
+          "nous aurions agi",
+          "vous auriez agi",
+          "ils/elles auraient agi"
+        ],
+        "subj_pass": [
+          "que j'aie agi",
+          "que tu aies agi",
+          "qu'il/elle ait agi",
+          "que nous ayons agi",
+          "que vous ayez agi",
+          "qu'ils/elles aient agi"
+        ],
+        "imperatif": [
+          "agis !",
+          "agissons !",
+          "agissez !"
+        ],
+        "part": [
+          "agissant",
+          "agi"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "s'épanouir": {
+      "id": "fr:s-epanouir:verb",
+      "group": "2e groupe",
+      "auxiliary": "être",
+      "level": "B1",
+      "definition": "Atteindre un plein développement heureux.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je m'épanouis",
+          "tu t'épanouis",
+          "il/elle s'épanouit",
+          "nous nous épanouissons",
+          "vous vous épanouissez",
+          "ils/elles s'épanouissent"
+        ],
+        "indicatif_imparfait": [
+          "je m'épanouissais",
+          "tu t'épanouissais",
+          "il/elle s'épanouissait",
+          "nous nous épanouissions",
+          "vous vous épanouissiez",
+          "ils/elles s'épanouissaient"
+        ],
+        "pc": [
+          "je me suis épanoui",
+          "tu t'es épanoui",
+          "il/elle s'est épanoui",
+          "nous nous sommes épanouis",
+          "vous vous êtes épanouis",
+          "ils/elles se sont épanouis"
+        ],
+        "indicatif_futur_simple": [
+          "je m'épanouirai",
+          "tu t'épanouiras",
+          "il/elle s'épanouira",
+          "nous nous épanouirons",
+          "vous vous épanouirez",
+          "ils/elles s'épanouiront"
+        ],
+        "conditionnel_present": [
+          "je m'épanouirais",
+          "tu t'épanouirais",
+          "il/elle s'épanouirait",
+          "nous nous épanouirions",
+          "vous vous épanouiriez",
+          "ils/elles s'épanouiraient"
+        ],
+        "subjonctif_present": [
+          "que je m'épanouisse",
+          "que tu t'épanouisses",
+          "qu'il/elle s'épanouisse",
+          "que nous nous épanouissions",
+          "que vous vous épanouissiez",
+          "qu'ils/elles s'épanouissent"
+        ],
+        "pqp": [
+          "je m'étais épanoui",
+          "tu t'étais épanoui",
+          "il/elle s'était épanoui",
+          "nous nous étions épanouis",
+          "vous vous étiez épanouis",
+          "ils/elles s'étaient épanouis"
+        ],
+        "fut_ant": [
+          "je me serai épanoui",
+          "tu te seras épanoui",
+          "il/elle se sera épanoui",
+          "nous nous serons épanouis",
+          "vous vous serez épanouis",
+          "ils/elles se seront épanouis"
+        ],
+        "cond_pass": [
+          "je me serais épanoui",
+          "tu te serais épanoui",
+          "il/elle se serait épanoui",
+          "nous nous serions épanouis",
+          "vous vous seriez épanouis",
+          "ils/elles se seraient épanouis"
+        ],
+        "subj_pass": [
+          "que je me sois épanoui",
+          "que tu te sois épanoui",
+          "qu'il/elle se soit épanoui",
+          "que nous nous soyons épanouis",
+          "que vous vous soyez épanouis",
+          "qu'ils/elles se soient épanouis"
+        ],
+        "imperatif": [
+          "épanouis-toi !",
+          "épanouissons-nous !",
+          "épanouissez-vous !"
+        ],
+        "part": [
+          "s'épanouissant",
+          "épanoui"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "accomplir": {
+      "id": "fr:accomplir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B1",
+      "definition": "Faire une action jusqu’au bout.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "j'accomplis",
+          "tu accomplis",
+          "il/elle accomplit",
+          "nous accomplissons",
+          "vous accomplissez",
+          "ils/elles accomplissent"
+        ],
+        "indicatif_imparfait": [
+          "j'accomplissais",
+          "tu accomplissais",
+          "il/elle accomplissait",
+          "nous accomplissions",
+          "vous accomplissiez",
+          "ils/elles accomplissaient"
+        ],
+        "pc": [
+          "j'ai accompli",
+          "tu as accompli",
+          "il/elle a accompli",
+          "nous avons accompli",
+          "vous avez accompli",
+          "ils/elles ont accompli"
+        ],
+        "indicatif_futur_simple": [
+          "j'accomplirai",
+          "tu accompliras",
+          "il/elle accomplira",
+          "nous accomplirons",
+          "vous accomplirez",
+          "ils/elles accompliront"
+        ],
+        "conditionnel_present": [
+          "j'accomplirais",
+          "tu accomplirais",
+          "il/elle accomplirait",
+          "nous accomplirions",
+          "vous accompliriez",
+          "ils/elles accompliraient"
+        ],
+        "subjonctif_present": [
+          "que j'accomplisse",
+          "que tu accomplisses",
+          "qu'il/elle accomplisse",
+          "que nous accomplissions",
+          "que vous accomplissiez",
+          "qu'ils/elles accomplissent"
+        ],
+        "pqp": [
+          "j'avais accompli",
+          "tu avais accompli",
+          "il/elle avait accompli",
+          "nous avions accompli",
+          "vous aviez accompli",
+          "ils/elles avaient accompli"
+        ],
+        "fut_ant": [
+          "j'aurai accompli",
+          "tu auras accompli",
+          "il/elle aura accompli",
+          "nous aurons accompli",
+          "vous aurez accompli",
+          "ils/elles auront accompli"
+        ],
+        "cond_pass": [
+          "j'aurais accompli",
+          "tu aurais accompli",
+          "il/elle aurait accompli",
+          "nous aurions accompli",
+          "vous auriez accompli",
+          "ils/elles auraient accompli"
+        ],
+        "subj_pass": [
+          "que j'aie accompli",
+          "que tu aies accompli",
+          "qu'il/elle ait accompli",
+          "que nous ayons accompli",
+          "que vous ayez accompli",
+          "qu'ils/elles aient accompli"
+        ],
+        "imperatif": [
+          "accomplis !",
+          "accomplissons !",
+          "accomplissez !"
+        ],
+        "part": [
+          "accomplissant",
+          "accompli"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "établir": {
+      "id": "fr:etablir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B1",
+      "definition": "Créer ou mettre en place.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "j'établis",
+          "tu établis",
+          "il/elle établit",
+          "nous établissons",
+          "vous établissez",
+          "ils/elles établissent"
+        ],
+        "indicatif_imparfait": [
+          "j'établissais",
+          "tu établissais",
+          "il/elle établissait",
+          "nous établissions",
+          "vous établissiez",
+          "ils/elles établissaient"
+        ],
+        "pc": [
+          "j'ai établi",
+          "tu as établi",
+          "il/elle a établi",
+          "nous avons établi",
+          "vous avez établi",
+          "ils/elles ont établi"
+        ],
+        "indicatif_futur_simple": [
+          "j'établirai",
+          "tu établiras",
+          "il/elle établira",
+          "nous établirons",
+          "vous établirez",
+          "ils/elles établiront"
+        ],
+        "conditionnel_present": [
+          "j'établirais",
+          "tu établirais",
+          "il/elle établirait",
+          "nous établirions",
+          "vous établiriez",
+          "ils/elles établiraient"
+        ],
+        "subjonctif_present": [
+          "que j'établisse",
+          "que tu établisses",
+          "qu'il/elle établisse",
+          "que nous établissions",
+          "que vous établissiez",
+          "qu'ils/elles établissent"
+        ],
+        "pqp": [
+          "j'avais établi",
+          "tu avais établi",
+          "il/elle avait établi",
+          "nous avions établi",
+          "vous aviez établi",
+          "ils/elles avaient établi"
+        ],
+        "fut_ant": [
+          "j'aurai établi",
+          "tu auras établi",
+          "il/elle aura établi",
+          "nous aurons établi",
+          "vous aurez établi",
+          "ils/elles auront établi"
+        ],
+        "cond_pass": [
+          "j'aurais établi",
+          "tu aurais établi",
+          "il/elle aurait établi",
+          "nous aurions établi",
+          "vous auriez établi",
+          "ils/elles auraient établi"
+        ],
+        "subj_pass": [
+          "que j'aie établi",
+          "que tu aies établi",
+          "qu'il/elle ait établi",
+          "que nous ayons établi",
+          "que vous ayez établi",
+          "qu'ils/elles aient établi"
+        ],
+        "imperatif": [
+          "établis !",
+          "établissons !",
+          "établissez !"
+        ],
+        "part": [
+          "établissant",
+          "établi"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "trahir": {
+      "id": "fr:trahir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B1",
+      "definition": "Ne pas être fidèle à quelqu’un.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je trahis",
+          "tu trahis",
+          "il/elle trahit",
+          "nous trahissons",
+          "vous trahissez",
+          "ils/elles trahissent"
+        ],
+        "indicatif_imparfait": [
+          "je trahissais",
+          "tu trahissais",
+          "il/elle trahissait",
+          "nous trahissions",
+          "vous trahissiez",
+          "ils/elles trahissaient"
+        ],
+        "pc": [
+          "j'ai trahi",
+          "tu as trahi",
+          "il/elle a trahi",
+          "nous avons trahi",
+          "vous avez trahi",
+          "ils/elles ont trahi"
+        ],
+        "indicatif_futur_simple": [
+          "je trahirai",
+          "tu trahiras",
+          "il/elle trahira",
+          "nous trahirons",
+          "vous trahirez",
+          "ils/elles trahiront"
+        ],
+        "conditionnel_present": [
+          "je trahirais",
+          "tu trahirais",
+          "il/elle trahirait",
+          "nous trahirions",
+          "vous trahiriez",
+          "ils/elles trahiraient"
+        ],
+        "subjonctif_present": [
+          "que je trahisse",
+          "que tu trahisses",
+          "qu'il/elle trahisse",
+          "que nous trahissions",
+          "que vous trahissiez",
+          "qu'ils/elles trahissent"
+        ],
+        "pqp": [
+          "j'avais trahi",
+          "tu avais trahi",
+          "il/elle avait trahi",
+          "nous avions trahi",
+          "vous aviez trahi",
+          "ils/elles avaient trahi"
+        ],
+        "fut_ant": [
+          "j'aurai trahi",
+          "tu auras trahi",
+          "il/elle aura trahi",
+          "nous aurons trahi",
+          "vous aurez trahi",
+          "ils/elles auront trahi"
+        ],
+        "cond_pass": [
+          "j'aurais trahi",
+          "tu aurais trahi",
+          "il/elle aurait trahi",
+          "nous aurions trahi",
+          "vous auriez trahi",
+          "ils/elles auraient trahi"
+        ],
+        "subj_pass": [
+          "que j'aie trahi",
+          "que tu aies trahi",
+          "qu'il/elle ait trahi",
+          "que nous ayons trahi",
+          "que vous ayez trahi",
+          "qu'ils/elles aient trahi"
+        ],
+        "imperatif": [
+          "trahis !",
+          "trahissons !",
+          "trahissez !"
+        ],
+        "part": [
+          "trahissant",
+          "trahi"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "définir": {
+      "id": "fr:definir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B1",
+      "definition": "Expliquer le sens d’une chose.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je définis",
+          "tu définis",
+          "il/elle définit",
+          "nous définissons",
+          "vous définissez",
+          "ils/elles définissent"
+        ],
+        "indicatif_imparfait": [
+          "je définissais",
+          "tu définissais",
+          "il/elle définissait",
+          "nous définissions",
+          "vous définissiez",
+          "ils/elles définissaient"
+        ],
+        "pc": [
+          "j'ai défini",
+          "tu as défini",
+          "il/elle a défini",
+          "nous avons défini",
+          "vous avez défini",
+          "ils/elles ont défini"
+        ],
+        "indicatif_futur_simple": [
+          "je définirai",
+          "tu définiras",
+          "il/elle définira",
+          "nous définirons",
+          "vous définirez",
+          "ils/elles définiront"
+        ],
+        "conditionnel_present": [
+          "je définirais",
+          "tu définirais",
+          "il/elle définirait",
+          "nous définirions",
+          "vous définiriez",
+          "ils/elles définiraient"
+        ],
+        "subjonctif_present": [
+          "que je définisse",
+          "que tu définisses",
+          "qu'il/elle définisse",
+          "que nous définissions",
+          "que vous définissiez",
+          "qu'ils/elles définissent"
+        ],
+        "pqp": [
+          "j'avais défini",
+          "tu avais défini",
+          "il/elle avait défini",
+          "nous avions défini",
+          "vous aviez défini",
+          "ils/elles avaient défini"
+        ],
+        "fut_ant": [
+          "j'aurai défini",
+          "tu auras défini",
+          "il/elle aura défini",
+          "nous aurons défini",
+          "vous aurez défini",
+          "ils/elles auront défini"
+        ],
+        "cond_pass": [
+          "j'aurais défini",
+          "tu aurais défini",
+          "il/elle aurait défini",
+          "nous aurions défini",
+          "vous auriez défini",
+          "ils/elles auraient défini"
+        ],
+        "subj_pass": [
+          "que j'aie défini",
+          "que tu aies défini",
+          "qu'il/elle ait défini",
+          "que nous ayons défini",
+          "que vous ayez défini",
+          "qu'ils/elles aient défini"
+        ],
+        "imperatif": [
+          "définis !",
+          "définissons !",
+          "définissez !"
+        ],
+        "part": [
+          "définissant",
+          "défini"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "maigrir": {
+      "id": "fr:maigrir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B1",
+      "definition": "Devenir plus mince.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je maigris",
+          "tu maigris",
+          "il/elle maigrit",
+          "nous maigrissons",
+          "vous maigrissez",
+          "ils/elles maigrissent"
+        ],
+        "indicatif_imparfait": [
+          "je maigrissais",
+          "tu maigrissais",
+          "il/elle maigrissait",
+          "nous maigrissions",
+          "vous maigrissiez",
+          "ils/elles maigrissaient"
+        ],
+        "pc": [
+          "j'ai maigri",
+          "tu as maigri",
+          "il/elle a maigri",
+          "nous avons maigri",
+          "vous avez maigri",
+          "ils/elles ont maigri"
+        ],
+        "indicatif_futur_simple": [
+          "je maigrirai",
+          "tu maigriras",
+          "il/elle maigrira",
+          "nous maigrirons",
+          "vous maigrirez",
+          "ils/elles maigriront"
+        ],
+        "conditionnel_present": [
+          "je maigrirais",
+          "tu maigrirais",
+          "il/elle maigrirait",
+          "nous maigririons",
+          "vous maigririez",
+          "ils/elles maigriraient"
+        ],
+        "subjonctif_present": [
+          "que je maigrisse",
+          "que tu maigrisses",
+          "qu'il/elle maigrisse",
+          "que nous maigrissions",
+          "que vous maigrissiez",
+          "qu'ils/elles maigrissent"
+        ],
+        "pqp": [
+          "j'avais maigri",
+          "tu avais maigri",
+          "il/elle avait maigri",
+          "nous avions maigri",
+          "vous aviez maigri",
+          "ils/elles avaient maigri"
+        ],
+        "fut_ant": [
+          "j'aurai maigri",
+          "tu auras maigri",
+          "il/elle aura maigri",
+          "nous aurons maigri",
+          "vous aurez maigri",
+          "ils/elles auront maigri"
+        ],
+        "cond_pass": [
+          "j'aurais maigri",
+          "tu aurais maigri",
+          "il/elle aurait maigri",
+          "nous aurions maigri",
+          "vous auriez maigri",
+          "ils/elles auraient maigri"
+        ],
+        "subj_pass": [
+          "que j'aie maigri",
+          "que tu aies maigri",
+          "qu'il/elle ait maigri",
+          "que nous ayons maigri",
+          "que vous ayez maigri",
+          "qu'ils/elles aient maigri"
+        ],
+        "imperatif": [
+          "maigris !",
+          "maigrissons !",
+          "maigrissez !"
+        ],
+        "part": [
+          "maigrissant",
+          "maigri"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "garnir": {
+      "id": "fr:garnir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "B1",
+      "definition": "Mettre une chose sur une autre.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "je garnis",
+          "tu garnis",
+          "il/elle garnit",
+          "nous garnissons",
+          "vous garnissez",
+          "ils/elles garnissent"
+        ],
+        "indicatif_imparfait": [
+          "je garnissais",
+          "tu garnissais",
+          "il/elle garnissait",
+          "nous garnissions",
+          "vous garnissiez",
+          "ils/elles garnissaient"
+        ],
+        "pc": [
+          "j'ai garni",
+          "tu as garni",
+          "il/elle a garni",
+          "nous avons garni",
+          "vous avez garni",
+          "ils/elles ont garni"
+        ],
+        "indicatif_futur_simple": [
+          "je garnirai",
+          "tu garniras",
+          "il/elle garnira",
+          "nous garnirons",
+          "vous garnirez",
+          "ils/elles garniront"
+        ],
+        "conditionnel_present": [
+          "je garnirais",
+          "tu garnirais",
+          "il/elle garnirait",
+          "nous garnirions",
+          "vous garniriez",
+          "ils/elles garniraient"
+        ],
+        "subjonctif_present": [
+          "que je garnisse",
+          "que tu garnisses",
+          "qu'il/elle garnisse",
+          "que nous garnissions",
+          "que vous garnissiez",
+          "qu'ils/elles garnissent"
+        ],
+        "pqp": [
+          "j'avais garni",
+          "tu avais garni",
+          "il/elle avait garni",
+          "nous avions garni",
+          "vous aviez garni",
+          "ils/elles avaient garni"
+        ],
+        "fut_ant": [
+          "j'aurai garni",
+          "tu auras garni",
+          "il/elle aura garni",
+          "nous aurons garni",
+          "vous aurez garni",
+          "ils/elles auront garni"
+        ],
+        "cond_pass": [
+          "j'aurais garni",
+          "tu aurais garni",
+          "il/elle aurait garni",
+          "nous aurions garni",
+          "vous auriez garni",
+          "ils/elles auraient garni"
+        ],
+        "subj_pass": [
+          "que j'aie garni",
+          "que tu aies garni",
+          "qu'il/elle ait garni",
+          "que nous ayons garni",
+          "que vous ayez garni",
+          "qu'ils/elles aient garni"
+        ],
+        "imperatif": [
+          "garnis !",
+          "garnissons !",
+          "garnissez !"
+        ],
+        "part": [
+          "garnissant",
+          "garni"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
+    },
+    "agrandir": {
+      "id": "fr:agrandir:verb",
+      "group": "2e groupe",
+      "auxiliary": "avoir",
+      "level": "A2",
+      "definition": "Rendre plus grand.",
+      "antonyms": [],
+      "tenses": {
+        "indicatif_present": [
+          "j'agrandis",
+          "tu agrandis",
+          "il/elle agrandit",
+          "nous agrandissons",
+          "vous agrandissez",
+          "ils/elles agrandissent"
+        ],
+        "indicatif_imparfait": [
+          "j'agrandissais",
+          "tu agrandissais",
+          "il/elle agrandissait",
+          "nous agrandissions",
+          "vous agrandissiez",
+          "ils/elles agrandissaient"
+        ],
+        "pc": [
+          "j'ai agrandi",
+          "tu as agrandi",
+          "il/elle a agrandi",
+          "nous avons agrandi",
+          "vous avez agrandi",
+          "ils/elles ont agrandi"
+        ],
+        "indicatif_futur_simple": [
+          "j'agrandirai",
+          "tu agrandiras",
+          "il/elle agrandira",
+          "nous agrandirons",
+          "vous agrandirez",
+          "ils/elles agrandiront"
+        ],
+        "conditionnel_present": [
+          "j'agrandirais",
+          "tu agrandirais",
+          "il/elle agrandirait",
+          "nous agrandirions",
+          "vous agrandiriez",
+          "ils/elles agrandiraient"
+        ],
+        "subjonctif_present": [
+          "que j'agrandisse",
+          "que tu agrandisses",
+          "qu'il/elle agrandisse",
+          "que nous agrandissions",
+          "que vous agrandissiez",
+          "qu'ils/elles agrandissent"
+        ],
+        "pqp": [
+          "j'avais agrandi",
+          "tu avais agrandi",
+          "il/elle avait agrandi",
+          "nous avions agrandi",
+          "vous aviez agrandi",
+          "ils/elles avaient agrandi"
+        ],
+        "fut_ant": [
+          "j'aurai agrandi",
+          "tu auras agrandi",
+          "il/elle aura agrandi",
+          "nous aurons agrandi",
+          "vous aurez agrandi",
+          "ils/elles auront agrandi"
+        ],
+        "cond_pass": [
+          "j'aurais agrandi",
+          "tu aurais agrandi",
+          "il/elle aurait agrandi",
+          "nous aurions agrandi",
+          "vous auriez agrandi",
+          "ils/elles auraient agrandi"
+        ],
+        "subj_pass": [
+          "que j'aie agrandi",
+          "que tu aies agrandi",
+          "qu'il/elle ait agrandi",
+          "que nous ayons agrandi",
+          "que vous ayez agrandi",
+          "qu'ils/elles aient agrandi"
+        ],
+        "imperatif": [
+          "agrandis !",
+          "agrandissons !",
+          "agrandissez !"
+        ],
+        "part": [
+          "agrandissant",
+          "agrandi"
+        ]
+      },
+      "irregular": false,
+      "group_id": "2",
+      "group_label": "2e groupe"
     }
   }
 }
