@@ -1,4 +1,31 @@
 {
+  "dubitare di": {
+    "word_type": "verb",
+    "prepositions": [
+      "di"
+    ],
+    "pronominal": false,
+    "pattern": "dubitare + di + [qualcosa/qualcuno] / che + congiuntivo",
+    "level": "A2",
+    "definition": "Non essere sicuro della verità o della riuscita di qualcosa; sospettare.",
+    "grammar_rule": "Richiede « di » davanti a un nome, un pronome o un infinito (dubitare di qualcuno, di riuscire); con una proposizione si usa « che » + congiuntivo (dubito che venga).",
+    "related_forms": "⚡ Verbo: 'dubitare di' ➜ Nome correlato: 'dubbio su' / Aggettivo correlato: 'sospettoso di'",
+    "examples": [
+      "Dubito delle sue intenzioni.",
+      "Dubito di riuscire a finire in tempo.",
+      "Dubito che venga domani."
+    ],
+    "common_mistake": "❌ Dubito a la sua onestà. ➜ ✅ Dubito della sua onestà.",
+    "synonyms": [
+      "diffidare di"
+    ],
+    "antonyms": [
+      "credere a",
+      "fidarsi di"
+    ],
+    "vocabulary_id": "it:dubitare:verb",
+    "transcription": "/du.biˈtaː.re/"
+  },
   "pensare a": {
     "word_type": "verb",
     "prepositions": [
@@ -22,7 +49,9 @@
     "antonyms": [
       "dimenticare",
       "scordarsi di"
-    ]
+    ],
+    "vocabulary_id": "it:pensare:verb",
+    "transcription": "/penˈsaː.re/"
   },
   "pensare di": {
     "word_type": "verb",
@@ -46,7 +75,9 @@
     ],
     "antonyms": [
       "esitare a"
-    ]
+    ],
+    "vocabulary_id": "it:pensare:verb",
+    "transcription": "/penˈsaː.re/"
   },
   "parlare a": {
     "word_type": "verb",
@@ -70,7 +101,9 @@
     ],
     "antonyms": [
       "tacere"
-    ]
+    ],
+    "vocabulary_id": "it:parlare:verb",
+    "transcription": "/parˈlaː.re/"
   },
   "parlare di": {
     "word_type": "verb",
@@ -81,7 +114,7 @@
     "pattern": "parlare + di + [argomento/persona]",
     "level": "A1",
     "definition": "Trattare o discutere un determinato argomento o persona.",
-    "grammar_rule": "Richiede la preposizione « di » con relative preposizioni articolate per specificare il tema trattato (parlare del viaggio, di politica).",
+    "grammar_rule": "Richiede la preposizione « di » con relative preposizioni articolate per specificare il tema trattato (parlare del viaggio, di politica). Attenzione: il nome 'discorso' regge soprattutto « su » (discorso su un tema).",
     "related_forms": "⚡ Verbo: 'parlare di' ➜ Nome correlato: 'discorso su' / Aggettivo correlato: 'esperto di'",
     "examples": [
       "Stiamo parlando delle nostre prossime vacanze.",
@@ -94,7 +127,9 @@
     ],
     "antonyms": [
       "tacere su"
-    ]
+    ],
+    "vocabulary_id": "it:parlare:verb",
+    "transcription": "/parˈlaː.re/"
   },
   "andare a": {
     "word_type": "verb",
@@ -119,7 +154,9 @@
     "antonyms": [
       "tornare da",
       "venire da"
-    ]
+    ],
+    "vocabulary_id": "it:andare:verb",
+    "transcription": "/anˈdaː.re/"
   },
   "venire da": {
     "word_type": "verb",
@@ -144,7 +181,9 @@
     "antonyms": [
       "andare a",
       "partire per"
-    ]
+    ],
+    "vocabulary_id": "it:venire:verb",
+    "transcription": "/veˈniː.re/"
   },
   "arrivare a": {
     "word_type": "verb",
@@ -169,7 +208,9 @@
     "antonyms": [
       "partire da",
       "uscire da"
-    ]
+    ],
+    "vocabulary_id": "it:arrivare:verb",
+    "transcription": "/ar.riˈvaː.re/"
   },
   "partire per": {
     "word_type": "verb",
@@ -194,7 +235,9 @@
     "antonyms": [
       "arrivare a",
       "tornare a"
-    ]
+    ],
+    "vocabulary_id": "it:partire:verb",
+    "transcription": "/parˈtiː.re/"
   },
   "tornare a": {
     "word_type": "verb",
@@ -219,7 +262,9 @@
     "antonyms": [
       "partire per",
       "uscire da"
-    ]
+    ],
+    "vocabulary_id": "it:tornare:verb",
+    "transcription": "/torˈna.re/"
   },
   "uscire da": {
     "word_type": "verb",
@@ -243,7 +288,9 @@
     ],
     "antonyms": [
       "entrare in"
-    ]
+    ],
+    "vocabulary_id": "it:uscire:verb",
+    "transcription": "/uˈʃiː.re/"
   },
   "entrare in": {
     "word_type": "verb",
@@ -267,18 +314,21 @@
     ],
     "antonyms": [
       "uscire da"
-    ]
+    ],
+    "vocabulary_id": "it:entrare:verb",
+    "transcription": "/enˈtraː.re/"
   },
   "abitare a": {
     "word_type": "verb",
     "prepositions": [
-      "a"
+      "a",
+      "in"
     ],
     "pronominal": false,
     "pattern": "abitare + a/in + [città/paese]",
     "level": "A1",
     "definition": "Avere la propria residenza o domicilio in un luogo.",
-    "grammar_rule": "Usa « a » per città e paesi piccoli (abitare a Roma, a Capri) e « in » per nazioni o regioni (abitare in Italia).",
+    "grammar_rule": "Usa « a » per città e paesi piccoli (abitare a Roma, a Capri) e « in » per nazioni o regioni (abitare in Italia). Attenzione: il nome 'città' regge « di » solo per specificare il nome proprio (la città di Roma).",
     "related_forms": "⚡ Verbo: 'abitare a' ➜ Nome correlato: 'città di' / Aggettivo correlato: 'vicino a'",
     "examples": [
       "Abitiamo a Torino da più di cinque anni.",
@@ -291,12 +341,15 @@
     ],
     "antonyms": [
       "traslocare da"
-    ]
+    ],
+    "vocabulary_id": "it:abitare:verb",
+    "transcription": "/abiˈta.re/"
   },
   "vivere in": {
     "word_type": "verb",
     "prepositions": [
-      "in"
+      "in",
+      "a"
     ],
     "pronominal": false,
     "pattern": "vivere + in/a + [paese/città]",
@@ -315,7 +368,9 @@
     ],
     "antonyms": [
       "emigrare da"
-    ]
+    ],
+    "vocabulary_id": "it:vivere:verb",
+    "transcription": "/ˈviː.ve.re/"
   },
   "cominciare a": {
     "word_type": "verb",
@@ -340,7 +395,9 @@
     "antonyms": [
       "finire di",
       "smettere di"
-    ]
+    ],
+    "vocabulary_id": "it:cominciare:verb",
+    "transcription": "/ko.minˈtʃa.re/"
   },
   "iniziare a": {
     "word_type": "verb",
@@ -365,7 +422,9 @@
     "antonyms": [
       "terminare di",
       "concludere"
-    ]
+    ],
+    "vocabulary_id": "it:iniziare:verb",
+    "transcription": "/i.nitˈtsjaː.re/"
   },
   "finire di": {
     "word_type": "verb",
@@ -390,7 +449,9 @@
     "antonyms": [
       "cominciare a",
       "iniziare a"
-    ]
+    ],
+    "vocabulary_id": "it:finire:verb",
+    "transcription": "/fiˈniː.re/"
   },
   "terminare di": {
     "word_type": "verb",
@@ -438,7 +499,9 @@
     ],
     "antonyms": [
       "rinunciare a"
-    ]
+    ],
+    "vocabulary_id": "it:provare:verb",
+    "transcription": "/proˈvaː.re/"
   },
   "tentare di": {
     "word_type": "verb",
@@ -487,7 +550,9 @@
     ],
     "antonyms": [
       "ostacolare in"
-    ]
+    ],
+    "vocabulary_id": "it:aiutare:verb",
+    "transcription": "/a.juˈtaː.re/"
   },
   "invitare a": {
     "word_type": "verb",
@@ -511,17 +576,20 @@
     ],
     "antonyms": [
       "escludere da"
-    ]
+    ],
+    "vocabulary_id": "it:invitare:verb",
+    "transcription": "/in.viˈtaː.re/"
   },
   "chiedere di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "a"
     ],
     "pronominal": false,
     "pattern": "chiedere + a + [persona] + di + [infinito]",
     "level": "A1",
-    "definition": "Sollicitare qualcuno di compiere un'azione.",
+    "definition": "Sollecitare qualcuno a compiere un'azione.",
     "grammar_rule": "Si usa « a » per la persona e « di » per introdurre l'azione richiesta all'infinito (chiedere a Marco di venire).",
     "related_forms": "⚡ Verbo: 'chiedere di' ➜ Nome correlato: 'richiesta di' / Aggettivo correlato: 'curioso di'",
     "examples": [
@@ -535,12 +603,15 @@
     ],
     "antonyms": [
       "ordinare di"
-    ]
+    ],
+    "vocabulary_id": "it:chiedere:verb",
+    "transcription": "/ˈkjen.de.re/"
   },
   "domandare di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "a"
     ],
     "pronominal": false,
     "pattern": "domandare + a + [persona] + di + [infinito]",
@@ -559,7 +630,9 @@
     ],
     "antonyms": [
       "rispondere a"
-    ]
+    ],
+    "vocabulary_id": "it:domandare:verb",
+    "transcription": "/do.manˈda.re/"
   },
   "rispondere a": {
     "word_type": "verb",
@@ -584,7 +657,9 @@
     "antonyms": [
       "domandare a",
       "chiedere a"
-    ]
+    ],
+    "vocabulary_id": "it:rispondere-a:phrase",
+    "transcription": "/risˈpon.de.re/"
   },
   "cercare di": {
     "word_type": "verb",
@@ -608,7 +683,9 @@
     ],
     "antonyms": [
       "desistere da"
-    ]
+    ],
+    "vocabulary_id": "it:cercare-di:phrase",
+    "transcription": "/tʃerˈkare/"
   },
   "guardare": {
     "word_type": "verb",
@@ -633,7 +710,9 @@
     "antonyms": [
       "ignorare",
       "distogliere lo sguardo"
-    ]
+    ],
+    "vocabulary_id": "it:guardare:verb",
+    "transcription": "/gwarˈdaː.re/"
   },
   "ascoltare": {
     "word_type": "verb",
@@ -658,7 +737,9 @@
     "antonyms": [
       "disattendere",
       "ignorare"
-    ]
+    ],
+    "vocabulary_id": "it:ascoltare:verb",
+    "transcription": "/as.kolˈtaː.re/"
   },
   "aspettare": {
     "word_type": "verb",
@@ -683,7 +764,9 @@
     "antonyms": [
       "partire",
       "andarsene"
-    ]
+    ],
+    "vocabulary_id": "it:aspettare:verb",
+    "transcription": "/as.petˈtaː.re/"
   },
   "pagare": {
     "word_type": "verb",
@@ -708,7 +791,9 @@
     "antonyms": [
       "incassare",
       "riscuotere"
-    ]
+    ],
+    "vocabulary_id": "it:pagare:verb",
+    "transcription": "/paˈɡaː.re/"
   },
   "cercare": {
     "word_type": "verb",
@@ -733,7 +818,9 @@
     "antonyms": [
       "trovare",
       "perdere"
-    ]
+    ],
+    "vocabulary_id": "it:cercare:verb",
+    "transcription": "/tʃerˈkaː.re/"
   },
   "amare": {
     "word_type": "verb",
@@ -758,12 +845,15 @@
     "antonyms": [
       "odiare",
       "detestare"
-    ]
+    ],
+    "vocabulary_id": "it:amare:verb",
+    "transcription": "/aˈmaː.re/"
   },
   "preferire": {
     "word_type": "verb",
     "prepositions": [
-      "none"
+      "none",
+      "a"
     ],
     "pronominal": false,
     "pattern": "preferire + [cosa] + a + [altra cosa]",
@@ -783,7 +873,9 @@
     "antonyms": [
       "scartare",
       "rifiutare"
-    ]
+    ],
+    "vocabulary_id": "it:preferire:verb",
+    "transcription": "/pre.feˈri.re/"
   },
   "volere": {
     "word_type": "verb",
@@ -808,7 +900,9 @@
     "antonyms": [
       "rifiutare",
       "respingere"
-    ]
+    ],
+    "vocabulary_id": "it:volere:verb",
+    "transcription": "/voˈleː.re/"
   },
   "potere": {
     "word_type": "verb",
@@ -832,7 +926,9 @@
     ],
     "antonyms": [
       "essere impossibilitato a"
-    ]
+    ],
+    "vocabulary_id": "it:potere:verb",
+    "transcription": "/poˈteː.re/"
   },
   "dovere": {
     "word_type": "verb",
@@ -856,7 +952,9 @@
     ],
     "antonyms": [
       "essere esente da"
-    ]
+    ],
+    "vocabulary_id": "it:dovere:verb",
+    "transcription": "/doˈvere/"
   },
   "sapere": {
     "word_type": "verb",
@@ -881,7 +979,9 @@
     "antonyms": [
       "ignorare",
       "essere inesperto di"
-    ]
+    ],
+    "vocabulary_id": "it:sapere:verb",
+    "transcription": "/saˈpeː.re/"
   },
   "chiamare": {
     "word_type": "verb",
@@ -905,7 +1005,9 @@
     ],
     "antonyms": [
       "congedare"
-    ]
+    ],
+    "vocabulary_id": "it:chiamare:verb",
+    "transcription": "/kjaˈmaː.re/"
   },
   "conoscere": {
     "word_type": "verb",
@@ -929,21 +1031,25 @@
     ],
     "antonyms": [
       "ignorare"
-    ]
+    ],
+    "vocabulary_id": "it:conoscere:verb",
+    "transcription": "/koˈnoʃʃere/"
   },
   "comprare": {
     "word_type": "verb",
     "prepositions": [
-      "none"
+      "none",
+      "a",
+      "da"
     ],
     "pronominal": false,
     "pattern": "comprare + [oggetto] + a/da + [persona]",
     "level": "A1",
     "definition": "Acquistare un bene versandone il prezzo.",
-    "grammar_rule": "L'oggetto acquistato è transitivo diretto (comprare il pane). La persona da cui si compra richiede « da » o « a ».",
+    "grammar_rule": "L'oggetto acquistato è transitivo diretto (comprare il pane). La persona a cui si compra qualcosa richiede « a » (comprare un regalo a Marco); la persona da cui si compra richiede « da » (comprare il pane dal fornaio).",
     "related_forms": "⚡ Verbo: 'comprare' ➜ Nome correlato: 'regalo per' / Aggettivo correlato: 'soddisfatto di'",
     "examples": [
-      "Ho comprato un regalo per il compleanno di mia madre.",
+      "Ho comprato un regalo a mia madre per il compleanno.",
       "Compriamo il pane dal fornaio del quartiere."
     ],
     "common_mistake": "❌ Compro per un vestito nuovo. ➜ ✅ Compro un vestito nuovo.",
@@ -954,7 +1060,9 @@
     "antonyms": [
       "vendere",
       "cedere"
-    ]
+    ],
+    "vocabulary_id": "it:comprare:verb",
+    "transcription": "/komˈpraː.re/"
   },
   "scrivere a": {
     "word_type": "verb",
@@ -978,7 +1086,9 @@
     ],
     "antonyms": [
       "tacere"
-    ]
+    ],
+    "vocabulary_id": "it:scrivere:verb",
+    "transcription": "/ˈskriː.ve.re/"
   },
   "decidere di": {
     "word_type": "verb",
@@ -1003,7 +1113,9 @@
     "antonyms": [
       "esitare a",
       "tentennare"
-    ]
+    ],
+    "vocabulary_id": "it:decidere:verb",
+    "transcription": "/deˈtʃiː.de.re/"
   },
   "sperare di": {
     "word_type": "verb",
@@ -1027,7 +1139,9 @@
     ],
     "antonyms": [
       "disperare di"
-    ]
+    ],
+    "vocabulary_id": "it:sperare:verb",
+    "transcription": "/speˈraː.re/"
   },
   "smettere di": {
     "word_type": "verb",
@@ -1037,11 +1151,11 @@
     "pronominal": false,
     "pattern": "smettere + di + [infinito]",
     "level": "A2",
-    "definition": "Interrompere o cesser una determinata attività.",
-    "grammar_rule": "Richiede la preposizione « di » prima di un verbo all'infinito (smettere di fumer, di urlare).",
+    "definition": "Interrompere o cessare una determinata attività.",
+    "grammar_rule": "Richiede la preposizione « di » prima di un verbo all'infinito (smettere di fumare, di urlare).",
     "related_forms": "⚡ Verbo: 'smettere di' ➜ Nome correlato: 'pausa da' / Aggettivo correlato: 'stanco di'",
     "examples": [
-      "Ha smesso di fumo l'anno scorso per salute.",
+      "Ha smesso di fumare l'anno scorso per motivi di salute.",
       "Smetti di fare rumore, sto studiando!"
     ],
     "common_mistake": "❌ Smetto a lavorare alle cinque. ➜ ✅ Smetto di lavorare alle cinque.",
@@ -1052,7 +1166,9 @@
     "antonyms": [
       "cominciare a",
       "continuare a"
-    ]
+    ],
+    "vocabulary_id": "it:smettere:verb",
+    "transcription": "/ˈzmettere/"
   },
   "dimenticare di": {
     "word_type": "verb",
@@ -1076,7 +1192,9 @@
     ],
     "antonyms": [
       "ricordarsi di"
-    ]
+    ],
+    "vocabulary_id": "it:dimenticare:verb",
+    "transcription": "/di.men.tiˈkaː.re/"
   },
   "ricordarsi di": {
     "word_type": "verb",
@@ -1087,7 +1205,7 @@
     "pattern": "ricordarsi + di + [persona/cosa/infinito]",
     "level": "A1",
     "definition": "Rievocare nella memoria qualcuno o qualcosa.",
-    "grammar_rule": "Verbo pronominal che richiede sempre la preposizione « di » con relative articolazioni (ricordarsi del compleanno, di fare).",
+    "grammar_rule": "Verbo pronominale che richiede sempre la preposizione « di » con relative articolazioni (ricordarsi del compleanno, di fare).",
     "related_forms": "⚡ Verbo: 'ricordarsi di' ➜ Nome correlato: 'ricordo di' / Aggettivo correlato: 'attento a'",
     "examples": [
       "Ti ricordi di quel viaggio in Sicilia?",
@@ -1101,7 +1219,9 @@
     "antonyms": [
       "dimenticarsi di",
       "scordarsi di"
-    ]
+    ],
+    "vocabulary_id": "it:ricordarsi:verb",
+    "transcription": "/rikoˈrdar.si/"
   },
   "innamorarsi di": {
     "word_type": "verb",
@@ -1149,18 +1269,21 @@
     ],
     "antonyms": [
       "essere indipendente da"
-    ]
+    ],
+    "vocabulary_id": "it:dipendere-da:phrase",
+    "transcription": "/diˈpɛndere/"
   },
   "interessarsi a": {
     "word_type": "verb",
     "prepositions": [
-      "a"
+      "a",
+      "di"
     ],
     "pronominal": true,
     "pattern": "interessarsi + a/di + [materia/argomento]",
     "level": "A2",
     "definition": "Rivolgere l'attenzione e la curiosità verso un settore.",
-    "grammar_rule": "Verbo pronominale che richiede la preposizione « a » o « di » con relative articolazioni (interessarsi alla storia, di politica).",
+    "grammar_rule": "Verbo pronominale che richiede la preposizione « a » o « di » con relative articolazioni (interessarsi alla storia, di politica). Attenzione: il nome 'interesse' regge soprattutto « per » (interesse per la musica).",
     "related_forms": "⚡ Verbo: 'interessarsi a' ➜ Nome correlato: 'interesse per' / Aggettivo correlato: 'interessato a'",
     "examples": [
       "Mio figlio si interessa molto alla scienza.",
@@ -1183,7 +1306,7 @@
     "pronominal": true,
     "pattern": "abituarsi + a + [situazione/infinito]",
     "level": "A2",
-    "definition": "Contractare la consuetudine a un nuovo stile di vita.",
+    "definition": "Contrarre la consuetudine a un nuovo stile di vita.",
     "grammar_rule": "Verbo pronominale che richiede sempre la preposizione « a » con relative articolazioni (abituarsi al freddo, a svegliarsi presto).",
     "related_forms": "⚡ Verbo: 'abituarsi a' ➜ Nome correlato: 'abitudine a' / Aggettivo correlato: 'abituato a'",
     "examples": [
@@ -1197,7 +1320,9 @@
     ],
     "antonyms": [
       "disabituarsi da"
-    ]
+    ],
+    "vocabulary_id": "it:abituarsi-a:phrase",
+    "transcription": "/a.bi.tuˈar.si/"
   },
   "credere a": {
     "word_type": "verb",
@@ -1208,7 +1333,7 @@
     "pattern": "credere + a + [persona/notizia]",
     "level": "A2",
     "definition": "Ritenere vera la parola di qualcuno o una notizia.",
-    "grammar_rule": "Si usa « a » per indicare la fiducia nella verità di un fatto o persona (credere a Marco, alla storia).",
+    "grammar_rule": "Si usa « a » per indicare la fiducia nella verità di un fatto o persona (credere a Marco, alla storia). Attenzione: il nome 'fiducia' regge « in » (fiducia in qualcuno).",
     "related_forms": "⚡ Verbo: 'credere a' ➜ Nome correlato: 'fiducia in' / Aggettivo correlato: 'fiducioso in'",
     "examples": [
       "Non credo a una sola parola di quello che dice.",
@@ -1222,7 +1347,9 @@
     "antonyms": [
       "dubitare di",
       "diffidare di"
-    ]
+    ],
+    "vocabulary_id": "it:credere:verb",
+    "transcription": "/ˈkreː.de.re/"
   },
   "credere in": {
     "word_type": "verb",
@@ -1246,7 +1373,9 @@
     ],
     "antonyms": [
       "sfiduciare"
-    ]
+    ],
+    "vocabulary_id": "it:credere:verb",
+    "transcription": "/ˈkreː.de.re/"
   },
   "fidarsi di": {
     "word_type": "verb",
@@ -1257,7 +1386,7 @@
     "pattern": "fidarsi + di + [persona/consiglio]",
     "level": "A2",
     "definition": "Riporre piena fiducia e stima in qualcuno.",
-    "grammar_rule": "Verbo pronominale che richiede la preposizione « di » con relative articolazioni (fidarsi degli amici, del medico).",
+    "grammar_rule": "Verbo pronominale che richiede la preposizione « di » con relative articolazioni (fidarsi degli amici, del medico). Attenzione: il nome 'fiducia' regge « in » (fiducia in qualcuno), non « di ».",
     "related_forms": "⚡ Verbo: 'fidarsi di' ➜ Nome correlato: 'fiducia in' / Aggettivo correlato: 'fiducioso in'",
     "examples": [
       "Mi fido ciecamente del mio migliore amico.",
@@ -1271,7 +1400,9 @@
     "antonyms": [
       "diffidare di",
       "dubitare di"
-    ]
+    ],
+    "vocabulary_id": "it:fidarsi-di:idiom",
+    "transcription": "/fiˈdarsi/"
   },
   "diffidare di": {
     "word_type": "verb",
@@ -1306,7 +1437,7 @@
     "pronominal": true,
     "pattern": "pentirsi + di + [errore/azione]",
     "level": "A2",
-    "definition": "Ressentire rammarico e dolore per un'azione compiuta.",
+    "definition": "Risentire rammarico e dolore per un'azione compiuta.",
     "grammar_rule": "Verbo pronominale che richiede sempre la preposizione « di » (pentirsi della scelta, di aver mentito).",
     "related_forms": "⚡ Verbo: 'pentirsi di' ➜ Nome correlato: 'rammarico per' / Aggettivo correlato: 'colpevole di'",
     "examples": [
@@ -1370,12 +1501,15 @@
     "antonyms": [
       "rifiutare",
       "opporsi a"
-    ]
+    ],
+    "vocabulary_id": "it:acconsentire:verb",
+    "transcription": "/akkonsenˈtire/"
   },
   "permettere di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "a"
     ],
     "pronominal": false,
     "pattern": "permettere + a + [persona] + di + [infinito]",
@@ -1395,12 +1529,15 @@
     "antonyms": [
       "proibire di",
       "vietare di"
-    ]
+    ],
+    "vocabulary_id": "it:permettere:verb",
+    "transcription": "/perˈmet.te.re/"
   },
   "proibire di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "a"
     ],
     "pronominal": false,
     "pattern": "proibire + a + [persona] + di + [infinito]",
@@ -1420,12 +1557,15 @@
     "antonyms": [
       "permettere di",
       "autorizzare a"
-    ]
+    ],
+    "vocabulary_id": "it:proibire:verb",
+    "transcription": "/pro.iˈbiː.re/"
   },
   "vietare di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "a"
     ],
     "pronominal": false,
     "pattern": "vietare + a + [persona] + di + [infinito]",
@@ -1450,7 +1590,8 @@
   "ordinare di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "a"
     ],
     "pronominal": false,
     "pattern": "ordinare + a + [persona] + di + [infinito]",
@@ -1470,12 +1611,15 @@
     "antonyms": [
       "pregare di",
       "chiedere di"
-    ]
+    ],
+    "vocabulary_id": "it:ordinare:verb",
+    "transcription": "/or.diˈna.re/"
   },
   "consigliare di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "a"
     ],
     "pronominal": false,
     "pattern": "consigliare + a + [persona] + di + [infinito]",
@@ -1494,12 +1638,15 @@
     ],
     "antonyms": [
       "sconsigliare di"
-    ]
+    ],
+    "vocabulary_id": "it:consigliare:verb",
+    "transcription": "/kon.siʎˈʎa.re/"
   },
   "suggerire di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "a"
     ],
     "pronominal": false,
     "pattern": "suggerire + a + [persona] + di + [infinito]",
@@ -1518,12 +1665,15 @@
     ],
     "antonyms": [
       "sconsigliare di"
-    ]
+    ],
+    "vocabulary_id": "it:suggerire:verb",
+    "transcription": "/sud.dʒeˈriː.re/"
   },
   "raccomandare di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "a"
     ],
     "pronominal": false,
     "pattern": "raccomandare + a + [persona] + di + [infinito]",
@@ -1542,7 +1692,9 @@
     ],
     "antonyms": [
       "sconsigliare di"
-    ]
+    ],
+    "vocabulary_id": "it:raccomandare:verb",
+    "transcription": "/rak.ko.manˈdaː.re/"
   },
   "servire a": {
     "word_type": "verb",
@@ -1566,7 +1718,9 @@
     ],
     "antonyms": [
       "essere inutile a"
-    ]
+    ],
+    "vocabulary_id": "it:servire:verb",
+    "transcription": "/serˈvire/"
   },
   "servirsi di": {
     "word_type": "verb",
@@ -1616,7 +1770,9 @@
     "antonyms": [
       "sprecare",
       "lasciarsi sfuggire"
-    ]
+    ],
+    "vocabulary_id": "it:approfittare-di:phrase",
+    "transcription": "/ap.pro.fitˈtaː.re/"
   },
   "meravigliarsi di": {
     "word_type": "verb",
@@ -1690,7 +1846,9 @@
     "antonyms": [
       "compiacersi di",
       "soddisfarsi di"
-    ]
+    ],
+    "vocabulary_id": "it:lamentarsi-di:idiom",
+    "transcription": "/la.menˈtar.si/"
   },
   "occuparsi di": {
     "word_type": "verb",
@@ -1725,7 +1883,7 @@
     "pronominal": true,
     "pattern": "preoccuparsi + di + [infinito/fatto]",
     "level": "A2",
-    "definition": "Prendere a cuore di fare qualcosa per tempo.",
+    "definition": "Occuparsi con sollecitudine di un compito o di una scadenza.",
     "grammar_rule": "Si usa « di » prima di un verbo all'infinito (preoccuparsi di prenotare, di informare).",
     "related_forms": "⚡ Verbo: 'preoccuparsi di' ➜ Nome correlato: 'preoccupazione per' / Aggettivo correlato: 'preoccupato per'",
     "examples": [
@@ -1740,7 +1898,9 @@
     "antonyms": [
       "fregarsene di",
       "trascurare"
-    ]
+    ],
+    "vocabulary_id": "it:preoccuparsi-di:idiom",
+    "transcription": "/pre.ok.kuˈpar.si/"
   },
   "preoccuparsi per": {
     "word_type": "verb",
@@ -1764,7 +1924,9 @@
     ],
     "antonyms": [
       "tranquillizzarsi per"
-    ]
+    ],
+    "vocabulary_id": "it:preoccuparsi:verb",
+    "transcription": "/pre.ok.kuˈpar.si/"
   },
   "sognare di": {
     "word_type": "verb",
@@ -1788,31 +1950,9 @@
     ],
     "antonyms": [
       "temere di"
-    ]
-  },
-  "sognare con": {
-    "word_type": "verb",
-    "prepositions": [
-      "con"
     ],
-    "pronominal": false,
-    "pattern": "sognare + con + [persona/fantasia]",
-    "level": "A2",
-    "definition": "Vedere in sogno una persona o fantasticare insieme.",
-    "grammar_rule": "Si usa « con » per indicare la comparsa in sogno di qualcuno o nell'uso poetico.",
-    "related_forms": "⚡ Verbo: 'sognare con' ➜ Nome correlato: 'sogno di' / Aggettivo correlato: 'innamorato di'",
-    "examples": [
-      "Stanotte ho sognato con i miei vecchi compagni di classe.",
-      "Sognare a occhi aperti con la musica."
-    ],
-    "common_mistake": "❌ Ho sognato di te tutto il tempo. ➜ ✅ Ho sognato te / Ho sognato con te.",
-    "synonyms": [
-      "visualizzare",
-      "immaginare"
-    ],
-    "antonyms": [
-      "dimenticare"
-    ]
+    "vocabulary_id": "it:sognare:verb",
+    "transcription": "/soˈɲɲaː.re/"
   },
   "rinunciare a": {
     "word_type": "verb",
@@ -1837,7 +1977,9 @@
     "antonyms": [
       "persistere in",
       "insistere su"
-    ]
+    ],
+    "vocabulary_id": "it:rinunciare:verb",
+    "transcription": "/ri.nunˈtʃaː.re/"
   },
   "opporsi a": {
     "word_type": "verb",
@@ -1862,7 +2004,9 @@
     "antonyms": [
       "aderire a",
       "acconsentire a"
-    ]
+    ],
+    "vocabulary_id": "it:opporsi-a:phrase",
+    "transcription": "/opˈpor.si/"
   },
   "riposarsi da": {
     "word_type": "verb",
@@ -1886,7 +2030,9 @@
     ],
     "antonyms": [
       "affaticarsi in"
-    ]
+    ],
+    "vocabulary_id": "it:riposarsi:verb",
+    "transcription": "/ri.poˈzar.si/"
   },
   "proteggere da": {
     "word_type": "verb",
@@ -1911,7 +2057,9 @@
     "antonyms": [
       "esporre a",
       "vulnerabile a"
-    ]
+    ],
+    "vocabulary_id": "it:proteggere:verb",
+    "transcription": "/proˈtɛd.dʒe.re/"
   },
   "difendere da": {
     "word_type": "verb",
@@ -1922,7 +2070,7 @@
     "pattern": "difendere + [persona/diritto] + da + [minaccia]",
     "level": "A2",
     "definition": "Sostenere e riparare qualcuno da un attacco nemico.",
-    "grammar_rule": "Usa « da » con relative articolazioni per l'agente aggressore (difendere dai nemici, dalle accuse).",
+    "grammar_rule": "Usa « da » con relative articolazioni per l'agente aggressore (difendere dai nemici, dalle accuse). Attenzione: il nome 'difesa' regge « di » (difesa dei deboli) o « da » (difesa dal freddo).",
     "related_forms": "⚡ Verbo: 'difendere da' ➜ Nome correlato: 'difesa di' / Aggettivo correlato: 'sicuro da'",
     "examples": [
       "L'avvocato difende l'imputato dalle accuse infondate.",
@@ -1936,7 +2084,9 @@
     "antonyms": [
       "attaccare",
       "offendere"
-    ]
+    ],
+    "vocabulary_id": "it:difendere:verb",
+    "transcription": "/diˈfɛn.de.re/"
   },
   "ringraziare per": {
     "word_type": "verb",
@@ -1960,7 +2110,9 @@
     ],
     "antonyms": [
       "biasimare per"
-    ]
+    ],
+    "vocabulary_id": "it:ringraziare:verb",
+    "transcription": "/rin.ɡratˈtsjaː.re/"
   },
   "riuscire a": {
     "word_type": "verb",
@@ -1985,7 +2137,9 @@
     "antonyms": [
       "fallire in",
       "mancare di"
-    ]
+    ],
+    "vocabulary_id": "it:riuscire-a:phrase",
+    "transcription": "/ri.uˈʃiː.re/"
   },
   "costringere a": {
     "word_type": "verb",
@@ -2035,7 +2189,9 @@
     "antonyms": [
       "dispensare da",
       "liberare da"
-    ]
+    ],
+    "vocabulary_id": "it:obbligare:verb",
+    "transcription": "/obbliˈɡare/"
   },
   "spingere a": {
     "word_type": "verb",
@@ -2060,7 +2216,9 @@
     "antonyms": [
       "dissuadere da",
       "trattenere da"
-    ]
+    ],
+    "vocabulary_id": "it:spingere:verb",
+    "transcription": "/ˈspin.dʒe.re/"
   },
   "incitare a": {
     "word_type": "verb",
@@ -2134,7 +2292,9 @@
     ],
     "antonyms": [
       "dissuadere da"
-    ]
+    ],
+    "vocabulary_id": "it:convincere:verb",
+    "transcription": "/konˈvin.tʃe.re/"
   },
   "persuadere a": {
     "word_type": "verb",
@@ -2158,7 +2318,9 @@
     ],
     "antonyms": [
       "sconsigliare di"
-    ]
+    ],
+    "vocabulary_id": "it:persuadere:verb",
+    "transcription": "/per.swaˈdeː.re/"
   },
   "dissuadere da": {
     "word_type": "verb",
@@ -2188,7 +2350,8 @@
   "sconsigliare di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "a"
     ],
     "pronominal": false,
     "pattern": "sconsigliare + a + [persona] + di + [infinito]",
@@ -2257,7 +2420,9 @@
     "antonyms": [
       "ribellarsi a",
       "opporsi a"
-    ]
+    ],
+    "vocabulary_id": "it:adattarsi:verb",
+    "transcription": "/a.datˈtar.si/"
   },
   "adeguarsi a": {
     "word_type": "verb",
@@ -2274,7 +2439,7 @@
       "Tutti i locali devono adeguarsi alle norme di sicurezza.",
       "Ci siamo adeguati alla decisione della maggioranza."
     ],
-    "common_mistake": "❌ Adeguarsi con le direttive comunitarie. ➜ ✅ Adeguarsi sulle/alle direttive comunitarie.",
+    "common_mistake": "❌ Adeguarsi con le direttive comunitarie. ➜ ✅ Adeguarsi alle direttive comunitarie.",
     "synonyms": [
       "conformarsi a",
       "allinearsi a"
@@ -2337,10 +2502,11 @@
   "ribellarsi a": {
     "word_type": "verb",
     "prepositions": [
-      "a"
+      "a",
+      "contro"
     ],
     "pronominal": true,
-    "pattern": "ribellarsi + a/contro + [oppressore/incontromania]",
+    "pattern": "ribellarsi + a/contro + [oppressore/ingiustizia]",
     "level": "B1",
     "definition": "Insorgere con fierezza rifiutando un'imposizione.",
     "grammar_rule": "Verbo pronominale che richiede la preposizione « a » o « contro » (ribellarsi alle ingiustizie, al regime).",
@@ -2494,7 +2660,7 @@
     "related_forms": "⚡ Verbo: 'accennare a' ➜ Nome correlato: 'discorso su' / Aggettivo correlato: 'cauto in'",
     "examples": [
       "Ha accennato alla possibilità di un aumento salariale.",
-      "Accennare un cenno di intesa."
+      "Ha accennato a un cenno di intesa."
     ],
     "common_mistake": "❌ Ha accennato di la sua partenza. ➜ ✅ Ha accennato alla sua partenza.",
     "synonyms": [
@@ -2528,7 +2694,9 @@
     "antonyms": [
       "abbondare di",
       "eccellere in"
-    ]
+    ],
+    "vocabulary_id": "it:mancare:verb",
+    "transcription": "/manˈkaː.re/"
   },
   "mancare a": {
     "word_type": "verb",
@@ -2543,7 +2711,8 @@
     "related_forms": "⚡ Verbo: 'mancare a' ➜ Nome correlato: 'mancanza di' / Aggettivo correlato: 'affezionato a'",
     "examples": [
       "Mi mancano tanto i miei genitori lontani.",
-      "Gli mancano gli amici d'infanzia."
+      "Gli mancano gli amici d'infanzia.",
+      "La sua assenza manca a tutti."
     ],
     "common_mistake": "❌ Tu manchi di me ogni giorno. ➜ ✅ Tu manchi a me (Mi manchi) ogni giorno.",
     "synonyms": [
@@ -2552,12 +2721,15 @@
     ],
     "antonyms": [
       "saziare"
-    ]
+    ],
+    "vocabulary_id": "it:mancare:verb",
+    "transcription": "/manˈkaː.re/"
   },
   "abbondare di": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "in"
     ],
     "pronominal": false,
     "pattern": "abbondare + di/in + [risorsa/qualità]",
@@ -2632,10 +2804,11 @@
   "distinguersi per": {
     "word_type": "verb",
     "prepositions": [
-      "per"
+      "per",
+      "in"
     ],
     "pronominal": true,
-    "pattern": "distinguersi + per + [qualità/merito]",
+    "pattern": "distinguersi + per/in + [qualità/ambito]",
     "level": "B1",
     "definition": "Farsi notare e apprezzare per un merito specifico.",
     "grammar_rule": "Verbo pronominale che richiede « per » o « in » (distinguersi per l'onestà, nella pittura).",
@@ -2688,7 +2861,7 @@
     "pattern": "differire + da + [termine di paragone]",
     "level": "B1",
     "definition": "Essere diverso e presentare scostamenti da un modello.",
-    "grammar_rule": "Richiede la preposizione « da » con relative articolazioni (differire dal progetto, dalla prima bozza).",
+    "grammar_rule": "Richiede la preposizione « da » con relative articolazioni (differire dal progetto, dalla prima bozza). Attenzione: il nome 'differenza' regge « tra/fra » (differenza tra due cose).",
     "related_forms": "⚡ Verbo: 'differire da' ➜ Nome correlato: 'differenza tra' / Aggettivo correlato: 'diverso da'",
     "examples": [
       "La seconda versione differisce sensibilmente dalla prima.",
@@ -2712,9 +2885,9 @@
     "pronominal": false,
     "pattern": "coincidere + con + [evento/data]",
     "level": "B1",
-    "definition": "Verificarsi nel medesimo istante di tempo d'un altro fatto.",
+    "definition": "Verificarsi nello stesso momento di un altro fatto.",
     "grammar_rule": "Richiede la preposizione « con » con relative articolazioni (coincidere con le vacanze, con la festa).",
-    "related_forms": "⚡ Verbo: 'coincidere con' ➜ Nome correlato: 'accordanza con' / Aggettivo correlato: 'identico a'",
+    "related_forms": "⚡ Verbo: 'coincidere con' ➜ Nome correlato: 'concordanza con' / Aggettivo correlato: 'identico a'",
     "examples": [
       "La data dell'esame coincide con il mio compleanno.",
       "La sua visione coincide con la mia."
@@ -2777,7 +2950,9 @@
     "antonyms": [
       "disertare",
       "assentarsi da"
-    ]
+    ],
+    "vocabulary_id": "it:partecipare:verb",
+    "transcription": "/par.te.tʃiˈpaː.re/"
   },
   "presenziare a": {
     "word_type": "verb",
@@ -2787,7 +2962,7 @@
     "pronominal": false,
     "pattern": "presenziare + a + [cerimonia/evento]",
     "level": "B1",
-    "definition": "Essere presente d'persona a una cerimonia ufficiale.",
+    "definition": "Essere presente di persona a una cerimonia ufficiale.",
     "grammar_rule": "Richiede la preposizione « a » con articolazioni (presenziare all'inaugurazione, alla cerimonia).",
     "related_forms": "⚡ Verbo: 'presenziare a' ➜ Nome correlato: 'partecipazione a' / Aggettivo correlato: 'presente a'",
     "examples": [
@@ -2850,12 +3025,15 @@
     "antonyms": [
       "ostacolare",
       "impedire"
-    ]
+    ],
+    "vocabulary_id": "it:contribuire:verb",
+    "transcription": "/kon.triˈbuː.i.re/"
   },
   "collaborare con": {
     "word_type": "verb",
     "prepositions": [
-      "con"
+      "con",
+      "a"
     ],
     "pronominal": false,
     "pattern": "collaborare + con + [persona/ente] + a + [progetto]",
@@ -2875,7 +3053,9 @@
     "antonyms": [
       "osteggiare",
       "boicottare"
-    ]
+    ],
+    "vocabulary_id": "it:collaborare:verb",
+    "transcription": "/kollaboˈrare/"
   },
   "cooperare a": {
     "word_type": "verb",
@@ -2934,7 +3114,7 @@
     "pattern": "consistere + in + [materia/elementi]",
     "level": "B1",
     "definition": "Essere costituito materialmente da determinati componenti.",
-    "grammar_rule": "Usa « in » per la composizione di oggetti/somme (consistere in tre parti, in mille euro) e « a » per l'azione.",
+    "grammar_rule": "Usa « in » per la composizione di oggetti o somme (consistere in tre parti, in mille euro) e « nel » davanti a un'azione all'infinito (consistere nel verificare i dati).",
     "related_forms": "⚡ Verbo: 'consistere in' ➜ Nome correlato: 'mancanza di' / Aggettivo correlato: 'composto da'",
     "examples": [
       "La prova consiste in un test a risposta multipla.",
@@ -2955,7 +3135,7 @@
       "in"
     ],
     "pronominal": false,
-    "pattern": "consistere + nel/nella + [infinito/azione]",
+    "pattern": "consistere + in + [infinito/azione]",
     "level": "B2",
     "definition": "Avere per contenuto e compito principale un'azione.",
     "grammar_rule": "Si usa « nel » (in + articolo) davanti ad azioni definite (Il mio lavoro consiste nel gestire i clienti).",
@@ -2967,7 +3147,7 @@
     "common_mistake": "❌ Il suo ruolo consiste a spiegare la lezioni. ➜ ✅ Il suo ruolo consiste nel spiegare le lezioni.",
     "synonyms": [
       "risiedere in",
-      "subordinarsi a"
+      "stare in"
     ],
     "antonyms": [
       "prescindere da"
@@ -3056,7 +3236,7 @@
     "pronominal": false,
     "pattern": "dispensare + [persona] + da + [obbligo]",
     "level": "B2",
-    "definition": "Azzuerare e liberare formalmente qualcuno da una mansione.",
+    "definition": "Esonerare e liberare formalmente qualcuno da una mansione.",
     "grammar_rule": "Usa « da » per l'obbligo tolto (dispensare dal servizio, dal pagamento).",
     "related_forms": "⚡ Verbo: 'dispensare da' ➜ Nome correlato: 'esenzione da' / Aggettivo correlato: 'esente da'",
     "examples": [
@@ -3206,7 +3386,7 @@
     "pronominal": true,
     "pattern": "aggrapparsi + a + [sostegno/illusione]",
     "level": "B2",
-    "definition": "Tenersi strettissimo fisicamente o con la mente a un riparo.",
+    "definition": "Tenersi saldamente a un sostegno o a un riparo.",
     "grammar_rule": "Verbo pronominale che richiede la preposizione « a » con articolazioni (aggrapparsi ai rami, alle illusioni).",
     "related_forms": "⚡ Verbo: 'aggrapparsi a' ➜ Nome correlato: 'difesa di' / Aggettivo correlato: 'ancorato a'",
     "examples": [
@@ -3223,31 +3403,6 @@
       "lasciarsi andare"
     ]
   },
-  "sottarsi a": {
-    "word_type": "verb",
-    "prepositions": [
-      "a"
-    ],
-    "pronominal": true,
-    "pattern": "sottrarsi + a + [dovere/controllo]",
-    "level": "B2",
-    "definition": "Schivare ed evitare con astuzia un obbligo grave.",
-    "grammar_rule": "Verbo pronominale che richiede la preposizione « a » con articolazioni (sottrarsi ai controlli, al dovere).",
-    "related_forms": "⚡ Verbo: 'sottrarsi a' ➜ Nome correlato: 'mancanza di' / Aggettivo correlato: 'autonomo da'",
-    "examples": [
-      "Nessuno può sottrarsi alle proprie responsabilità morali.",
-      "Sottrarsi al pagamento delle imposte."
-    ],
-    "common_mistake": "❌ Sottrarsi da i controlli doganali. ➜ ✅ Sottrarsi ai controlli doganali.",
-    "synonyms": [
-      "sfuggire a",
-      "esimersi da"
-    ],
-    "antonyms": [
-      "sottomettersi a",
-      "assumersi"
-    ]
-  },
   "sfuggire a": {
     "word_type": "verb",
     "prepositions": [
@@ -3261,7 +3416,7 @@
     "related_forms": "⚡ Verbo: 'sfuggire a' ➜ Nome correlato: 'uscita da' / Aggettivo correlato: 'sicuro da'",
     "examples": [
       "L'evaso è riuscito a sfuggire alle ricerche della polizia.",
-      "Quel dettaglio mi era sfuggito."
+      "Quel dettaglio era sfuggito a tutti."
     ],
     "common_mistake": "❌ Sfuggire da il controllo dei vigili. ➜ ✅ Sfuggire al controllo dei vigili.",
     "synonyms": [
@@ -3281,7 +3436,7 @@
     "pronominal": false,
     "pattern": "scampare + a + [pericolo/tragedia]",
     "level": "B2",
-    "definition": "Uscire illeggeso da una grave sciagura.",
+    "definition": "Uscire illeso da una grave sciagura.",
     "grammar_rule": "Richiede la preposizione « a » con articolazioni (scampare al pericolo, all'incidente).",
     "related_forms": "⚡ Verbo: 'scampare a' ➜ Nome correlato: 'difesa di' / Aggettivo correlato: 'sicuro da'",
     "examples": [
@@ -3406,7 +3561,7 @@
     "pronominal": true,
     "pattern": "rammaricarsi + di + [errore/assenza/infinito]",
     "level": "B2",
-    "definition": "Éprouvare sincera amarezza per un'occasione perduta.",
+    "definition": "Provare sincera amarezza per un'occasione perduta.",
     "grammar_rule": "Verbo pronominale che richiede la preposizione « di » (rammaricarsi della sconfitta, di non esserci).",
     "related_forms": "⚡ Verbo: 'rammaricarsi di' ➜ Nome correlato: 'rammarico per' / Aggettivo correlato: 'dispiaciuto per'",
     "examples": [
@@ -3421,7 +3576,8 @@
     "antonyms": [
       "compiacersi di",
       "rallegrarsi di"
-    ]
+    ],
+    "vocabulary_id": "it:rammaricarsi-di:idiom"
   },
   "dolersi di": {
     "word_type": "verb",
@@ -3432,7 +3588,7 @@
     "pattern": "dolersi + di + [fatto/offesa]",
     "level": "B2",
     "definition": "Risentirsi con amarezza di un torto subito.",
-    "grammar_rule": "Verbo pronominale sostenuto che richiede « di » (dolersi del ritardo, del comportamento).",
+    "grammar_rule": "Verbo pronominale che richiede « di » (dolersi del ritardo, del comportamento).",
     "related_forms": "⚡ Verbo: 'dolersi di' ➜ Nome correlato: 'rammarico per' / Aggettivo correlato: 'offeso da'",
     "examples": [
       "Il direttore si è doluto dell'accaduto con i soci.",
@@ -3450,7 +3606,8 @@
   "protestare per": {
     "word_type": "verb",
     "prepositions": [
-      "per"
+      "per",
+      "contro"
     ],
     "pronominal": false,
     "pattern": "protestare + per/contro + [ingiustizia/tagli]",
@@ -3653,7 +3810,7 @@
     "pattern": "ingerirsi + in + [affari interni/politica]",
     "level": "B2",
     "definition": "Esercitare ingerenza abusiva nella politica altrui.",
-    "grammar_rule": "Verbo pronominale sostenuto che richiede « in » (ingerirsi negli affari di Stato).",
+    "grammar_rule": "Verbo pronominale che richiede « in » (ingerirsi negli affari di Stato).",
     "related_forms": "⚡ Verbo: 'ingerirsi in' ➜ Nome correlato: 'mancanza di' / Aggettivo correlato: 'estraneo a'",
     "examples": [
       "Nessun paese estero deve ingerirsi nelle nostre elezioni.",
@@ -3739,7 +3896,9 @@
     ],
     "antonyms": [
       "fornire a"
-    ]
+    ],
+    "vocabulary_id": "it:trarre:verb",
+    "transcription": "/ˈtrar.re/"
   },
   "farsi carico di": {
     "word_type": "verb",
@@ -3764,7 +3923,8 @@
     "antonyms": [
       "scaricare",
       "delegare"
-    ]
+    ],
+    "vocabulary_id": "it:farsi-carico-di:idiom"
   },
   "incappare in": {
     "word_type": "verb",
@@ -3814,7 +3974,9 @@
     "antonyms": [
       "evitare",
       "schivare"
-    ]
+    ],
+    "vocabulary_id": "it:imbattersi-in:phrase",
+    "transcription": "/imˈbat.ter.si/"
   },
   "scontrarsi con": {
     "word_type": "verb",
@@ -3955,9 +4117,11 @@
       "Sono a casa oggi.",
       "Marco è in Italia."
     ],
-    "common_mistake": "❌ Sono in casa oggi. ➜ ✅ Sono a casa oggi.",
+    "common_mistake": "❌ Sono a Italia. ➜ ✅ Sono in Italia.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:essere:verb",
+    "transcription": "/ˈɛs.se.re/"
   },
   "avere": {
     "word_type": "verb",
@@ -3976,18 +4140,20 @@
     ],
     "common_mistake": "❌ Ho di un libro nuovo. ➜ ✅ Ho un libro nuovo.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:avere:verb",
+    "transcription": "/aˈveː.re/"
   },
   "esistere": {
     "word_type": "verb",
     "prepositions": [
-      "in"
+      "none"
     ],
     "pronominal": false,
-    "pattern": "esistere + in + [luogo]",
+    "pattern": "esistere + [soggetto]",
     "level": "A1",
     "definition": "Avere realtà effettiva.",
-    "grammar_rule": "Verbo intransitivo usato con 'in'.",
+    "grammar_rule": "Verbo intransitivo: non richiede preposizione. « In » può introdurre un complemento di luogo, non una reggenza.",
     "related_forms": "",
     "examples": [
       "L'amore esiste in ogni cultura.",
@@ -3995,7 +4161,9 @@
     ],
     "common_mistake": "❌ Esistono in molte possibilità. ➜ ✅ Esistono molte possibilità.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:esistere:verb",
+    "transcription": "/eˈzis.te.re/"
   },
   "diventare": {
     "word_type": "verb",
@@ -4014,7 +4182,9 @@
     ],
     "common_mistake": "❌ Vuole diventare di un medico. ➜ ✅ Vuole diventare un medico.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:diventare:verb",
+    "transcription": "/divenˈtare/"
   },
   "morire di": {
     "word_type": "verb",
@@ -4033,7 +4203,9 @@
     ],
     "common_mistake": "❌ È morto per vecchiaia. ➜ ✅ È morto di vecchiaia.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:morire:verb",
+    "transcription": "/moˈri.re/"
   },
   "restare": {
     "word_type": "verb",
@@ -4051,9 +4223,11 @@
       "Resto a casa stasera.",
       "Sono restati in albergo."
     ],
-    "common_mistake": "❌ Resto in casa stasera. ➜ ✅ Resto a casa stasera.",
+    "common_mistake": "❌ Resto a Italia. ➜ ✅ Resto in Italia.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:restare:verb",
+    "transcription": "/reˈsta.re/"
   },
   "rimanere a": {
     "word_type": "verb",
@@ -4071,9 +4245,11 @@
       "Rimaniamo a casa.",
       "È rimasto in silenzio."
     ],
-    "common_mistake": "❌ Rimaniamo in casa. ➜ ✅ Rimaniamo a casa.",
+    "common_mistake": "❌ È rimasto in il silenzio. ➜ ✅ È rimasto in silenzio.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:rimanere:verb",
+    "transcription": "/rimaˈnere/"
   },
   "appartenere a": {
     "word_type": "verb",
@@ -4092,26 +4268,31 @@
     ],
     "common_mistake": "❌ Questo libro appartiene me. ➜ ✅ Questo libro appartiene a me.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:appartenere:verb",
+    "transcription": "/ap.par.teˈneː.re/"
   },
   "sembrare": {
     "word_type": "verb",
     "prepositions": [
-      "a"
+      "a",
+      "none"
     ],
     "pronominal": false,
-    "pattern": "sembrare + a + [persona]",
+    "pattern": "sembrare + [aggettivo/nome] / a + [persona]",
     "level": "A1",
     "definition": "Dare l'impressione di essere.",
-    "grammar_rule": "Richiede 'a' quando si specifica la persona (mi sembra).",
+    "grammar_rule": "Come copula non vuole preposizione ('sembra stanco'); con la persona esperiente si usa « a » ('mi sembra').",
     "related_forms": "",
     "examples": [
-      "Mi sembra una buona idea.",
-      "Sembra stanco oggi."
+      "A me sembra una buona idea.",
+      "A tutti sembra una soluzione ragionevole."
     ],
-    "common_mistake": "Errore ➜ Mi sembra una buona idea.",
+    "common_mistake": "❌ A me sembra di una buona idea. ➜ ✅ A me sembra una buona idea.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:sembrare:verb",
+    "transcription": "/semˈbrare/"
   },
   "significare": {
     "word_type": "verb",
@@ -4130,7 +4311,9 @@
     ],
     "common_mistake": "❌ Che cosa significa di questa parola? ➜ ✅ Che cosa significa questa parola?",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:significare:verb",
+    "transcription": "/siɲ.ɲi.fiˈka.re/"
   },
   "avere bisogno di": {
     "word_type": "verb",
@@ -4149,7 +4332,9 @@
     ],
     "common_mistake": "❌ Ho bisogno un caffè. ➜ ✅ Ho bisogno di un caffè.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:avere-bisogno-di:phrase",
+    "transcription": "/aˈveː.re biˈzoɲ.ɲo/"
   },
   "piacere": {
     "word_type": "verb",
@@ -4168,7 +4353,9 @@
     ],
     "common_mistake": "❌ Mi piace di il gelato. ➜ ✅ Mi piace il gelato.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:piacere:verb",
+    "transcription": "/pjaˈtʃeː.re/"
   },
   "odiare": {
     "word_type": "verb",
@@ -4178,7 +4365,7 @@
     "pronominal": false,
     "pattern": "odiare + [qualcuno/qualcosa]",
     "level": "A1",
-    "definition": "Provare aversione profonda.",
+    "definition": "Provare avversione profonda.",
     "grammar_rule": "Verbo transitivo diretto.",
     "related_forms": "",
     "examples": [
@@ -4187,7 +4374,9 @@
     ],
     "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:odiare:verb",
+    "transcription": "/oˈdi.a.re/"
   },
   "capire": {
     "word_type": "verb",
@@ -4206,18 +4395,21 @@
     ],
     "common_mistake": "❌ Capisco di la lezione. ➜ ✅ Capisco la lezione.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:capire:verb",
+    "transcription": "/kaˈpiː.re/"
   },
   "dimenticare": {
     "word_type": "verb",
     "prepositions": [
+      "none",
       "di"
     ],
     "pronominal": false,
-    "pattern": "dimenticare + [qualcosa / di + infinito]",
+    "pattern": "dimenticare + [qualcosa] / di + [infinito]",
     "level": "A1",
     "definition": "Perdere il ricordo.",
-    "grammar_rule": "Richiede 'di' prima dell'infinito.",
+    "grammar_rule": "Transitivo con oggetto diretto (dimenticare le chiavi) o con « di » + infinito (dimenticare di chiudere).",
     "related_forms": "",
     "examples": [
       "Ho dimenticato le chiavi.",
@@ -4225,7 +4417,9 @@
     ],
     "common_mistake": "❌ Ho dimenticato di le chiavi. ➜ ✅ Ho dimenticato le chiavi.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:dimenticare:verb",
+    "transcription": "/di.men.tiˈkaː.re/"
   },
   "riconoscere": {
     "word_type": "verb",
@@ -4268,13 +4462,14 @@
   "sperare in": {
     "word_type": "verb",
     "prepositions": [
-      "in"
+      "in",
+      "di"
     ],
     "pronominal": false,
-    "pattern": "sperare + in + [qualcosa]",
+    "pattern": "sperare + in + [cosa] / di + [infinito]",
     "level": "A1",
     "definition": "Avere speranza in qualcosa.",
-    "grammar_rule": "Richiede la preposizione 'in' con i sostantivi.",
+    "grammar_rule": "Richiede « in » con i sostantivi (sperare in un futuro migliore) e « di » prima dell'infinito (sperare di vincere).",
     "related_forms": "",
     "examples": [
       "Spero in un futuro migliore.",
@@ -4282,7 +4477,9 @@
     ],
     "common_mistake": "❌ Spero per un futuro migliore. ➜ ✅ Spero in un futuro migliore.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:sperare-in:idiom",
+    "transcription": "/speˈraː.re/"
   },
   "immaginare": {
     "word_type": "verb",
@@ -4301,19 +4498,22 @@
     ],
     "common_mistake": "❌ Immagina di un posto bellissimo. ➜ ✅ Immagina un posto bellissimo.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:immaginare:verb",
+    "transcription": "/im.ma.dʒiˈnaː.re/"
   },
   "scegliere tra": {
     "word_type": "verb",
     "prepositions": [
       "tra",
-      "fra"
+      "fra",
+      "none"
     ],
     "pronominal": false,
-    "pattern": "scegliere + tra/fra + [opzioni]",
+    "pattern": "scegliere + [cosa] / tra/fra + [opzioni]",
     "level": "A1",
     "definition": "Selezionare tra più possibilità.",
-    "grammar_rule": "Richiede 'tra' o 'fra' con le opzioni.",
+    "grammar_rule": "Con le opzioni richiede « tra » o « fra » (scegliere tra due possibilità); è anche transitivo diretto (scegliere un regalo).",
     "related_forms": "",
     "examples": [
       "Scegli tra queste due possibilità.",
@@ -4321,7 +4521,9 @@
     ],
     "common_mistake": "❌ Scegli tra di queste due possibilità. ➜ ✅ Scegli tra queste due possibilità.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:scegliere:verb",
+    "transcription": "/ˈʃeʎ.ʎe.re/"
   },
   "identificarsi in": {
     "word_type": "verb",
@@ -4329,7 +4531,7 @@
       "in",
       "con"
     ],
-    "pronominal": false,
+    "pronominal": true,
     "pattern": "identificarsi + in/con + [qualcuno]",
     "level": "A2",
     "definition": "Provare immedesimazione.",
@@ -4346,13 +4548,13 @@
   "svegliarsi": {
     "word_type": "verb",
     "prepositions": [
-      "a"
+      "none"
     ],
     "pronominal": true,
-    "pattern": "svegliarsi + [a orario]",
+    "pattern": "svegliarsi + [orario]",
     "level": "A1",
     "definition": "Uscire dal sonno.",
-    "grammar_rule": "Verbo riflessivo.",
+    "grammar_rule": "Verbo riflessivo; l'orario è introdotto da « a » (alle sette), ma non è una preposizione reggente.",
     "related_forms": "",
     "examples": [
       "Mi sveglio alle sette.",
@@ -4360,7 +4562,9 @@
     ],
     "common_mistake": "❌ Mi sveglio in le sette. ➜ ✅ Mi sveglio alle sette.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:svegliarsi:verb",
+    "transcription": "/zveˈʎar.si/"
   },
   "alzarsi": {
     "word_type": "verb",
@@ -4371,26 +4575,28 @@
     "pattern": "alzarsi + da + [sedia/letto]",
     "level": "A1",
     "definition": "Alzarsi in piedi.",
-    "grammar_rule": "Reggenza verbale comune.",
+    "grammar_rule": "Verbo riflessivo che richiede « da » per il luogo da cui ci si alza (alzarsi dal letto, dal divano).",
     "related_forms": "",
     "examples": [
       "Mi alzai dal letto.",
-      "Si alza presto."
+      "Si alza dal letto presto."
     ],
     "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:alzarsi:verb",
+    "transcription": "/alˈtsar.si/"
   },
   "lavarsi": {
     "word_type": "verb",
     "prepositions": [
-      "con"
+      "none"
     ],
     "pronominal": true,
     "pattern": "lavarsi + [le mani/il viso]",
     "level": "A1",
     "definition": "Detergere il proprio corpo.",
-    "grammar_rule": "Reggenza verbale comune.",
+    "grammar_rule": "Verbo riflessivo transitivo diretto: lavarsi le mani, lavarsi il viso. Con lo strumento si usa « con » (lavarsi con acqua calda).",
     "related_forms": "",
     "examples": [
       "Lavati le mani.",
@@ -4400,35 +4606,16 @@
     "synonyms": [],
     "antonyms": []
   },
-  "spazzolare": {
-    "word_type": "verb",
-    "prepositions": [
-      "con"
-    ],
-    "pronominal": false,
-    "pattern": "spazzolarsi + [i denti/i capelli]",
-    "level": "A1",
-    "definition": "Pulire o pettinare con spazzola.",
-    "grammar_rule": "Reggenza verbale comune.",
-    "related_forms": "",
-    "examples": [
-      "Spazzolati i denti.",
-      "Si spazzola i capelli."
-    ],
-    "common_mistake": "❌ Spazzolati di i denti. ➜ ✅ Spazzolati i denti.",
-    "synonyms": [],
-    "antonyms": []
-  },
   "farsi la barba": {
     "word_type": "verb",
     "prepositions": [
-      "con"
+      "none"
     ],
-    "pronominal": false,
+    "pronominal": true,
     "pattern": "farsi la barba",
     "level": "A1",
     "definition": "Tagliare la barba.",
-    "grammar_rule": "Reggenza verbale comune.",
+    "grammar_rule": "Verbo riflessivo con oggetto diretto: farsi la barba.",
     "related_forms": "",
     "examples": [
       "Si fa la barba ogni mattina.",
@@ -4441,21 +4628,24 @@
   "vestirsi": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "con"
     ],
     "pronominal": true,
-    "pattern": "vestirsi + di/con + [abiti]",
+    "pattern": "vestirsi + di/con + [colore/abiti]",
     "level": "A1",
     "definition": "Mettersi i vestiti.",
-    "grammar_rule": "Reggenza verbale comune.",
+    "grammar_rule": "Usa « di » per il colore o il materiale (vestirsi di nero) e « con » per gli indumenti (vestirsi con abiti eleganti). « Per » indica lo scopo (vestirsi per uscire) e non è una reggenza.",
     "related_forms": "",
     "examples": [
-      "Mi vesto per andare al lavoro.",
-      "Si veste di nero."
+      "Si veste di nero.",
+      "Mi vesto con abiti comodi."
     ],
-    "common_mistake": "❌ Mi vesto di per andare al lavoro. ➜ ✅ Mi vesto per andare al lavoro.",
+    "common_mistake": "❌ Mi vesto a nero. ➜ ✅ Mi vesto di nero.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:vestirsi:verb",
+    "transcription": "/vesˈtir.si/"
   },
   "mettere": {
     "word_type": "verb",
@@ -4466,7 +4656,7 @@
     "pattern": "mettere + [un abito]",
     "level": "A1",
     "definition": "Indossare un capo d'abbigliamento.",
-    "grammar_rule": "Reggenza verbale comune.",
+    "grammar_rule": "Verbo transitivo diretto: mettere il cappotto, mettere le scarpe.",
     "related_forms": "",
     "examples": [
       "Metti il cappotto.",
@@ -4474,7 +4664,9 @@
     ],
     "common_mistake": "❌ Metti a il cappotto. ➜ ✅ Metti il cappotto.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:mettere:verb",
+    "transcription": "/ˈmet.te.re/"
   },
   "togliere": {
     "word_type": "verb",
@@ -4485,26 +4677,27 @@
     "pattern": "togliere + [un abito]",
     "level": "A1",
     "definition": "Rimuovere un capo.",
-    "grammar_rule": "Reggenza verbale comune.",
+    "grammar_rule": "Verbo transitivo diretto: togliere le scarpe, togliere il cappello.",
     "related_forms": "",
     "examples": [
-      "Togliti le scarpe.",
+      "Togli le scarpe.",
       "Ha tolto il cappello."
     ],
-    "common_mistake": "❌ Togliti di le scarpe. ➜ ✅ Togliti le scarpe.",
+    "common_mistake": "❌ Togli di le scarpe. ➜ ✅ Togli le scarpe.",
     "synonyms": [],
     "antonyms": []
   },
   "sedersi": {
     "word_type": "verb",
     "prepositions": [
-      "su"
+      "su",
+      "a"
     ],
     "pronominal": true,
-    "pattern": "sedersi + su + [sedia]",
+    "pattern": "sedersi + su/a + [sedia/tavolo]",
     "level": "A1",
     "definition": "Porsi a sedere.",
-    "grammar_rule": "Reggenza verbale comune.",
+    "grammar_rule": "Usa « su » con il mobile (sedersi sulla sedia) e « a » in locuzioni come « a tavola ».",
     "related_forms": "",
     "examples": [
       "Siediti sulla sedia.",
@@ -4512,26 +4705,30 @@
     ],
     "common_mistake": "❌ Siediti a la sedia. ➜ ✅ Siediti sulla sedia.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:sedersi:verb",
+    "transcription": "/seˈder.si/"
   },
   "alzarsi in piedi": {
     "word_type": "verb",
     "prepositions": [
-      "da"
+      "none"
     ],
-    "pronominal": false,
+    "pronominal": true,
     "pattern": "alzarsi in piedi da [sedia]",
     "level": "A1",
     "definition": "Porsi in piedi.",
-    "grammar_rule": "Reggenza verbale comune.",
+    "grammar_rule": "Verbo riflessivo; « in piedi » è una locuzione avverbiale, non una preposizione reggente.",
     "related_forms": "",
     "examples": [
       "Alzati in piedi.",
-      "Si è alzato dal divano."
+      "Si è alzato in piedi."
     ],
     "common_mistake": "❌ Alzati a piedi. ➜ ✅ Alzati in piedi.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:alzarsi:verb",
+    "transcription": "/alˈtsar.si/"
   },
   "aprire": {
     "word_type": "verb",
@@ -4550,7 +4747,9 @@
     ],
     "common_mistake": "❌ Apri a la finestra. ➜ ✅ Apri la finestra.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:aprire-sbloccare:verb",
+    "transcription": "/aˈpriː.re/"
   },
   "chiudere": {
     "word_type": "verb",
@@ -4569,65 +4768,83 @@
     ],
     "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:chiudere:verb",
+    "transcription": "/ˈkjuː.de.re/"
   },
   "iniziare": {
     "word_type": "verb",
     "prepositions": [
       "a",
-      "con"
+      "con",
+      "none",
+      "da"
     ],
     "pronominal": false,
-    "pattern": "iniziare + a + [infinito] / con + [cosa]",
+    "pattern": "iniziare + [cosa] / a + [infinito] / con + [cosa] / da + [punto]",
     "level": "A1",
     "definition": "Dare inizio a qualcosa.",
-    "grammar_rule": "Richiede 'a' prima dell'infinito.",
+    "grammar_rule": "Richiede « a » prima dell'infinito, « con » per il modo o il mezzo e « da » per il punto di partenza; è anche transitivo diretto (iniziare un corso).",
     "related_forms": "",
     "examples": [
       "Iniziamo a studiare.",
-      "Inizia con un saluto."
+      "Inizia con un saluto.",
+      "Iniziamo il corso lunedì.",
+      "Iniziamo da zero."
     ],
     "common_mistake": "❌ Iniziamo di studiare. ➜ ✅ Iniziamo a studiare.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:iniziare:verb",
+    "transcription": "/i.nitˈtsjaː.re/"
   },
   "finire": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "none",
+      "per"
     ],
     "pronominal": false,
-    "pattern": "finire + di + [infinito]",
+    "pattern": "finire + [cosa] / di + [infinito] / per + [infinito]",
     "level": "A1",
     "definition": "Terminare un'azione.",
-    "grammar_rule": "Richiede 'di' prima dell'infinito.",
+    "grammar_rule": "Richiede « di » prima dell'infinito, « per » per un esito inevitabile ed è anche transitivo diretto (finire il lavoro).",
     "related_forms": "",
     "examples": [
       "Ho finito di lavorare.",
-      "Finisci il tuo piatto."
+      "Finisci il tuo piatto.",
+      "Finirà per accettare."
     ],
     "common_mistake": "❌ Ho finito a lavorare. ➜ ✅ Ho finito di lavorare.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:finire:verb",
+    "transcription": "/fiˈniː.re/"
   },
   "smettere": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "di",
+      "none",
+      "con"
     ],
     "pronominal": false,
-    "pattern": "smettere + di + [infinito]",
+    "pattern": "smettere + [cosa] / di + [infinito] / con + [abitudine]",
     "level": "A1",
     "definition": "Cessare un'azione.",
-    "grammar_rule": "Richiede 'di' prima dell'infinito.",
+    "grammar_rule": "Richiede « di » prima dell'infinito e « con » con un'abitudine o un'attività; è anche transitivo diretto (smettere un vizio).",
     "related_forms": "",
     "examples": [
       "Smettila di parlare.",
-      "Ha smesso di piovere."
+      "Ha smesso di piovere.",
+      "Ha smesso con il fumo."
     ],
     "common_mistake": "❌ Smettila a parlare. ➜ ✅ Smettila di parlare.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:smettere:verb",
+    "transcription": "/ˈzmettere/"
   },
   "fare": {
     "word_type": "verb",
@@ -4646,12 +4863,14 @@
     ],
     "common_mistake": "❌ Faccio di i compiti. ➜ ✅ Faccio i compiti.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:fare:verb",
+    "transcription": "/ˈfaː.re/"
   },
   "pulire": {
     "word_type": "verb",
     "prepositions": [
-      "con"
+      "none"
     ],
     "pronominal": false,
     "pattern": "pulire + [stanza/oggetto]",
@@ -4665,7 +4884,9 @@
     ],
     "common_mistake": "❌ Pulisco a la mia stanza. ➜ ✅ Pulisco la mia stanza.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:pulire:verb",
+    "transcription": "/puˈliː.re/"
   },
   "riparare": {
     "word_type": "verb",
@@ -4684,18 +4905,20 @@
     ],
     "common_mistake": "❌ Riparo a la bicicletta. ➜ ✅ Riparo la bicicletta.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:riparare:verb",
+    "transcription": "/ri.paˈraː.re/"
   },
   "cambiare": {
     "word_type": "verb",
     "prepositions": [
-      "di"
+      "none"
     ],
     "pronominal": false,
     "pattern": "cambiare + [abito]",
     "level": "A1",
     "definition": "Rendere diverso.",
-    "grammar_rule": "Verbo transitivo diretto o con 'di'.",
+    "grammar_rule": "Verbo transitivo diretto (cambiare i vestiti, cambiare idea).",
     "related_forms": "",
     "examples": [
       "Cambio i vestiti.",
@@ -4703,19 +4926,20 @@
     ],
     "common_mistake": "❌ Cambio di i vestiti. ➜ ✅ Cambio i vestiti.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:cambiare:verb",
+    "transcription": "/kamˈbjaː.re/"
   },
   "mangiare": {
     "word_type": "verb",
     "prepositions": [
-      "a",
-      "in"
+      "none"
     ],
     "pronominal": false,
-    "pattern": "mangiare + [cibo] / al + [ristorante]",
+    "pattern": "mangiare + [cibo]",
     "level": "A1",
     "definition": "Cibarsi di qualcosa.",
-    "grammar_rule": "Verbo transitivo diretto.",
+    "grammar_rule": "Verbo transitivo diretto: mangiare una mela, mangiare il pane. Il luogo è un complemento di luogo (mangiare al ristorante, in cucina), non una reggenza.",
     "related_forms": "",
     "examples": [
       "Mangio una mela.",
@@ -4723,7 +4947,9 @@
     ],
     "common_mistake": "❌ Mangiare in il ristorante. ➜ ✅ Mangiare al ristorante.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:mangiare:verb",
+    "transcription": "/manˈdʒaː.re/"
   },
   "lavorare su": {
     "word_type": "verb",
@@ -4743,7 +4969,9 @@
     ],
     "common_mistake": "❌ Lavorare in un progetto. ➜ ✅ Lavorare su un progetto.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:lavorare:verb",
+    "transcription": "/la.voˈraː.re/"
   },
   "viaggiare verso": {
     "word_type": "verb",
@@ -4758,11 +4986,14 @@
     "grammar_rule": "Usato con verso o in.",
     "related_forms": "",
     "examples": [
+      "Viaggiamo verso il mare.",
       "Viaggio in Italia."
     ],
     "common_mistake": "❌ Viaggiare a Italia. ➜ ✅ Viaggiare in Italia.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "vocabulary_id": "it:viaggiare:verb",
+    "transcription": "/vjadˈdʒaː.re/"
   },
   "bere": {
     "word_type": "verb",
@@ -4785,18 +5016,21 @@
     ],
     "antonyms": [
       "mangiare"
-    ]
+    ],
+    "vocabulary_id": "it:bere:verb",
+    "transcription": "/ˈbeː.re/"
   },
   "dire": {
     "word_type": "verb",
     "prepositions": [
       "a",
-      "di"
+      "di",
+      "none"
     ],
-    "pattern": "dire + [qualcosa] + a + [persona] / dire di + [infinito]",
+    "pattern": "dire + [cosa] + a + [persona] / di + [infinito] / [cosa]",
     "level": "A1",
     "definition": "Esprimere a parole pensieri o informazioni.",
-    "grammar_rule": "Richiede la preposizione « a » per la persona a cui si parla e « di » prima di un verbo all’infinito.",
+    "grammar_rule": "Richiede « a » per la persona a cui si parla e « di » prima di un verbo all'infinito; è anche transitivo diretto (dire la verità).",
     "examples": [
       "Ho detto la verità a Luca.",
       "Gli ho detto di venire presto."
@@ -4808,7 +5042,9 @@
     ],
     "antonyms": [
       "tacere"
-    ]
+    ],
+    "vocabulary_id": "it:dire:verb",
+    "transcription": "/ˈdiː.re/"
   },
   "vedere": {
     "word_type": "verb",
@@ -4831,7 +5067,9 @@
     ],
     "antonyms": [
       "non notare"
-    ]
+    ],
+    "vocabulary_id": "it:vedere:verb",
+    "transcription": "/veˈdeː.re/"
   },
   "prendere": {
     "word_type": "verb",
@@ -4854,18 +5092,21 @@
     ],
     "antonyms": [
       "lasciare"
-    ]
+    ],
+    "vocabulary_id": "it:prendere:verb",
+    "transcription": "/ˈprɛn.de.re/"
   },
   "dare": {
     "word_type": "verb",
     "prepositions": [
-      "a"
+      "a",
+      "none"
     ],
     "pronominal": false,
-    "pattern": "dare + [cosa] + a + [persona]",
+    "pattern": "dare + [cosa] + a + [persona] / [cosa]",
     "level": "A1",
     "definition": "Consegnare o offrire qualcosa a qualcuno.",
-    "grammar_rule": "Richiede la preposizione « a » per il destinatario dell’azione.",
+    "grammar_rule": "Richiede « a » per il destinatario; il complemento oggetto è diretto (dare un libro).",
     "examples": [
       "Dai questo libro a Giulia.",
       "Mi ha dato un buon consiglio."
@@ -4878,18 +5119,21 @@
     "antonyms": [
       "prendere",
       "ricevere"
-    ]
+    ],
+    "vocabulary_id": "it:dare:verb",
+    "transcription": "/ˈdaː.re/"
   },
   "ricevere": {
     "word_type": "verb",
     "prepositions": [
-      "da"
+      "da",
+      "none"
     ],
     "pronominal": false,
-    "pattern": "ricevere + [cosa] + da + [persona]",
+    "pattern": "ricevere + [cosa] + da + [persona] / [cosa]",
     "level": "A1",
     "definition": "Ottenere qualcosa che viene inviato o dato.",
-    "grammar_rule": "Verbo transitivo diretto per l’oggetto, con la preposizione « da » per indicare la provenienza.",
+    "grammar_rule": "Richiede « da » per la provenienza; il complemento oggetto è diretto (ricevere un regalo).",
     "examples": [
       "Ho ricevuto una bella lettera da mia madre.",
       "Ricevere un premio per il lavoro svolto."
@@ -4902,7 +5146,9 @@
     "antonyms": [
       "dare",
       "inviare"
-    ]
+    ],
+    "vocabulary_id": "it:ricevere:verb",
+    "transcription": "/riˈtʃɛvere/"
   },
   "sentire": {
     "word_type": "verb",
@@ -4911,13 +5157,13 @@
       "di"
     ],
     "pronominal": false,
-    "pattern": "sentire + [rumore/persona]",
+    "pattern": "sentire + [rumore/persona] / di + [infinito]",
     "level": "A1",
     "definition": "Percepire con l’udito o con i sensi.",
-    "grammar_rule": "Verbo transitivo diretto per percepire suoni o persone.",
+    "grammar_rule": "Verbo transitivo diretto per percepire suoni o persone; con il significato di « avere l'impressione di dover fare », richiede « di » + infinito (sento di dover partire).",
     "examples": [
       "Sento una bella musica in sottofondo.",
-      "Non ti sento bene, puoi parlare più forte?"
+      "Sento di dover partire domani."
     ],
     "common_mistake": "❌ Sento a te. ➔ ✅ Ti sento / Sento la tua voce.",
     "synonyms": [
@@ -4926,6 +5172,52 @@
     ],
     "antonyms": [
       "ignorare"
+    ],
+    "vocabulary_id": "it:sentire:verb",
+    "transcription": "/senˈtiː.re/"
+  },
+  "sottrarsi a": {
+    "word_type": "verb",
+    "prepositions": [
+      "a"
+    ],
+    "pronominal": true,
+    "pattern": "sottrarsi + a + [dovere/controllo]",
+    "level": "B2",
+    "definition": "Schivare ed evitare con astuzia un obbligo grave.",
+    "grammar_rule": "Verbo pronominale che richiede la preposizione « a » con articolazioni (sottrarsi ai controlli, al dovere).",
+    "related_forms": "⚡ Verbo: 'sottrarsi a' ➜ Nome correlato: 'mancanza di' / Aggettivo correlato: 'autonomo da'",
+    "examples": [
+      "Nessuno può sottrarsi alle proprie responsabilità morali.",
+      "Sottrarsi al pagamento delle imposte."
+    ],
+    "common_mistake": "❌ Sottrarsi da i controlli doganali. ➜ ✅ Sottrarsi ai controlli doganali.",
+    "synonyms": [
+      "sfuggire a",
+      "esimersi da"
+    ],
+    "antonyms": [
+      "sottomettersi a",
+      "assumersi"
     ]
+  },
+  "spazzolarsi": {
+    "word_type": "verb",
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": true,
+    "pattern": "spazzolarsi + [i denti/i capelli]",
+    "level": "A1",
+    "definition": "Pulire o pettinare con una spazzola.",
+    "grammar_rule": "Verbo riflessivo transitivo diretto: spazzolarsi i denti, spazzolarsi i capelli.",
+    "related_forms": "",
+    "examples": [
+      "Mi spazzolo i denti ogni mattina.",
+      "Si spazzola i capelli prima di uscire."
+    ],
+    "common_mistake": "❌ Mi spazzolo di i denti. ➜ ✅ Mi spazzolo i denti.",
+    "synonyms": [],
+    "antonyms": []
   }
 }

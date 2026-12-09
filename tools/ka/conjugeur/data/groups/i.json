@@ -33,7 +33,8 @@
       },
       "examples": [
         "მე ვწერ წერილს ჩემს მეგობარს."
-      ]
+      ],
+      "regularity": "regular"
     },
     "კითხულობს": {
       "group": "I კლასი",
@@ -69,7 +70,8 @@
       },
       "examples": [
         "ის კითხულობს წიგნს."
-      ]
+      ],
+      "regularity": "regular"
     },
     "ლაპარაკობს": {
       "group": "I კლასი",
@@ -103,7 +105,8 @@
       },
       "examples": [
         "ჩვენ ვლაპარაკობთ ქართულად."
-      ]
+      ],
+      "regularity": "regular"
     },
     "ყოფნა": {
       "group": "I კლასი",
@@ -183,7 +186,8 @@
           "იფიქრებთ",
           "იფიქრებენ"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "იცის": {
       "group": "I კლასი",
@@ -215,7 +219,8 @@
           "გეცოდინებათ",
           "ეცოდინებათ"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "მიდის": {
       "group": "I კლასი",
@@ -247,7 +252,8 @@
           "წახვალთ",
           "წავლენ"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "აკეთებს": {
       "group": "I კლასი",
@@ -279,7 +285,8 @@
           "გააკეთებთ",
           "გააკეთებენ"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "ამბობს": {
       "group": "I კლასი",
@@ -311,7 +318,8 @@
           "იტყვით",
           "იტყვიან"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "უყურებს": {
       "group": "I კლასი",
@@ -343,7 +351,8 @@
           "უყურებთ",
           "უყურებენ"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "ეკითხება": {
       "group": "I კლასი",
@@ -375,7 +384,8 @@
           "ჰკითხავთ",
           "ჰკითხავენ"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "პასუხობს": {
       "group": "I კლასი",
@@ -407,7 +417,8 @@
           "უპასუხებთ",
           "უპასუხებენ"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "იღებს": {
       "group": "I კლასი",
@@ -439,7 +450,8 @@
           "აიღებთ",
           "აიღებენ"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "აძლევს": {
       "group": "I კლასი",
@@ -471,7 +483,8 @@
           "მისცემთ",
           "მისცემენ"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "ელოდება": {
       "group": "I კლასი",
@@ -503,7 +516,8 @@
           "დაელოდებით",
           "დაელოდებიან"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "ცხოვრობს": {
       "group": "I კლასი",
@@ -535,7 +549,8 @@
           "იცხოვრებთ",
           "იცხოვრებენ"
         ]
-      }
+      },
+      "regularity": "regular"
     },
     "უსმენს": {
       "group": "I კლასი",
@@ -567,7 +582,44 @@
           "მოუსმენთ",
           "მოუსმენენ"
         ]
-      }
+      },
+      "regularity": "regular"
+    },
+    "მუშაობს": {
+      "group": "I კლასი",
+      "level": "A1",
+      "definition": "სამუშაოს შესრულება.",
+      "needs_review": true,
+      "tenses": {
+        "present": [
+          "ვმუშაობ",
+          "მუშაობ",
+          "მუშაობს",
+          "ვმუშაობთ",
+          "მუშაობთ",
+          "მუშაობენ"
+        ]
+      },
+      "en_lemma": "work",
+      "regularity": "regular"
+    },
+    "სწავლობს": {
+      "group": "I კლასი",
+      "level": "A1",
+      "definition": "ცოდნის ან უნარის შეძენა.",
+      "needs_review": true,
+      "tenses": {
+        "present": [
+          "ვსწავლობ",
+          "სწავლობ",
+          "სწავლობს",
+          "ვსწავლობთ",
+          "სწავლობთ",
+          "სწავლობენ"
+        ]
+      },
+      "en_lemma": "study",
+      "regularity": "regular"
     },
     "მუშაობს": {
       "group": "I კლასი",
@@ -617,7 +669,8 @@
           "მოდიან"
         ]
       },
-      "needs_review": true
+      "needs_review": true,
+      "regularity": "regular"
     },
     "ტოვებს": {
       "group": "I კლასი",
@@ -633,7 +686,8 @@
           "ტოვებენ"
         ]
       },
-      "needs_review": true
+      "needs_review": true,
+      "regularity": "regular"
     },
     "იხდის": {
       "group": "I კლასი",
@@ -649,7 +703,8 @@
           "იხდიან"
         ]
       },
-      "needs_review": true
+      "needs_review": true,
+      "regularity": "regular"
     },
     "ყიდულობს": {
       "group": "I კლასი",
@@ -665,7 +720,8 @@
           "ყიდულობენ"
         ]
       },
-      "needs_review": true
+      "needs_review": true,
+      "regularity": "regular"
     },
     "ივიწყებს": {
       "group": "I კლასი",
@@ -681,7 +737,8 @@
           "ივიწყებენ"
         ]
       },
-      "needs_review": true
+      "needs_review": true,
+      "regularity": "regular"
     },
     "გრძნობს": {
       "group": "I კლასი",
@@ -697,7 +754,8 @@
           "გრძნობენ"
         ]
       },
-      "needs_review": true
+      "needs_review": true,
+      "regularity": "regular"
     },
     "ხარჯავს": {
       "group": "I კლასი",
@@ -713,7 +771,8 @@
           "ხარჯავენ"
         ]
       },
-      "needs_review": true
+      "needs_review": true,
+      "regularity": "regular"
     },
     "ფლანგავს": {
       "group": "I კლასი",
@@ -729,7 +788,8 @@
           "ფლანგავენ"
         ]
       },
-      "needs_review": true
+      "needs_review": true,
+      "regularity": "regular"
     }
   }
 }

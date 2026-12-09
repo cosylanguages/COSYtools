@@ -1074,6 +1074,165 @@
       }
     },
     {
+      "lemma": "aceptar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Recibir algo o estar de acuerdo con ello.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "acepto",
+            "aceptas",
+            "acepta",
+            "aceptamos",
+            "aceptáis",
+            "aceptan"
+          ],
+          "pasado": [
+            "acepté",
+            "aceptaste",
+            "aceptó",
+            "aceptamos",
+            "aceptasteis",
+            "aceptaron"
+          ],
+          "preterito_imperfecto": [
+            "aceptaba",
+            "aceptabas",
+            "aceptaba",
+            "aceptábamos",
+            "aceptabais",
+            "aceptaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he aceptado",
+            "has aceptado",
+            "ha aceptado",
+            "hemos aceptado",
+            "habéis aceptado",
+            "han aceptado"
+          ],
+          "futuro_simple": [
+            "aceptaré",
+            "aceptarás",
+            "aceptará",
+            "aceptaremos",
+            "aceptaréis",
+            "aceptarán"
+          ],
+          "condicional_simple": [
+            "aceptaría",
+            "aceptarías",
+            "aceptaría",
+            "aceptaríamos",
+            "aceptaríais",
+            "aceptarían"
+          ],
+          "subjuntivo_presente": [
+            "acepte",
+            "aceptes",
+            "acepte",
+            "aceptemos",
+            "aceptéis",
+            "acepten"
+          ],
+          "imperativo": [
+            "acepta!",
+            "acepte!",
+            "aceptad!",
+            "acepten!"
+          ]
+        },
+        "examples": [
+          "Acepto tu invitación."
+        ],
+        "en_lemma": "agree"
+      }
+    },
+    {
+      "lemma": "adorar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Gustar mucho algo o querer profundamente a alguien.",
+        "antonyms": [
+          "odiar"
+        ],
+        "tenses": {
+          "presente": [
+            "adoro",
+            "adoras",
+            "adora",
+            "adoramos",
+            "adoráis",
+            "adoran"
+          ],
+          "pasado": [
+            "adoré",
+            "adoraste",
+            "adoró",
+            "adoramos",
+            "adorasteis",
+            "adoraron"
+          ],
+          "preterito_imperfecto": [
+            "adoraba",
+            "adorabas",
+            "adoraba",
+            "adorábamos",
+            "adorabais",
+            "adoraban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he adorado",
+            "has adorado",
+            "ha adorado",
+            "hemos adorado",
+            "habéis adorado",
+            "han adorado"
+          ],
+          "futuro_simple": [
+            "adoraré",
+            "adorarás",
+            "adorará",
+            "adoraremos",
+            "adoraréis",
+            "adorarán"
+          ],
+          "condicional_simple": [
+            "adoraría",
+            "adorarías",
+            "adoraría",
+            "adoraríamos",
+            "adoraríais",
+            "adorarían"
+          ],
+          "subjuntivo_presente": [
+            "adore",
+            "adores",
+            "adore",
+            "adoremos",
+            "adoréis",
+            "adoren"
+          ],
+          "imperativo": [
+            "adora!",
+            "adore!",
+            "adorad!",
+            "adoren!"
+          ]
+        },
+        "examples": [
+          "Ella adora viajar a lugares antiguos."
+        ]
+      }
+    },
+    {
       "lemma": "agradecer",
       "kind": "verbs",
       "source": "tools/es/conjugeur/data/verbs.json",
@@ -1230,6 +1389,87 @@
       }
     },
     {
+      "lemma": "amar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Tener amor por alguien o algo.",
+        "antonyms": [
+          "odiar"
+        ],
+        "tenses": {
+          "presente": [
+            "amo",
+            "amas",
+            "ama",
+            "amamos",
+            "amáis",
+            "aman"
+          ],
+          "pasado": [
+            "amé",
+            "amaste",
+            "amó",
+            "amamos",
+            "amasteis",
+            "amaron"
+          ],
+          "preterito_imperfecto": [
+            "amaba",
+            "amabas",
+            "amaba",
+            "amábamos",
+            "amabais",
+            "amaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he amado",
+            "has amado",
+            "ha amado",
+            "hemos amado",
+            "habéis amado",
+            "han amado"
+          ],
+          "futuro_simple": [
+            "amaré",
+            "amarás",
+            "amará",
+            "amaremos",
+            "amaréis",
+            "amarán"
+          ],
+          "condicional_simple": [
+            "amaría",
+            "amarías",
+            "amaría",
+            "amaríamos",
+            "amaríais",
+            "amarían"
+          ],
+          "subjuntivo_presente": [
+            "ame",
+            "ames",
+            "ame",
+            "amemos",
+            "améis",
+            "amen"
+          ],
+          "imperativo": [
+            "ama!",
+            "ame!",
+            "amad!",
+            "amen!"
+          ]
+        },
+        "examples": [
+          "Amo la música clásica y el arte."
+        ],
+        "en_lemma": "love"
+      }
+    },
+    {
       "lemma": "aprender",
       "kind": "verbs",
       "source": "tools/es/conjugeur/data/verbs.json",
@@ -1310,6 +1550,85 @@
       }
     },
     {
+      "lemma": "ayudar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Hacer algo para facilitar el trabajo a otra persona.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "ayudo",
+            "ayudas",
+            "ayuda",
+            "ayudamos",
+            "ayudáis",
+            "ayudan"
+          ],
+          "pasado": [
+            "ayudé",
+            "ayudaste",
+            "ayudó",
+            "ayudamos",
+            "ayudasteis",
+            "ayudaron"
+          ],
+          "preterito_imperfecto": [
+            "ayudaba",
+            "ayudabas",
+            "ayudaba",
+            "ayudábamos",
+            "ayudabais",
+            "ayudaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he ayudado",
+            "has ayudado",
+            "ha ayudado",
+            "hemos ayudado",
+            "habéis ayudado",
+            "han ayudado"
+          ],
+          "futuro_simple": [
+            "ayudaré",
+            "ayudarás",
+            "ayudará",
+            "ayudaremos",
+            "ayudaréis",
+            "ayudarán"
+          ],
+          "condicional_simple": [
+            "ayudaría",
+            "ayudarías",
+            "ayudaría",
+            "ayudaríamos",
+            "ayudaríais",
+            "ayudarían"
+          ],
+          "subjuntivo_presente": [
+            "ayude",
+            "ayudes",
+            "ayude",
+            "ayudemos",
+            "ayudéis",
+            "ayuden"
+          ],
+          "imperativo": [
+            "ayuda!",
+            "ayude!",
+            "ayudad!",
+            "ayuden!"
+          ]
+        },
+        "examples": [
+          "Ayudo a mi madre en casa."
+        ],
+        "en_lemma": "help"
+      }
+    },
+    {
       "lemma": "bailar",
       "kind": "verbs",
       "source": "tools/es/conjugeur/data/verbs.json",
@@ -1385,6 +1704,87 @@
         "examples": [
           "Bailamos salsa las noches de sábado."
         ]
+      }
+    },
+    {
+      "lemma": "beber",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "2do grupo (-er)",
+        "level": "A1",
+        "definition": "Ingerir un líquido.",
+        "antonyms": [
+          "comer"
+        ],
+        "tenses": {
+          "presente": [
+            "bebo",
+            "bebes",
+            "bebe",
+            "bebemos",
+            "bebéis",
+            "beben"
+          ],
+          "pasado": [
+            "bebí",
+            "bebiste",
+            "bebió",
+            "bebimos",
+            "bebisteis",
+            "bebieron"
+          ],
+          "preterito_imperfecto": [
+            "bebía",
+            "bebías",
+            "bebía",
+            "bebíamos",
+            "bebíais",
+            "bebían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he bebido",
+            "has bebido",
+            "ha bebido",
+            "hemos bebido",
+            "habéis bebido",
+            "han bebido"
+          ],
+          "futuro_simple": [
+            "beberé",
+            "beberás",
+            "beberá",
+            "beberemos",
+            "beberéis",
+            "beberán"
+          ],
+          "condicional_simple": [
+            "bebería",
+            "beberías",
+            "bebería",
+            "beberíamos",
+            "beberíais",
+            "beberían"
+          ],
+          "subjuntivo_presente": [
+            "beba",
+            "bebas",
+            "beba",
+            "bebamos",
+            "bebáis",
+            "beban"
+          ],
+          "imperativo": [
+            "bebe!",
+            "beba!",
+            "bebed!",
+            "beban!"
+          ]
+        },
+        "examples": [
+          "Debes beber suficiente agua todos los días."
+        ],
+        "en_lemma": "drink"
       }
     },
     {
@@ -1858,7 +2258,8 @@
         },
         "examples": [
           "Comemos una paella deliciosa los domingos."
-        ]
+        ],
+        "en_lemma": "eat"
       }
     },
     {
@@ -1938,6 +2339,87 @@
         },
         "examples": [
           "Compro frutas frescas en el mercado."
+        ],
+        "en_lemma": "buy"
+      }
+    },
+    {
+      "lemma": "comprender",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "2do grupo (-er)",
+        "level": "A1",
+        "definition": "Entender el significado de algo.",
+        "antonyms": [
+          "ignorar"
+        ],
+        "tenses": {
+          "presente": [
+            "comprendo",
+            "comprendes",
+            "comprende",
+            "comprendemos",
+            "comprendéis",
+            "comprenden"
+          ],
+          "pasado": [
+            "comprendí",
+            "comprendiste",
+            "comprendió",
+            "comprendimos",
+            "comprendisteis",
+            "comprendieron"
+          ],
+          "preterito_imperfecto": [
+            "comprendía",
+            "comprendías",
+            "comprendía",
+            "comprendíamos",
+            "comprendíais",
+            "comprendían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he comprendido",
+            "has comprendido",
+            "ha comprendido",
+            "hemos comprendido",
+            "habéis comprendido",
+            "han comprendido"
+          ],
+          "futuro_simple": [
+            "comprenderé",
+            "comprenderás",
+            "comprenderá",
+            "comprenderemos",
+            "comprenderéis",
+            "comprenderán"
+          ],
+          "condicional_simple": [
+            "comprendería",
+            "comprenderías",
+            "comprendería",
+            "comprenderíamos",
+            "comprenderíais",
+            "comprenderían"
+          ],
+          "subjuntivo_presente": [
+            "comprenda",
+            "comprendas",
+            "comprenda",
+            "comprendamos",
+            "comprendáis",
+            "comprendan"
+          ],
+          "imperativo": [
+            "comprende!",
+            "comprenda!",
+            "comprended!",
+            "comprendan!"
+          ]
+        },
+        "examples": [
+          "Ahora comprendo perfectamente tu punto de vista."
         ]
       }
     },
@@ -2022,6 +2504,87 @@
       }
     },
     {
+      "lemma": "conseguir",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "3er grupo (-ir)",
+        "level": "A2",
+        "definition": "Alcanzar, obtener o lograr lo que se pretende.",
+        "antonyms": [
+          "perder"
+        ],
+        "tenses": {
+          "presente": [
+            "consigo",
+            "consigues",
+            "consigue",
+            "conseguimos",
+            "conseguís",
+            "consiguen"
+          ],
+          "pasado": [
+            "conseguí",
+            "conseguiste",
+            "consiguió",
+            "conseguimos",
+            "conseguisteis",
+            "consiguieron"
+          ],
+          "preterito_imperfecto": [
+            "conseguía",
+            "conseguías",
+            "conseguía",
+            "conseguíamos",
+            "conseguíais",
+            "conseguían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he conseguido",
+            "has conseguido",
+            "ha conseguido",
+            "hemos conseguido",
+            "habéis conseguido",
+            "han conseguido"
+          ],
+          "futuro_simple": [
+            "conseguiré",
+            "conseguirás",
+            "conseguirá",
+            "conseguiremos",
+            "conseguiréis",
+            "conseguirán"
+          ],
+          "condicional_simple": [
+            "conseguiría",
+            "conseguirías",
+            "conseguiría",
+            "conseguiríamos",
+            "conseguiríais",
+            "conseguirían"
+          ],
+          "subjuntivo_presente": [
+            "consiga",
+            "consigas",
+            "consiga",
+            "consigamos",
+            "consigáis",
+            "consigan"
+          ],
+          "imperativo": [
+            "consigue!",
+            "consiga!",
+            "conseguid!",
+            "consigan!"
+          ]
+        },
+        "examples": [
+          "Logró conseguir el trabajo que deseaba."
+        ],
+        "en_lemma": "get"
+      }
+    },
+    {
       "lemma": "contar",
       "kind": "verbs",
       "source": "tools/es/conjugeur/data/verbs.json",
@@ -2096,7 +2659,169 @@
         },
         "examples": [
           "Mi abuelo me cuenta historias fascinantes."
+        ],
+        "en_lemma": "tell"
+      }
+    },
+    {
+      "lemma": "contestar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Responder a lo que se pregunta o a una llamada.",
+        "antonyms": [
+          "preguntar"
+        ],
+        "tenses": {
+          "presente": [
+            "contesto",
+            "contestas",
+            "contesta",
+            "contestamos",
+            "contestáis",
+            "contestan"
+          ],
+          "pasado": [
+            "contesté",
+            "contestaste",
+            "contestó",
+            "contestamos",
+            "contestasteis",
+            "contestaron"
+          ],
+          "preterito_imperfecto": [
+            "contestaba",
+            "contestabas",
+            "contestaba",
+            "contestábamos",
+            "contestabais",
+            "contestaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he contestado",
+            "has contestado",
+            "ha contestado",
+            "hemos contestado",
+            "habéis contestado",
+            "han contestado"
+          ],
+          "futuro_simple": [
+            "contestaré",
+            "contestarás",
+            "contestará",
+            "contestaremos",
+            "contestaréis",
+            "contestarán"
+          ],
+          "condicional_simple": [
+            "contestaría",
+            "contestarías",
+            "contestaría",
+            "contestaríamos",
+            "contestaríais",
+            "contestarían"
+          ],
+          "subjuntivo_presente": [
+            "conteste",
+            "contestes",
+            "conteste",
+            "contestemos",
+            "contestéis",
+            "contesten"
+          ],
+          "imperativo": [
+            "contesta!",
+            "conteste!",
+            "contestad!",
+            "contesten!"
+          ]
+        },
+        "examples": [
+          "Por favor, contesta a mi pregunta."
         ]
+      }
+    },
+    {
+      "lemma": "conversar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Hablar familiarmente una o varias personas con otra u otras.",
+        "antonyms": [
+          "callar"
+        ],
+        "tenses": {
+          "presente": [
+            "converso",
+            "conversas",
+            "conversa",
+            "conversamos",
+            "conversáis",
+            "conversan"
+          ],
+          "pasado": [
+            "conversé",
+            "conversaste",
+            "conversó",
+            "conversamos",
+            "conversasteis",
+            "conversaron"
+          ],
+          "preterito_imperfecto": [
+            "conversaba",
+            "conversabas",
+            "conversaba",
+            "conversábamos",
+            "conversabais",
+            "conversaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he conversado",
+            "has conversado",
+            "ha conversado",
+            "hemos conversado",
+            "habéis conversado",
+            "han conversado"
+          ],
+          "futuro_simple": [
+            "conversaré",
+            "conversarás",
+            "conversará",
+            "conversaremos",
+            "conversaréis",
+            "conversarán"
+          ],
+          "condicional_simple": [
+            "conversaría",
+            "conversarías",
+            "conversaría",
+            "conversaríamos",
+            "conversaríais",
+            "conversarían"
+          ],
+          "subjuntivo_presente": [
+            "converse",
+            "converses",
+            "converse",
+            "conversemos",
+            "converséis",
+            "conversen"
+          ],
+          "imperativo": [
+            "conversa!",
+            "converse!",
+            "conversad!",
+            "conversen!"
+          ]
+        },
+        "examples": [
+          "Nos gusta conversar en el café por las tardes."
+        ],
+        "en_lemma": "talk"
       }
     },
     {
@@ -2336,7 +3061,89 @@
         },
         "examples": [
           "Le doy un regalo por su cumpleaños."
-        ]
+        ],
+        "en_lemma": "give"
+      }
+    },
+    {
+      "lemma": "deber",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "2do grupo (-er)",
+        "level": "A1",
+        "definition": "Tener la obligación de hacer algo.",
+        "antonyms": [
+          "eximir"
+        ],
+        "tenses": {
+          "presente": [
+            "debo",
+            "debes",
+            "debe",
+            "debemos",
+            "debéis",
+            "deben"
+          ],
+          "pasado": [
+            "debí",
+            "debiste",
+            "debió",
+            "debimos",
+            "debisteis",
+            "debieron"
+          ],
+          "preterito_imperfecto": [
+            "debía",
+            "debías",
+            "debía",
+            "debíamos",
+            "debíais",
+            "debían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he debido",
+            "has debido",
+            "ha debido",
+            "hemos debido",
+            "habéis debido",
+            "han debido"
+          ],
+          "futuro_simple": [
+            "deberé",
+            "deberás",
+            "deberá",
+            "deberemos",
+            "deberéis",
+            "deberán"
+          ],
+          "condicional_simple": [
+            "debería",
+            "deberías",
+            "debería",
+            "deberíamos",
+            "deberíais",
+            "deberían"
+          ],
+          "subjuntivo_presente": [
+            "deba",
+            "debas",
+            "deba",
+            "debamos",
+            "debáis",
+            "deban"
+          ],
+          "imperativo": [
+            "debe!",
+            "deba!",
+            "debed!",
+            "deban!"
+          ]
+        },
+        "examples": [
+          "Debes estudiar más para el examen."
+        ],
+        "en_lemma": "must"
       }
     },
     {
@@ -2414,7 +3221,8 @@
         },
         "examples": [
           "Decido tomar unas vacaciones cortas."
-        ]
+        ],
+        "en_lemma": "decide"
       }
     },
     {
@@ -2494,6 +3302,246 @@
         },
         "examples": [
           "Digo siempre la verdad a mis amigos."
+        ],
+        "en_lemma": "say"
+      }
+    },
+    {
+      "lemma": "descansar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Pausar el trabajo o la actividad para recuperar fuerzas.",
+        "antonyms": [
+          "cansar",
+          "trabajar"
+        ],
+        "tenses": {
+          "presente": [
+            "descanso",
+            "descansas",
+            "descansa",
+            "descansamos",
+            "descansáis",
+            "descansan"
+          ],
+          "pasado": [
+            "descansé",
+            "descansaste",
+            "descansó",
+            "descansamos",
+            "descansasteis",
+            "descansaron"
+          ],
+          "preterito_imperfecto": [
+            "descansaba",
+            "descansabas",
+            "descansaba",
+            "descansábamos",
+            "descansabais",
+            "descansaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he descansado",
+            "has descansado",
+            "ha descansado",
+            "hemos descansado",
+            "habéis descansado",
+            "han descansado"
+          ],
+          "futuro_simple": [
+            "descansaré",
+            "descansarás",
+            "descansará",
+            "descansaremos",
+            "descansaréis",
+            "descansarán"
+          ],
+          "condicional_simple": [
+            "descansaría",
+            "descansarías",
+            "descansaría",
+            "descansaríamos",
+            "descansaríais",
+            "descansarían"
+          ],
+          "subjuntivo_presente": [
+            "descanse",
+            "descanses",
+            "descanse",
+            "descansemos",
+            "descanséis",
+            "descansen"
+          ],
+          "imperativo": [
+            "descansa!",
+            "descanse!",
+            "descansad!",
+            "descansen!"
+          ]
+        },
+        "examples": [
+          "Voy a descansar un poco después del trabajo."
+        ]
+      }
+    },
+    {
+      "lemma": "desperdiciar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "B1",
+        "definition": "Usar algo sin provecho.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "desperdicio",
+            "desperdicias",
+            "desperdicia",
+            "desperdiciamos",
+            "desperdiciáis",
+            "desperdician"
+          ],
+          "pasado": [
+            "desperdicié",
+            "desperdiciaste",
+            "desperdició",
+            "desperdiciamos",
+            "desperdiciasteis",
+            "desperdiciaron"
+          ],
+          "preterito_imperfecto": [
+            "desperdiciaba",
+            "desperdiciabas",
+            "desperdiciaba",
+            "desperdiciábamos",
+            "desperdiciabais",
+            "desperdiciaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he desperdiciado",
+            "has desperdiciado",
+            "ha desperdiciado",
+            "hemos desperdiciado",
+            "habéis desperdiciado",
+            "han desperdiciado"
+          ],
+          "futuro_simple": [
+            "desperdiciaré",
+            "desperdiciarás",
+            "desperdiciará",
+            "desperdiciaremos",
+            "desperdiciaréis",
+            "desperdiciarán"
+          ],
+          "condicional_simple": [
+            "desperdiciaría",
+            "desperdiciarías",
+            "desperdiciaría",
+            "desperdiciaríamos",
+            "desperdiciaríais",
+            "desperdiciarían"
+          ],
+          "subjuntivo_presente": [
+            "desperdicie",
+            "desperdicies",
+            "desperdicie",
+            "desperdiciemos",
+            "desperdiciéis",
+            "desperdicien"
+          ],
+          "imperativo": [
+            "desperdicia!",
+            "desperdicie!",
+            "desperdiciad!",
+            "desperdicien!"
+          ]
+        },
+        "examples": [
+          "No desperdicio comida."
+        ],
+        "en_lemma": "waste"
+      }
+    },
+    {
+      "lemma": "detestar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "dislike",
+        "infinitive": "detestar",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Sentir aversión hacia algo o alguien.",
+        "tenses": {
+          "presente": [
+            "detesto",
+            "detestas",
+            "detesta",
+            "detestamos",
+            "detestáis",
+            "detestan"
+          ],
+          "pasado": [
+            "detesté",
+            "detestaste",
+            "detestó",
+            "detestamos",
+            "detestasteis",
+            "detestaron"
+          ],
+          "preterito_imperfecto": [
+            "detestaba",
+            "detestabas",
+            "detestaba",
+            "detestábamos",
+            "detestabais",
+            "detestaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he detestado",
+            "has detestado",
+            "ha detestado",
+            "hemos detestado",
+            "habéis detestado",
+            "han detestado"
+          ],
+          "futuro_simple": [
+            "detestaré",
+            "detestarás",
+            "detestará",
+            "detestaremos",
+            "detestaréis",
+            "detestarán"
+          ],
+          "condicional_simple": [
+            "detestaría",
+            "detestarías",
+            "detestaría",
+            "detestaríamos",
+            "detestaríais",
+            "detestarían"
+          ],
+          "subjuntivo_presente": [
+            "deteste",
+            "detestes",
+            "deteste",
+            "detestemos",
+            "detestéis",
+            "detesten"
+          ],
+          "imperativo": [
+            "detesta!",
+            "deteste!",
+            "detestad!",
+            "detesten!"
+          ]
+        },
+        "examples": [
+          "Detesto esperar en las colas."
         ]
       }
     },
@@ -2572,6 +3620,165 @@
         },
         "examples": [
           "Dibujo un mapa sencillo para el viajero."
+        ]
+      }
+    },
+    {
+      "lemma": "discrepar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "disagree",
+        "infinitive": "discrepar",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Tener una opinión distinta de la de otra persona.",
+        "tenses": {
+          "presente": [
+            "discrepo",
+            "discrepas",
+            "discrepa",
+            "discrepamos",
+            "discrepáis",
+            "discrepan"
+          ],
+          "pasado": [
+            "discrepé",
+            "discrepaste",
+            "discrepó",
+            "discrepamos",
+            "discrepasteis",
+            "discreparon"
+          ],
+          "preterito_imperfecto": [
+            "discrepaba",
+            "discrepabas",
+            "discrepaba",
+            "discrepábamos",
+            "discrepabais",
+            "discrepaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he discrepado",
+            "has discrepado",
+            "ha discrepado",
+            "hemos discrepado",
+            "habéis discrepado",
+            "han discrepado"
+          ],
+          "futuro_simple": [
+            "discreparé",
+            "discreparás",
+            "discrepará",
+            "discreparemos",
+            "discreparéis",
+            "discreparán"
+          ],
+          "condicional_simple": [
+            "discreparía",
+            "discreparías",
+            "discreparía",
+            "discreparíamos",
+            "discreparíais",
+            "discreparían"
+          ],
+          "subjuntivo_presente": [
+            "discrepe",
+            "discrepes",
+            "discrepe",
+            "discrepemos",
+            "discrepéis",
+            "discrepen"
+          ],
+          "imperativo": [
+            "discrepa!",
+            "discrepe!",
+            "discrepad!",
+            "discrepen!"
+          ]
+        },
+        "examples": [
+          "Discrepo de tu propuesta, pero la escucho."
+        ]
+      }
+    },
+    {
+      "lemma": "disgustar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Causar descontento o no gustar.",
+        "antonyms": [
+          "gustar"
+        ],
+        "tenses": {
+          "presente": [
+            "disgusto",
+            "disgustas",
+            "disgusta",
+            "disgustamos",
+            "disgustáis",
+            "disgustan"
+          ],
+          "pasado": [
+            "disgusté",
+            "disgustaste",
+            "disgustó",
+            "disgustamos",
+            "disgustasteis",
+            "disgustaron"
+          ],
+          "preterito_imperfecto": [
+            "disgustaba",
+            "disgustabas",
+            "disgustaba",
+            "disgustábamos",
+            "disgustabais",
+            "disgustaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he disgustado",
+            "has disgustado",
+            "ha disgustado",
+            "hemos disgustado",
+            "habéis disgustado",
+            "han disgustado"
+          ],
+          "futuro_simple": [
+            "disgustaré",
+            "disgustarás",
+            "disgustará",
+            "disgustaremos",
+            "disgustaréis",
+            "disgustarán"
+          ],
+          "condicional_simple": [
+            "disgustaría",
+            "disgustarías",
+            "disgustaría",
+            "disgustaríamos",
+            "disgustaríais",
+            "disgustarían"
+          ],
+          "subjuntivo_presente": [
+            "disguste",
+            "disgustes",
+            "disguste",
+            "disgustemos",
+            "disgustéis",
+            "disgusten"
+          ],
+          "imperativo": [
+            "disgusta!",
+            "disguste!",
+            "disgustad!",
+            "disgusten!"
+          ]
+        },
+        "examples": [
+          "A él le disgusta el ruido fuerte."
         ]
       }
     },
@@ -2966,7 +4173,89 @@
         },
         "examples": [
           "Por fin encuentro una solución clara."
-        ]
+        ],
+        "en_lemma": "meet"
+      }
+    },
+    {
+      "lemma": "entender",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "2do grupo (-er)",
+        "level": "A1",
+        "definition": "Tener clara la idea de las cosas o captar su sentido.",
+        "antonyms": [
+          "confundir"
+        ],
+        "tenses": {
+          "presente": [
+            "entiendo",
+            "entiendes",
+            "entiende",
+            "entendemos",
+            "entendéis",
+            "entienden"
+          ],
+          "pasado": [
+            "entendí",
+            "entendiste",
+            "entendió",
+            "entendimos",
+            "entendisteis",
+            "entendieron"
+          ],
+          "preterito_imperfecto": [
+            "entendía",
+            "entendías",
+            "entendía",
+            "entendíamos",
+            "entendíais",
+            "entendían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he entendido",
+            "has entendido",
+            "ha entendido",
+            "hemos entendido",
+            "habéis entendido",
+            "han entendido"
+          ],
+          "futuro_simple": [
+            "entenderé",
+            "entenderás",
+            "entenderá",
+            "entenderemos",
+            "entenderéis",
+            "entenderán"
+          ],
+          "condicional_simple": [
+            "entendería",
+            "entenderías",
+            "entendería",
+            "entenderíamos",
+            "entenderíais",
+            "entenderían"
+          ],
+          "subjuntivo_presente": [
+            "entienda",
+            "entiendas",
+            "entienda",
+            "entendamos",
+            "entendáis",
+            "entiendan"
+          ],
+          "imperativo": [
+            "entiende!",
+            "entienda!",
+            "entended!",
+            "entiendan!"
+          ]
+        },
+        "examples": [
+          "¿Entiendes lo que te estoy explicando?"
+        ],
+        "en_lemma": "understand"
       }
     },
     {
@@ -3126,7 +4415,8 @@
         },
         "examples": [
           "Envío un mensaje de texto a mi amigo."
-        ]
+        ],
+        "en_lemma": "send"
       }
     },
     {
@@ -3206,6 +4496,86 @@
         },
         "examples": [
           "Escribo una carta a mi amigo."
+        ],
+        "en_lemma": "write"
+      }
+    },
+    {
+      "lemma": "escribir a máquina",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "type",
+        "infinitive": "escribir a máquina",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Escribir un texto con una máquina de escribir o un teclado.",
+        "tenses": {
+          "presente": [
+            "escribo a máquina",
+            "escribes a máquina",
+            "escribe a máquina",
+            "escribimos a máquina",
+            "escribís a máquina",
+            "escriben a máquina"
+          ],
+          "pasado": [
+            "escribí a máquina",
+            "escribiste a máquina",
+            "escribió a máquina",
+            "escribimos a máquina",
+            "escribisteis a máquina",
+            "escribieron a máquina"
+          ],
+          "preterito_imperfecto": [
+            "escribía a máquina",
+            "escribías a máquina",
+            "escribía a máquina",
+            "escribíamos a máquina",
+            "escribíais a máquina",
+            "escribían a máquina"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he escrito a máquina",
+            "has escrito a máquina",
+            "ha escrito a máquina",
+            "hemos escrito a máquina",
+            "habéis escrito a máquina",
+            "han escrito a máquina"
+          ],
+          "futuro_simple": [
+            "escribiré a máquina",
+            "escribirás a máquina",
+            "escribirá a máquina",
+            "escribiremos a máquina",
+            "escribiréis a máquina",
+            "escribirán a máquina"
+          ],
+          "condicional_simple": [
+            "escribiría a máquina",
+            "escribirías a máquina",
+            "escribiría a máquina",
+            "escribiríamos a máquina",
+            "escribiríais a máquina",
+            "escribirían a máquina"
+          ],
+          "subjuntivo_presente": [
+            "escriba a máquina",
+            "escribas a máquina",
+            "escriba a máquina",
+            "escribamos a máquina",
+            "escribáis a máquina",
+            "escriban a máquina"
+          ],
+          "imperativo": [
+            "escribe a máquina!",
+            "escriba a máquina!",
+            "escribid a máquina!",
+            "escriban a máquina!"
+          ]
+        },
+        "examples": [
+          "Escribo a máquina la carta."
         ]
       }
     },
@@ -3286,7 +4656,8 @@
         },
         "examples": [
           "Escucho música latina por las mañanas."
-        ]
+        ],
+        "en_lemma": "listen"
       }
     },
     {
@@ -3364,7 +4735,8 @@
         },
         "examples": [
           "Espero el autobús en la parada."
-        ]
+        ],
+        "en_lemma": "wait"
       }
     },
     {
@@ -3446,6 +4818,85 @@
       }
     },
     {
+      "lemma": "estar de acuerdo",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "agree",
+        "infinitive": "estar de acuerdo",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Compartir la misma opinión que otra persona.",
+        "tenses": {
+          "presente": [
+            "estoy de acuerdo",
+            "estás de acuerdo",
+            "está de acuerdo",
+            "estamos de acuerdo",
+            "estáis de acuerdo",
+            "están de acuerdo"
+          ],
+          "pasado": [
+            "estuve de acuerdo",
+            "estuviste de acuerdo",
+            "estuvo de acuerdo",
+            "estuvimos de acuerdo",
+            "estuvisteis de acuerdo",
+            "estuvieron de acuerdo"
+          ],
+          "preterito_imperfecto": [
+            "estaba de acuerdo",
+            "estabas de acuerdo",
+            "estaba de acuerdo",
+            "estábamos de acuerdo",
+            "estabais de acuerdo",
+            "estaban de acuerdo"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he estado de acuerdo",
+            "has estado de acuerdo",
+            "ha estado de acuerdo",
+            "hemos estado de acuerdo",
+            "habéis estado de acuerdo",
+            "han estado de acuerdo"
+          ],
+          "futuro_simple": [
+            "estaré de acuerdo",
+            "estarás de acuerdo",
+            "estará de acuerdo",
+            "estaremos de acuerdo",
+            "estaréis de acuerdo",
+            "estarán de acuerdo"
+          ],
+          "condicional_simple": [
+            "estaría de acuerdo",
+            "estarías de acuerdo",
+            "estaría de acuerdo",
+            "estaríamos de acuerdo",
+            "estaríais de acuerdo",
+            "estarían de acuerdo"
+          ],
+          "subjuntivo_presente": [
+            "esté de acuerdo",
+            "estés de acuerdo",
+            "esté de acuerdo",
+            "estemos de acuerdo",
+            "estéis de acuerdo",
+            "estén de acuerdo"
+          ],
+          "imperativo": [
+            "está de acuerdo!",
+            "esté de acuerdo!",
+            "estad de acuerdo!",
+            "estén de acuerdo!"
+          ]
+        },
+        "examples": [
+          "Estoy de acuerdo con tu idea."
+        ]
+      }
+    },
+    {
       "lemma": "estudiar",
       "kind": "verbs",
       "source": "tools/es/conjugeur/data/verbs.json",
@@ -3520,7 +4971,8 @@
         },
         "examples": [
           "Estudio gramática todas las tardes."
-        ]
+        ],
+        "en_lemma": "study"
       }
     },
     {
@@ -3598,6 +5050,86 @@
         },
         "examples": [
           "La profesora explica la lección con paciencia."
+        ]
+      }
+    },
+    {
+      "lemma": "fabricar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Producir objetos con medios industriales o manuales.",
+        "antonyms": [
+          "destruir"
+        ],
+        "tenses": {
+          "presente": [
+            "fabrico",
+            "fabricas",
+            "fabrica",
+            "fabricamos",
+            "fabricáis",
+            "fabrican"
+          ],
+          "pasado": [
+            "fabriqué",
+            "fabricaste",
+            "fabricó",
+            "fabricamos",
+            "fabricasteis",
+            "fabricaron"
+          ],
+          "preterito_imperfecto": [
+            "fabricaba",
+            "fabricabas",
+            "fabricaba",
+            "fabricábamos",
+            "fabricabais",
+            "fabricaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he fabricado",
+            "has fabricado",
+            "ha fabricado",
+            "hemos fabricado",
+            "habéis fabricado",
+            "han fabricado"
+          ],
+          "futuro_simple": [
+            "fabricaré",
+            "fabricarás",
+            "fabricará",
+            "fabricaremos",
+            "fabricaréis",
+            "fabricarán"
+          ],
+          "condicional_simple": [
+            "fabricaría",
+            "fabricarías",
+            "fabricaría",
+            "fabricaríamos",
+            "fabricaríais",
+            "fabricarían"
+          ],
+          "subjuntivo_presente": [
+            "fabrique",
+            "fabriques",
+            "fabrique",
+            "fabriquemos",
+            "fabriquéis",
+            "fabriquen"
+          ],
+          "imperativo": [
+            "fabrica!",
+            "fabrique!",
+            "fabricad!",
+            "fabriquen!"
+          ]
+        },
+        "examples": [
+          "Esta fábrica fabrica piezas de automóviles."
         ]
       }
     },
@@ -3682,6 +5214,85 @@
       }
     },
     {
+      "lemma": "gastar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Usar dinero para comprar algo.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "gasto",
+            "gastas",
+            "gasta",
+            "gastamos",
+            "gastáis",
+            "gastan"
+          ],
+          "pasado": [
+            "gasté",
+            "gastaste",
+            "gastó",
+            "gastamos",
+            "gastasteis",
+            "gastaron"
+          ],
+          "preterito_imperfecto": [
+            "gastaba",
+            "gastabas",
+            "gastaba",
+            "gastábamos",
+            "gastabais",
+            "gastaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he gastado",
+            "has gastado",
+            "ha gastado",
+            "hemos gastado",
+            "habéis gastado",
+            "han gastado"
+          ],
+          "futuro_simple": [
+            "gastaré",
+            "gastarás",
+            "gastará",
+            "gastaremos",
+            "gastaréis",
+            "gastarán"
+          ],
+          "condicional_simple": [
+            "gastaría",
+            "gastarías",
+            "gastaría",
+            "gastaríamos",
+            "gastaríais",
+            "gastarían"
+          ],
+          "subjuntivo_presente": [
+            "gaste",
+            "gastes",
+            "gaste",
+            "gastemos",
+            "gastéis",
+            "gasten"
+          ],
+          "imperativo": [
+            "gasta!",
+            "gaste!",
+            "gastad!",
+            "gasten!"
+          ]
+        },
+        "examples": [
+          "Gasto mucho dinero en libros."
+        ],
+        "en_lemma": "spend"
+      }
+    },
+    {
       "lemma": "gustar",
       "kind": "verbs",
       "source": "tools/es/conjugeur/data/verbs.json",
@@ -3758,6 +5369,162 @@
         },
         "examples": [
           "Me gusta mucho el helado de chocolate."
+        ],
+        "en_lemma": "like"
+      }
+    },
+    {
+      "lemma": "haber",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Auxiliar / Irregular",
+        "level": "A1",
+        "definition": "Existir o constituir el verbo auxiliar principal para tiempos compuestos.",
+        "antonyms": [
+          "faltar"
+        ],
+        "tenses": {
+          "presente": [
+            "he",
+            "has",
+            "ha / hay",
+            "hemos",
+            "habéis",
+            "han"
+          ],
+          "pasado": [
+            "hube",
+            "hubiste",
+            "hubo",
+            "hubimos",
+            "hubisteis",
+            "hubieron"
+          ],
+          "preterito_imperfecto": [
+            "había",
+            "habías",
+            "había",
+            "habíamos",
+            "habíais",
+            "habían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "habido"
+          ],
+          "futuro_simple": [
+            "habré",
+            "habrás",
+            "habrá",
+            "habremos",
+            "habréis",
+            "habrán"
+          ],
+          "condicional_simple": [
+            "habría",
+            "habrías",
+            "habría",
+            "habríamos",
+            "habríais",
+            "habrían"
+          ],
+          "subjuntivo_presente": [
+            "haya",
+            "hayas",
+            "haya",
+            "hayamos",
+            "hayáis",
+            "hayan"
+          ],
+          "imperativo": [
+            "he!",
+            "haya!",
+            "habed!",
+            "hayan!"
+          ]
+        },
+        "examples": [
+          "Hay muchas personas en la plaza hoy."
+        ]
+      }
+    },
+    {
+      "lemma": "habitar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Vivir o morar habitualmente en un lugar.",
+        "antonyms": [
+          "desocupar"
+        ],
+        "tenses": {
+          "presente": [
+            "habito",
+            "habitas",
+            "habita",
+            "habitamos",
+            "habitáis",
+            "habitan"
+          ],
+          "pasado": [
+            "habité",
+            "habitaste",
+            "habitó",
+            "habitamos",
+            "habitasteis",
+            "habitaron"
+          ],
+          "preterito_imperfecto": [
+            "habitaba",
+            "habitabas",
+            "habitaba",
+            "habitábamos",
+            "habitabais",
+            "habitaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he habitado",
+            "has habitado",
+            "ha habitado",
+            "hemos habitado",
+            "habéis habitado",
+            "han habitado"
+          ],
+          "futuro_simple": [
+            "habitaré",
+            "habitarás",
+            "habitará",
+            "habitaremos",
+            "habitaréis",
+            "habitarán"
+          ],
+          "condicional_simple": [
+            "habitaría",
+            "habitarías",
+            "habitaría",
+            "habitaríamos",
+            "habitaríais",
+            "habitarían"
+          ],
+          "subjuntivo_presente": [
+            "habite",
+            "habites",
+            "habite",
+            "habitemos",
+            "habitéis",
+            "habiten"
+          ],
+          "imperativo": [
+            "habita!",
+            "habite!",
+            "habitad!",
+            "habiten!"
+          ]
+        },
+        "examples": [
+          "Muchas especies habitan en esta selva."
         ]
       }
     },
@@ -3839,7 +5606,8 @@
         },
         "examples": [
           "Hablo español con mis amigos todos los días."
-        ]
+        ],
+        "en_lemma": "speak"
       }
     },
     {
@@ -3917,7 +5685,87 @@
         },
         "examples": [
           "Hago mis tareas por la tarde."
-        ]
+        ],
+        "en_lemma": "do"
+      }
+    },
+    {
+      "lemma": "hacer (make)",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Irregular",
+        "level": "A1",
+        "definition": "Realizar o crear algo.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "hago",
+            "haces",
+            "hace",
+            "hacemos",
+            "hacéis",
+            "hacen"
+          ],
+          "pasado": [
+            "hice",
+            "hiciste",
+            "hizo",
+            "hicimos",
+            "hicisteis",
+            "hicieron"
+          ],
+          "preterito_imperfecto": [
+            "hacía",
+            "hacías",
+            "hacía",
+            "hacíamos",
+            "hacíais",
+            "hacían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he hecho",
+            "has hecho",
+            "ha hecho",
+            "hemos hecho",
+            "habéis hecho",
+            "han hecho"
+          ],
+          "futuro_simple": [
+            "haré",
+            "harás",
+            "hará",
+            "haremos",
+            "haréis",
+            "harán"
+          ],
+          "condicional_simple": [
+            "haría",
+            "harías",
+            "haría",
+            "haríamos",
+            "haríais",
+            "harían"
+          ],
+          "subjuntivo_presente": [
+            "haga",
+            "hagas",
+            "haga",
+            "hagamos",
+            "hagáis",
+            "hagan"
+          ],
+          "imperativo": [
+            "haz!",
+            "haga!",
+            "haced!",
+            "hagan!"
+          ]
+        },
+        "examples": [
+          "Hago mis tareas por la tarde."
+        ],
+        "en_lemma": "make"
       }
     },
     {
@@ -4153,7 +6001,8 @@
         },
         "examples": [
           "Voy al parque con mi familia."
-        ]
+        ],
+        "en_lemma": "go"
       }
     },
     {
@@ -4231,7 +6080,8 @@
         },
         "examples": [
           "Los niños juegan en el parque."
-        ]
+        ],
+        "en_lemma": "play"
       }
     },
     {
@@ -4311,7 +6161,8 @@
         },
         "examples": [
           "Leo las noticias todos los días."
-        ]
+        ],
+        "en_lemma": "read"
       }
     },
     {
@@ -4707,7 +6558,8 @@
         },
         "examples": [
           "Miro los árboles desde mi ventana."
-        ]
+        ],
+        "en_lemma": "look"
       }
     },
     {
@@ -4863,7 +6715,252 @@
         },
         "examples": [
           "Necesito más información sobre este curso."
-        ]
+        ],
+        "en_lemma": "need"
+      }
+    },
+    {
+      "lemma": "observar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Mirar algo o a alguien con atención y detenimiento.",
+        "antonyms": [
+          "ignorar"
+        ],
+        "tenses": {
+          "presente": [
+            "observo",
+            "observas",
+            "observa",
+            "observamos",
+            "observáis",
+            "observan"
+          ],
+          "pasado": [
+            "observé",
+            "observaste",
+            "observó",
+            "observamos",
+            "observasteis",
+            "observaron"
+          ],
+          "preterito_imperfecto": [
+            "observaba",
+            "observabas",
+            "observaba",
+            "observábamos",
+            "observabais",
+            "observaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he observado",
+            "has observado",
+            "ha observado",
+            "hemos observado",
+            "habéis observado",
+            "han observado"
+          ],
+          "futuro_simple": [
+            "observaré",
+            "observarás",
+            "observará",
+            "observaremos",
+            "observaréis",
+            "observarán"
+          ],
+          "condicional_simple": [
+            "observaría",
+            "observarías",
+            "observaría",
+            "observaríamos",
+            "observaríais",
+            "observarían"
+          ],
+          "subjuntivo_presente": [
+            "observe",
+            "observes",
+            "observe",
+            "observemos",
+            "observéis",
+            "observen"
+          ],
+          "imperativo": [
+            "observa!",
+            "observe!",
+            "observad!",
+            "observen!"
+          ]
+        },
+        "examples": [
+          "El científico observa los resultados del experimento."
+        ],
+        "en_lemma": "watch"
+      }
+    },
+    {
+      "lemma": "odiar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Sentir aversión o rechazo por alguien o algo.",
+        "antonyms": [
+          "amar",
+          "adorar"
+        ],
+        "tenses": {
+          "presente": [
+            "odio",
+            "odias",
+            "odia",
+            "odiamos",
+            "odiáis",
+            "odian"
+          ],
+          "pasado": [
+            "odié",
+            "odiaste",
+            "odió",
+            "odiamos",
+            "odiasteis",
+            "odiaron"
+          ],
+          "preterito_imperfecto": [
+            "odiaba",
+            "odiabas",
+            "odiaba",
+            "odiábamos",
+            "odiabais",
+            "odiaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he odiado",
+            "has odiado",
+            "ha odiado",
+            "hemos odiado",
+            "habéis odiado",
+            "han odiado"
+          ],
+          "futuro_simple": [
+            "odiaré",
+            "odiarás",
+            "odiará",
+            "odiaremos",
+            "odiaréis",
+            "odiarán"
+          ],
+          "condicional_simple": [
+            "odiaría",
+            "odiarías",
+            "odiaría",
+            "odiaríamos",
+            "odiaríais",
+            "odiarían"
+          ],
+          "subjuntivo_presente": [
+            "odie",
+            "odies",
+            "odie",
+            "odiemos",
+            "odiéis",
+            "odien"
+          ],
+          "imperativo": [
+            "odia!",
+            "odie!",
+            "odiad!",
+            "odien!"
+          ]
+        },
+        "examples": [
+          "No me gusta odiar a nadie."
+        ],
+        "en_lemma": "hate"
+      }
+    },
+    {
+      "lemma": "oír",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "3er grupo (-ir)",
+        "level": "A1",
+        "definition": "Percibir con el oído los sonidos.",
+        "antonyms": [
+          "ensordecer"
+        ],
+        "tenses": {
+          "presente": [
+            "oigo",
+            "oyes",
+            "oye",
+            "oímos",
+            "oís",
+            "oyen"
+          ],
+          "pasado": [
+            "oí",
+            "oíste",
+            "oyó",
+            "oímos",
+            "oísteis",
+            "oyeron"
+          ],
+          "preterito_imperfecto": [
+            "oía",
+            "oías",
+            "oía",
+            "oíamos",
+            "oíais",
+            "oían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he oído",
+            "has oído",
+            "ha oído",
+            "hemos oído",
+            "habéis oído",
+            "han oído"
+          ],
+          "futuro_simple": [
+            "oiré",
+            "oirás",
+            "oirá",
+            "oiremos",
+            "oiréis",
+            "oirán"
+          ],
+          "condicional_simple": [
+            "oiría",
+            "oirías",
+            "oiría",
+            "oiríamos",
+            "oiríais",
+            "oirían"
+          ],
+          "subjuntivo_presente": [
+            "oiga",
+            "oigas",
+            "oiga",
+            "oigamos",
+            "oigáis",
+            "oigan"
+          ],
+          "imperativo": [
+            "oye!",
+            "oiga!",
+            "oíd!",
+            "oigan!"
+          ]
+        },
+        "examples": [
+          "¿Puedes oír el canto de los pájaros?"
+        ],
+        "en_lemma": "hear"
       }
     },
     {
@@ -4943,7 +7040,87 @@
         },
         "examples": [
           "A veces olvido dónde puse las llaves."
-        ]
+        ],
+        "en_lemma": "forget"
+      }
+    },
+    {
+      "lemma": "pagar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Dar dinero a cambio de algo.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "pago",
+            "pagas",
+            "paga",
+            "pagamos",
+            "pagáis",
+            "pagan"
+          ],
+          "pasado": [
+            "pagué",
+            "pagaste",
+            "pagó",
+            "pagamos",
+            "pagasteis",
+            "pagaron"
+          ],
+          "preterito_imperfecto": [
+            "pagaba",
+            "pagabas",
+            "pagaba",
+            "pagábamos",
+            "pagabais",
+            "pagaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he pagado",
+            "has pagado",
+            "ha pagado",
+            "hemos pagado",
+            "habéis pagado",
+            "han pagado"
+          ],
+          "futuro_simple": [
+            "pagaré",
+            "pagarás",
+            "pagará",
+            "pagaremos",
+            "pagaréis",
+            "pagarán"
+          ],
+          "condicional_simple": [
+            "pagaría",
+            "pagarías",
+            "pagaría",
+            "pagaríamos",
+            "pagaríais",
+            "pagarían"
+          ],
+          "subjuntivo_presente": [
+            "pague",
+            "pagues",
+            "pague",
+            "paguemos",
+            "paguéis",
+            "paguen"
+          ],
+          "imperativo": [
+            "paga!",
+            "pague!",
+            "pagad!",
+            "paguen!"
+          ]
+        },
+        "examples": [
+          "Pago con tarjeta."
+        ],
+        "en_lemma": "pay"
       }
     },
     {
@@ -5335,7 +7512,8 @@
         },
         "examples": [
           "Pienso viajar a España el próximo año."
-        ]
+        ],
+        "en_lemma": "think"
       }
     },
     {
@@ -5572,7 +7750,8 @@
         },
         "examples": [
           "¿Puedo ayudarte con la maleta?"
-        ]
+        ],
+        "en_lemma": "can"
       }
     },
     {
@@ -5732,7 +7911,8 @@
         },
         "examples": [
           "Pregunto al guía por la dirección correcta."
-        ]
+        ],
+        "en_lemma": "ask"
       }
     },
     {
@@ -5888,7 +8068,8 @@
         },
         "examples": [
           "Quiero aprender francés e italiano."
-        ]
+        ],
+        "en_lemma": "want"
       }
     },
     {
@@ -6048,7 +8229,8 @@
         },
         "examples": [
           "Recuerdo con alegría mis días de infancia."
-        ]
+        ],
+        "en_lemma": "remember"
       }
     },
     {
@@ -6210,6 +8392,85 @@
       }
     },
     {
+      "lemma": "resolver",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "2do grupo (-er)",
+        "level": "A2",
+        "definition": "Encontrar la solución a un problema.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "resuelvo",
+            "resuelves",
+            "resuelve",
+            "resolvemos",
+            "resolvéis",
+            "resuelven"
+          ],
+          "pasado": [
+            "resolví",
+            "resolviste",
+            "resolvió",
+            "resolvimos",
+            "resolvisteis",
+            "resolvieron"
+          ],
+          "preterito_imperfecto": [
+            "resolvía",
+            "resolvías",
+            "resolvía",
+            "resolvíamos",
+            "resolvíais",
+            "resolvían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he resuelto",
+            "has resuelto",
+            "ha resuelto",
+            "hemos resuelto",
+            "habéis resuelto",
+            "han resuelto"
+          ],
+          "futuro_simple": [
+            "resolveré",
+            "resolverás",
+            "resolverá",
+            "resolveremos",
+            "resolveréis",
+            "resolverán"
+          ],
+          "condicional_simple": [
+            "resolvería",
+            "resolverías",
+            "resolvería",
+            "resolveríamos",
+            "resolveríais",
+            "resolverían"
+          ],
+          "subjuntivo_presente": [
+            "resuelva",
+            "resuelvas",
+            "resuelva",
+            "resolvamos",
+            "resolváis",
+            "resuelvan"
+          ],
+          "imperativo": [
+            "resuelve!",
+            "resuelva!",
+            "resolved!",
+            "resuelvan!"
+          ]
+        },
+        "examples": [
+          "Resuelvo el problema."
+        ],
+        "en_lemma": "solve"
+      }
+    },
+    {
       "lemma": "responder",
       "kind": "verbs",
       "source": "tools/es/conjugeur/data/verbs.json",
@@ -6286,7 +8547,8 @@
         },
         "examples": [
           "Respondo a todas las preguntas del examen."
-        ]
+        ],
+        "en_lemma": "answer"
       }
     },
     {
@@ -6446,7 +8708,8 @@
         },
         "examples": [
           "Sé hablar tres idiomas."
-        ]
+        ],
+        "en_lemma": "know"
       }
     },
     {
@@ -6684,7 +8947,8 @@
         },
         "examples": [
           "Me siento muy feliz por tu logro."
-        ]
+        ],
+        "en_lemma": "feel"
       }
     },
     {
@@ -6762,7 +9026,8 @@
         },
         "examples": [
           "Soy estudiante de idiomas."
-        ]
+        ],
+        "en_lemma": "be"
       }
     },
     {
@@ -6918,6 +9183,86 @@
         },
         "examples": [
           "Tengo dos hermanos y un perro."
+        ],
+        "en_lemma": "have"
+      }
+    },
+    {
+      "lemma": "tener que",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "have to",
+        "infinitive": "tener que",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Sentir la obligación de hacer algo.",
+        "tenses": {
+          "presente": [
+            "tengo que",
+            "tienes que",
+            "tiene que",
+            "tenemos que",
+            "tenéis que",
+            "tienen que"
+          ],
+          "pasado": [
+            "tuve que",
+            "tuviste que",
+            "tuvo que",
+            "tuvimos que",
+            "tuvisteis que",
+            "tuvieron que"
+          ],
+          "preterito_imperfecto": [
+            "tenía que",
+            "tenías que",
+            "tenía que",
+            "teníamos que",
+            "teníais que",
+            "tenían que"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he tenido que",
+            "has tenido que",
+            "ha tenido que",
+            "hemos tenido que",
+            "habéis tenido que",
+            "han tenido que"
+          ],
+          "futuro_simple": [
+            "tendré que",
+            "tendrás que",
+            "tendrá que",
+            "tendremos que",
+            "tendréis que",
+            "tendrán que"
+          ],
+          "condicional_simple": [
+            "tendría que",
+            "tendrías que",
+            "tendría que",
+            "tendríamos que",
+            "tendríais que",
+            "tendrían que"
+          ],
+          "subjuntivo_presente": [
+            "tenga que",
+            "tengas que",
+            "tenga que",
+            "tengamos que",
+            "tengáis que",
+            "tengan que"
+          ],
+          "imperativo": [
+            "ten que!",
+            "tenga que!",
+            "tened que!",
+            "tengan que!"
+          ]
+        },
+        "examples": [
+          "Tengo que estudiar esta tarde."
         ]
       }
     },
@@ -7154,7 +9499,8 @@
         },
         "examples": [
           "Tomo un vaso de agua bien fría."
-        ]
+        ],
+        "en_lemma": "take"
       }
     },
     {
@@ -7234,7 +9580,8 @@
         },
         "examples": [
           "Trabajo en un hospital céntrico."
-        ]
+        ],
+        "en_lemma": "work"
       }
     },
     {
@@ -7476,6 +9823,85 @@
       }
     },
     {
+      "lemma": "venir",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Irregular",
+        "level": "A1",
+        "definition": "Moverse hacia el lugar donde está el que habla.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "vengo",
+            "vienes",
+            "viene",
+            "venimos",
+            "venís",
+            "vienen"
+          ],
+          "pasado": [
+            "vine",
+            "viniste",
+            "vino",
+            "vinimos",
+            "vinisteis",
+            "vinieron"
+          ],
+          "preterito_imperfecto": [
+            "venía",
+            "venías",
+            "venía",
+            "veníamos",
+            "veníais",
+            "venían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he venido",
+            "has venido",
+            "ha venido",
+            "hemos venido",
+            "habéis venido",
+            "han venido"
+          ],
+          "futuro_simple": [
+            "vendré",
+            "vendrás",
+            "vendrá",
+            "vendremos",
+            "vendréis",
+            "vendrán"
+          ],
+          "condicional_simple": [
+            "vendría",
+            "vendrías",
+            "vendría",
+            "vendríamos",
+            "vendríais",
+            "vendrían"
+          ],
+          "subjuntivo_presente": [
+            "venga",
+            "vengas",
+            "venga",
+            "vengamos",
+            "vengáis",
+            "vengan"
+          ],
+          "imperativo": [
+            "ven!",
+            "venga!",
+            "venid!",
+            "vengan!"
+          ]
+        },
+        "examples": [
+          "Vengo de la escuela."
+        ],
+        "en_lemma": "come"
+      }
+    },
+    {
       "lemma": "ver",
       "kind": "verbs",
       "source": "tools/es/conjugeur/data/verbs.json",
@@ -7550,7 +9976,8 @@
         },
         "examples": [
           "Veo una película en el cine."
-        ]
+        ],
+        "en_lemma": "see"
       }
     },
     {
@@ -7786,7 +10213,8 @@
         },
         "examples": [
           "Vivo en una casa cerca del mar."
-        ]
+        ],
+        "en_lemma": "live"
       }
     },
     {

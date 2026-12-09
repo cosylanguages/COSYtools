@@ -36,6 +36,9 @@ class GenderEngineBase {
     this.currentQuestion = null;
     this.gamePracticeMode = 'gender';
     this.regularityFilter = 'all';
+    this.practiceRegularity = 'all';
+    this.excludeDualGender = false;
+    this.emptyFilterMessage = 'No nouns match the selected filter.';
     this.strings = strings;
     this.dataUrl = dataUrl;
     this.srsStore = typeof SpacedRepetitionStore !== 'undefined' ? new SpacedRepetitionStore(storeKey) : null;
@@ -57,6 +60,7 @@ class GenderEngineBase {
     try {
       const res = await fetch(this.dataUrl);
       this.nounDb = await res.json();
+      if (typeof this.afterDataLoad === 'function') this.afterDataLoad();
       this.bindEvents();
       this.handleInitialQueryParams();
     } catch (err) {
@@ -89,6 +93,32 @@ class GenderEngineBase {
         if (item) this.searchNoun(item.dataset.key);
       });
     }
+    const regularityFilter = document.getElementById('game-regularity-filter');
+    if (regularityFilter) {
+      regularityFilter.addEventListener('change', () => {
+        this.practiceRegularity = regularityFilter.value;
+        this.regularityFilter = regularityFilter.value;
+        if (this.isGameActive) this.nextGameQuestion();
+      });
+    }
+  }
+
+  getFilteredNouns() {
+    return Object.keys(this.nounDb).filter((noun) => {
+      if (this.practiceRegularity === 'all') return true;
+      const entry = this.nounDb[noun];
+      const irregular = entry.regularity ? entry.regularity === 'irregular' : entry.irregular === true;
+      return (this.practiceRegularity === 'irregular') === irregular;
+    });
+  }
+
+  showEmptyFilter() {
+    const prompt = document.getElementById('game-noun-prompt');
+    if (prompt) prompt.textContent = this.emptyFilterMessage;
+    const feedback = document.getElementById('game-feedback-box');
+    if (feedback) feedback.style.display = 'none';
+    const next = document.getElementById('game-next-btn');
+    if (next) next.style.display = 'none';
   }
 
   handleInput(query) {
@@ -119,14 +149,18 @@ class GenderEngineBase {
 
   setPracticeMode(mode) {
     this.gamePracticeMode = mode;
+    const title = document.querySelector('.game-title h2');
+    if (title && this.practiceTitles && this.practiceTitles[mode]) title.textContent = this.practiceTitles[mode];
     const gBtn = document.getElementById('mode-gender-btn');
     const eBtn = document.getElementById('mode-ending-btn');
     const cBtn = document.getElementById('mode-cases-btn');
+    const pBtn = document.getElementById('mode-plural-btn');
     if (gBtn && cBtn) {
       gBtn.className = mode === 'gender' ? 'badge active-mode' : 'badge';
       cBtn.className = mode === 'articles' ? 'badge active-mode' : 'badge';
     }
     if (eBtn) eBtn.className = mode === 'ending' ? 'badge active-mode' : 'badge';
+    if (pBtn) pBtn.className = mode === 'plural' ? 'badge active-mode' : 'badge';
     this.nextGameQuestion();
   }
 
@@ -143,6 +177,7 @@ class GenderEngineBase {
 
   setRegularityFilter(value) {
     this.regularityFilter = value;
+    this.practiceRegularity = value;
     const ids = {
       all: 'regularity-all-btn',
       regular: 'regularity-regular-btn',
@@ -173,14 +208,22 @@ class GenderEngineBase {
       this.nextArticlesQuestion();
       return;
     }
+    if (this.gamePracticeMode === 'plural' && typeof this.nextPluralQuestion === 'function') {
+      this.nextPluralQuestion();
+      return;
+    }
     const choiceGroup = document.querySelector('.game-choice-group');
     const mcGroup = document.getElementById('game-mc-options');
     if (choiceGroup) choiceGroup.style.display = 'flex';
     if (mcGroup) mcGroup.style.display = 'none';
     const label = document.querySelector('.prompt-label');
     if (label) label.textContent = this.strings.genderPrompt;
-    const nouns = this.getPracticeNouns();
-    if (nouns.length === 0) return;
+    let nouns = this.getPracticeNouns();
+    if (this.excludeDualGender) nouns = nouns.filter((noun) => !String(this.nounDb[noun].gender || '').includes('/'));
+    if (nouns.length === 0) {
+      this.showEmptyFilter();
+      return;
+    }
     const randomNoun = nouns[Math.floor(Math.random() * nouns.length)];
     this.currentQuestion = { noun: randomNoun, expectedGender: this.nounDb[randomNoun].gender };
     document.getElementById('game-noun-prompt').textContent = randomNoun;
@@ -233,6 +276,22 @@ class GenderEngineBase {
     this.gameScore += isCorrect ? 10 : 0;
     this.gameStreak = isCorrect ? this.gameStreak + 1 : 0;
     this._finishAnswer('ending', isCorrect);
+  }
+
+  checkPluralChoice(selected) {
+    if (!this.currentQuestion) return;
+    const esc = COSYEscape.escapeHtml;
+    const accepted = this.currentQuestion.accepted || [this.currentQuestion.expected];
+    const isCorrect = accepted.includes(selected);
+    const feedback = document.getElementById('game-feedback-box');
+    feedback.style.display = 'block';
+    feedback.className = `feedback-card ${isCorrect ? 'correct' : 'wrong'}`;
+    feedback.innerHTML = isCorrect
+      ? this.strings.pluralRight(esc(selected), esc(this.currentQuestion.noun))
+      : this.strings.pluralWrong(esc(this.currentQuestion.expected), esc(this.currentQuestion.noun));
+    this.gameScore += isCorrect ? 10 : 0;
+    this.gameStreak = isCorrect ? this.gameStreak + 1 : 0;
+    this._finishAnswer('plural', isCorrect);
   }
 
   checkArticlesChoice(selected) {

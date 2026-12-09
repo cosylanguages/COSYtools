@@ -11,6 +11,7 @@ function collectDataFiles(directory) {
         if (entry.isDirectory() && MIRROR_DIRS.has(entry.name)) continue;
         const fullPath = path.join(directory, entry.name);
         if (entry.isDirectory()) {
+            if (['shards', 'by-group', 'groups', 'particles'].includes(entry.name)) continue;
             files.push(...collectDataFiles(fullPath));
         } else if (entry.name.endsWith('.json') && !['lexicon.json', 'morphology.json', 'kaikki.json'].includes(entry.name) && fullPath.includes(`${path.sep}data${path.sep}`)) {
             files.push(fullPath);
@@ -28,6 +29,7 @@ function getDataKind(filePath) {
 const only = process.argv[2];
 for (const entry of fs.readdirSync(toolsRoot, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;
+    if (onlyLanguage && entry.name !== onlyLanguage) continue;
 
     const language = entry.name;
     if (only && language !== only) continue;
@@ -38,6 +40,7 @@ for (const entry of fs.readdirSync(toolsRoot, { withFileTypes: true })) {
     for (const filePath of collectDataFiles(languageRoot)) {
         const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
         const kind = getDataKind(filePath);
+        if (kind === 'lexical') continue;
         const source = path.relative(path.join(__dirname, '..'), filePath).replaceAll(path.sep, '/');
 
         for (const [lemma, record] of Object.entries(data)) {

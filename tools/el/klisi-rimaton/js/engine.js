@@ -116,6 +116,7 @@ class GreekConjugationEngine extends ConjugatorEngineBase {
             document.getElementById('antonyms-container').style.display = 'flex';
             antonymsBox.innerHTML = data.antonyms.map(a => `<button class="antonym-pill" onclick="appEngine.searchVerb('${a}')">↔ ${a}</button>`).join('');
         } else document.getElementById('antonyms-container').style.display = 'none';
+        this.renderVerbFamily(verb, data);
 
         const pronouns = ['εγώ', 'εσύ', 'αυτός/αυτή', 'εμείς', 'εσείς', 'αυτοί/αυτές'];
         const tenseIdList = ['pres', 'imp', 'aor', 'fut', 'perf', 'subj', 'cond', 'impv'];
