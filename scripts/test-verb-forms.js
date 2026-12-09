@@ -63,5 +63,14 @@ ok(it['inviare'].tenses.pres[1] === 'invii' && it['inviare'].tenses.pres[3] === 
 const el = JSON.parse(fs.readFileSync(path.join(root, 'tools/el/klisi-rimaton/data/verbs.json'), 'utf8'));
 ok(el['σκέφτομαι'].tenses.pres[3] === 'σκεφτόμαστε', 'el σκέφτομαι: σκεφτόμαστε');
 
+const fr = JSON.parse(fs.readFileSync(path.join(root, 'tools/fr/conjugeur/data/verbs.json'), 'utf8'));
+const frBadMeta = Object.entries(fr).filter(([, v]) => !v.id?.endsWith(':verb') || !v.group_id || !v.group_label);
+ok(frBadMeta.length === 0, 'fr verbs carry verb ids and group metadata ' + frBadMeta.slice(0, 3).map(([w]) => w).join(', '));
+const frPhrases = Object.keys(fr).filter((w) => /\s/.test(w) && !/^s'|^se /.test(w));
+ok(frPhrases.length === 0, 'fr conjugation has no multi-word phrases ' + frPhrases.slice(0, 3).join(', '));
+ok(fr['contredire'].tenses.indicatif_present[4] === 'vous contredisez', 'fr contredire keeps vous contredisez');
+ok(fr['haïr'].tenses.indicatif_present[0] === 'je hais', 'fr haïr keeps the aspirated h (je hais)');
+ok(fr['se souvenir'].tenses.imperatif[0] === 'souviens-toi !', 'fr se souvenir imperative is souviens-toi');
+
 console.log(fails ? 'FAILURES: ' + fails : 'ALL VERB FORM CHECKS PASSED');
 process.exit(fails ? 1 : 0);

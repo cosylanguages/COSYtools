@@ -33,7 +33,8 @@
       },
       "examples": [
         "Komz a ran brezhoneg bemdez."
-      ]
+      ],
+      "en_lemma": "speak"
     },
     "lenn": {
       "group": "Verboù boutin",
@@ -67,7 +68,8 @@
       },
       "examples": [
         "Lenn a ra ur levr nevez."
-      ]
+      ],
+      "en_lemma": "read"
     },
     "skrivañ": {
       "group": "Verboù boutin",
@@ -101,7 +103,8 @@
       },
       "examples": [
         "Skrivañ a ran ur lizher."
-      ]
+      ],
+      "en_lemma": "write"
     },
     "debriñ": {
       "group": "Verboù boutin",
@@ -116,7 +119,8 @@
           "debrit",
           "debront"
         ]
-      }
+      },
+      "en_lemma": "eat"
     },
     "evañ": {
       "group": "Verboù boutin",
@@ -131,7 +135,8 @@
           "evit",
           "evont"
         ]
-      }
+      },
+      "en_lemma": "drink"
     },
     "soñjal": {
       "group": "Verboù boutin",
@@ -163,7 +168,8 @@
           "soñjot",
           "soñjint"
         ]
-      }
+      },
+      "en_lemma": "think"
     },
     "karet": {
       "group": "Verboù boutin",
@@ -195,7 +201,8 @@
           "karot",
           "karint"
         ]
-      }
+      },
+      "en_lemma": "like"
     },
     "kasaat": {
       "group": "Verboù boutin",
@@ -227,7 +234,8 @@
           "kasaot",
           "kasaint"
         ]
-      }
+      },
+      "en_lemma": "hate"
     },
     "kompren": {
       "group": "Verboù boutin",
@@ -259,7 +267,8 @@
           "komprenot",
           "komprenint"
         ]
-      }
+      },
+      "en_lemma": "understand"
     },
     "laret": {
       "group": "Verboù boutin",
@@ -291,7 +300,8 @@
           "larot",
           "larint"
         ]
-      }
+      },
+      "en_lemma": "say"
     },
     "sellout": {
       "group": "Verboù boutin",
@@ -323,7 +333,8 @@
           "sellot",
           "sellint"
         ]
-      }
+      },
+      "en_lemma": "look"
     },
     "goulenn": {
       "group": "Verboù boutin",
@@ -355,7 +366,8 @@
           "goulennot",
           "goulennint"
         ]
-      }
+      },
+      "en_lemma": "ask"
     },
     "respont": {
       "group": "Verboù boutin",
@@ -387,7 +399,8 @@
           "respontot",
           "respontint"
         ]
-      }
+      },
+      "en_lemma": "answer"
     },
     "kemer": {
       "group": "Verboù boutin",
@@ -419,7 +432,8 @@
           "kemerot",
           "kemerint"
         ]
-      }
+      },
+      "en_lemma": "take"
     },
     "gortoz": {
       "group": "Verboù boutin",
@@ -451,7 +465,8 @@
           "gortozot",
           "gortozint"
         ]
-      }
+      },
+      "en_lemma": "wait"
     },
     "bevañ": {
       "group": "Verboù boutin",
@@ -483,7 +498,8 @@
           "bevot",
           "bevint"
         ]
-      }
+      },
+      "en_lemma": "live"
     },
     "selaou": {
       "group": "Verboù boutin",
@@ -515,7 +531,42 @@
           "selaouot",
           "selaouint"
         ]
-      }
+      },
+      "en_lemma": "listen"
+    },
+    "labourat": {
+      "group": "Verboù boutin",
+      "level": "A1",
+      "definition": "Ober ul labour.",
+      "needs_review": true,
+      "tenses": {
+        "present": [
+          "labouran",
+          "labourez",
+          "labour",
+          "labouromp",
+          "labourit",
+          "labouront"
+        ]
+      },
+      "en_lemma": "work"
+    },
+    "studiañ": {
+      "group": "Verboù boutin",
+      "level": "A1",
+      "definition": "Deskiñ ur sujed gant evezh.",
+      "needs_review": true,
+      "tenses": {
+        "present": [
+          "studian",
+          "studiez",
+          "studi",
+          "studiomp",
+          "studiit",
+          "studiont"
+        ]
+      },
+      "en_lemma": "study"
     },
     "gwelout": {
       "en_lemma": "see",
@@ -547,23 +598,6 @@
           "paeaomp",
           "paeait",
           "paeaont"
-        ]
-      },
-      "needs_review": true
-    },
-    "prenañ": {
-      "en_lemma": "buy",
-      "group": "Verboù boutin",
-      "level": "A2",
-      "definition": "Kaout un dra bennak en eur baeañ.",
-      "tenses": {
-        "present": [
-          "prenan",
-          "prenez",
-          "pren",
-          "prenomp",
-          "prenit",
-          "prenont"
         ]
       },
       "needs_review": true
@@ -602,23 +636,6 @@
       },
       "needs_review": true
     },
-    "dispignout": {
-      "en_lemma": "spend",
-      "group": "Verboù boutin",
-      "level": "A2",
-      "definition": "Implijout arc'hant.",
-      "tenses": {
-        "present": [
-          "dispignan",
-          "dispignez",
-          "dispign",
-          "dispignomp",
-          "dispignit",
-          "dispignont"
-        ]
-      },
-      "needs_review": true
-    },
     "kas": {
       "en_lemma": "send",
       "group": "Verboù boutin",
@@ -632,6 +649,40 @@
           "kasomp",
           "kasit",
           "kasont"
+        ]
+      },
+      "needs_review": true
+    },
+    "prenañ": {
+      "en_lemma": "buy",
+      "group": "Verboù boutin",
+      "level": "A2",
+      "definition": "Kaout un dra bennak en eur baeañ.",
+      "tenses": {
+        "present": [
+          "prenan",
+          "prenez",
+          "pren",
+          "prenomp",
+          "prenit",
+          "prenont"
+        ]
+      },
+      "needs_review": true
+    },
+    "dispignout": {
+      "en_lemma": "spend",
+      "group": "Verboù boutin",
+      "level": "A2",
+      "definition": "Implijout arc'hant.",
+      "tenses": {
+        "present": [
+          "dispignan",
+          "dispignez",
+          "dispign",
+          "dispignomp",
+          "dispignit",
+          "dispignont"
         ]
       },
       "needs_review": true

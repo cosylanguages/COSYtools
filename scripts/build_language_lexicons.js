@@ -3,9 +3,12 @@ const path = require('path');
 
 const toolsRoot = path.join(__dirname, '..', 'tools');
 
+const MIRROR_DIRS = new Set(['by-group', 'groups', 'shards']);
+
 function collectDataFiles(directory) {
     const files = [];
     for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+        if (entry.isDirectory() && MIRROR_DIRS.has(entry.name)) continue;
         const fullPath = path.join(directory, entry.name);
         if (entry.isDirectory()) {
             files.push(...collectDataFiles(fullPath));
@@ -22,10 +25,12 @@ function getDataKind(filePath) {
     return 'lexical';
 }
 
+const only = process.argv[2];
 for (const entry of fs.readdirSync(toolsRoot, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;
 
     const language = entry.name;
+    if (only && language !== only) continue;
     const languageRoot = path.join(toolsRoot, language);
     const entries = [];
     const seen = new Set();

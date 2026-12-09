@@ -334,6 +334,7 @@ class EnglishIrregularVerbsEngine {
         } else {
             document.getElementById('examples-container').style.display = 'none';
         }
+        if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('en', data.base || verbKey, resultCard, v => this.searchVerb(v));
     }
 
     navigateNext() {

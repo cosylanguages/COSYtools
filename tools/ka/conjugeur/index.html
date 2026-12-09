@@ -65,6 +65,7 @@
     </main>
     <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/conjugation_table.js"></script>
+    <script src="../../../shared/js/verb-families.js"></script>
     <script src="../../../shared/js/supplemental_lexicon.js"></script>
     <script src="../../../shared/js/top_verbs_preset.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
@@ -104,6 +105,7 @@
                         html += `<p class="table-unavailable" style="color: var(--ink-soft, #666); font-style: italic; margin-top: 1rem;">Full conjugation table not available for this verb yet.</p>`;
                     }
                     display.innerHTML = html;
+                    if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('ka', v, display, render);
                     return;
                 }
 
@@ -117,6 +119,7 @@
                         html += `<p class="table-unavailable" style="color: var(--ink-soft, #666); font-style: italic; margin-top: 1rem;">Full conjugation table not available for this verb yet.</p>`;
                     }
                     display.innerHTML = html;
+                    if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('ka', v, display, render);
                     return;
                 }
 

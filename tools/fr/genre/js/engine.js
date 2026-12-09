@@ -38,7 +38,10 @@ class NounGenderEngine extends GenderEngineBase {
         document.getElementById('noun-title').textContent = noun;
 
         const badge = document.getElementById('gender-badge');
-        badge.textContent = data.gender === 'Masculin' ? '♂️ Masculin (Le / Un)' : '♀️ Féminin (La / Une)';
+        const isBothGenders = data.gender === 'Masculin / Féminin';
+        if (data.gender === 'Masculin') badge.textContent = '♂️ Masculin (Le / Un)';
+        else if (data.gender === 'Féminin') badge.textContent = '♀️ Féminin (La / Une)';
+        else badge.textContent = '♂️♀️ Masculin / Féminin (Le / La)';
 
         let levelBadge = document.getElementById('noun-cefr-badge');
         if (!levelBadge) {
@@ -48,9 +51,20 @@ class NounGenderEngine extends GenderEngineBase {
             badge.insertAdjacentElement('afterend', levelBadge);
         }
         levelBadge.textContent = `Niveau : ${data.level || 'A1'}`;
-        badge.className = `badge ${data.gender === 'Masculin' ? 'gender-masc' : 'gender-fem'}`;
+        badge.className = `badge ${data.gender === 'Masculin' ? 'gender-masc' : (data.gender === 'Féminin' ? 'gender-fem' : 'gender-both')}`;
         const patternBadge = document.getElementById('gender-pattern-badge');
         if (patternBadge) patternBadge.textContent = this.getEndingClass(noun, data).label;
+
+        let regularityBadge = document.getElementById('noun-regularity-badge');
+        if (!regularityBadge) {
+            regularityBadge = document.createElement('span');
+            regularityBadge.id = 'noun-regularity-badge';
+            regularityBadge.className = 'badge';
+            if (patternBadge) patternBadge.insertAdjacentElement('afterend', regularityBadge);
+        }
+        const regularity = data.regularity || (data.irregular ? 'irregular' : 'regular');
+        regularityBadge.textContent = regularity === 'irregular' ? '⚠️ Irrégulier' : '✅ Régulier';
+        regularityBadge.className = `badge ${regularity === 'irregular' ? 'regularity-irregular' : 'regularity-regular'}`;
 
         document.getElementById('noun-definition').textContent = data.definition;
 
@@ -66,10 +80,12 @@ class NounGenderEngine extends GenderEngineBase {
         }
 
         const isVowelStart = /^[aeiouyéèêhô]/i.test(noun);
-        const defaultArticle = isVowelStart ? "l'" : (data.gender === 'Masculin' ? 'le' : 'la');
-        const article = data.article || defaultArticle;
+        const defaultArticle = isVowelStart ? "l'" : (data.gender === 'Masculin' ? 'le' : (data.gender === 'Féminin' ? 'la' : 'le / la'));
+        let article = data.article || defaultArticle;
+        if (isBothGenders && (article === 'le' || article === 'la')) article = 'le / la';
         const indArt = data.indefinite_article ? `<span class="indefinite-art"> (${COSYEscape.escapeHtml(data.indefinite_article)})</span>` : '';
-        document.getElementById('sing-form').innerHTML = `<span class="article">${COSYEscape.escapeHtml(article)}</span> <span class="stem">${COSYEscape.escapeHtml(noun)}</span>${indArt}`;
+        const articleGap = article.endsWith("'") ? '' : ' ';
+        document.getElementById('sing-form').innerHTML = `<span class="article">${COSYEscape.escapeHtml(article)}</span>${articleGap}<span class="stem">${COSYEscape.escapeHtml(noun)}</span>${indArt}`;
 
         // Plural ending split
         const pluralForm = data.plural || (noun.endsWith('al') ? noun.slice(0, -2) + 'aux' : (noun.endsWith('s') || noun.endsWith('x') ? noun : noun + 's'));
@@ -125,7 +141,8 @@ class NounGenderEngine extends GenderEngineBase {
         }
         const optionsGroup = document.getElementById('game-mc-options');
         optionsGroup.style.display = 'grid';
-        const nouns = Object.keys(this.nounDb);
+        const nouns = this.getPracticeNouns();
+        if (nouns.length === 0) return;
         const noun = nouns[Math.floor(Math.random() * nouns.length)];
         const pattern = this.getEndingClass(noun, this.nounDb[noun]);
         const options = [
@@ -157,7 +174,7 @@ class NounGenderEngine extends GenderEngineBase {
         }
         mcGroup.style.display = 'grid';
 
-        const nouns = Object.keys(this.nounDb);
+        const nouns = this.getPracticeNouns();
         if (nouns.length === 0) return;
 
         const targetNoun = nouns[Math.floor(Math.random() * nouns.length)];

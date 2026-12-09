@@ -103,7 +103,7 @@
     "level": "A1",
     "definition": "Éprouver la nécessité ou le manque de quelque chose.",
     "grammar_rule": "Régime obligatoire « de ». Devant un nom défini, contraction systématique : de + le = du, de + les = des.",
-    "noun_parallel": "⚡ Verbe : 'Avoir besoin d'aide' ➜ Nom : 'Le besoin D'aide'",
+    "noun_parallel": "⚡ Verbe : 'Avoir besoin d'aide' ➜ Nom : 'Le besoin d'aide'",
     "examples": [
       "J'ai besoin du dossier médical d'urgence.",
       "Nous avons besoin de prendre des vacances."
@@ -174,7 +174,7 @@
     "level": "A1",
     "definition": "Tenter de trouver une personne, un objet ou une solution.",
     "grammar_rule": "Piège transitif direct ! Contrairement à l'anglais 'look for', chercher ne prend AUCUNE préposition ('pour' ou 'après').",
-    "noun_parallel": "⚡ Verbe : 'Chercher un emploi' ➜ Nom : 'La recherche D'un emploi'",
+    "noun_parallel": "⚡ Verbe : 'Chercher un emploi' ➜ Nom : 'La recherche d'un emploi'",
     "examples": [
       "Je cherche mes clés de voiture partout.",
       "Elle cherche un nouvel appartement en ville."
@@ -218,14 +218,14 @@
       "none"
     ],
     "pronominal": false,
-    "pattern": "demander [quelque chose] à [quelqu'un]",
+    "pattern": "demander [quelque chose]",
     "level": "A1",
     "definition": "Solliciter un objet, une information ou un service auprès de quelqu'un.",
-    "grammar_rule": "Piège de double construction : la chose demandée est COD direct (SANS préposition), tandis que la personne est COI avec « à » (contractions au/aux).",
-    "noun_parallel": "⚡ Verbe : 'Demander de l'aide à son voisin' ➜ Nom : 'La demande D'aide'",
+    "grammar_rule": "Verbe transitif direct : on demande quelque chose (sans préposition). La personne à qui l'on demande est introduite par « à » (demander quelque chose à quelqu'un).",
+    "noun_parallel": "⚡ Verbe : 'Demander de l'aide à son voisin' ➜ Nom : 'La demande d'aide'",
     "examples": [
       "Il demande l'heure au passant.",
-      "Je demande à mon frère de m'aider."
+      "Je demande une faveur."
     ],
     "common_mistake": "❌ Je demande pour une question à le professeur. ➜ ✅ Je pose une question au professeur. (ou : Je demande de l'aide au professeur.)",
     "synonyms": [
@@ -286,7 +286,8 @@
   },
   "jouer": {
     "prepositions": [
-      "à"
+      "à",
+      "de"
     ],
     "pronominal": false,
     "pattern": "jouer à [jeu / sport] vs jouer de [instrument]",
@@ -356,7 +357,8 @@
   },
   "parler": {
     "prepositions": [
-      "à"
+      "à",
+      "de"
     ],
     "pronominal": false,
     "pattern": "parler à [quelqu'un] / parler de [sujet]",
@@ -368,7 +370,7 @@
       "Je parle au médecin de mon mal de dos.",
       "Elle parle de ses vacances à ses collègues."
     ],
-    "common_mistake": "❌ Je parle de mon ami au téléphone. ➜ ✅ Je parle à mon ami au téléphone.",
+    "common_mistake": "❌ Je parle mon ami. ➜ ✅ Je parle à mon ami.",
     "synonyms": [
       "discuter",
       "s'adresser à"
@@ -379,7 +381,8 @@
   },
   "penser": {
     "prepositions": [
-      "à"
+      "à",
+      "de"
     ],
     "pronominal": false,
     "pattern": "penser à [quelqu'un / verbe] vs penser de [avis]",
@@ -402,6 +405,7 @@
   },
   "préférer": {
     "prepositions": [
+      "à",
       "none"
     ],
     "pronominal": false,
@@ -411,7 +415,7 @@
     "grammar_rule": "Le premier élément est COD direct (SANS préposition). La comparaison utilise « à » (préférer le thé au café ; contraction au/aux).",
     "noun_parallel": "",
     "examples": [
-      "Je préfère le thé chaud au café amertume.",
+      "Je préfère le thé chaud au café amer.",
       "Elle préfère lire plutôt que regarder la télé."
     ],
     "common_mistake": "❌ Je préfère le thé que le café. ➜ ✅ Je préfère le thé au café.",
@@ -810,10 +814,10 @@
     "grammar_rule": "Piège transitif direct ! On dit 'payer l'addition', 'payer le café' (pas de 'pour' comme en anglais 'pay for').",
     "noun_parallel": "⚡ Verbe : 'Payer le café' ➜ Nom : 'Le paiement DU café'",
     "examples": [
-      "Je paye l'addition par carte bancaire.",
-      "Il paye le boulanger en espèces."
+      "Je paie l'addition par carte bancaire.",
+      "Il paie le boulanger en espèces."
     ],
-    "common_mistake": "❌ Je paye pour le café. ➜ ✅ Je paye le café.",
+    "common_mistake": "❌ Je paie pour le café. ➜ ✅ Je paie le café.",
     "synonyms": [
       "régler",
       "acquitter"
@@ -824,7 +828,9 @@
   },
   "travailler": {
     "prepositions": [
-      "à"
+      "à",
+      "dans",
+      "pour"
     ],
     "pronominal": false,
     "pattern": "travailler à / dans / pour [lieu / entreprise]",
@@ -833,10 +839,11 @@
     "grammar_rule": "Intransitif. Utilise « dans » pour les secteurs, « pour » pour les employeurs, et « à » pour les villes/lieux (avec contraction au/aux).",
     "noun_parallel": "",
     "examples": [
+      "Il travaille au ministère des Finances.",
       "Elle travaille dans une grande banque.",
-      "Il travaille au ministère des Finances."
+      "Il travaille pour une ONG internationale."
     ],
-    "common_mistake": "❌ Il travaille pour le hôpital. ➜ ✅ Il travaille à l'hôpital.",
+    "common_mistake": "❌ Il travaille pour l'hôpital. ➜ ✅ Il travaille à l'hôpital.",
     "synonyms": [
       "œuvrer",
       "bosser"
@@ -965,7 +972,8 @@
   },
   "continuer": {
     "prepositions": [
-      "à"
+      "à",
+      "de"
     ],
     "pronominal": false,
     "pattern": "continuer à / de [faire quelque chose]",
@@ -975,7 +983,8 @@
     "noun_parallel": "⚡ Verbe : 'Continuer à travailler' ➜ Nom : 'La continuation DU travail'",
     "examples": [
       "Le vent continue à souffler fort sur la côte.",
-      "Elle continue à étudier malgré la fatigue."
+      "Elle continue à étudier malgré la fatigue.",
+      "Elle continue de travailler malgré la fatigue."
     ],
     "common_mistake": "❌ Continuez pour lire. ➜ ✅ Continuez à lire.",
     "synonyms": [
@@ -1009,29 +1018,6 @@
     "antonyms": [
       "hésiter",
       "différer"
-    ]
-  },
-  "demander de": {
-    "prepositions": [
-      "de"
-    ],
-    "pronominal": false,
-    "pattern": "demander à [qqn] de [verbe]",
-    "level": "A2",
-    "definition": "Prier quelqu'un de faire une action.",
-    "grammar_rule": "Construction : demander à QUELQU'UN (COI avec contractions au/aux) de FAIRE quelque chose (préposition « de » devant l'infinitif).",
-    "noun_parallel": "",
-    "examples": [
-      "Le médecin demande au patient de faire des exercices.",
-      "Je demande à mon ami de venir."
-    ],
-    "common_mistake": "❌ Le prof demande aux élèves à lire. ➜ ✅ Le prof demande aux élèves de lire.",
-    "synonyms": [
-      "exiger",
-      "prier"
-    ],
-    "antonyms": [
-      "interdire"
     ]
   },
   "essayer": {
@@ -1084,17 +1070,19 @@
   },
   "manquer": {
     "prepositions": [
-      "de"
+      "de",
+      "à"
     ],
     "pronominal": false,
-    "pattern": "manquer de [quelque chose]",
+    "pattern": "manquer de [quelque chose] / manquer à [quelqu’un]",
     "level": "A2",
     "definition": "Avoir une insuffisance ou une privation de quelque chose.",
-    "grammar_rule": "Régime « de » pour exprimer l'absence/pénurie. Contractions obligatoires devant l'article défini : de + le = du, de + les = des.",
+    "grammar_rule": "« manquer de » exprime l'insuffisance (manquer de temps) ; « manquer à » exprime l'absence ressentie par quelqu'un (Tu me manques).",
     "noun_parallel": "⚡ Verbe : 'Manquer de temps' ➜ Nom : 'Le manque DE temps'",
     "examples": [
       "Cette ville manque de transports en commun modernes.",
-      "Nous manquons du matériel nécessaire."
+      "Nous manquons du matériel nécessaire.",
+      "Tu me manques beaucoup."
     ],
     "common_mistake": "❌ Il manque à courage pour réussir. ➜ ✅ Il manque de courage pour réussir.",
     "synonyms": [
@@ -1366,6 +1354,7 @@
   },
   "proposer": {
     "prepositions": [
+      "à",
       "de"
     ],
     "pronominal": false,
@@ -1493,7 +1482,7 @@
     "grammar_rule": "Verbe pronominal exigeant « de » devant l'infinitif. Devant un lieu, utilise « à » ou « devant ».",
     "noun_parallel": "",
     "examples": [
-      "Le train s'arrête en gare de Lyon.",
+      "Elle s'arrête de travailler à midi.",
       "Elle s'est arrêtée de courir à cause de la douleur."
     ],
     "common_mistake": "❌ Il s'arrête à travailler à cinq heures. ➜ ✅ Il s'arrête de travailler à cinq heures.",
@@ -1728,7 +1717,7 @@
     "grammar_rule": "La personne est COD direct. L'action demandée est introduite par la préposition « de » devant l'infinitif.",
     "noun_parallel": "",
     "examples": [
-      "Nous vous prions de agréer nos salutations distinguées.",
+      "Nous vous prions d'agréer nos salutations distinguées.",
       "Le gardien prie les visiteurs de sortir."
     ],
     "common_mistake": "❌ Je prie à vous de patienter. ➜ ✅ Je vous prie de patienter.",
@@ -2698,28 +2687,6 @@
       "s'abstenir de"
     ]
   },
-  "compter de": {
-    "prepositions": [
-      "sur"
-    ],
-    "pronominal": false,
-    "pattern": "compter sur [son intuition]",
-    "level": "B1",
-    "definition": "Prendre pour appui une intuition ou une assurance.",
-    "grammar_rule": "Régime prépositionnel « sur ».",
-    "noun_parallel": "",
-    "examples": [
-      "Il compte sur son expérience pour réussir l'entretien.",
-      "Nous comptons sur des résultats positifs."
-    ],
-    "common_mistake": "❌ Je compte à mes amis. ➜ ✅ Je compte sur mes amis.",
-    "synonyms": [
-      "se reposer sur"
-    ],
-    "antonyms": [
-      "se méfier de"
-    ]
-  },
   "assister": {
     "prepositions": [
       "à"
@@ -3594,28 +3561,6 @@
       "ignorer"
     ]
   },
-  "se raviser de": {
-    "prepositions": [
-      "none"
-    ],
-    "pronominal": true,
-    "pattern": "se raviser au dernier moment",
-    "level": "B2",
-    "definition": "Changer opportunément de projet après réflexion.",
-    "grammar_rule": "Pronominal intransitif.",
-    "noun_parallel": "",
-    "examples": [
-      "Le client allait annuler mais il s'est ravisé au dernier moment.",
-      "Elle s'est ravissée à temps."
-    ],
-    "common_mistake": "❌ Il s'est ravisé de sortir. ➜ ✅ Il s'est ravisé.",
-    "synonyms": [
-      "changer d'idée"
-    ],
-    "antonyms": [
-      "s'obstiner"
-    ]
-  },
   "sommer": {
     "prepositions": [
       "de"
@@ -3882,6 +3827,7 @@
     "noun_parallel": "",
     "examples": [
       "Il demeure à Paris.",
+      "Il demeure dans un petit appartement.",
       "Seul le souvenir demeure."
     ],
     "common_mistake": "❌ Il demeure sur Paris. ➜ ✅ Il demeure à Paris.",
@@ -3980,17 +3926,18 @@
   },
   "savoir": {
     "prepositions": [
+      "none",
       "sur"
     ],
     "pronominal": false,
-    "pattern": "savoir / savoir sur [sujet]",
+    "pattern": "savoir [quelque chose] / en savoir plus sur [sujet]",
     "level": "A1",
     "definition": "Avoir la connaissance de quelque chose.",
-    "grammar_rule": "Directement suivi du fait ou 'sur' pour le sujet.",
+    "grammar_rule": "Verbe transitif direct : on sait quelque chose (sans préposition). « sur » n'introduit qu'un complément d'information (en savoir plus sur un sujet).",
     "noun_parallel": "",
     "examples": [
       "Je sais la vérité.",
-      "Il sait tout sur l'histoire."
+      "Il en sait beaucoup sur l’histoire."
     ],
     "common_mistake": "❌ Je sais de la vérité. ➜ ✅ Je sais la vérité.",
     "synonyms": [],
@@ -4011,24 +3958,6 @@
       "Elle comprend l'italien."
     ],
     "common_mistake": "❌ Je comprends à la question. ➜ ✅ Je comprends la question.",
-    "synonyms": [],
-    "antonyms": []
-  },
-  "se souvenir de": {
-    "prepositions": [
-      "de"
-    ],
-    "pronominal": true,
-    "pattern": "se souvenir de [quelqu'un / quelque chose]",
-    "level": "A1",
-    "definition": "Garder en mémoire.",
-    "grammar_rule": "Régime prépositionnel 'de' obligatoire.",
-    "noun_parallel": "",
-    "examples": [
-      "Je me souviens de ce jour.",
-      "Elle se souvient de toi."
-    ],
-    "common_mistake": "❌ Je me souviens ce jour. ➜ ✅ Je me souviens de ce jour.",
     "synonyms": [],
     "antonyms": []
   },
@@ -4126,17 +4055,19 @@
   },
   "choisir": {
     "prepositions": [
-      "entre"
+      "entre",
+      "de"
     ],
     "pronominal": false,
-    "pattern": "choisir entre [options]",
+    "pattern": "choisir entre [options] / choisir de [faire quelque chose]",
     "level": "A1",
     "definition": "Sélectionner parmi plusieurs possibilités.",
-    "grammar_rule": "S'utilise avec 'entre' pour désigner les options.",
+    "grammar_rule": "« choisir entre » présente les options ; « choisir de » introduit un infinitif (choisir de partir).",
     "noun_parallel": "",
     "examples": [
-      "Choisir entre deux options.",
-      "Elle a choisi ce livre."
+      "Je dois choisir entre deux options.",
+      "Elle a choisi ce livre.",
+      "Il a choisi de partir tôt."
     ],
     "common_mistake": "❌ Choisir entre de deux options. ➜ ✅ Choisir entre deux options.",
     "synonyms": [],
@@ -4198,13 +4129,13 @@
   },
   "brosser": {
     "prepositions": [
-      "avec"
+      "none"
     ],
     "pronominal": false,
-    "pattern": "se brosser [les dents/les cheveux]",
+    "pattern": "brosser / se brosser [les dents / les cheveux]",
     "level": "A1",
     "definition": "Nettoyer ou coiffer avec une brosse.",
-    "grammar_rule": "Régime prépositionnel usuel.",
+    "grammar_rule": "Verbe transitif direct (souvent pronominal) : aucune préposition devant la partie du corps (se brosser les dents).",
     "noun_parallel": "",
     "examples": [
       "Je me brosse les dents.",
@@ -4216,13 +4147,14 @@
   },
   "se raser": {
     "prepositions": [
+      "none",
       "avec"
     ],
     "pronominal": true,
-    "pattern": "se raser [le visage]",
+    "pattern": "se raser [le visage] (avec [instrument])",
     "level": "A1",
     "definition": "Couper le poil au ras de la peau.",
-    "grammar_rule": "Régime prépositionnel usuel.",
+    "grammar_rule": "Verbe pronominal transitif direct ; l'instrument éventuel est introduit par « avec » (se raser avec un rasoir).",
     "noun_parallel": "",
     "examples": [
       "Il se rase tous les matins.",
@@ -4234,19 +4166,20 @@
   },
   "s'habiller": {
     "prepositions": [
+      "en",
       "de"
     ],
     "pronominal": true,
-    "pattern": "s'habiller [de/en vêtements]",
+    "pattern": "s'habiller [en / de vêtements]",
     "level": "A1",
     "definition": "Mettre des vêtements.",
-    "grammar_rule": "Régime prépositionnel usuel.",
+    "grammar_rule": "Verbe pronominal : « en » indique la tenue (s'habiller en uniforme), « de » le vêtement (s'habiller de vêtements chauds).",
     "noun_parallel": "",
     "examples": [
-      "Je m'habille pour sortir.",
-      "Elle s'habille toujours bien."
+      "Je m'habille en uniforme pour sortir.",
+      "Elle s'habille de vêtements chauds en hiver."
     ],
-    "common_mistake": "❌ Je m'habille de pour sortir. ➜ ✅ Je m'habille pour sortir.",
+    "common_mistake": "❌ Je m'habille de un uniforme. ➜ ✅ Je m'habille en uniforme.",
     "synonyms": [],
     "antonyms": []
   },
@@ -4360,13 +4293,13 @@
   },
   "nettoyer": {
     "prepositions": [
-      "avec"
+      "none"
     ],
     "pronominal": false,
-    "pattern": "nettoyer [lieu/objet]",
+    "pattern": "nettoyer [lieu / objet]",
     "level": "A1",
     "definition": "Rendre propre.",
-    "grammar_rule": "Verbe transitif direct.",
+    "grammar_rule": "Verbe transitif direct : le complément se construit sans préposition (nettoyer la table). Un instrument éventuel s'introduit avec « avec » (nettoyer avec un chiffon).",
     "noun_parallel": "",
     "examples": [
       "Je nettoie ma chambre.",
@@ -4473,14 +4406,15 @@
       "avec"
     ],
     "pronominal": false,
-    "pattern": "parler à [quelqu'un]",
+    "pattern": "parler à [quelqu'un] / parler avec [quelqu'un]",
     "level": "A1",
     "definition": "S'exprimer par la parole.",
     "grammar_rule": "Régime prépositionnel à.",
     "noun_parallel": "",
     "examples": [
       "Je parle à mon ami.",
-      "Elle parle français."
+      "Elle parle français.",
+      "J'aime parler avec mes amis."
     ],
     "common_mistake": "❌ Je parle avec à mon ami. ➜ ✅ Je parle à mon ami.",
     "synonyms": [],
@@ -4508,16 +4442,19 @@
   "voyager à": {
     "prepositions": [
       "à",
+      "en",
       "vers"
     ],
     "pronominal": false,
-    "pattern": "voyager à / vers + [lieu]",
+    "pattern": "voyager à / en / vers [lieu]",
     "level": "A1",
     "definition": "Effectuer un voyage.",
-    "grammar_rule": "Utiliser à ou vers pour la destination.",
+    "grammar_rule": "Utiliser « à » pour une ville, « en » pour un pays ou une région, « vers » pour une direction.",
     "noun_parallel": "",
     "examples": [
-      "Je voyage en France."
+      "Je voyage à Paris chaque été.",
+      "Nous voyageons en France en train.",
+      "Ils voyagent vers le nord."
     ],
     "common_mistake": "❌ Voyager dans France. ➜ ✅ Voyager en France.",
     "synonyms": [],
@@ -4536,7 +4473,7 @@
       "Je connais cette chanson par cœur.",
       "Connaissez-vous le docteur Martin ?"
     ],
-    "common_mistake": "❌ Je connais à Paris. ➔ ✅ Je connais Paris.",
+    "common_mistake": "❌ Je connais à Paris. ➜ ✅ Je connais Paris.",
     "synonyms": [
       "savoir",
       "s’y connaître"
@@ -4558,7 +4495,7 @@
       "Elle boit un verre d’eau fraîche.",
       "Nous buvons du thé le matin."
     ],
-    "common_mistake": "❌ Boire à du thé. ➔ ✅ Boire du thé.",
+    "common_mistake": "❌ Boire à du thé. ➜ ✅ Boire du thé.",
     "synonyms": [
       "s’abreuver",
       "déguster"
@@ -4582,7 +4519,7 @@
       "Il dit la vérité à ses parents.",
       "Le médecin lui a dit de se reposer."
     ],
-    "common_mistake": "❌ Il a dit moi. ➔ ✅ Il m’a dit / Il a dit à Pierre.",
+    "common_mistake": "❌ Il a dit moi. ➜ ✅ Il m’a dit / Il a dit à Pierre.",
     "synonyms": [
       "exprimer",
       "déclarer"
@@ -4604,7 +4541,7 @@
       "Je prends le bus tous les matins.",
       "Il a pris un café au comptoir."
     ],
-    "common_mistake": "❌ Je prends à l’autobus. ➔ ✅ Je prends l’autobus.",
+    "common_mistake": "❌ Je prends à l’autobus. ➜ ✅ Je prends l’autobus.",
     "synonyms": [
       "saisir",
       "attraper"
@@ -4628,7 +4565,7 @@
       "Elle donne un cadeau à son ami.",
       "Donnez-moi votre passeport."
     ],
-    "common_mistake": "❌ Donner pour quelqu’un. ➔ ✅ Donner à quelqu’un.",
+    "common_mistake": "❌ Donner pour quelqu’un. ➜ ✅ Donner à quelqu’un.",
     "synonyms": [
       "offrir",
       "remettre"
@@ -4652,7 +4589,7 @@
       "J’ai reçu une lettre de ma sœur.",
       "Elle reçoit ses invités avec le sourire."
     ],
-    "common_mistake": "❌ Recevoir par mon ami. ➔ ✅ Recevoir de mon ami.",
+    "common_mistake": "❌ Recevoir par mon ami. ➜ ✅ Recevoir de mon ami.",
     "synonyms": [
       "obtenir",
       "accueillir"
@@ -4676,7 +4613,7 @@
       "Je dois partir maintenant.",
       "Combien vous dois-je ?"
     ],
-    "common_mistake": "❌ Je dois de partir. ➔ ✅ Je dois partir.",
+    "common_mistake": "❌ Je dois de partir. ➜ ✅ Je dois partir.",
     "synonyms": [
       "être obligé",
       "falloir"
@@ -4688,10 +4625,10 @@
   "entendre": {
     "prepositions": [
       "none",
-      "parler de"
+      "de"
     ],
     "pronominal": false,
-    "pattern": "entendre [un bruit/quelqu’un] / entendre parler de [quelque chose]",
+    "pattern": "entendre [un bruit / quelqu’un] / entendre parler de [quelque chose]",
     "level": "A1",
     "definition": "Percevoir par le sens de l’ouïe.",
     "grammar_rule": "Verbe transitif direct. S’emploie avec « parler de » pour signifier avoir connaissance de quelque chose.",
@@ -4699,13 +4636,532 @@
       "J’entends des oiseaux chanter.",
       "Avez-vous entendu parler de cette histoire ?"
     ],
-    "common_mistake": "❌ J’entends à la musique. ➔ ✅ J’entends la musique.",
+    "common_mistake": "❌ J’entends à la musique. ➜ ✅ J’entends la musique.",
     "synonyms": [
       "écouter",
       "ouïr"
     ],
     "antonyms": [
       "ignorer"
+    ]
+  },
+  "demander à": {
+    "prepositions": [
+      "à",
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "demander à [qqn] de [verbe]",
+    "level": "A2",
+    "definition": "Prier quelqu'un de faire une action.",
+    "grammar_rule": "Construction : demander à QUELQU'UN (COI avec contractions au/aux) de FAIRE quelque chose (préposition « de » devant l'infinitif).",
+    "noun_parallel": "",
+    "examples": [
+      "Le médecin demande au patient de faire des exercices.",
+      "Je demande à mon ami de venir."
+    ],
+    "common_mistake": "❌ Le prof demande aux élèves à lire. ➜ ✅ Le prof demande aux élèves de lire.",
+    "synonyms": [
+      "exiger",
+      "prier"
+    ],
+    "antonyms": [
+      "interdire"
+    ]
+  },
+  "partir": {
+    "prepositions": [
+      "de",
+      "pour"
+    ],
+    "pronominal": false,
+    "pattern": "partir de [lieu] / partir pour [destination]",
+    "level": "A1",
+    "definition": "Quitter un lieu pour aller ailleurs.",
+    "grammar_rule": "« Partir de » indique le lieu d’origine ; « partir pour » indique la destination. Avec un infinitif, on emploie « partir » sans préposition : « Je pars travailler ».",
+    "noun_parallel": "⚡ Verbe : 'Le train part de Paris' ➜ Nom : 'Le départ de Paris'",
+    "examples": [
+      "Nous partons de Paris demain matin.",
+      "Elle est partie pour Lyon."
+    ],
+    "common_mistake": "❌ Le train part de Paris à Lyon. ➜ ✅ Le train part de Paris pour Lyon.",
+    "synonyms": [
+      "quitter",
+      "s’en aller"
+    ],
+    "antonyms": [
+      "arriver",
+      "rester"
+    ]
+  },
+  "arriver": {
+    "prepositions": [
+      "à",
+      "en",
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "arriver à / en [lieu] / arriver de [origine]",
+    "level": "A1",
+    "definition": "Parvenir à un lieu ou atteindre un moment.",
+    "grammar_rule": "« Arriver à » devant un lieu précis ou un infinitif ; « arriver en » devant un pays féminin ou une région ; « arriver de » indique l’origine.",
+    "noun_parallel": "⚡ Verbe : 'J’arrive à la gare' ➜ Nom : 'L’arrivée à la gare'",
+    "examples": [
+      "J’arrive à la gare dans dix minutes.",
+      "Elle arrive de Madrid."
+    ],
+    "common_mistake": "❌ J’arrive en Paris. ➜ ✅ J’arrive à Paris.",
+    "synonyms": [
+      "parvenir",
+      "atteindre"
+    ],
+    "antonyms": [
+      "partir"
+    ]
+  },
+  "écrire": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "écrire à [quelqu’un]",
+    "level": "A1",
+    "definition": "Tracer des signes ; communiquer par écrit.",
+    "grammar_rule": "On écrit « à » devant le destinataire : écrire à un ami. On peut aussi écrire quelque chose (COD direct) : écrire une lettre.",
+    "noun_parallel": "⚡ Verbe : 'J’écris à ma sœur' ➜ Nom : 'Une lettre à ma sœur'",
+    "examples": [
+      "J’écris à ma sœur chaque semaine.",
+      "Elle a écrit une lettre à son professeur."
+    ],
+    "common_mistake": "❌ J’écris ma sœur. ➜ ✅ J’écris à ma sœur.",
+    "synonyms": [
+      "rédiger",
+      "correspondre"
+    ],
+    "antonyms": [
+      "effacer"
+    ]
+  },
+  "croire": {
+    "prepositions": [
+      "à",
+      "en"
+    ],
+    "pronominal": false,
+    "pattern": "croire à [chose] / croire en [personne] / croire que",
+    "level": "A1",
+    "definition": "Tenir pour vrai ; avoir confiance en quelqu’un ou en quelque chose.",
+    "grammar_rule": "« Croire à » s’emploie pour une idée ou une chose ; « croire en » pour une personne, une valeur ou un idéal. Devant une proposition, on emploie « que ».",
+    "noun_parallel": "⚡ Verbe : 'Je crois en toi' ➜ Nom : 'La confiance en toi'",
+    "examples": [
+      "Je crois à cette solution.",
+      "Elle croit en ses amis."
+    ],
+    "common_mistake": "❌ Je crois en cette idée. ➜ ✅ Je crois à cette idée.",
+    "synonyms": [
+      "penser",
+      "estimer"
+    ],
+    "antonyms": [
+      "douter"
+    ]
+  },
+  "hésiter": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "hésiter à [infinitif]",
+    "level": "A2",
+    "definition": "Être incertain avant d’agir ou de choisir.",
+    "grammar_rule": "Le verbe « hésiter » se construit avec « à » devant un infinitif : hésiter à répondre.",
+    "noun_parallel": "⚡ Verbe : 'J’hésite à partir' ➜ Nom : 'Une hésitation à partir'",
+    "examples": [
+      "J’hésite à accepter cette offre.",
+      "N’hésitez pas à me poser des questions."
+    ],
+    "common_mistake": "❌ J’hésite de partir. ➜ ✅ J’hésite à partir.",
+    "synonyms": [
+      "douter",
+      "tergiverser"
+    ],
+    "antonyms": [
+      "oser",
+      "décider"
+    ]
+  },
+  "éviter": {
+    "prepositions": [
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "éviter de [infinitif] / éviter [nom]",
+    "level": "A2",
+    "definition": "Faire en sorte de ne pas rencontrer, subir ou faire quelque chose.",
+    "grammar_rule": "Devant un infinitif, « éviter » exige « de » : éviter de fumer. Devant un nom, il est transitif direct : éviter un obstacle.",
+    "noun_parallel": "⚡ Verbe : 'J’évite de fumer' ➜ Nom : 'L’évitement du tabac'",
+    "examples": [
+      "J’évite de fumer dans la maison.",
+      "Elle a évité le sujet toute la soirée."
+    ],
+    "common_mistake": "❌ J’évite fumer. ➜ ✅ J’évite de fumer.",
+    "synonyms": [
+      "contourner",
+      "esquiver"
+    ],
+    "antonyms": [
+      "affronter",
+      "rechercher"
+    ]
+  },
+  "oser": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "oser [infinitif]",
+    "level": "A2",
+    "definition": "Avoir le courage de faire quelque chose.",
+    "grammar_rule": "« Oser » se construit directement avec un infinitif, sans préposition : oser demander.",
+    "noun_parallel": "⚡ Verbe : 'J’ose demander' ➜ Nom : 'L’audace de demander'",
+    "examples": [
+      "J’ose enfin poser la question.",
+      "Elle n’ose pas dire non."
+    ],
+    "common_mistake": "❌ J’ose à demander. ➜ ✅ J’ose demander.",
+    "synonyms": [
+      "risquer",
+      "tenter"
+    ],
+    "antonyms": [
+      "hésiter",
+      "craindre"
+    ]
+  },
+  "conseiller": {
+    "prepositions": [
+      "à",
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "conseiller à [quelqu’un] de [infinitif]",
+    "level": "B1",
+    "definition": "Donner un conseil à quelqu’un.",
+    "grammar_rule": "La personne est introduite par « à » et l’action par « de » + infinitif : conseiller à un ami de partir.",
+    "noun_parallel": "⚡ Verbe : 'Je conseille à Paul de partir' ➜ Nom : 'Un conseil à Paul'",
+    "examples": [
+      "Je conseille à Paul de partir plus tôt.",
+      "Le médecin lui a conseillé de se reposer."
+    ],
+    "common_mistake": "❌ Je conseille Paul de partir. ➜ ✅ Je conseille à Paul de partir.",
+    "synonyms": [
+      "recommander",
+      "suggérer"
+    ],
+    "antonyms": [
+      "déconseiller"
+    ]
+  },
+  "empêcher": {
+    "prepositions": [
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "empêcher [quelqu’un] de [infinitif]",
+    "level": "B1",
+    "definition": "Faire obstacle à une action ou à quelqu’un.",
+    "grammar_rule": "La construction est « empêcher quelqu’un de + infinitif ». Le complément de personne est direct.",
+    "noun_parallel": "⚡ Verbe : 'La pluie m’empêche de sortir' ➜ Nom : 'Un empêchement de sortir'",
+    "examples": [
+      "La pluie m’empêche de sortir.",
+      "Il a empêché son frère de mentir."
+    ],
+    "common_mistake": "❌ La pluie m’empêche sortir. ➜ ✅ La pluie m’empêche de sortir.",
+    "synonyms": [
+      "bloquer",
+      "interdire"
+    ],
+    "antonyms": [
+      "permettre",
+      "autoriser"
+    ]
+  },
+  "enseigner": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "enseigner [quelque chose] à [quelqu’un]",
+    "level": "A2",
+    "definition": "Transmettre un savoir ou une compétence.",
+    "grammar_rule": "La matière est le complément direct ; la personne est introduite par « à » : enseigner le français à des adultes.",
+    "noun_parallel": "⚡ Verbe : 'Elle enseigne le français aux enfants' ➜ Nom : 'L’enseignement du français'",
+    "examples": [
+      "Elle enseigne le français à des adultes.",
+      "Mon grand-père m’a enseigné la patience."
+    ],
+    "common_mistake": "❌ Elle enseigne le français des adultes. ➜ ✅ Elle enseigne le français à des adultes.",
+    "synonyms": [
+      "apprendre",
+      "former"
+    ],
+    "antonyms": [
+      "apprendre"
+    ]
+  },
+  "montrer": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "montrer [quelque chose] à [quelqu’un]",
+    "level": "A1",
+    "definition": "Faire voir quelque chose à quelqu’un.",
+    "grammar_rule": "La chose montrée est le complément direct ; la personne est introduite par « à » : montrer la photo à un ami.",
+    "noun_parallel": "⚡ Verbe : 'Je montre la photo à Marie' ➜ Nom : 'Une démonstration à Marie'",
+    "examples": [
+      "Je montre la photo à Marie.",
+      "Montrez-moi votre billet, s’il vous plaît."
+    ],
+    "common_mistake": "❌ Je montre Marie la photo. ➜ ✅ Je montre la photo à Marie.",
+    "synonyms": [
+      "présenter",
+      "indiquer"
+    ],
+    "antonyms": [
+      "cacher"
+    ]
+  },
+  "expliquer": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "expliquer [quelque chose] à [quelqu’un]",
+    "level": "A1",
+    "definition": "Rendre quelque chose clair en le détaillant.",
+    "grammar_rule": "La chose expliquée est le complément direct ; la personne est introduite par « à » : expliquer la règle aux élèves.",
+    "noun_parallel": "⚡ Verbe : 'J’explique la règle aux élèves' ➜ Nom : 'Une explication aux élèves'",
+    "examples": [
+      "J’explique la règle aux élèves.",
+      "Peux-tu m’expliquer ce mot ?"
+    ],
+    "common_mistake": "❌ J’explique les élèves la règle. ➜ ✅ J’explique la règle aux élèves.",
+    "synonyms": [
+      "clarifier",
+      "détailler"
+    ],
+    "antonyms": [
+      "embrouiller"
+    ]
+  },
+  "s'agir": {
+    "prepositions": [
+      "de"
+    ],
+    "pronominal": true,
+    "pattern": "s'agir de [nom / infinitif]",
+    "level": "A2",
+    "definition": "Être question de ; concerner.",
+    "grammar_rule": "Le verbe impersonnel « il s'agit de » est suivi de « de » : il s'agit d'un problème. Il ne s'emploie qu'à la troisième personne du singulier.",
+    "noun_parallel": "⚡ Verbe : 'Il s’agit d’un problème' ➜ Nom : 'Le problème en question'",
+    "examples": [
+      "Il s'agit d'un problème important.",
+      "Il s'agit de comprendre la règle."
+    ],
+    "common_mistake": "❌ Il s'agit un problème. ➜ ✅ Il s'agit d'un problème.",
+    "synonyms": [
+      "concerner",
+      "porter sur"
+    ],
+    "antonyms": []
+  },
+  "agir": {
+    "prepositions": [
+      "sur"
+    ],
+    "pronominal": false,
+    "pattern": "agir sur [quelque chose]",
+    "level": "A2",
+    "definition": "Avoir un effet sur quelque chose ; faire quelque chose.",
+    "grammar_rule": "« Agir sur » introduit ce qui subit l’action. Sans complément, « agir » signifie simplement faire quelque chose.",
+    "noun_parallel": "⚡ Verbe : 'Ce médicament agit sur la douleur' ➜ Nom : 'Une action sur la douleur'",
+    "examples": [
+      "Ce médicament agit sur la douleur.",
+      "Il faut agir sur les causes du problème."
+    ],
+    "common_mistake": "❌ Ce médicament agit à la douleur. ➜ ✅ Ce médicament agit sur la douleur.",
+    "synonyms": [
+      "influer",
+      "intervenir"
+    ],
+    "antonyms": [
+      "réagir"
+    ]
+  },
+  "sortir": {
+    "prepositions": [
+      "de",
+      "avec"
+    ],
+    "pronominal": false,
+    "pattern": "sortir de [lieu] / sortir avec [personne]",
+    "level": "A1",
+    "definition": "Quitter un lieu ; fréquenter quelqu’un.",
+    "grammar_rule": "« Sortir de » indique le lieu que l’on quitte ; « sortir avec » indique la personne que l’on fréquente.",
+    "noun_parallel": "⚡ Verbe : 'Je sors de la maison' ➜ Nom : 'La sortie de la maison'",
+    "examples": [
+      "Je sors de la maison à huit heures.",
+      "Elle sort avec ses amis ce soir."
+    ],
+    "common_mistake": "❌ Je sors la maison. ➜ ✅ Je sors de la maison.",
+    "synonyms": [
+      "quitter",
+      "partir"
+    ],
+    "antonyms": [
+      "entrer"
+    ]
+  },
+  "entrer": {
+    "prepositions": [
+      "dans",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "entrer dans [lieu] / entrer à [école, institution]",
+    "level": "A1",
+    "definition": "Pénétrer dans un lieu.",
+    "grammar_rule": "On entre « dans » un lieu fermé ; on entre « à » une école, une université ou une institution.",
+    "noun_parallel": "⚡ Verbe : 'Il entre dans la salle' ➜ Nom : 'L’entrée dans la salle'",
+    "examples": [
+      "Il entre dans la salle sans frapper.",
+      "Elle est entrée à l’université."
+    ],
+    "common_mistake": "❌ Il entre la salle. ➜ ✅ Il entre dans la salle.",
+    "synonyms": [
+      "pénétrer",
+      "accéder"
+    ],
+    "antonyms": [
+      "sortir"
+    ]
+  },
+  "descendre": {
+    "prepositions": [
+      "de",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "descendre de [véhicule] / descendre à [étage]",
+    "level": "A1",
+    "definition": "Aller vers le bas ; quitter un véhicule.",
+    "grammar_rule": "« Descendre de » s’emploie pour un véhicule ; « descendre à » indique l’étage ou le lieu d’arrivée.",
+    "noun_parallel": "⚡ Verbe : 'Il descend du train' ➜ Nom : 'La descente du train'",
+    "examples": [
+      "Il descend du train à Lyon.",
+      "Nous descendons à la troisième station."
+    ],
+    "common_mistake": "❌ Il descend le train. ➜ ✅ Il descend du train.",
+    "synonyms": [
+      "chuter",
+      "sortir"
+    ],
+    "antonyms": [
+      "monter"
+    ]
+  },
+  "tomber": {
+    "prepositions": [
+      "de",
+      "dans"
+    ],
+    "pronominal": false,
+    "pattern": "tomber de [lieu] / tomber dans [piège]",
+    "level": "A1",
+    "definition": "Chuter ; se retrouver dans une situation.",
+    "grammar_rule": "« Tomber de » indique l’origine de la chute ; « tomber dans » indique le lieu ou la situation où l’on tombe.",
+    "noun_parallel": "⚡ Verbe : 'Elle tombe de l’échelle' ➜ Nom : 'La chute de l’échelle'",
+    "examples": [
+      "Elle est tombée de l’échelle.",
+      "Il est tombé dans le piège."
+    ],
+    "common_mistake": "❌ Elle est tombée l’échelle. ➜ ✅ Elle est tombée de l’échelle.",
+    "synonyms": [
+      "chuter",
+      "basculer"
+    ],
+    "antonyms": [
+      "se relever"
+    ]
+  },
+  "naître": {
+    "prepositions": [
+      "à",
+      "en"
+    ],
+    "pronominal": false,
+    "pattern": "naître à [ville] / naître en [année, pays féminin]",
+    "level": "A1",
+    "definition": "Venir au monde.",
+    "grammar_rule": "On naît « à » une ville ou un village ; « en » un pays féminin, une région ou une année.",
+    "noun_parallel": "⚡ Verbe : 'Elle est née à Paris' ➜ Nom : 'La naissance à Paris'",
+    "examples": [
+      "Elle est née à Paris en 1990.",
+      "Il est né en France."
+    ],
+    "common_mistake": "❌ Elle est née en Paris. ➜ ✅ Elle est née à Paris.",
+    "synonyms": [
+      "venir au monde"
+    ],
+    "antonyms": [
+      "mourir"
+    ]
+  },
+  "s'approcher": {
+    "prepositions": [
+      "de"
+    ],
+    "pronominal": true,
+    "pattern": "s'approcher de [quelqu’un / quelque chose]",
+    "level": "A2",
+    "definition": "Se rapprocher de quelqu’un ou de quelque chose.",
+    "grammar_rule": "Le verbe pronominal « s’approcher » exige « de » : s’approcher de la fenêtre.",
+    "noun_parallel": "⚡ Verbe : 'Elle s’approche de la fenêtre' ➜ Nom : 'Un rapprochement de la fenêtre'",
+    "examples": [
+      "Elle s’approche de la fenêtre.",
+      "Approche-toi de moi."
+    ],
+    "common_mistake": "❌ Elle s’approche la fenêtre. ➜ ✅ Elle s’approche de la fenêtre.",
+    "synonyms": [
+      "se rapprocher"
+    ],
+    "antonyms": [
+      "s’éloigner"
+    ]
+  },
+  "monter": {
+    "prepositions": [
+      "dans",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "monter dans [véhicule] / monter à [étage]",
+    "level": "A1",
+    "definition": "Aller vers le haut ; se placer dans un véhicule.",
+    "grammar_rule": "« Monter dans » s’emploie pour un véhicule ; « monter à » indique l’étage ou le niveau atteint. Devant un nom d’escalier, « monter » peut être transitif direct.",
+    "noun_parallel": "⚡ Verbe : 'Elle monte dans le train' ➜ Nom : 'La montée dans le train'",
+    "examples": [
+      "Elle monte dans le train.",
+      "Il monte au troisième étage."
+    ],
+    "common_mistake": "❌ Elle monte le train. ➜ ✅ Elle monte dans le train.",
+    "synonyms": [
+      "s’élever",
+      "grimper"
+    ],
+    "antonyms": [
+      "descendre"
     ]
   }
 }

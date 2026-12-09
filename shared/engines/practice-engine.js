@@ -24,6 +24,7 @@ class PracticeEngine {
         this.srsStore = options.srsStore || null;
         this.containerId = options.containerId || 'practice-card-content';
         this.practiceModes = options.practiceModes || null;
+        this.labelOverrides = options.labelOverrides || {};
 
         // Default session length for "conjugate" mode is 5 verb+tense rounds (instead of 10-item sessions used elsewhere)
         // because each round requires 6 input responses (30 total inputs per session).
@@ -35,7 +36,8 @@ class PracticeEngine {
         this.scorePerCorrect = options.scorePerCorrect || 10;
 
         // Custom pool provider function (targetLevel, targetType, isWeakSpot, extraParams)
-        this.poolProvider = options.poolProvider || ((targetLevel = 'all', targetType = 'all', isWeakSpot = false) => {
+        this.defaultExtraParams = options.defaultExtraParams || {};
+        this.poolProvider = options.poolProvider || ((targetLevel = 'all', targetType = 'all', isWeakSpot = false, extraParams = {}) => {
             if (!this.srsStore || !this.engine) return [];
             const dbMap = this.engine.dbMap || this.engine.verbDb;
             if (!dbMap) return [];
@@ -48,8 +50,10 @@ class PracticeEngine {
             if (isConjugateEngine) {
                 const candidates = [];
                 const nowIso = new Date().toISOString();
+                const groupFilter = extraParams.group || 'all';
                 for (const [verbKey, entry] of Object.entries(dbMap)) {
                     if (targetLevel !== 'all' && entry.level !== targetLevel) continue;
+                    if (groupFilter !== 'all' && String(entry.group_id || '') !== String(groupFilter)) continue;
                     if (!entry.tenses) continue;
                     for (const [tenseName, forms] of Object.entries(entry.tenses)) {
                         if (!forms || forms.length === 0) continue;
@@ -195,9 +199,11 @@ class PracticeEngine {
     }
 
     startSession(targetLevel = 'all', targetType = 'all', isWeakSpotOnly = false, extraParams = {}) {
-        let pool = this.poolProvider(targetLevel, targetType, isWeakSpotOnly, extraParams) || [];
+        const params = { ...(this.defaultExtraParams || {}), ...(extraParams || {}) };
+        let pool = this.poolProvider(targetLevel, targetType, isWeakSpotOnly, params) || [];
 
-        if (pool.length === 0 && this.srsStore && this.engine) {
+        const hasGroupFilter = params.group && params.group !== 'all';
+        if (pool.length === 0 && !hasGroupFilter && this.srsStore && this.engine) {
             const dbMap = this.engine.dbMap || this.engine.verbDb;
             pool = this.srsStore.getDueCandidatePool(dbMap, 'all', 'all') || [];
         }
@@ -616,7 +622,7 @@ class PracticeEngine {
             const match = rawForm.match(prefixRegex);
             let label = match ? match[0].trim() : null;
             if (!label) {
-                const defaults = defaultPronounMap[forms.length] || defaultPronounMap[6];
+                const defaults = this.labelOverrides[tenseName] || defaultPronounMap[forms.length] || defaultPronounMap[6];
                 label = defaults[idx] || `Form ${idx + 1}`;
             }
             return {

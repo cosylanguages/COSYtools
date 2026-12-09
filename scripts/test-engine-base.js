@@ -90,7 +90,11 @@ for (const f of ['conjugator-base.js', 'gender-base.js']) assert.ok(read('sw.js'
   {
     const gd = new JSDOM('<input id="noun-search-input"><div id="search-suggestions"></div>', { runScripts: 'outside-only', url: 'http://localhost/tools/xx/g/' });
     const gw = gd.window;
-    gw.fetch = async () => ({ json: async () => ({ '<img id=pwned src=x>': { gender: '"><b id=pwned2>' } }) });
+    gw.fetch = async () => ({ json: async () => ({
+      '<img id=pwned src=x>': { gender: '"><b id=pwned2>' },
+      'maison': { gender: 'Féminin', regularity: 'regular' },
+      'ciel': { gender: 'Masculin', irregular: true }
+    }) });
     gw.eval(read('shared', 'js', 'escape.js'));
     gw.eval(read('shared', 'engines', 'gender-base.js'));
     gw.eval("window.G = class G extends GenderEngineBase { constructor() { super({ storeKey: 'g', strings: {} }); } searchNoun(q) { window.__q = q; } }");
@@ -102,6 +106,13 @@ for (const f of ['conjugator-base.js', 'gender-base.js']) assert.ok(read('sw.js'
     gw.document.querySelector('#search-suggestions .suggestion-item').click();
     assert.equal(gw.__q, '<img id=pwned src=x>');
     assert.equal(ge.srsKey('gender', { noun: 'maison' }), 'maison', 'default SRS key is the bare noun');
+    assert.deepEqual([...ge.getPracticeNouns()].sort(), ['<img id=pwned src=x>', 'ciel', 'maison'].sort());
+    ge.setRegularityFilter('irregular');
+    assert.deepEqual([...ge.getPracticeNouns()], ['ciel'], 'irregular filter uses the explicit flag');
+    ge.setRegularityFilter('regular');
+    assert.deepEqual([...ge.getPracticeNouns()].sort(), ['<img id=pwned src=x>', 'maison'].sort());
+    ge.setRegularityFilter('all');
+    assert.equal(ge.getPracticeNouns().length, 3);
     console.log('gender base: all assertions passed');
   }
   process.exit(0);

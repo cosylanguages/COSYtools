@@ -770,3 +770,17 @@ button.suggestion-item:last-child { border-bottom: none; }
     outline-offset: -3px;
     background: var(--sage-mist, #dcfce7);
 }
+
+.practice-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 12px;
+    padding: 0 4px;
+}
+.practice-filter-label {
+    font-size: 0.85rem;
+    color: var(--ink-muted, #666);
+    font-weight: 600;
+}

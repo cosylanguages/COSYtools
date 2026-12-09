@@ -13,7 +13,7 @@
  * Bump VERSION when a strategy or cache layout changes. Editing this file (including the precache
  * list) makes browsers install the new worker; old caches are removed on activation.
  */
-const VERSION = 'v6';
+const VERSION = 'v14';
 const PRECACHE = `cosytools-precache-${VERSION}`;
 const RUNTIME = `cosytools-runtime-${VERSION}`;
 const MAX_RUNTIME_ENTRIES = 300;
@@ -60,6 +60,7 @@ const PRECACHE_URLS = [
   './shared/js/sw-register.js',
   './shared/js/top_verbs_preset.js',
   './shared/js/types.js',
+  './shared/js/verb-families.js',
   './shared/js/vocabulary-relations.js',
   './shared/engines/conjugator-base.js',
   './shared/engines/gender-base.js',
