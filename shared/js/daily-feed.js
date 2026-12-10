@@ -321,24 +321,38 @@
     }
 
     /**
-     * Find a preposition governance entry by verb headword.
+     * A verb + preposition card needs one lexical verb. A phrase with its own
+     * object or adverbial (κάνω σκι, aimer bien) is not a verb + preposition item.
+     * French pronominal verbs (se lever) are still one lexical verb.
      */
-    function matchPrepositionEntry(prepData, lemma) {
+    function isLexicalVerb(word) {
+        const parts = String(word || '').trim().split(/\s+/).filter(Boolean);
+        if (parts.length === 1) return true;
+        return parts.length === 2 && /^(se|s['’])$/i.test(parts[0]);
+    }
+
+    /**
+     * Find a preposition governance entry by verb headword.
+     * Phrasal verbs are skipped unless the caller explicitly asks for them.
+     */
+    function matchPrepositionEntry(prepData, lemma, allowPhrasal = false) {
         if (!prepData || !lemma) return null;
         const target = lemma.trim().toLowerCase();
+        const usable = (entry) => entry && (allowPhrasal || entry.is_phrasal !== true);
 
         if (Array.isArray(prepData)) {
-            return prepData.find(p => {
+            const exact = prepData.find(p => {
                 if (!p) return false;
                 const v = (p.verb || p.lemma || p.word || '').toLowerCase();
                 return v === target;
-            }) || null;
+            });
+            return usable(exact) ? exact : null;
         }
 
-        if (prepData[target]) return prepData[target];
+        if (usable(prepData[target])) return prepData[target];
 
         for (const [k, v] of Object.entries(prepData)) {
-            if (!v) continue;
+            if (!usable(v)) continue;
             const normK = k.toLowerCase();
             if (normK === target || normK.startsWith(target + ' ') || normK.startsWith(target + '+')) {
                 return v;
@@ -469,8 +483,9 @@
         const allConjKeys = conjData ? (Array.isArray(conjData)
             ? conjData.map(v => v.base || v.lemma || v.verb || v.infinitive).filter(Boolean)
             : Object.keys(conjData)) : [];
-        const drillable = allConjKeys.filter(k => isDrillableVerb(entryFor(conjData, k), lang));
-        const conjKeys = drillable.length ? drillable : allConjKeys;
+        const lexicalConjKeys = allConjKeys.filter(isLexicalVerb);
+        const drillable = lexicalConjKeys.filter(k => isDrillableVerb(entryFor(conjData, k), lang));
+        const conjKeys = drillable.length ? drillable : lexicalConjKeys;
 
         // Try to find a verb that exists in BOTH conjugation and preposition databases
         if (conjKeys.length > 0 && prepData) {
@@ -494,9 +509,9 @@
         }
 
         if (!selectedPrep && prepData) {
-            const prepKeys = Array.isArray(prepData)
+            const prepKeys = (Array.isArray(prepData)
                 ? prepData.map(p => p.verb || p.lemma || p.word).filter(Boolean)
-                : Object.keys(prepData);
+                : Object.keys(prepData)).filter(isLexicalVerb);
 
             if (prepKeys.length > 0) {
                 prepVerbKey = prepKeys[(hash + 3) % prepKeys.length];
@@ -566,51 +581,31 @@
             }
         }
 
-        // Identify candidate verb headword: the verb of the day wins, then the word/idiom of the day
+        // Identify candidate verb headword: the verb of the day wins, then the word/idiom of the day.
+        // A phrase with its own object or adverbial never becomes a conjugation or preposition item.
         let candidateLemma = '';
         if (verbOfDay && verbOfDay.word) {
-            candidateLemma = verbOfDay.word.toLowerCase().trim().replace(/^to\s+/, '');
+            const raw = verbOfDay.word.toLowerCase().trim().replace(/^to\s+/, '');
+            candidateLemma = isLexicalVerb(raw) ? raw : '';
         } else if (wordOfDay && typeof wordOfDay === 'object') {
-            const raw = (wordOfDay.word || wordOfDay.lemma || '').toLowerCase().trim();
-            // Clean up to first word if multi-word or phrasal
-            candidateLemma = raw.replace(/^to\s+/, '').split(/\s+/)[0];
+            const raw = (wordOfDay.word || wordOfDay.lemma || '').toLowerCase().trim().replace(/^to\s+/, '');
+            candidateLemma = isLexicalVerb(raw) ? raw : '';
         }
 
         let verbEntry = matchVerbEntry(conjData, candidateLemma);
         let prepEntry = matchPrepositionEntry(prepData, candidateLemma);
         let prepLemma = candidateLemma;
 
-        // The verb + preposition of the day drives the preposition card; a phrasal verb is only used without it
-        let prepFromFeed = false;
+        // The verb + preposition of the day drives the preposition card. A phrasal
+        // verb stays on its own tab and never becomes a verb + preposition card.
         if (verbPrepOfDay && verbPrepOfDay.word) {
             const lemma = verbPrepOfDay.word.toLowerCase().trim().replace(/^to\s+/, '');
-            const match = matchPrepositionEntry(prepData, lemma);
-            if (match) {
-                prepEntry = match;
-                prepLemma = lemma;
-                prepFromFeed = true;
-            }
-        }
-
-        // If phrasal verb of the day is present, use or match it for preposition card
-        const phrasalWord = !prepFromFeed && phrasalOfDay && typeof phrasalOfDay === 'object'
-            ? (phrasalOfDay.word || phrasalOfDay.lemma || phrasalOfDay.verb || '').toLowerCase().trim()
-            : '';
-        if (phrasalWord) {
-            const phrasalMatch = matchPrepositionEntry(prepData, phrasalWord);
-            if (phrasalMatch) {
-                prepEntry = phrasalMatch;
-                prepLemma = phrasalWord;
-            } else if (!prepEntry) {
-                prepEntry = {
-                    verb: phrasalWord,
-                    pattern: `${phrasalWord} [object]`,
-                    level: phrasalOfDay.level || 'B1',
-                    definition: phrasalOfDay.definition || 'Phrasal verb of the day',
-                    examples: phrasalOfDay.example ? [phrasalOfDay.example] : [],
-                    prepositions: phrasalWord.split(' ').slice(1)
-                };
-                prepLemma = phrasalWord;
+            if (isLexicalVerb(lemma)) {
+                const match = matchPrepositionEntry(prepData, lemma);
+                if (match) {
+                    prepEntry = match;
+                    prepLemma = lemma;
+                }
             }
         }
 
@@ -680,6 +675,7 @@
         pickLevelCard,
         matchVerbEntry,
         matchPrepositionEntry,
+        isLexicalVerb,
         extractKeyTenses,
         getFallbackDailyEntry,
         getDailyGrammarPack

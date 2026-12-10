@@ -1,10 +1,13 @@
 /**
- * Golden-master test for the noun-gender tools (fr/genre, it/genere).
+ * Golden-master test for the noun-gender practice tool (it/genere).
  * Runs a scripted session (search, rule-based fallback, all three practice modes,
  * right and wrong answers) with a seeded Math.random and records everything observable:
  * rendered text, feedback text, score/streak, and every spaced-repetition key written.
  * `node scripts/test-gender-golden.js --write` regenerates the fixture; otherwise it compares.
  * Suggestion-list markup is compared by text only (its markup is intentionally safer than before).
+ *
+ * tools/fr/genre is a lookup-only reference now; its Word Lab link replaces the old
+ * quick-check game, so it is not part of the practice golden master.
  */
 const http = require('node:http');
 const fs = require('node:fs');
@@ -14,7 +17,7 @@ const { JSDOM, VirtualConsole } = require('jsdom');
 const ROOT = path.resolve(__dirname, '..');
 const FIXTURE = path.join(__dirname, 'fixtures', 'gender-golden.json');
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
-const TOOLS = ['tools/fr/genre', 'tools/it/genere'];
+const TOOLS = ['tools/it/genere'];
 
 const server = http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);

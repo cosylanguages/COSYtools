@@ -40,6 +40,8 @@ on their own surfaces. The element fetches the cards from COSYdata and drills th
 locally; it never copies the data. `data-lang`, `data-band`, `data-title` and
 `data-subtitle` name the section without changing the shared defaults. The component is
 in the service-worker precache; bump `VERSION` in `sw.js` when its behaviour changes.
+The verb + preposition and phrasal verb cards hide the definition until the learner
+answers, because the definition often contains the governed preposition or particle.
 
 `shared/js/daily-board.js` remains the cross-repo card board used by COSYlanguages. It
 is not mounted on the COSYtools hub.
@@ -123,3 +125,69 @@ entries such as `кататься на лыжах` are not stored there.
 - COSYpractice and COSYlanguages each gained a minimal CI workflow that runs their daily
   validator / tests (`validate-daily-prompts.js`; `node --test tests/*.test.js`).
 - Live daily data is served from GitHub Pages under `https://cosylanguages.github.io/`.
+
+### Practice ownership
+
+COSYtools owns form practice (`form.*`): conjugation, declension, case government, verb +
+preposition, phrasal verbs and collocations. Word-level practice (gender, number, plural,
+articles, agreement, vocabulary) belongs to COSYdata Word Lab; the gender checkers link there.
+Skill practice (speaking, writing, mixed review) belongs to COSYpractice. The ownership table is
+COSYdata's `taxonomy/practice-facets.json`, documented in `COSYdata/docs/practice.md`.
+
+`tools/fr/genre` is a lookup-only reference. Its in-page quick-check game was removed because
+French gender practice lives in Word Lab; the header keeps a "Practise in Word Lab" link. The
+Italian and Russian gender/case tools keep their local games until Word Lab covers those
+languages. `scripts/test-gender-golden.js` therefore records only `tools/it/genere`.
+
+The form facets keep six different questions apart:
+
+| Facet | What is drilled | What is excluded |
+|---|---|---|
+| `form.conjugation` | One lexical verb and its person/tense forms: `parler`, `se lever` | A phrase with its own object or adverbial: `κάνω σκι`, `кататься на лыжах` |
+| `form.verb-preposition` | One verb plus the preposition it governs: `dépendre de`, `depend on` | Multiword phrasal verbs, and verb + noun/adjective patterns |
+| `form.phrasal-verb` | A multiword verb with one particle (`give up`) or two (`put up with`) | A bare verb + preposition such as `depend on` |
+| `form.declension` | Noun and adjective case forms where the language has cases | Gender, number and article choice, which belong to Word Lab |
+| `form.case-government` | The case a preposition or verb governs: `в Москву` (accusative) | Free adjuncts that do not change the governed case |
+| `form.collocation` | Verb + noun or adjective + preposition: `avoir besoin de`, `be interested in` | A bare verb + preposition, and phrasal verbs |
+
+`practice/index.html` is the Form Lab hub: each facet links to the tool that drills it.
+`tools/en/verb-prep`, `tools/fr/regime`, `tools/it/reggenza` and `tools/de/praepositionen` accept `?type=verbs|nouns|adjectives` so a
+collocation link opens the noun or adjective set directly; `npm run test:practice-pages`
+covers those deep links. Add the link when a new facet gets a live surface.
+
+COSYtools' practice engine filters conjugation pools with `isConjugationVerb()` so a phrase entry
+never becomes a conjugation item. `npm run test:engine-base` covers that rule.
+
+`shared/vendor/practice-kit-scheduler.js` and `shared/vendor/practice-kit-store.js` are pinned
+copies of COSYpractice's scheduler and store. `shared/engines/srs-store.js` keeps the old public
+API but writes `cosy_study_v1` when the kit is loaded: it imports `<prefix>-progress`,
+`<prefix>-streak` and `<prefix>-goal`, merges a newer legacy review from an old cached page, keeps
+the old keys as a rollback snapshot, and falls back to them if a page forgets the vendor scripts.
+Cards use the canonical item id `<entry-id>#<facet>[:<detail>]` where the dataset or COSYdata
+entry id is available (`fr:parler:verb#conjugation:indicatif-present`); otherwise the resolver
+derives `lang:<headword>:<pos>`. Every form page with SRS loads a generated `shared/data/form-entry-ids-<lang>.js` map, so
+old progress keys migrate to the same ids the resolver derives from the dataset entry. The maps
+are built from COSYdata when it is available, so `avoir besoin` uses the real
+`fr:avoir-besoin-de:phrase` entry instead of a slug fallback.
+`npm run test:srs-canonical` and `npm run test:form-entry-ids` cover migration, reload, aliasing
+and the fallback. Bump `VERSION` in `sw.js` when the adapter, maps or vendor files change.
+
+Lexical content follows the same split. `shared/data/cosydata-lexicon-<lang>.json` is generated
+from COSYdata by `npm run generate:cosydata-lexicon`; `shared/js/cosydata-lexicon.js` merges its
+definitions, examples, transcription, relations, level and grammatical metadata into the form
+datasets at runtime. Canonical definitions win and canonical examples lead the list; local examples
+remain for drill coverage, and local content is the fallback for uncovered words.
+Drill fields (`grammar_rule`, `common_mistake`, `pattern`, government, phrasal flags) never
+come from the snapshot. `npm run test:cosydata-lexicon` checks the files and the merge.
+
+The resolver accepts a declared COSYdata id, an exact normalized headword, an article or reflexive
+alias, and a governed or trailing preposition. It never falls back to a different form: `se fier`
+does not become the adjective `fier`, and a phrasal verb with a particle (`call off`) does not become
+its bare verb. A prepositional verb without a particle (`think of`) may resolve to its base verb.
+`npm run test:cosydata-lexicon` covers these cases.
+
+The verb data lives in this repository: `shared/data/verbs-<lang>.json` holds the conjugation
+paradigms; `tools/<lang>/<tool>/data/verbs.json` holds government, transitivity and the English
+`is_phrasal`/`particle_count` flags; `tools/<lang>/<tool>/data/nouns.json` and `adjectives.json`
+hold the collocation patterns. COSYdata's daily verb, verb + preposition and phrasal verb cards are
+content feeds, not the practice item bank.

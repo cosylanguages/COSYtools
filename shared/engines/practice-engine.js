@@ -18,6 +18,16 @@ function cosyEsc(v) {
 }
 const COSY_SR_ONLY = 'position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;';
 
+/**
+ * A conjugation drill needs a lexical verb, not a phrase with its own object or
+ * adverbial. French pronominal verbs (se lever) are still one lexical verb.
+ */
+function isConjugationVerb(key) {
+    const parts = String(key || '').trim().split(/\s+/).filter(Boolean);
+    if (parts.length === 1) return true;
+    return parts.length === 2 && /^(se|s['’])$/i.test(parts[0]);
+}
+
 class PracticeEngine {
     constructor(options = {}) {
         this.engine = options.engine || null;
@@ -56,6 +66,7 @@ class PracticeEngine {
                     ? this.engine.matchesPracticeFilter.bind(this.engine)
                     : null;
                 for (const [verbKey, entry] of Object.entries(dbMap)) {
+                    if (!isConjugationVerb(verbKey)) continue;
                     if (targetLevel !== 'all' && entry.level !== targetLevel) continue;
                     if (groupFilter !== 'all' && String(entry.group_id || '') !== String(groupFilter)) continue;
                     if (engineFilter && !engineFilter(entry)) continue;
@@ -741,7 +752,7 @@ class PracticeEngine {
 
         let newProg = null;
         if (this.srsStore) {
-            newProg = this.srsStore.recordAnswer('conjugate', itemKey, overallCorrect);
+            newProg = this.srsStore.recordAnswer('conjugate', itemKey, overallCorrect, q.item.entry || q.item.data || q.item);
         } else {
             newProg = { masteryLevel: 0 };
         }
@@ -1059,9 +1070,10 @@ class PracticeEngine {
 
             let type = item.type;
             let key = item.key;
+            const entry = item.entry || item.data || item;
             let newProg = null;
             if (this.srsStore) {
-                newProg = type ? this.srsStore.recordAnswer(type, key, isMatch) : this.srsStore.recordAnswer(key, isMatch);
+                newProg = type ? this.srsStore.recordAnswer(type, key, isMatch, entry) : this.srsStore.recordAnswer(key, isMatch, null, entry);
             } else {
                 newProg = { masteryLevel: 0 };
             }
@@ -1172,13 +1184,14 @@ class PracticeEngine {
 
         let type = item.type;
         let key = item.key;
+        const entry = item.entry || item.data || item;
         let newProg = null;
 
         if (this.srsStore) {
             if (type) {
-                newProg = this.srsStore.recordAnswer(type, key, isCorrect);
+                newProg = this.srsStore.recordAnswer(type, key, isCorrect, entry);
             } else {
-                newProg = this.srsStore.recordAnswer(key, isCorrect);
+                newProg = this.srsStore.recordAnswer(key, isCorrect, null, entry);
             }
         } else {
             newProg = { masteryLevel: 0, level: 0 };

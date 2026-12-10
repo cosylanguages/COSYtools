@@ -233,7 +233,7 @@ class GenderEngineBase {
 
   /** Shared tail of every answer check: SRS, score display, "next" button. */
   _finishAnswer(kind, isCorrect) {
-    if (this.srsStore) this.srsStore.recordAnswer(this.srsKey(kind, this.currentQuestion), isCorrect);
+    if (this.srsStore) this.srsStore.recordAnswer(this.srsKey(kind, this.currentQuestion), isCorrect, null, this.currentQuestion.data || this.currentQuestion);
     document.getElementById('game-score').textContent = this.gameScore;
     document.getElementById('game-streak').textContent = this.gameStreak;
     document.getElementById('game-next-btn').style.display = 'block';

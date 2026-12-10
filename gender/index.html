@@ -78,8 +78,8 @@
                     </div>
                     <p id="res-translation" style="margin:0.5rem 0 0 0; color:var(--ref-text-muted); font-size:1.1rem;">Meaning: house / home</p>
                 </div>
-                <a id="gender-practice-btn" href="https://cosylanguages.github.io/COSYgames/" target="_blank" rel="noopener" class="ref-btn">
-                    🎮 Practice Noun Genders on COSYgames
+                <a id="gender-practice-btn" href="https://cosylanguages.github.io/COSYdata/products/word-lab/" target="_blank" rel="noopener" class="ref-btn">
+                    🎯 Practise Noun Genders in Word Lab
                 </a>
             </div>
 
@@ -240,9 +240,6 @@
 
             document.getElementById('ending-rules-content').innerHTML = data.rules.map(r => `<p>${r}</p>`).join('');
             document.getElementById('exceptions-list').innerHTML = data.exceptions.map(e => `<li>${e}</li>`).join('');
-
-            const practiceBtn = document.getElementById('gender-practice-btn');
-            practiceBtn.href = COSYReferenceUtils.getEcosystemLink('games', { noun: nounVal || data.noun, lang: currentLang, mode: 'gender' });
         }
 
         function onNounSearchChange() {

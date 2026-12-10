@@ -25,6 +25,7 @@ class ConjugatorEngineBase {
     this.practiceRegularity = 'all';
     this.emptyFilterMessage = 'No verbs match the selected filter.';
     this.dataUrl = dataUrl;
+    this.storeKey = storeKey;
     this.srsStore = typeof SpacedRepetitionStore !== 'undefined' ? new SpacedRepetitionStore(storeKey) : null;
     this.practice =
       typeof PracticeEngine !== 'undefined'
@@ -43,6 +44,9 @@ class ConjugatorEngineBase {
     try {
       const res = await fetch(this.dataUrl);
       this.verbDb = await res.json();
+      if (typeof COSYDataLexicon !== 'undefined') {
+        this.verbDb = await COSYDataLexicon.apply(this.verbDb, this.storeKey, ['conjugate']);
+      }
       if (typeof this.afterDataLoad === 'function') this.afterDataLoad();
       this.populateGroupFilter();
       this.bindEvents();
