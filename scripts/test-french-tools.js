@@ -141,6 +141,19 @@ async function load(page) {
   assert.ok(regimeHtml.length > 0, 'regime practice renders a question');
   assert.doesNotMatch(regimeHtml, /ODD ONE OUT|Find the Fitting Preposition|Listen &amp; Write/, 'regime uses French preposition questions only');
 
+  const cosydataIndexPath = path.resolve(root, '..', 'COSYdata', 'vocabulary', 'fr', 'index.json');
+  const cosydataIndex = fs.existsSync(cosydataIndexPath) ? JSON.parse(fs.readFileSync(cosydataIndexPath, 'utf8')) : null;
+  for (const [label, file] of [['nouns', 'tools/fr/genre/data/nouns.json'], ['regime verbs', 'tools/fr/regime/data/verbs.json']]) {
+    const entries = JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
+    const ids = new Set();
+    for (const [lemma, entry] of Object.entries(entries)) {
+      assert.match(entry.cosydata_id || '', /^fr:/, `${label}: ${lemma} has a COSYdata id`);
+      assert.ok(!ids.has(entry.cosydata_id), `${label}: ${lemma} reuses ${entry.cosydata_id}`);
+      ids.add(entry.cosydata_id);
+      if (cosydataIndex) assert.ok(cosydataIndex[entry.cosydata_id], `${label}: ${lemma} maps to a missing COSYdata id`);
+    }
+  }
+
   for (const page of [genre, conjugeur, regime]) {
     const fatal = page.errors.filter(message => !/Could not load|serviceWorker|Not implemented/i.test(message));
     assert.deepEqual(fatal, [], `no script errors: ${fatal.join(' | ')}`);
