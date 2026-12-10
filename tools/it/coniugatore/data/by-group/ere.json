@@ -134,8 +134,7 @@
     },
     "irregular": true,
     "vocabulary_id": "it:dimettersi:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "credere": {
     "group": "2ª coniugazione (-ere)",
@@ -275,8 +274,7 @@
     "auxiliary": "avere",
     "irregular": false,
     "vocabulary_id": "it:credere:verb",
-    "regularity": "regular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "regular"
   },
   "essere": {
     "group": "2ª coniugazione (-ere)",
@@ -415,8 +413,7 @@
     "auxiliary": "essere",
     "irregular": true,
     "vocabulary_id": "it:essere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "avere": {
     "group": "2ª coniugazione (-ere)",
@@ -555,8 +552,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:avere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "potere": {
     "group": "2ª coniugazione (-ere)",
@@ -691,8 +687,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:potere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "volere": {
     "group": "2ª coniugazione (-ere)",
@@ -832,8 +827,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:volere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "sapere": {
     "group": "2ª coniugazione (-ere)",
@@ -972,8 +966,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:sapere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "dovere": {
     "group": "2ª coniugazione (-ere)",
@@ -1108,8 +1101,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:dovere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "leggere": {
     "group": "2ª coniugazione (-ere)",
@@ -1248,8 +1240,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:leggere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "scrivere": {
     "group": "2ª coniugazione (-ere)",
@@ -1389,27 +1380,18 @@
     "irregular": true,
     "vocabulary_id": "it:scrivere:verb",
     "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
     "family": {
       "root": "scrivere",
+      "note": "I derivati mantengono le irregolarità di scrivere: scrivo → descrivo; participio scritto → descritto.",
       "members": [
-        {
-          "verb": "scrivere",
-          "prefix": null,
-          "gloss": "Tracciare segni su carta.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
         {
           "verb": "descrivere",
           "prefix": "de-",
-          "gloss": "Rappresentare a parole.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
+          "meaning": "descrivere qualcosa / qualcuno"
         }
-      ]
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
     }
   },
   "vedere": {
@@ -1550,27 +1532,18 @@
     "irregular": true,
     "vocabulary_id": "it:vedere:verb",
     "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
     "family": {
       "root": "vedere",
+      "note": "I derivati mantengono le irregolarità di vedere: vedo → prevedo; passato remoto vidi → previdi.",
       "members": [
-        {
-          "verb": "vedere",
-          "prefix": null,
-          "gloss": "Percepire con gli occhi.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
         {
           "verb": "prevedere",
           "prefix": "pre-",
-          "gloss": "Immaginare in anticipo eventi futuri.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
+          "meaning": "prevedere un evento / una conseguenza"
         }
-      ]
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
     }
   },
   "prendere": {
@@ -1711,27 +1684,18 @@
     "irregular": true,
     "vocabulary_id": "it:prendere:verb",
     "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
     "family": {
       "root": "prendere",
+      "note": "I derivati mantengono le irregolarità di prendere: prendo → comprendo; passato remoto presi → compresi.",
       "members": [
-        {
-          "verb": "prendere",
-          "prefix": null,
-          "gloss": "Pigliare con le mani.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
         {
           "verb": "comprendere",
           "prefix": "com-",
-          "gloss": "Capire appieno.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
+          "meaning": "comprendere qualcosa / qualcuno"
         }
-      ]
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
     }
   },
   "mettere": {
@@ -1873,35 +1837,28 @@
     "irregular": true,
     "vocabulary_id": "it:mettere:verb",
     "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
     "family": {
       "root": "mettere",
+      "note": "Le forme derivate mantengono la coniugazione regolare di mettere: metto → ammetto, prometto, permetto.",
       "members": [
-        {
-          "verb": "mettere",
-          "prefix": null,
-          "gloss": "Collocare in un posto.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
         {
           "verb": "ammettere",
           "prefix": "am-",
-          "gloss": "Riconoscere come vero.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
+          "meaning": "ammettere un errore / qualcuno"
         },
         {
           "verb": "promettere",
           "prefix": "pro-",
-          "gloss": "Dare la propria parola.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
+          "meaning": "promettere qualcosa a qualcuno"
+        },
+        {
+          "verb": "permettere",
+          "prefix": "per-",
+          "meaning": "permettere a qualcuno di fare qualcosa"
         }
-      ]
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
     }
   },
   "chiudere": {
@@ -2041,8 +1998,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:chiudere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "chiedere": {
     "group": "2ª coniugazione (-ere)",
@@ -2181,8 +2137,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:chiedere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "rispondere": {
     "group": "2ª coniugazione (-ere)",
@@ -2321,8 +2276,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:rispondere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "vincere": {
     "group": "2ª coniugazione (-ere)",
@@ -2461,29 +2415,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:vincere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "vincere",
-      "members": [
-        {
-          "verb": "vincere",
-          "prefix": null,
-          "gloss": "Ottenere la vittoria.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "convincere",
-          "prefix": "con-",
-          "gloss": "Persuadere qualcuno della validità di un'idea.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    }
+    "regularity": "irregular"
   },
   "perdere": {
     "group": "2ª coniugazione (-ere)",
@@ -2622,8 +2554,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:perdere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "bere": {
     "group": "2ª coniugazione (-ere)",
@@ -2762,8 +2693,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:bere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "rimanere": {
     "group": "2ª coniugazione (-ere)",
@@ -2902,8 +2832,7 @@
     "auxiliary": "essere",
     "irregular": true,
     "vocabulary_id": "it:rimanere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "scendere": {
     "group": "2ª coniugazione (-ere)",
@@ -3052,29 +2981,7 @@
       }
     },
     "vocabulary_id": "it:scendere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "scendere",
-      "members": [
-        {
-          "verb": "scendere",
-          "prefix": null,
-          "gloss": "Andare verso il basso.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "trascendere",
-          "prefix": "tra-",
-          "gloss": "Andare oltre i limiti di qualcosa.",
-          "aspect": null,
-          "pair": null,
-          "level": "C2"
-        }
-      ]
-    }
+    "regularity": "irregular"
   },
   "correre": {
     "group": "2ª coniugazione (-ere)",
@@ -3223,8 +3130,7 @@
       }
     },
     "vocabulary_id": "it:correre:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "nascere": {
     "group": "2ª coniugazione (-ere)",
@@ -3363,8 +3269,7 @@
     "auxiliary": "essere",
     "irregular": true,
     "vocabulary_id": "it:nascere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "vivere": {
     "group": "2ª coniugazione (-ere)",
@@ -3503,8 +3408,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:vivere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "giungere": {
     "group": "2ª coniugazione (-ere)",
@@ -3653,8 +3557,7 @@
       }
     },
     "vocabulary_id": "it:giungere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "permettere": {
     "group": "2ª coniugazione (-ere)",
@@ -3794,9 +3697,9 @@
     "irregular": true,
     "vocabulary_id": "it:permettere:verb",
     "regularity": "irregular",
+    "family_root": "mettere",
     "family_prefix": "per-",
-    "family_meaning": "permettere a qualcuno di fare qualcosa",
-    "group_label": "2ª coniugazione (-ere)"
+    "family_meaning": "permettere a qualcuno di fare qualcosa"
   },
   "promettere": {
     "group": "2ª coniugazione (-ere)",
@@ -3936,39 +3839,9 @@
     "irregular": true,
     "vocabulary_id": "it:promettere:verb",
     "regularity": "irregular",
+    "family_root": "mettere",
     "family_prefix": "pro-",
-    "family_meaning": "promettere qualcosa a qualcuno",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "mettere",
-      "members": [
-        {
-          "verb": "mettere",
-          "prefix": null,
-          "gloss": "Collocare in un posto.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "ammettere",
-          "prefix": "am-",
-          "gloss": "Riconoscere come vero.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "promettere",
-          "prefix": "pro-",
-          "gloss": "Dare la propria parola.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        }
-      ]
-    },
-    "family_root": "mettere"
+    "family_meaning": "promettere qualcosa a qualcuno"
   },
   "offendere": {
     "group": "2ª coniugazione (-ere)",
@@ -4107,8 +3980,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:offendere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "difendere": {
     "group": "2ª coniugazione (-ere)",
@@ -4247,8 +4119,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:difendere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "muovere": {
     "group": "2ª coniugazione (-ere)",
@@ -4387,29 +4258,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:muovere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "muovere",
-      "members": [
-        {
-          "verb": "muovere",
-          "prefix": null,
-          "gloss": "Spostare da un luogo.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "promuovere",
-          "prefix": "pro-",
-          "gloss": "Favorire lo sviluppo o far passare a una classe superiore.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        }
-      ]
-    }
+    "regularity": "irregular"
   },
   "accendere": {
     "group": "2ª coniugazione (-ere)",
@@ -4548,8 +4397,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:accendere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "spegnere": {
     "group": "2ª coniugazione (-ere)",
@@ -4688,8 +4536,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:spegnere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "battere": {
     "group": "2ª coniugazione (-ere)",
@@ -4828,8 +4675,7 @@
     "auxiliary": "avere",
     "irregular": false,
     "vocabulary_id": "it:battere:verb",
-    "regularity": "regular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "regular"
   },
   "cadere": {
     "group": "2ª coniugazione (-ere)",
@@ -4968,8 +4814,7 @@
     "auxiliary": "essere",
     "irregular": false,
     "vocabulary_id": "it:cadere:verb",
-    "regularity": "regular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "regular"
   },
   "ridere": {
     "group": "2ª coniugazione (-ere)",
@@ -5108,8 +4953,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:ridere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "ammettere": {
     "group": "2ª coniugazione (-ere)",
@@ -5249,39 +5093,9 @@
     "irregular": true,
     "vocabulary_id": "it:ammettere:verb",
     "regularity": "irregular",
+    "family_root": "mettere",
     "family_prefix": "am-",
-    "family_meaning": "ammettere un errore / qualcuno",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "mettere",
-      "members": [
-        {
-          "verb": "mettere",
-          "prefix": null,
-          "gloss": "Collocare in un posto.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "ammettere",
-          "prefix": "am-",
-          "gloss": "Riconoscere come vero.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "promettere",
-          "prefix": "pro-",
-          "gloss": "Dare la propria parola.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        }
-      ]
-    },
-    "family_root": "mettere"
+    "family_meaning": "ammettere un errore / qualcuno"
   },
   "conoscere": {
     "group": "2ª coniugazione (-ere)",
@@ -5421,8 +5235,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:conoscere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "correggere": {
     "group": "2ª coniugazione (-ere)",
@@ -5561,8 +5374,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:correggere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "descrivere": {
     "group": "2ª coniugazione (-ere)",
@@ -5702,31 +5514,9 @@
     "irregular": true,
     "vocabulary_id": "it:descrivere:verb",
     "regularity": "irregular",
+    "family_root": "scrivere",
     "family_prefix": "de-",
-    "family_meaning": "descrivere qualcosa / qualcuno",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "scrivere",
-      "members": [
-        {
-          "verb": "scrivere",
-          "prefix": null,
-          "gloss": "Tracciare segni su carta.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "descrivere",
-          "prefix": "de-",
-          "gloss": "Rappresentare a parole.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        }
-      ]
-    },
-    "family_root": "scrivere"
+    "family_meaning": "descrivere qualcosa / qualcuno"
   },
   "distruggere": {
     "group": "2ª coniugazione (-ere)",
@@ -5865,8 +5655,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:distruggere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "nascondere": {
     "group": "2ª coniugazione (-ere)",
@@ -6005,8 +5794,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:nascondere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "piangere": {
     "group": "2ª coniugazione (-ere)",
@@ -6145,8 +5933,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:piangere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "vendere": {
     "group": "2ª coniugazione (-ere)",
@@ -6285,8 +6072,7 @@
     "auxiliary": "avere",
     "irregular": false,
     "vocabulary_id": "it:vendere:verb",
-    "regularity": "regular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "regular"
   },
   "piacere": {
     "group": "2ª coniugazione (-ere)",
@@ -6425,29 +6211,7 @@
     "usage_hint": "piacere a (qualcuno: mi piace il caffè)",
     "irregular": true,
     "vocabulary_id": "it:piacere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "piacere",
-      "members": [
-        {
-          "verb": "piacere",
-          "prefix": null,
-          "gloss": "Risultare gradito.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "dispiacere",
-          "prefix": "dis-",
-          "gloss": "Causare dispiacere o rammarico.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        }
-      ]
-    }
+    "regularity": "irregular"
   },
   "rompere": {
     "group": "2ª coniugazione (-ere)",
@@ -6586,8 +6350,7 @@
     "usage_hint": "+ oggetto diretto (rompere un vetro)",
     "irregular": true,
     "vocabulary_id": "it:rompere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "appartenere": {
     "group": "2ª coniugazione (-ere)",
@@ -6726,46 +6489,7 @@
     "usage_hint": "appartenere a (qualcuno)",
     "irregular": true,
     "vocabulary_id": "it:appartenere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "tenere",
-      "members": [
-        {
-          "verb": "tenere",
-          "prefix": null,
-          "gloss": "Avere qualcosa con sé, in mano o in una posizione stabile.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "appartenere",
-          "prefix": "appar-",
-          "gloss": "Essere di proprietà.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "ottenere",
-          "prefix": "ot-",
-          "gloss": "Raggiungere o ricevere qualcosa a seguito di sforzo o richiesta.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "sostenere",
-          "prefix": "sos-",
-          "gloss": "Fornire aiuto morale e materiale a una persona cara.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        }
-      ]
-    },
-    "family_root": "tenere"
+    "regularity": "irregular"
   },
   "comprendere": {
     "group": "2ª coniugazione (-ere)",
@@ -6905,31 +6629,9 @@
     "irregular": true,
     "vocabulary_id": "it:comprendere:verb",
     "regularity": "irregular",
+    "family_root": "prendere",
     "family_prefix": "com-",
-    "family_meaning": "comprendere qualcosa / qualcuno",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "prendere",
-      "members": [
-        {
-          "verb": "prendere",
-          "prefix": null,
-          "gloss": "Pigliare con le mani.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "comprendere",
-          "prefix": "com-",
-          "gloss": "Capire appieno.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        }
-      ]
-    },
-    "family_root": "prendere"
+    "family_meaning": "comprendere qualcosa / qualcuno"
   },
   "decidere": {
     "group": "2ª coniugazione (-ere)",
@@ -7068,8 +6770,7 @@
     "usage_hint": "decidere di (fare qualcosa)",
     "irregular": true,
     "vocabulary_id": "it:decidere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "raccogliere": {
     "group": "2ª coniugazione (-ere)",
@@ -7208,8 +6909,7 @@
     "usage_hint": "+ oggetto diretto",
     "irregular": true,
     "vocabulary_id": "it:raccogliere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "raggiungere": {
     "group": "2ª coniugazione (-ere)",
@@ -7348,8 +7048,7 @@
     "usage_hint": "+ oggetto diretto",
     "irregular": true,
     "vocabulary_id": "it:raggiungere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "ricevere": {
     "group": "2ª coniugazione (-ere)",
@@ -7488,8 +7187,7 @@
     "usage_hint": "ricevere (qualcosa) da (qualcuno)",
     "irregular": false,
     "vocabulary_id": "it:ricevere:verb",
-    "regularity": "regular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "regular"
   },
   "ripetere": {
     "group": "2ª coniugazione (-ere)",
@@ -7628,8 +7326,7 @@
     "usage_hint": "+ oggetto diretto",
     "irregular": false,
     "vocabulary_id": "it:ripetere:verb",
-    "regularity": "regular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "regular"
   },
   "scegliere": {
     "group": "2ª coniugazione (-ere)",
@@ -7768,8 +7465,7 @@
     "usage_hint": "scegliere + oggetto diretto / di (fare)",
     "irregular": true,
     "vocabulary_id": "it:scegliere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "uccidere": {
     "group": "2ª coniugazione (-ere)",
@@ -7908,8 +7604,7 @@
     "usage_hint": "+ oggetto diretto",
     "irregular": true,
     "vocabulary_id": "it:uccidere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "discutere": {
     "group": "2ª coniugazione (-ere)",
@@ -8048,8 +7743,7 @@
     },
     "irregular": true,
     "vocabulary_id": "it:discutere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "convincere": {
     "group": "2ª coniugazione (-ere)",
@@ -8188,30 +7882,7 @@
     },
     "irregular": true,
     "vocabulary_id": "it:convincere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "vincere",
-      "members": [
-        {
-          "verb": "vincere",
-          "prefix": null,
-          "gloss": "Ottenere la vittoria.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "convincere",
-          "prefix": "con-",
-          "gloss": "Persuadere qualcuno della validità di un'idea.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "family_root": "vincere"
+    "regularity": "irregular"
   },
   "prevedere": {
     "group": "2ª coniugazione (-ere)",
@@ -8351,31 +8022,9 @@
     "irregular": true,
     "vocabulary_id": "it:prevedere:verb",
     "regularity": "irregular",
+    "family_root": "vedere",
     "family_prefix": "pre-",
-    "family_meaning": "prevedere un evento / una conseguenza",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "vedere",
-      "members": [
-        {
-          "verb": "vedere",
-          "prefix": null,
-          "gloss": "Percepire con gli occhi.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "prevedere",
-          "prefix": "pre-",
-          "gloss": "Immaginare in anticipo eventi futuri.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "family_root": "vedere"
+    "family_meaning": "prevedere un evento / una conseguenza"
   },
   "insistere": {
     "group": "2ª coniugazione (-ere)",
@@ -8514,8 +8163,7 @@
     },
     "irregular": true,
     "vocabulary_id": "it:insistere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "assumere": {
     "group": "2ª coniugazione (-ere)",
@@ -8654,8 +8302,7 @@
     },
     "irregular": true,
     "vocabulary_id": "it:assumere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "ottenere": {
     "group": "2ª coniugazione (-ere)",
@@ -8796,46 +8443,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:ottenere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "tenere",
-      "members": [
-        {
-          "verb": "tenere",
-          "prefix": null,
-          "gloss": "Avere qualcosa con sé, in mano o in una posizione stabile.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "appartenere",
-          "prefix": "appar-",
-          "gloss": "Essere di proprietà.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "ottenere",
-          "prefix": "ot-",
-          "gloss": "Raggiungere o ricevere qualcosa a seguito di sforzo o richiesta.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "sostenere",
-          "prefix": "sos-",
-          "gloss": "Fornire aiuto morale e materiale a una persona cara.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        }
-      ]
-    },
-    "family_root": "tenere"
+    "regularity": "irregular"
   },
   "dispiacere": {
     "group": "2ª coniugazione (-ere)",
@@ -8974,30 +8582,7 @@
     "irregular": true,
     "usage_hint": "dispiacere a (qualcuno) / di (qualcosa)",
     "vocabulary_id": "it:dispiacere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "piacere",
-      "members": [
-        {
-          "verb": "piacere",
-          "prefix": null,
-          "gloss": "Risultare gradito.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "dispiacere",
-          "prefix": "dis-",
-          "gloss": "Causare dispiacere o rammarico.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        }
-      ]
-    },
-    "family_root": "piacere"
+    "regularity": "irregular"
   },
   "risolvere": {
     "group": "2ª coniugazione (-ere)",
@@ -9134,8 +8719,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:risolvere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "spendere": {
     "group": "2ª coniugazione (-ere)",
@@ -9272,8 +8856,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:spendere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "tradurre": {
     "group": "2ª coniugazione (-ere)",
@@ -9411,9 +8994,9 @@
     "irregular": true,
     "vocabulary_id": "it:tradurre:verb",
     "regularity": "irregular",
+    "family_root": "produrre",
     "family_prefix": "tra-",
-    "family_meaning": "tradurre da una lingua a un’altra",
-    "group_label": "2ª coniugazione (-ere)"
+    "family_meaning": "tradurre da una lingua a un’altra"
   },
   "produrre": {
     "group": "2ª coniugazione (-ere)",
@@ -9551,7 +9134,19 @@
     "irregular": true,
     "vocabulary_id": "it:produrre:verb",
     "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "family": {
+      "root": "produrre",
+      "note": "Le forme in -durre condividono la radice di produrre: produco → traduco; participio prodotto → tradotto.",
+      "members": [
+        {
+          "verb": "tradurre",
+          "prefix": "tra-",
+          "meaning": "tradurre da una lingua a un’altra"
+        }
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
+    }
   },
   "trarre": {
     "group": "2ª coniugazione (-ere)",
@@ -9688,8 +9283,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:trarre:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "porre": {
     "group": "2ª coniugazione (-ere)",
@@ -9826,8 +9420,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:porre:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "promuovere": {
     "group": "2ª coniugazione (-ere)",
@@ -9964,30 +9557,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:promuovere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "muovere",
-      "members": [
-        {
-          "verb": "muovere",
-          "prefix": null,
-          "gloss": "Spostare da un luogo.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "promuovere",
-          "prefix": "pro-",
-          "gloss": "Favorire lo sviluppo o far passare a una classe superiore.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        }
-      ]
-    },
-    "family_root": "muovere"
+    "regularity": "irregular"
   },
   "sostenere": {
     "group": "2ª coniugazione (-ere)",
@@ -10126,46 +9696,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:sostenere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "tenere",
-      "members": [
-        {
-          "verb": "tenere",
-          "prefix": null,
-          "gloss": "Avere qualcosa con sé, in mano o in una posizione stabile.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "appartenere",
-          "prefix": "appar-",
-          "gloss": "Essere di proprietà.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "ottenere",
-          "prefix": "ot-",
-          "gloss": "Raggiungere o ricevere qualcosa a seguito di sforzo o richiesta.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "sostenere",
-          "prefix": "sos-",
-          "gloss": "Fornire aiuto morale e materiale a una persona cara.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        }
-      ]
-    },
-    "family_root": "tenere"
+    "regularity": "irregular"
   },
   "risorgere": {
     "group": "2ª coniugazione (-ere)",
@@ -10302,8 +9833,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:risorgere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "pervadere": {
     "group": "2ª coniugazione (-ere)",
@@ -10440,8 +9970,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:pervadere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "trascendere": {
     "group": "2ª coniugazione (-ere)",
@@ -10578,30 +10107,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:trascendere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
-    "family": {
-      "root": "scendere",
-      "members": [
-        {
-          "verb": "scendere",
-          "prefix": null,
-          "gloss": "Andare verso il basso.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "trascendere",
-          "prefix": "tra-",
-          "gloss": "Andare oltre i limiti di qualcosa.",
-          "aspect": null,
-          "pair": null,
-          "level": "C2"
-        }
-      ]
-    },
-    "family_root": "scendere"
+    "regularity": "irregular"
   },
   "fondere": {
     "group": "2ª coniugazione (-ere)",
@@ -10738,8 +10244,7 @@
     "auxiliary": "avere",
     "irregular": true,
     "vocabulary_id": "it:fondere:verb",
-    "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)"
+    "regularity": "irregular"
   },
   "tenere": {
     "group": "2ª coniugazione (-ere)",
@@ -10881,43 +10386,28 @@
     "irregular": true,
     "vocabulary_id": "it:tenere:verb",
     "regularity": "irregular",
-    "group_label": "2ª coniugazione (-ere)",
     "family": {
       "root": "tenere",
+      "note": "La radice -tenere resta riconoscibile nei derivati: tengo → ottengo, appartengo, sostengo.",
       "members": [
-        {
-          "verb": "tenere",
-          "prefix": null,
-          "gloss": "Avere qualcosa con sé, in mano o in una posizione stabile.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "appartenere",
-          "prefix": "appar-",
-          "gloss": "Essere di proprietà.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
         {
           "verb": "ottenere",
           "prefix": "ot-",
-          "gloss": "Raggiungere o ricevere qualcosa a seguito di sforzo o richiesta.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
+          "meaning": "venire in possesso di qualcosa"
+        },
+        {
+          "verb": "appartenere",
+          "prefix": "ap-",
+          "meaning": "essere di proprietà o di pertinenza"
         },
         {
           "verb": "sostenere",
           "prefix": "sos-",
-          "gloss": "Fornire aiuto morale e materiale a una persona cara.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
+          "meaning": "reggere, appoggiare, difendere"
         }
-      ]
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
     }
   }
 }

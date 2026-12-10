@@ -410,26 +410,6 @@ class RussianGenderCasesEngine {
         }
     }
 
-    regularityOf(data) {
-        return data.regularity || (data.irregular ? 'irregular' : 'regular');
-    }
-
-    filteredNouns() {
-        const all = Object.keys(this.nounDb);
-        if (this.regularityFilter === 'all') return all;
-        return all.filter((n) => this.regularityOf(this.nounDb[n]) === this.regularityFilter);
-    }
-
-    setRegularityFilter(value) {
-        this.regularityFilter = value;
-        const ids = { all: 'regularity-all-btn', regular: 'regularity-regular-btn', irregular: 'regularity-irregular-btn' };
-        for (const [filter, id] of Object.entries(ids)) {
-            const btn = document.getElementById(id);
-            if (btn) btn.className = filter === value ? 'badge active-mode' : 'badge';
-        }
-        if (this.isGameActive) this.nextGameQuestion();
-    }
-
     nextGameQuestion() {
         this.gameAnswered = false;
         this.gameQuestionNumber += 1;

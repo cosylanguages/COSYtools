@@ -10,23 +10,15 @@ const familyPath = path.join(ROOT, 'shared/data/verb-families.json');
 const families = JSON.parse(fs.readFileSync(familyPath, 'utf8'));
 
 const sources = {
-  ba: 'tools/ba/conjugeur/data/verbs.json',
-  br: 'tools/br/conjugeur/data/verbs.json',
-  cv: 'tools/cv/conjugeur/data/verbs.json',
+  fr: 'tools/fr/conjugeur/data/verbs.json',
+  ru: 'tools/ru/spryazhenie/data/verbs.json',
   de: 'tools/de/konjugation/data/verbs.json',
-  el: 'tools/el/klisi-rimaton/data/verbs.json',
   en: 'tools/en/irregular-verbs/data/verbs.json',
   es: 'tools/es/conjugeur/data/verbs.json',
-  fr: 'tools/fr/conjugeur/data/verbs.json',
-  hy: 'tools/hy/conjugeur/data/verbs.json',
   it: 'tools/it/coniugatore/data/verbs.json',
-  ka: 'tools/ka/conjugeur/data/verbs.json',
   pt: 'tools/pt/conjugeur/data/verbs.json',
-  ru: 'tools/ru/spryazhenie/data/verbs.json',
-  tt: 'tools/tt/conjugeur/data/verbs.json'
+  el: 'tools/el/klisi-rimaton/data/verbs.json'
 };
-
-const RELATIONS = new Set(['prefix', 'suffix', 'compound', 'negative', 'variant', 'aspect', 'opposite', 'passive', 'related', 'noun']);
 
 function normalise(verb) {
   return String(verb).replace(/^se\s+/i, '').replace(/^s['’]/i, '').trim();
@@ -45,18 +37,12 @@ for (const [lang, entries] of Object.entries(families)) {
     assert(new Set(memberNames).size === memberNames.length, `${lang}/${key}: duplicate members`);
     assert(memberNames.includes(family.base), `${lang}/${key}: base is not a member`);
     assert(memberNames.includes(key), `${lang}/${key}: key is not a member`);
-    assert(source[family.base], `${lang}/${key}: unknown base ${family.base}`);
+    for (const name of memberNames) assert(source[name], `${lang}/${key}: unknown verb ${name}`);
     for (const member of family.members) {
-      assert(source[member.verb], `${lang}/${key}: unknown verb ${member.verb}`);
       if (member.verb === family.base) continue;
-      assert(member.relation, `${lang}/${key}: ${member.verb} has no relation`);
-      assert(RELATIONS.has(member.relation), `${lang}/${key}: ${member.verb} has unknown relation ${member.relation}`);
-      if (member.relation === 'prefix' && !member.curated) {
-        assert(member.prefix, `${lang}/${key}: ${member.verb} has no prefix`);
-        const suffix = normalise(member.verb).slice(-normalise(family.base).length);
-        assert(suffix === normalise(family.base), `${lang}/${key}: ${member.verb} does not end in ${family.base}`);
-      }
-      if (member.relation === 'prefix') assert(member.affix || member.prefix, `${lang}/${key}: ${member.verb} has no prefix label`);
+      assert(member.prefix, `${lang}/${key}: ${member.verb} has no prefix`);
+      const suffix = normalise(member.verb).slice(-normalise(family.base).length);
+      assert(suffix === normalise(family.base), `${lang}/${key}: ${member.verb} does not end in ${family.base}`);
     }
     if (!seenBases.has(family.base)) {
       seenBases.add(family.base);
@@ -74,18 +60,6 @@ for (const verb of ['провести', 'завести', 'перевести', 
 assert(families.ru.читать.members.every(member => member.verb !== 'считать'), 'читать family must not include считать');
 assert(families.fr.voir.members.every(member => member.verb !== 'avoir'), 'voir family must not include avoir');
 if (families.de.suchen) assert(families.de.suchen.members.every(member => member.verb !== 'besuchen'), 'suchen family must not include besuchen');
-
-assert(families.ru.отдыхать.members.some(member => member.verb === 'отдохнуть'), 'Russian aspect pair отдыхать/отдохнуть is missing');
-assert(families.ru.считать.members.some(member => member.verb === 'посчитать'), 'Russian family считать/посчитать is missing');
-assert(families.ru.есть.members.some(member => member.verb === 'съесть'), 'Russian family есть/съесть is missing');
-assert(families.ba.булыу.members.some(member => member.verb === 'эйә булыу'), 'Bashkir булыу family is missing эйә булыу');
-assert(families.tt.булу.members.some(member => member.verb === 'ия булу'), 'Tatar булу family is missing ия булу');
-assert(families.cv.кални.members.some(member => member.verb === 'калаçни'), 'Chuvash кални family is missing калаçни');
-assert(families.hy.սիրել.members.some(member => member.verb === 'չսիրել'), 'Armenian սիրել family is missing չսիրել');
-assert(families.br.dispign.members.some(member => member.verb === 'gwallzispign'), 'Breton dispign family is missing gwallzispign');
-assert(families.el.βλέπω.members.some(member => member.verb === 'βλέπομαι'), 'Greek βλέπω family is missing βλέπομαι');
-assert(families.pt.concordar.members.some(member => member.verb === 'discordar'), 'Portuguese concordar family is missing discordar');
-assert(families.ka.წერს.members.some(member => member.verb === 'წერა'), 'Georgian წერს related noun form is missing');
 
 assert(ru['провести'].tenses.past[0].includes('провёл'), 'провести past must be провёл');
 assert(!ru['сварить'].tenses.past[0].includes('сввари'), 'сварить must not double the prefix');

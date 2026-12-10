@@ -53,9 +53,7 @@
             function render(v) {
                 const item = db[v];
                 if (!item) return;
-                const regularity = item.regularity || (item.irregular ? 'irregular' : '');
-                const regularityLabel = regularity === 'irregular' ? 'Amreizh' : regularity === 'regular' ? 'Reizh' : '';
-                display.innerHTML = `<h2>${v} <span class="tag">${item.level || 'A1'}</span></h2><p><strong>Definition:</strong> ${item.definition || ''}</p><p><strong>Example:</strong> ${item.examples ? item.examples[0] : ''}</p>${regularityLabel ? `<p><strong>Type:</strong> ${regularityLabel}</p>` : ''}`;
+                display.innerHTML = `<h2>${v} <span class="tag">${item.level || 'A1'}</span></h2><p><strong>Definition:</strong> ${item.definition || ''}</p><p><strong>Example:</strong> ${item.examples ? item.examples[0] : ''}</p>`;
             }
             const firstKey = Object.keys(db)[0];
             if (firstKey) render(firstKey);
