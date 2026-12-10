@@ -784,13 +784,20 @@
           "empezáis",
           "empiezan"
         ],
-        "note": "Dar principio a una acción o cosa."
+        "note": "«a» + infinitivo: empezar a trabajar. Con un nombre no se usa preposición: empezar el curso.",
+        "preposition": "a",
+        "pattern": "empezar + a + [infinitivo]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=empezar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=empezar"
         }
       ]
     },
@@ -1646,13 +1653,20 @@
           "entráis",
           "entran"
         ],
-        "note": "Pasar del exterior al interior."
+        "note": "«en» + lugar: entrar en casa, entrar en el aula. Contracción: en el cine.",
+        "preposition": "en",
+        "pattern": "entrar + en + [lugar]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=entrar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=entrar"
         }
       ]
     },
@@ -2939,13 +2953,20 @@
           "esperáis",
           "esperan"
         ],
-        "note": "Tener la esperanza de algo o permanecer en un sitio."
+        "note": "«a» + persona; con cosas no se usa preposición: esperar el autobús.",
+        "preposition": "a",
+        "pattern": "esperar + a + [persona]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=esperar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=esperar"
         }
       ]
     },
@@ -3816,13 +3837,20 @@
           "estudiáis",
           "estudian"
         ],
-        "note": "Dedicar el entendimiento para aprender una materia."
+        "note": "«en» + centro: estudiar en la universidad.",
+        "preposition": "en",
+        "pattern": "estudiar + en + [centro]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=estudiar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=estudiar"
         }
       ]
     },
@@ -4331,9 +4359,18 @@
         "article": "la",
         "gender": "feminine",
         "plural": "experiencias",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "en",
+        "pattern": "experiencia + en + [campo]",
+        "note": "«en» + campo o actividad: experiencia en ventas."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=experiencia"
+        }
+      ]
     },
     {
       "id": "es:experimentado:adjective",

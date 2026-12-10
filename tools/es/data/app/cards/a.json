@@ -363,8 +363,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de, con",
+        "pattern": "acabar + de + [infinitivo] / con + [algo]",
+        "note": "«de» + infinitivo = acción recién terminada; «con» = poner fin a algo: acabo de llegar, acabo con el problema."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=acabar"
+        }
+      ]
     },
     {
       "id": "es:acantilado:noun",
@@ -655,8 +665,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "a",
+        "pattern": "acudir + a + [lugar/persona]",
+        "note": "«a» + lugar o persona: acudir al médico. Contracción: al."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=acudir"
+        }
+      ]
     },
     {
       "id": "es:acuerdo:noun",
@@ -679,9 +699,18 @@
         "article": "el",
         "gender": "masculine",
         "plural": "acuerdos",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "con",
+        "pattern": "acuerdo + con + [persona/organización]",
+        "note": "«con» + persona u organización: acuerdo con la empresa."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=acuerdo"
+        }
+      ]
     },
     {
       "id": "es:adaptacion:noun",
@@ -1607,8 +1636,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "alejarse + de + [lugar/persona]",
+        "note": "Pronominal con «de»: alejarse del centro. Contracción: del."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=alejarse"
+        }
+      ]
     },
     {
       "id": "es:aleman:adjective",
@@ -3264,13 +3303,20 @@
           "aprendéis",
           "aprenden"
         ],
-        "note": "Adquirir el conocimiento de algo."
+        "note": "«a» + infinitivo: aprender a nadar. Con un nombre no se usa preposición: aprender algo.",
+        "preposition": "a",
+        "pattern": "aprender + a + [infinitivo]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=aprender"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=aprender"
         }
       ]
     },
@@ -3928,8 +3974,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "a",
+        "pattern": "asistir + a + [evento]",
+        "note": "«a» + evento: asistir a la reunión. Contracción: al concierto."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=asistir"
+        }
+      ]
     },
     {
       "id": "es:asueto:noun",
@@ -4638,13 +4694,20 @@
           "ayudáis",
           "ayudan"
         ],
-        "note": "Hacer algo para facilitar el trabajo a otra persona."
+        "note": "«a» + persona o infinitivo: ayudar a mi hermana, ayudar a cocinar. Contracción: al vecino.",
+        "preposition": "a",
+        "pattern": "ayudar + a + [alguien / infinitivo]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=ayudar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=ayudar"
         }
       ]
     },

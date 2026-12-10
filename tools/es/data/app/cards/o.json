@@ -463,8 +463,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "mental_cognition",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "ocuparse + de + [algo/alguien]",
+        "note": "Pronominal con «de»: ocuparse del papeleo. Contracción: del."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=ocuparse"
+        }
+      ]
     },
     {
       "id": "es:odiar:verb",
@@ -1276,8 +1286,18 @@
       "related_forms": [],
       "theme": "descriptors",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "orgulloso + de + [algo/alguien]",
+        "note": "«de» + causa: orgulloso de ti."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=orgulloso"
+        }
+      ]
     },
     {
       "id": "es:orientar:verb",

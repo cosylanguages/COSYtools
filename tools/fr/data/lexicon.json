@@ -76444,6 +76444,31 @@
       }
     },
     {
+      "lemma": "reposer sur",
+      "kind": "verbs",
+      "source": "tools/fr/regime/data/verbs.json",
+      "data": {
+        "prepositions": [
+          "sur"
+        ],
+        "pronominal": false,
+        "pattern": "reposer sur [quelque chose]",
+        "level": "C2",
+        "definition": "Dépendre entièrement d'un facteur particulier.",
+        "grammar_rule": "« sur » (reposer sur un accord) ; contractions : sur le, sur les.",
+        "noun_parallel": "⚡ Verbe : 'reposer sur un accord' ➜ Nom : 'le repos sur un accord'",
+        "examples": [
+          "Le succès total du projet repose sur l'approbation du client."
+        ],
+        "common_mistake": "❌ Le projet repose d'un accord. ➜ ✅ Le projet repose sur un accord.",
+        "synonyms": [
+          "dépendre de"
+        ],
+        "antonyms": [],
+        "cosydata_id": "fr:reposer-sur:verb"
+      }
+    },
+    {
       "lemma": "reprendre",
       "kind": "verbs",
       "source": "tools/fr/conjugeur/data/verbs.json",
@@ -84716,6 +84741,31 @@
       }
     },
     {
+      "lemma": "se débattre avec",
+      "kind": "verbs",
+      "source": "tools/fr/regime/data/verbs.json",
+      "data": {
+        "prepositions": [
+          "avec"
+        ],
+        "pronominal": true,
+        "pattern": "se débattre avec [quelque chose]",
+        "level": "C2",
+        "definition": "Lutter pour comprendre ou faire face à quelque chose.",
+        "grammar_rule": "« avec » (se débattre avec un problème) ; « contre » est possible pour un adversaire physique.",
+        "noun_parallel": "⚡ Verbe : 'se débattre avec un problème' ➜ Nom : 'le débat avec un problème'",
+        "examples": [
+          "Les décideurs politiques se débattent encore avec les implications de l'IA."
+        ],
+        "common_mistake": "❌ Ils se débattent d'un problème. ➜ ✅ Ils se débattent avec un problème.",
+        "synonyms": [
+          "lutter contre"
+        ],
+        "antonyms": [],
+        "cosydata_id": "fr:se-debattre-avec:verb"
+      }
+    },
+    {
       "lemma": "se déconnecter",
       "kind": "verbs",
       "source": "tools/fr/conjugeur/data/verbs.json",
@@ -85587,6 +85637,31 @@
           ]
         },
         "usage_hint": "se fonder sur"
+      }
+    },
+    {
+      "lemma": "se fonder sur",
+      "kind": "verbs",
+      "source": "tools/fr/regime/data/verbs.json",
+      "data": {
+        "prepositions": [
+          "sur"
+        ],
+        "pronominal": true,
+        "pattern": "se fonder sur [quelque chose]",
+        "level": "C2",
+        "definition": "Baser une déclaration ou une action sur une condition particulière ; affirmer.",
+        "grammar_rule": "« sur » (se fonder sur un principe) ; la variante non pronominale est « fonder quelque chose sur ».",
+        "noun_parallel": "⚡ Verbe : 'se fonder sur un principe' ➜ Nom : 'le fondement sur un principe'",
+        "examples": [
+          "Son argument se fonde sur un niveau de confiance institutionnelle qui n'existe plus."
+        ],
+        "common_mistake": "❌ L'argument se fonde d'une hypothèse. ➜ ✅ L'argument se fonde sur une hypothèse.",
+        "synonyms": [
+          "s’appuyer sur"
+        ],
+        "antonyms": [],
+        "cosydata_id": "fr:se-fonder-sur:verb"
       }
     },
     {

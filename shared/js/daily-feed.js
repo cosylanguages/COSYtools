@@ -243,6 +243,7 @@
         const paths = [
             `${basePath}tools/${lang}/verb-prep/data/verbs.json`,
             `${basePath}tools/${lang}/regime/data/verbs.json`,
+            `${basePath}tools/${lang}/regimen/data/verbs.json`,
             `${basePath}tools/${lang}/reggenza/data/verbs.json`,
             `${basePath}tools/${lang}/praepositionen/data/verbs.json`,
             `${basePath}tools/${lang}/syntaxi/data/verbs.json`,

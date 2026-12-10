@@ -1187,13 +1187,20 @@
           "termináis",
           "terminan"
         ],
-        "note": "Llegar al final de algo."
+        "note": "«de» + infinitivo: terminar de comer. Con un nombre no se usa preposición: terminar el trabajo.",
+        "preposition": "de",
+        "pattern": "terminar + de + [infinitivo]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=terminar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=terminar"
         }
       ]
     },
@@ -1385,9 +1392,18 @@
         "article": "el",
         "gender": "masculine",
         "plural": "tiempos",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "para",
+        "pattern": "tiempo + para + [algo/infinitivo]",
+        "note": "«para» + cosa o infinitivo: tiempo para cocinar."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=tiempo"
+        }
+      ]
     },
     {
       "id": "es:tiempo-nublado:noun",
@@ -2225,13 +2241,20 @@
           "trabajáis",
           "trabajan"
         ],
-        "note": "Realizar una actividad física o intelectual."
+        "note": "«en» lugar, «para» empresa o persona, «de» profesión: trabajar en un banco, para una empresa, de profesora.",
+        "preposition": "en, para, de",
+        "pattern": "trabajar + en / para / de"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=trabajar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=trabajar"
         }
       ]
     },

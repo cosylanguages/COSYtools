@@ -203,3 +203,20 @@ paradigms; `tools/<lang>/<tool>/data/verbs.json` holds government, transitivity 
 `is_phrasal`/`particle_count` flags; `tools/<lang>/<tool>/data/nouns.json` and `adjectives.json`
 hold the collocation patterns. COSYdata's daily verb, verb + preposition and phrasal verb cards are
 content feeds, not the practice item bank.
+
+## Spanish prepositional regime (es-regimen)
+- `tools/es/regimen/` is the Spanish preposition tool, modelled on `it/reggenza`: data in
+  `data/{verbs,nouns,adjectives}.json`, 109 records (69 verbs, 18 nouns, 22 adjectives),
+  each with `prepositions`, `pattern`, `level`, `definition`, `grammar_rule`, `examples`,
+  `common_mistake`, `synonyms`, `antonyms` and `vocabulary_id` when the dictionary has the word.
+- Reflexive verbs are keyed by their pronominal form (`acordarse`, `quejarse`, `reirse`), and the
+  resolver does not strip the Spanish `-se` suffix, so those keys stay unresolved
+  (`es=80 entries/29 missing` in `npm run generate:cosydata-lexicon`). Either add the pronominal
+  headwords to COSYdata or teach `scripts/lib/cosydata-resolver.cjs` to strip `-se` like Italian
+  `-arsi/-ersi/-irsi`.
+- The page must keep `id="result-display"` on the detail card and load `shared/js/shell.js`:
+  `test:result-announce` finds the container by one of four ids and needs shell.js's announcer.
+- Practice blanks only a standalone preposition: build the regex as
+  `(^|\\s)<prep>(?=\\s|$|\\s*\\+)`, never `pattern.replace(prep, '___')`, which blanks the
+  preposition inside the headword (`empez__r`).
+- `style.css` carries a `?v=` query; without it the browser keeps the old copy after edits.

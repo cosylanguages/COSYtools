@@ -673,8 +673,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "social_interaction",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "en",
+        "pattern": "influir + en + [algo/alguien]",
+        "note": "«en» + objeto: influir en la decisión."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=influir"
+        }
+      ]
     },
     {
       "id": "es:informar:verb",
@@ -693,8 +703,18 @@
       "related_forms": [],
       "theme": "communication",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de, sobre",
+        "pattern": "informar + de / sobre + [algo]",
+        "note": "«de» o «sobre» + tema: informar de los resultados, informar sobre el incidente."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=informar"
+        }
+      ]
     },
     {
       "id": "es:informe:noun",
@@ -1055,8 +1075,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "mental_cognition",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "en",
+        "pattern": "inscribirse + en + [actividad/lugar]",
+        "note": "Pronominal con «en»: inscribirse en el curso."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=inscribirse"
+        }
+      ]
     },
     {
       "id": "es:insecto:noun",
@@ -1617,13 +1647,20 @@
           "invitáis",
           "invitan"
         ],
-        "note": "Convidar a alguien a una reunión o celebración."
+        "note": "«a» + persona y otra vez «a» + evento o infinitivo: invitar a mis amigos al cine.",
+        "preposition": "a",
+        "pattern": "invitar + a + [alguien / evento]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=invitar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=invitar"
         }
       ]
     },
@@ -1680,13 +1717,20 @@
           "vais",
           "van"
         ],
-        "note": "Moverse de un lugar hacia otro."
+        "note": "«a» + lugar o infinitivo: ir al cine, ir a estudiar. Contracción: al.",
+        "preposition": "a",
+        "pattern": "ir + a + [lugar / infinitivo]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=ir"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=ir"
         }
       ]
     },

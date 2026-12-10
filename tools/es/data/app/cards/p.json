@@ -149,13 +149,20 @@
           "pagáis",
           "pagan"
         ],
-        "note": "Dar dinero a cambio de algo."
+        "note": "«con» medio de pago, «por» cosa o servicio: pagar con tarjeta, pagar por el regalo.",
+        "preposition": "con, por",
+        "pattern": "pagar + con / por"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=pagar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=pagar"
         }
       ]
     },
@@ -640,8 +647,18 @@
       "related_forms": [],
       "theme": "descriptors",
       "sub_theme": "quality_condition",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "a",
+        "pattern": "parecido + a + [algo/alguien]",
+        "note": "«a» + término de comparación: parecido a su padre. Contracción: al limón."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=parecido"
+        }
+      ]
     },
     {
       "id": "es:pared:noun",
@@ -929,8 +946,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "social_interaction",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "en",
+        "pattern": "participar + en + [actividad]",
+        "note": "«en» + actividad: participar en el curso."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=participar"
+        }
+      ]
     },
     {
       "id": "es:partido:noun",
@@ -1913,13 +1940,20 @@
           "pensáis",
           "piensan"
         ],
-        "note": "Formar o combinar ideas en la mente."
+        "note": "«en» + cosa o persona: pensar en ti. Para dar una opinión se usa «pensar de»: ¿qué piensas de esto?",
+        "preposition": "en",
+        "pattern": "pensar + en + [algo/alguien]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=pensar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=pensar"
         }
       ]
     },
@@ -2396,8 +2430,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "a",
+        "pattern": "pertenecer + a + [grupo/persona]",
+        "note": "«a» + grupo o dueño: pertenecer al club. Contracción: al."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=pertenecer"
+        }
+      ]
     },
     {
       "id": "es:pesado:adjective",
@@ -4332,9 +4376,18 @@
         "article": "la",
         "gender": "feminine",
         "plural": "preguntas",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "sobre",
+        "pattern": "pregunta + sobre + [tema]",
+        "note": "«sobre» + tema: pregunta sobre el horario."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=pregunta"
+        }
+      ]
     },
     {
       "id": "es:preguntar:verb",
@@ -4364,13 +4417,20 @@
           "preguntáis",
           "preguntan"
         ],
-        "note": "Interrogar a alguien para saber algo."
+        "note": "«por» persona o cosa concreta, «sobre» tema: preguntar por ti, preguntar sobre el examen.",
+        "preposition": "por, sobre",
+        "pattern": "preguntar + por / sobre"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=preguntar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=preguntar"
         }
       ]
     },
@@ -4395,9 +4455,18 @@
         "article": "la",
         "gender": "feminine",
         "plural": "preocupaciones",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "por",
+        "pattern": "preocupación + por + [algo/alguien]",
+        "note": "«por» + causa: preocupación por los hijos."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=preocupaci%C3%B3n"
+        }
+      ]
     },
     {
       "id": "es:preocupado:adjective",
@@ -4483,8 +4552,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "prescindir + de + [algo/alguien]",
+        "note": "«de» + cosa o persona: prescindir del coche. Contracción: del."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=prescindir"
+        }
+      ]
     },
     {
       "id": "es:presentacion:noun",
@@ -5001,9 +5080,18 @@
         "article": "el",
         "gender": "masculine",
         "plural": "problemas",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "con",
+        "pattern": "problema + con + [algo/alguien]",
+        "note": "«con» + cosa o persona: problema con el coche."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=problema"
+        }
+      ]
     },
     {
       "id": "es:proceso:noun",
@@ -5539,8 +5627,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "social_interaction",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "proteger + de + [peligro]",
+        "note": "«de» + peligro: proteger del sol. Contracción: del."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=proteger"
+        }
+      ]
     },
     {
       "id": "es:proveedor:noun",
