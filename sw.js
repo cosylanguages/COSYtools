@@ -13,7 +13,7 @@
  * Bump VERSION when a strategy or cache layout changes. Editing this file (including the precache
  * list) makes browsers install the new worker; old caches are removed on activation.
  */
-const VERSION = 'v18';
+const VERSION = 'v19';
 const PRECACHE = `cosytools-precache-${VERSION}`;
 const RUNTIME = `cosytools-runtime-${VERSION}`;
 const MAX_RUNTIME_ENTRIES = 300;
@@ -29,6 +29,9 @@ const PRECACHE_URLS = [
   './catalog.json',
   './manifest.json',
   './shared/js/daily-manifest.json',
+  './tools/de/data/app/word-index.json',
+  './tools/de/index.html',
+  './tools/de/manifest.json',
   './shared/css/base.css',
   './shared/css/components.css',
   './shared/css/cosy-icons.css',
@@ -37,6 +40,7 @@ const PRECACHE_URLS = [
   './shared/css/fonts.css',
   './shared/css/hero.css',
   './shared/css/hub.css',
+  './shared/css/language-app.css',
   './shared/css/layout.css',
   './shared/css/tokens.css',
   './shared/css/tool-dashboard.css',
@@ -55,6 +59,7 @@ const PRECACHE_URLS = [
   './shared/js/hero-chips.js',
   './shared/js/hub-filter.js',
   './shared/js/hub-i18n.js',
+  './shared/js/language-app.js',
   './shared/js/languages.js',
   './shared/js/shell.js',
   './shared/js/speech.js',

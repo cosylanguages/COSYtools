@@ -642,3 +642,18 @@ body[data-product] .ref-hero h1 {
   letter-spacing: var(--cosy-product-tracking);
   line-height: var(--cosy-product-leading);
 }
+
+.tools-hero-app-link {
+    margin: 0.9rem 0 0;
+    font-size: 0.86rem;
+    font-weight: 700;
+}
+
+.tools-hero-app-link a {
+    color: var(--cosy-ink-teal, #087a80);
+}
+
+.tools-hero-app-link a:hover,
+.tools-hero-app-link a:focus-visible {
+    text-decoration: underline;
+}

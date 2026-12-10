@@ -44,6 +44,28 @@ in the service-worker precache; bump `VERSION` in `sw.js` when its behaviour cha
 `shared/js/daily-board.js` remains the cross-repo card board used by COSYlanguages. It
 is not mounted on the COSYtools hub.
 
+### Per-language apps
+
+`tools/<lang>/index.html` is a generated, installable app page for one language. It is
+not a tool and must not be added to `catalog.json`. The pilot is German.
+
+- Build: `npm run build:language-app` (currently `--lang de`; the script accepts
+  `--lang <code> --cosydata <path>` for the other thirteen languages).
+- Source: COSYdata `vocabulary/<lang>/**/*.json` for definitions and examples, plus the
+  language's COSYtools datasets for conjugation, gender and prepositions.
+- Output: `tools/<lang>/index.html`, `tools/<lang>/manifest.json`,
+  `tools/<lang>/data/app/word-index.json`, `tools/<lang>/data/app/cards/index.json` and
+  one `data/app/cards/<letter>.json` per initial.
+- Do not edit the generated page or `data/app/` by hand. Edit
+  `shared/templates/language-app.html.tpl`, `shared/css/language-app.css` or
+  `shared/js/language-app.js`, then rebuild.
+- The root service worker precaches every existing language app shell, manifest and
+  word index. Card shards are cached at runtime. Bump `VERSION` in `sw.js` when the app
+  shell or data contract changes.
+- `npm run test:language-app` runs static data checks and a JSDOM search → card →
+  tool-link test. It is part of `npm test`.
+- The app card must stay monolingual: theme keys and other canonical identifiers are
+  not shown as learner-facing labels.
 
 ### Verb families / prefixed derivatives
 
