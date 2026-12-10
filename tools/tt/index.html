@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSY Татарча — Сүзлек һәм грамматика</title>
+    <meta name="description" content="Татарча: Сүзлек һәм грамматика.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/tt/index.html">
+    <meta property="og:title" content="COSY Татарча — Сүзлек һәм грамматика">
+    <meta property="og:description" content="Татарча: Сүзлек һәм грамматика.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/tt/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tt_RU">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="COSY Татарча — Сүзлек һәм грамматика">
+    <meta name="twitter:description" content="Татарча: Сүзлек һәм грамматика.">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+
+    <script src="../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link rel="stylesheet" href="../../shared/css/components.css">
+    <link rel="stylesheet" href="../../shared/css/language-app.css">
+    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
+    <script src="../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional" data-language-app="tt">
+    <!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="en"></div>
+<!-- /Shared Ecosystem Strip -->
+
+    <header class="la-header">
+        <div class="la-header-inner">
+            <a class="la-brand" href="./">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
+                <span class="la-brand-text">
+                    <strong>COSY Татарча</strong>
+                    <small>Татарча · Сүзлек һәм грамматика</small>
+                </span>
+            </a>
+            <nav class="la-header-actions" aria-label="App-Aktionen">
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>Кушымтаны урнаштыру</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang=tt">Барлык кораллар</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="la-main">
+        <section class="la-hero" aria-labelledby="la-hero-title">
+            <p class="la-kicker">Сүзлек · Грамматика · Күнегү</p>
+            <h1 id="la-hero-title">Сүз языгыз.<br>Тулы карточканы күрегез.</h1>
+            <p class="la-lede">Сүз, форма яки башлангыч эзләгез. Карточка мәгънәне, мисалларны һәм кирәкле грамматик коралларны берләштерә.</p>
+
+            <div class="la-search-wrap">
+                <label class="la-sr-only" for="la-search">Сүз эзләү</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="өй, өйләр, булам …" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">Сүзлек йөкләнә …</p>
+            </div>
+
+            <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
+
+            <div class="la-shortcuts" aria-label="Schnellzugriff">
+                <span class="la-shortcut-label">Тиз:</span>
+                <button type="button" class="la-chip" data-la-query="өй">өй</button>
+                <button type="button" class="la-chip" data-la-query="булу">булу</button>
+                <button type="button" class="la-chip" data-la-query="булам">булам</button>
+                <button type="button" class="la-chip" data-la-query="өйләр">өйләр</button>
+            </div>
+
+            <div class="la-recent" id="la-recent-wrap" hidden>
+                <p class="la-shortcut-label">Соңгы каралганнар</p>
+                <ul class="la-results" id="la-recent"></ul>
+            </div>
+        </section>
+
+        <section id="la-card" class="la-card" hidden tabindex="-1" aria-labelledby="la-card-word">
+            <div class="la-card-head">
+                <div>
+                    <p class="la-card-kicker" id="la-card-kicker"></p>
+                    <h2 class="la-card-word" id="la-card-word"></h2>
+                    <p class="la-card-meta" id="la-card-meta"></p>
+                </div>
+                <button type="button" class="la-save" id="la-save" aria-pressed="false" aria-label="Wort merken">☆</button>
+            </div>
+            <p class="la-transcription" id="la-transcription"></p>
+            <div class="la-card-body">
+                <section class="la-card-section" aria-labelledby="la-definitions-title">
+                    <h3 id="la-definitions-title">Мәгънә</h3>
+                    <div id="la-definitions"></div>
+                </section>
+                <section class="la-card-section" aria-labelledby="la-examples-title">
+                    <h3 id="la-examples-title">Мисаллар</h3>
+                    <div id="la-examples"></div>
+                </section>
+                <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
+                    <h3 id="la-grammar-title">Грамматика</h3>
+                    <div id="la-grammar"></div>
+                </section>
+                <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
+                    <h3 id="la-related-title">Бәйле</h3>
+                    <div id="la-related"></div>
+                </section>
+            </div>
+            <div class="la-card-actions" id="la-card-actions"></div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-tools-title">
+            <div class="la-section-head">
+                <div>
+                    <p class="la-kicker">Кораллар</p>
+                    <h2 id="la-tools-title">Татар грамматикасы</h2>
+                </div>
+                <a class="la-text-link" href="../../index.html?lang=tt">Барлык кораллар →</a>
+            </div>
+            <div class="la-tool-grid">
+                <a class="la-tool" href="cases/">
+                    <span class="la-tool-kicker">Килешләр</span>
+                    <h3>Татар килешләре</h3>
+                    <p>Татар теле исемнәренең килеш аффикслары таблицасы.</p>
+                    <span class="la-tool-cta">Эшләнә · Ачу →</span>
+                </a>
+                <a class="la-tool" href="conjugeur/">
+                    <span class="la-tool-kicker">Затланыш</span>
+                    <h3>Татар фигыльләренең затланышы</h3>
+                    <p>Татар фигыльләренең затланыш таблицалары һәм заман аффикслары.</p>
+                    <span class="la-tool-cta">Эшләнә · Ачу →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-practice-title">
+            <div class="la-practice-card">
+                <div>
+                    <p class="la-kicker">Күнегү</p>
+                    <h2 id="la-practice-title">Биш минут татарча</h2>
+                    <p>Карточканы ачыгыз һәм күргән формалар белән эшләгез. Тулы күнегүләр коралларда кала.</p>
+                </div>
+                <div class="la-practice-actions">
+                    <a class="la-btn la-btn-primary" href="conjugeur/">Затланышны күнектерү</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">Күнегүләр бүлеге</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="la-section la-meta" aria-label="Datenstand">
+            <p>2 129 язма · Яңартылды 2026-12-08 · Чыганак: COSYdata 63844f66</p>
+        </section>
+    </main>
+
+    <!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
+    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+  </div>
+</footer>
+
+    <script type="application/json" id="la-ui">{"tagline":"Сүзлек һәм грамматика","kicker":"Сүзлек · Грамматика · Күнегү","heroTitle":"Сүз языгыз.\u003cbr>Тулы карточканы күрегез.","heroLede":"Сүз, форма яки башлангыч эзләгез. Карточка мәгънәне, мисалларны һәм кирәкле грамматик коралларны берләштерә.","searchLabel":"Сүз эзләү","searchPlaceholder":"өй, өйләр, булам …","loading":"Сүзлек йөкләнә …","quick":"Тиз:","quickWords":["өй","булу","булам","өйләр"],"recent":"Соңгы каралганнар","meaning":"Мәгънә","examples":"Мисаллар","grammar":"Грамматика","related":"Бәйле","synonyms":"Синонимнар","antonyms":"Антонимнар","relatedForms":"Формалар","noExample":"Мисал әле юк.","toolsKicker":"Кораллар","toolsTitle":"Татар грамматикасы","allTools":"Барлык кораллар →","practiceKicker":"Күнегү","practiceTitle":"Биш минут татарча","practiceBody":"Карточканы ачыгыз һәм күргән формалар белән эшләгез. Тулы күнегүләр коралларда кала.","practiceCta":"Затланышны күнектерү","practiceAll":"Күнегүләр бүлеге","install":"Кушымтаны урнаштыру","allToolsShort":"Барлык кораллар","meta":"{count} язма · Яңартылды {date} · Чыганак: COSYdata {commit}","status":{"ready":"{count} язма әзер.","noResults":"«{query}» буенча язма табылмады.","hits":"{count} нәтиҗә. Сайлау өчен уклар, ачу өчен Enter.","loadingCard":"Карточка йөкләнә …","loadError":"Карточканы йөкләп булмады. Кабатлап карагыз.","offline":"Челтәрсез — сакланган карточкалар бар."},"save":"Сүзне саклау","unsave":"Сакланганнан алу","practiceCard":"Бу карточканы күнектерү","openConjugation":"Затланышны ачу","practiceConjugation":"Затланышны күнектерү","openGender":"Грамматик родны ачу","practiceGender":"Грамматик родны күнектерү","openPrepositions":"Предлогларны ачу","practicePrepositions":"Предлогларны күнектерү","present":"Хәзерге заман","open":"Ачу →","formLabels":{"noun":"Исем","verb":"Фигыль","adjective":"Сыйфат","adverb":"Рәвеш","number":"Сан","pronoun":"Алмашлык","preposition":"Предлог","conjunction":"Теркәгеч","interjection":"Ымлык","phrase":"Фраза","idiom":"Идиома","article":"Артикль"},"grammarLabels":{"article":"Артикль","gender":"Род","plural":"Күплек","countability":"Саналучанлык","group":"Төркем","preposition":"Предлог","case":"Килеш","pattern":"Схема"},"toolTypes":{"conjugation":"Затланыш","gender":"Род","gender-case":"Род һәм килешләр","case":"Килешләр","nouns":"Исемнәр","prepositions":"Предлоглар","syntax":"Синтаксис","speaking":"Сөйләү"},"statusLabels":{"stable":"Тотрыклы","beta":"Бета","stub":"Эшләнә"},"manifestShortcuts":[{"name":"Сүз эзләү","short_name":"Эзләү","url":"./index.html"},{"name":"Затланыш","short_name":"Фигыльләр","url":"./conjugeur/"},{"name":"Күнегүләр бүлеге","short_name":"Күнегүләр","url":"../../practice/index.html"}],"footer":"Language reference tools across 14 languages. 100% client-side &amp; private.","footerSub":"Open language reference tools.","themeToggle":"Switch theme","countabilityLabels":{"countable":"Саналучан","uncountable":"Саналмаучан","pluralia_tantum":"Pluralia tantum","invariable":"Үзгәрми торган","false_plural":"Ялган күплек"}}</script>
+    <script src="../../shared/js/shell.js" defer></script>
+    <script src="../../shared/js/language-app.js" defer></script>
+</body>
+</html>

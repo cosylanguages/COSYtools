@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSY Brezhoneg — Geriadur ha yezhadur</title>
+    <meta name="description" content="Brezhoneg: Geriadur ha yezhadur.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/br/index.html">
+    <meta property="og:title" content="COSY Brezhoneg — Geriadur ha yezhadur">
+    <meta property="og:description" content="Brezhoneg: Geriadur ha yezhadur.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/br/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="br_FR">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="COSY Brezhoneg — Geriadur ha yezhadur">
+    <meta name="twitter:description" content="Brezhoneg: Geriadur ha yezhadur.">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+
+    <script src="../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link rel="stylesheet" href="../../shared/css/components.css">
+    <link rel="stylesheet" href="../../shared/css/language-app.css">
+    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
+    <script src="../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional" data-language-app="br">
+    <!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="en"></div>
+<!-- /Shared Ecosystem Strip -->
+
+    <header class="la-header">
+        <div class="la-header-inner">
+            <a class="la-brand" href="./">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
+                <span class="la-brand-text">
+                    <strong>COSY Brezhoneg</strong>
+                    <small>Brezhoneg · Geriadur ha yezhadur</small>
+                </span>
+            </a>
+            <nav class="la-header-actions" aria-label="App-Aktionen">
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>Staliañ an arload</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang=br">An holl ostilhoù</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="la-main">
+        <section class="la-hero" aria-labelledby="la-hero-title">
+            <p class="la-kicker">Geriadur · Yezhadur · Pleustriñ</p>
+            <h1 id="la-hero-title">Skrivit ur ger.<br>Gwelit ar gartenn glok.</h1>
+            <p class="la-lede">Klaskit ur ger, ur stumm pe ur penn-kentañ. Ar gartenn a unan ar ster, ar skouerioù hag an ostilhoù yezhadur a glot.</p>
+
+            <div class="la-search-wrap">
+                <label class="la-sr-only" for="la-search">Klask ur ger</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ti, tiez, komze …" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">O kargañ ar geriadur …</p>
+            </div>
+
+            <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
+
+            <div class="la-shortcuts" aria-label="Schnellzugriff">
+                <span class="la-shortcut-label">Buan:</span>
+                <button type="button" class="la-chip" data-la-query="ti">ti</button>
+                <button type="button" class="la-chip" data-la-query="komz">komz</button>
+                <button type="button" class="la-chip" data-la-query="bezañ">bezañ</button>
+                <button type="button" class="la-chip" data-la-query="tiez">tiez</button>
+            </div>
+
+            <div class="la-recent" id="la-recent-wrap" hidden>
+                <p class="la-shortcut-label">Gwelet nevez zo</p>
+                <ul class="la-results" id="la-recent"></ul>
+            </div>
+        </section>
+
+        <section id="la-card" class="la-card" hidden tabindex="-1" aria-labelledby="la-card-word">
+            <div class="la-card-head">
+                <div>
+                    <p class="la-card-kicker" id="la-card-kicker"></p>
+                    <h2 class="la-card-word" id="la-card-word"></h2>
+                    <p class="la-card-meta" id="la-card-meta"></p>
+                </div>
+                <button type="button" class="la-save" id="la-save" aria-pressed="false" aria-label="Wort merken">☆</button>
+            </div>
+            <p class="la-transcription" id="la-transcription"></p>
+            <div class="la-card-body">
+                <section class="la-card-section" aria-labelledby="la-definitions-title">
+                    <h3 id="la-definitions-title">Ster</h3>
+                    <div id="la-definitions"></div>
+                </section>
+                <section class="la-card-section" aria-labelledby="la-examples-title">
+                    <h3 id="la-examples-title">Skouerioù</h3>
+                    <div id="la-examples"></div>
+                </section>
+                <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
+                    <h3 id="la-grammar-title">Yezhadur</h3>
+                    <div id="la-grammar"></div>
+                </section>
+                <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
+                    <h3 id="la-related-title">Liammet</h3>
+                    <div id="la-related"></div>
+                </section>
+            </div>
+            <div class="la-card-actions" id="la-card-actions"></div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-tools-title">
+            <div class="la-section-head">
+                <div>
+                    <p class="la-kicker">Ostilhoù</p>
+                    <h2 id="la-tools-title">Yezhadur ar brezhoneg</h2>
+                </div>
+                <a class="la-text-link" href="../../index.html?lang=br">Gwelit an holl ostilhoù →</a>
+            </div>
+            <div class="la-tool-grid">
+                <a class="la-tool" href="conjugeur/">
+                    <span class="la-tool-kicker">Displegadur</span>
+                    <h3>Anvlazh ar Verboù Brezhonek</h3>
+                    <p>Taolennoù anvlazh ar verboù brezhonek e pep amzer.</p>
+                    <span class="la-tool-cta">O vezañ savet · Digeriñ →</span>
+                </a>
+                <a class="la-tool" href="genre/">
+                    <span class="la-tool-kicker">Reizh</span>
+                    <h3>Rizh an Anvioù Brezhonek</h3>
+                    <p>Reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg.</p>
+                    <span class="la-tool-cta">O vezañ savet · Digeriñ →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-practice-title">
+            <div class="la-practice-card">
+                <div>
+                    <p class="la-kicker">Pleustriñ</p>
+                    <h2 id="la-practice-title">Pemp munut brezhoneg</h2>
+                    <p>Digorit ur gartenn ha labourit ar stummoù a welit. Ar pleustriñ klok a chom en ostilhoù.</p>
+                </div>
+                <div class="la-practice-actions">
+                    <a class="la-btn la-btn-primary" href="conjugeur/">Pleustriñ an displegadur</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">Takad pleustriñ</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="la-section la-meta" aria-label="Datenstand">
+            <p>584 enmont · Hizivaet 2026-12-08 · Mammenn: COSYdata 63844f66</p>
+        </section>
+    </main>
+
+    <!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
+    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+  </div>
+</footer>
+
+    <script type="application/json" id="la-ui">{"tagline":"Geriadur ha yezhadur","kicker":"Geriadur · Yezhadur · Pleustriñ","heroTitle":"Skrivit ur ger.\u003cbr>Gwelit ar gartenn glok.","heroLede":"Klaskit ur ger, ur stumm pe ur penn-kentañ. Ar gartenn a unan ar ster, ar skouerioù hag an ostilhoù yezhadur a glot.","searchLabel":"Klask ur ger","searchPlaceholder":"ti, tiez, komze …","loading":"O kargañ ar geriadur …","quick":"Buan:","quickWords":["ti","komz","bezañ","tiez"],"recent":"Gwelet nevez zo","meaning":"Ster","examples":"Skouerioù","grammar":"Yezhadur","related":"Liammet","synonyms":"Heñvelsterioù","antonyms":"Enepsterioù","relatedForms":"Stummoù","noExample":"N'eus skouer ebet c'hoazh.","toolsKicker":"Ostilhoù","toolsTitle":"Yezhadur ar brezhoneg","allTools":"Gwelit an holl ostilhoù →","practiceKicker":"Pleustriñ","practiceTitle":"Pemp munut brezhoneg","practiceBody":"Digorit ur gartenn ha labourit ar stummoù a welit. Ar pleustriñ klok a chom en ostilhoù.","practiceCta":"Pleustriñ an displegadur","practiceAll":"Takad pleustriñ","install":"Staliañ an arload","allToolsShort":"An holl ostilhoù","meta":"{count} enmont · Hizivaet {date} · Mammenn: COSYdata {commit}","status":{"ready":"{count} enmont prest.","noResults":"N'eus enmont ebet evit «{query}».","hits":"{count} disoc'h. Grit gant ar birioù evit dibab, Enter evit digeriñ.","loadingCard":"O kargañ ar gartenn …","loadError":"N'eo ket bet karget ar gartenn. Klaskit en-dro.","offline":"E-maez linenn — ar c'hartennoù enrollet a chom hegerz."},"save":"Enrollañ ar ger","unsave":"Dilemel ar ger enrollet","practiceCard":"Pleustriñ ar gartenn-mañ","openConjugation":"Digeriñ an displegadur","practiceConjugation":"Pleustriñ an displegadur","openGender":"Digeriñ ar reizh","practiceGender":"Pleustriñ ar reizh","openPrepositions":"Digeriñ an araogennoù","practicePrepositions":"Pleustriñ an araogennoù","present":"Amzer-vremañ","open":"Digeriñ →","formLabels":{"noun":"Anv-kadarn","verb":"Verb","adjective":"Anv-gwan","adverb":"Adverb","number":"Niver","pronoun":"Raganv","preposition":"Araogenn","conjunction":"Stagell","interjection":"Estlammadell","phrase":"Tro-lavar","idiom":"Doare-lavar","article":"Ger-mell"},"grammarLabels":{"article":"Ger-mell","gender":"Reizh","plural":"Liester","countability":"Niveradusted","group":"Strollad","preposition":"Araogenn","case":"Troad","pattern":"Patrom"},"toolTypes":{"conjugation":"Displegadur","gender":"Reizh","gender-case":"Reizh ha troadoù","case":"Troadoù","nouns":"Anvioù-kadarn","prepositions":"Araogennoù","syntax":"Keñver","speaking":"Komz"},"statusLabels":{"stable":"Stabil","beta":"Beta","stub":"O vezañ savet"},"manifestShortcuts":[{"name":"Klask ur ger","short_name":"Klask","url":"./index.html"},{"name":"Displegadur","short_name":"Verboù","url":"./conjugeur/"},{"name":"Takad pleustriñ","short_name":"Pleustriñ","url":"../../practice/index.html"}],"footer":"Language reference tools across 14 languages. 100% client-side &amp; private.","footerSub":"Open language reference tools.","themeToggle":"Switch theme","countabilityLabels":{"countable":"Niveradus","uncountable":"Dianiveradus","pluralia_tantum":"Pluralia tantum","invariable":"Digemm","false_plural":"Fals liester"}}</script>
+    <script src="../../shared/js/shell.js" defer></script>
+    <script src="../../shared/js/language-app.js" defer></script>
+</body>
+</html>

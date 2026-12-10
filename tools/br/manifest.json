@@ -1,0 +1,53 @@
+{
+  "id": "./",
+  "name": "COSY Brezhoneg",
+  "short_name": "COSY BR",
+  "description": "Brezhoneg: Geriadur ha yezhadur.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0ABBB5",
+  "lang": "br",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Klask ur ger",
+      "short_name": "Klask",
+      "url": "./index.html"
+    },
+    {
+      "name": "Displegadur",
+      "short_name": "Verboù",
+      "url": "./conjugeur/"
+    },
+    {
+      "name": "Takad pleustriñ",
+      "short_name": "Pleustriñ",
+      "url": "../../practice/index.html"
+    }
+  ],
+  "categories": [
+    "education",
+    "reference"
+  ]
+}

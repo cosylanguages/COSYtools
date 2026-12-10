@@ -123,36 +123,6 @@
       "tools": []
     },
     {
-      "id": "fr:coeur:noun",
-      "word": "cœur",
-      "form": "noun",
-      "level": "A1",
-      "transcription": "/kœʁ/",
-      "definitions": [
-        "Ce qui pousse le sang dans le corps."
-      ],
-      "examples": [
-        "Son cœur bat très vite pendant le sport."
-      ],
-      "synonyms": [],
-      "antonyms": [],
-      "related_forms": [],
-      "theme": "Corps",
-      "sub_theme": "Parties du corps",
-      "grammar": {
-        "article": "le",
-        "gender": "Masculin",
-        "plural": "cœurs"
-      },
-      "tools": [
-        {
-          "label": "Ouvrir le genre",
-          "practiceLabel": "Pratiquer le genre",
-          "href": "genre/?noun=c%C5%93ur"
-        }
-      ]
-    },
-    {
       "id": "fr:cabinet-med:noun",
       "word": "cabinet médical",
       "form": "noun",
@@ -4538,6 +4508,37 @@
       "tools": []
     },
     {
+      "id": "fr:changer-de:verb",
+      "word": "changer de",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/ʃɑ̃.ʒe də/",
+      "definitions": [
+        "Rendre différent ou remplacer."
+      ],
+      "examples": [
+        "Je change de vêtements.",
+        "Changer d'avis."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Actions & Verbes",
+      "sub_theme": "Général",
+      "grammar": {
+        "preposition": "de",
+        "pattern": "changer de [vêtement]",
+        "note": "Régime prépositionnel 'de'."
+      },
+      "tools": [
+        {
+          "label": "Ouvrir les prépositions",
+          "practiceLabel": "Pratiquer les prépositions",
+          "href": "regime/?q=changer%20de"
+        }
+      ]
+    },
+    {
       "id": "fr:changer-de-cap:idiom",
       "word": "changer de cap",
       "form": "idiom",
@@ -8261,6 +8262,36 @@
         "countability": "uncountable"
       },
       "tools": []
+    },
+    {
+      "id": "fr:coeur:noun",
+      "word": "cœur",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/kœʁ/",
+      "definitions": [
+        "Ce qui pousse le sang dans le corps."
+      ],
+      "examples": [
+        "Son cœur bat très vite pendant le sport."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Corps",
+      "sub_theme": "Parties du corps",
+      "grammar": {
+        "article": "le",
+        "gender": "Masculin",
+        "plural": "cœurs"
+      },
+      "tools": [
+        {
+          "label": "Ouvrir le genre",
+          "practiceLabel": "Pratiquer le genre",
+          "href": "genre/?noun=c%C5%93ur"
+        }
+      ]
     },
     {
       "id": "fr:cognee:noun",
@@ -12174,6 +12205,37 @@
       ]
     },
     {
+      "id": "fr:conseiller:verb",
+      "word": "conseiller",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "/kɔ̃.sɛ.je/",
+      "definitions": [
+        "Donner un conseil à quelqu’un."
+      ],
+      "examples": [
+        "Je conseille à Paul de partir plus tôt.",
+        "Le médecin lui a conseillé de se reposer."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Actions & Verbes",
+      "sub_theme": "Général",
+      "grammar": {
+        "preposition": "none, à, de",
+        "pattern": "conseiller [quelque chose] à [quelqu'un] / conseiller à [quelqu'un] de [infinitif]",
+        "note": "On conseille quelque chose à quelqu'un (COD + « à ») ou on conseille à quelqu'un de faire quelque chose (« à » + « de » + infinitif)."
+      },
+      "tools": [
+        {
+          "label": "Ouvrir les prépositions",
+          "practiceLabel": "Pratiquer les prépositions",
+          "href": "regime/?q=conseiller"
+        }
+      ]
+    },
+    {
       "id": "fr:consentement:noun",
       "word": "consentement",
       "form": "noun",
@@ -12341,6 +12403,68 @@
           "label": "Ouvrir la conjugaison",
           "practiceLabel": "Pratiquer la conjugaison",
           "href": "conjugeur/?verb=consid%C3%A9rer"
+        }
+      ]
+    },
+    {
+      "id": "fr:consister:verb",
+      "word": "consister",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "/kɔ̃.sis.te/",
+      "definitions": [
+        "Avoir pour contenu ou objectif, ou être composé de."
+      ],
+      "examples": [
+        "Mon travail consiste à répondre aux demandes des clients.",
+        "L'héritage consiste en plusieurs propriétés immobilières."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Actions & Verbes",
+      "sub_theme": "Général",
+      "grammar": {
+        "preposition": "à, en",
+        "pattern": "consister à [action] vs consister en [composition]",
+        "note": "Distinction essentielle : « consister à » + infinitif/qualité (Le travail consiste à vérifier les données). « consister en » + nom de substance/matériau (Le repas consiste en trois plats)."
+      },
+      "tools": [
+        {
+          "label": "Ouvrir les prépositions",
+          "practiceLabel": "Pratiquer les prépositions",
+          "href": "regime/?q=consister"
+        }
+      ]
+    },
+    {
+      "id": "fr:consister-en:verb",
+      "word": "consister en",
+      "form": "verb",
+      "level": "B2",
+      "transcription": "/kɔ̃.sis.te ɑ̃/",
+      "definitions": [
+        "Être constitué physiquement ou matériellement d'éléments donnés."
+      ],
+      "examples": [
+        "La collection consiste en pièces de monnaie anciennes.",
+        "Le trésor consiste en bijoux d'une valeur inestimable."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Actions & Verbes",
+      "sub_theme": "Général",
+      "grammar": {
+        "preposition": "en",
+        "pattern": "consister en [substance / éléments]",
+        "note": "Régime prépositionnel « en » (sans article ou avec article indéfini) pour désigner les éléments de substance. Ne pas confondre avec 'consister à' (+ infinitif)."
+      },
+      "tools": [
+        {
+          "label": "Ouvrir les prépositions",
+          "practiceLabel": "Pratiquer les prépositions",
+          "href": "regime/?q=consister%20en"
         }
       ]
     },
@@ -13436,6 +13560,37 @@
           "label": "Ouvrir la conjugaison",
           "practiceLabel": "Pratiquer la conjugaison",
           "href": "conjugeur/?verb=contrevenir"
+        }
+      ]
+    },
+    {
+      "id": "fr:contribuer:verb",
+      "word": "contribuer",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "/kɔ̃.tʁi.bɥe/",
+      "definitions": [
+        "Apporter sa part à une œuvre commune ou participer à un résultat."
+      ],
+      "examples": [
+        "Chaque employé contribue au succès de l'entreprise.",
+        "Le sport contribue à maintenir une bonne santé."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Actions & Verbes",
+      "sub_theme": "Général",
+      "grammar": {
+        "preposition": "à",
+        "pattern": "contribuer à [quelque chose / verbe]",
+        "note": "Exige la préposition « à ». Contractions obligatoires devant l'article défini : à + le = au, à + les = aux."
+      },
+      "tools": [
+        {
+          "label": "Ouvrir les prépositions",
+          "practiceLabel": "Pratiquer les prépositions",
+          "href": "regime/?q=contribuer"
         }
       ]
     },
@@ -16396,6 +16551,37 @@
           "label": "Ouvrir les prépositions",
           "practiceLabel": "Pratiquer les prépositions",
           "href": "regime/?q=croire"
+        }
+      ]
+    },
+    {
+      "id": "fr:croire-en:verb",
+      "word": "croire en",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/kʁwaʁ ɑ̃/",
+      "definitions": [
+        "Avoir la foi ou faire confiance."
+      ],
+      "examples": [
+        "Je crois en toi.",
+        "Elle croit aux miracles."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Actions & Verbes",
+      "sub_theme": "Général",
+      "grammar": {
+        "preposition": "en, à",
+        "pattern": "croire en / à [quelque chose]",
+        "note": "Utiliser 'en' pour les valeurs/personnes et 'à' pour les concepts."
+      },
+      "tools": [
+        {
+          "label": "Ouvrir les prépositions",
+          "practiceLabel": "Pratiquer les prépositions",
+          "href": "regime/?q=croire%20en"
         }
       ]
     },

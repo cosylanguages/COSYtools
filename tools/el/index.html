@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSY Ελληνικά — Λεξικό και γραμματική</title>
+    <meta name="description" content="Ελληνικά: Λεξικό και γραμματική.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/el/index.html">
+    <meta property="og:title" content="COSY Ελληνικά — Λεξικό και γραμματική">
+    <meta property="og:description" content="Ελληνικά: Λεξικό και γραμματική.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/el/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="el_GR">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="COSY Ελληνικά — Λεξικό και γραμματική">
+    <meta name="twitter:description" content="Ελληνικά: Λεξικό και γραμματική.">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+
+    <script src="../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link rel="stylesheet" href="../../shared/css/components.css">
+    <link rel="stylesheet" href="../../shared/css/language-app.css">
+    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
+    <script src="../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional" data-language-app="el">
+    <!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="el"></div>
+<!-- /Shared Ecosystem Strip -->
+
+    <header class="la-header">
+        <div class="la-header-inner">
+            <a class="la-brand" href="./">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
+                <span class="la-brand-text">
+                    <strong>COSY Ελληνικά</strong>
+                    <small>Ελληνικά · Λεξικό και γραμματική</small>
+                </span>
+            </a>
+            <nav class="la-header-actions" aria-label="App-Aktionen">
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>Εγκατάσταση εφαρμογής</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang=el">Όλα τα εργαλεία</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="la-main">
+        <section class="la-hero" aria-labelledby="la-hero-title">
+            <p class="la-kicker">Λεξικό · Γραμματική · Εξάσκηση</p>
+            <h1 id="la-hero-title">Πληκτρολογήστε μια λέξη.<br>Δείτε ολόκληρη την κάρτα.</h1>
+            <p class="la-lede">Αναζητήστε μια λέξη, έναν τύπο ή μια αρχή. Η κάρτα συνδυάζει σημασία, παραδείγματα και τα κατάλληλα γραμματικά εργαλεία.</p>
+
+            <div class="la-search-wrap">
+                <label class="la-sr-only" for="la-search">Αναζήτηση λέξης</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="σπίτι, σπίτια, άκουγα …" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">Φόρτωση λεξικού …</p>
+            </div>
+
+            <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
+
+            <div class="la-shortcuts" aria-label="Schnellzugriff">
+                <span class="la-shortcut-label">Γρήγορα:</span>
+                <button type="button" class="la-chip" data-la-query="σπίτι">σπίτι</button>
+                <button type="button" class="la-chip" data-la-query="ακούω">ακούω</button>
+                <button type="button" class="la-chip" data-la-query="είμαι">είμαι</button>
+                <button type="button" class="la-chip" data-la-query="σπίτια">σπίτια</button>
+            </div>
+
+            <div class="la-recent" id="la-recent-wrap" hidden>
+                <p class="la-shortcut-label">Πρόσφατα προβεβλημένα</p>
+                <ul class="la-results" id="la-recent"></ul>
+            </div>
+        </section>
+
+        <section id="la-card" class="la-card" hidden tabindex="-1" aria-labelledby="la-card-word">
+            <div class="la-card-head">
+                <div>
+                    <p class="la-card-kicker" id="la-card-kicker"></p>
+                    <h2 class="la-card-word" id="la-card-word"></h2>
+                    <p class="la-card-meta" id="la-card-meta"></p>
+                </div>
+                <button type="button" class="la-save" id="la-save" aria-pressed="false" aria-label="Wort merken">☆</button>
+            </div>
+            <p class="la-transcription" id="la-transcription"></p>
+            <div class="la-card-body">
+                <section class="la-card-section" aria-labelledby="la-definitions-title">
+                    <h3 id="la-definitions-title">Σημασία</h3>
+                    <div id="la-definitions"></div>
+                </section>
+                <section class="la-card-section" aria-labelledby="la-examples-title">
+                    <h3 id="la-examples-title">Παραδείγματα</h3>
+                    <div id="la-examples"></div>
+                </section>
+                <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
+                    <h3 id="la-grammar-title">Γραμματική</h3>
+                    <div id="la-grammar"></div>
+                </section>
+                <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
+                    <h3 id="la-related-title">Σχετικά</h3>
+                    <div id="la-related"></div>
+                </section>
+            </div>
+            <div class="la-card-actions" id="la-card-actions"></div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-tools-title">
+            <div class="la-section-head">
+                <div>
+                    <p class="la-kicker">Εργαλεία</p>
+                    <h2 id="la-tools-title">Γραμματική της ελληνικής</h2>
+                </div>
+                <a class="la-text-link" href="../../index.html?lang=el">Όλα τα εργαλεία →</a>
+            </div>
+            <div class="la-tool-grid">
+                <a class="la-tool" href="genos-ptoseis/">
+                    <span class="la-tool-kicker">Γένος και πτώσεις</span>
+                    <h3>Γένος και Πτώσεις Ουσιαστικών</h3>
+                    <p>Οδηγός γένους και κλίσης ουσιαστικών στις 4 πτώσεις.</p>
+                    <span class="la-tool-cta">Σταθερό · Άνοιγμα →</span>
+                </a>
+                <a class="la-tool" href="klisi-rimaton/">
+                    <span class="la-tool-kicker">Κλίση</span>
+                    <h3>Κλίση Ρημάτων της Ελληνικής</h3>
+                    <p>Πίνακες κλίσης ελληνικών ρημάτων σε όλους τους χρόνους.</p>
+                    <span class="la-tool-cta">Σταθερό · Άνοιγμα →</span>
+                </a>
+                <a class="la-tool" href="syntaxi/">
+                    <span class="la-tool-kicker">Σύνταξη</span>
+                    <h3>Σύνταξη Ρημάτων και Προθέσεις</h3>
+                    <p>Σύνταξη ελληνικών ρημάτων και εξαρτημένες προθέσεις.</p>
+                    <span class="la-tool-cta">Σταθερό · Άνοιγμα →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-practice-title">
+            <div class="la-practice-card">
+                <div>
+                    <p class="la-kicker">Εξάσκηση</p>
+                    <h2 id="la-practice-title">Πέντε λεπτά ελληνικά</h2>
+                    <p>Ανοίξτε μια κάρτα και δουλέψτε τους τύπους που βλέπετε. Οι πλήρεις ασκήσεις μένουν στα εργαλεία.</p>
+                </div>
+                <div class="la-practice-actions">
+                    <a class="la-btn la-btn-primary" href="klisi-rimaton/">Εξάσκηση κλίσης</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">Χώρος ασκήσεων</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="la-section la-meta" aria-label="Datenstand">
+            <p>3.355 λήμματα · Ενημέρωση 2026-12-09 · Πηγή: COSYdata 63844f66</p>
+        </section>
+    </main>
+
+    <!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Εργαλεία γλωσσικής αναφοράς σε 14 γλώσσες. 100% client-side & ιδιωτικά.</p>
+    <p><small>© COSYlanguages. Ανοιχτά εργαλεία γλωσσικής αναφοράς.</small></p>
+  </div>
+</footer>
+
+    <script type="application/json" id="la-ui">{"tagline":"Λεξικό και γραμματική","kicker":"Λεξικό · Γραμματική · Εξάσκηση","heroTitle":"Πληκτρολογήστε μια λέξη.\u003cbr>Δείτε ολόκληρη την κάρτα.","heroLede":"Αναζητήστε μια λέξη, έναν τύπο ή μια αρχή. Η κάρτα συνδυάζει σημασία, παραδείγματα και τα κατάλληλα γραμματικά εργαλεία.","searchLabel":"Αναζήτηση λέξης","searchPlaceholder":"σπίτι, σπίτια, άκουγα …","loading":"Φόρτωση λεξικού …","quick":"Γρήγορα:","quickWords":["σπίτι","ακούω","είμαι","σπίτια"],"recent":"Πρόσφατα προβεβλημένα","meaning":"Σημασία","examples":"Παραδείγματα","grammar":"Γραμματική","related":"Σχετικά","synonyms":"Συνώνυμα","antonyms":"Αντώνυμα","relatedForms":"Τύποι","noExample":"Δεν υπάρχει ακόμη παράδειγμα.","toolsKicker":"Εργαλεία","toolsTitle":"Γραμματική της ελληνικής","allTools":"Όλα τα εργαλεία →","practiceKicker":"Εξάσκηση","practiceTitle":"Πέντε λεπτά ελληνικά","practiceBody":"Ανοίξτε μια κάρτα και δουλέψτε τους τύπους που βλέπετε. Οι πλήρεις ασκήσεις μένουν στα εργαλεία.","practiceCta":"Εξάσκηση κλίσης","practiceAll":"Χώρος ασκήσεων","install":"Εγκατάσταση εφαρμογής","allToolsShort":"Όλα τα εργαλεία","meta":"{count} λήμματα · Ενημέρωση {date} · Πηγή: COSYdata {commit}","status":{"ready":"{count} λήμματα έτοιμα.","noResults":"Δεν βρέθηκε λήμμα για «{query}».","hits":"{count} αποτελέσματα. Βέλη για επιλογή, Enter για άνοιγμα.","loadingCard":"Φόρτωση κάρτας …","loadError":"Η κάρτα δεν φορτώθηκε. Δοκιμάστε ξανά.","offline":"Εκτός σύνδεσης — οι αποθηκευμένες κάρτες είναι διαθέσιμες."},"save":"Αποθήκευση λέξης","unsave":"Αφαίρεση από αποθηκευμένες","practiceCard":"Εξάσκηση σε αυτή την κάρτα","openConjugation":"Άνοιγμα κλίσης","practiceConjugation":"Εξάσκηση κλίσης","openGender":"Άνοιγμα γένους","practiceGender":"Εξάσκηση γένους","openPrepositions":"Άνοιγμα προθέσεων","practicePrepositions":"Εξάσκηση προθέσεων","present":"Ενεστώτας","open":"Άνοιγμα →","formLabels":{"noun":"Ουσιαστικό","verb":"Ρήμα","adjective":"Επίθετο","adverb":"Επίρρημα","number":"Αριθμητικό","pronoun":"Αντωνυμία","preposition":"Πρόθεση","conjunction":"Σύνδεσμος","interjection":"Επιφώνημα","phrase":"Φράση","idiom":"Ιδιωτισμός","article":"Άρθρο"},"grammarLabels":{"article":"Άρθρο","gender":"Γένος","plural":"Πληθυντικός","countability":"Μετρησιμότητα","group":"Ομάδα","preposition":"Πρόθεση","case":"Πτώση","pattern":"Μοτίβο"},"toolTypes":{"conjugation":"Κλίση","gender":"Γένος","gender-case":"Γένος και πτώσεις","case":"Πτώσεις","nouns":"Ουσιαστικά","prepositions":"Προθέσεις","syntax":"Σύνταξη","speaking":"Ομιλία"},"statusLabels":{"stable":"Σταθερό","beta":"Beta","stub":"Σε ανάπτυξη"},"manifestShortcuts":[{"name":"Αναζήτηση λέξης","short_name":"Αναζήτηση","url":"./index.html"},{"name":"Κλίση","short_name":"Ρήματα","url":"./klisi-rimaton/"},{"name":"Χώρος ασκήσεων","short_name":"Ασκήσεις","url":"../../practice/index.html"}],"footer":"Εργαλεία γλωσσικής αναφοράς σε 14 γλώσσες. 100% client-side & ιδιωτικά.","footerSub":"Ανοιχτά εργαλεία γλωσσικής αναφοράς.","themeToggle":"Αλλαγή θέματος","countabilityLabels":{"countable":"Μετρήσιμο","uncountable":"Μη μετρήσιμο","pluralia_tantum":"Pluralia tantum","invariable":"Άκλιτο","false_plural":"Ψευδής πληθυντικός"}}</script>
+    <script src="../../shared/js/shell.js" defer></script>
+    <script src="../../shared/js/language-app.js" defer></script>
+</body>
+</html>

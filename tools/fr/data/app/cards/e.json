@@ -704,6 +704,37 @@
       "tools": []
     },
     {
+      "id": "fr:empecher:verb",
+      "word": "empêcher",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "/ɑ̃.pe.ʃe/",
+      "definitions": [
+        "Faire obstacle à une action ou à quelqu’un."
+      ],
+      "examples": [
+        "La pluie m’empêche de sortir.",
+        "Il a empêché son frère de mentir."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Actions & Verbes",
+      "sub_theme": "Général",
+      "grammar": {
+        "preposition": "de",
+        "pattern": "empêcher [quelqu’un] de [infinitif]",
+        "note": "La construction est « empêcher quelqu’un de + infinitif ». Le complément de personne est direct."
+      },
+      "tools": [
+        {
+          "label": "Ouvrir les prépositions",
+          "practiceLabel": "Pratiquer les prépositions",
+          "href": "regime/?q=emp%C3%AAcher"
+        }
+      ]
+    },
+    {
       "id": "fr:empirique:adjective",
       "word": "empirique",
       "form": "adjective",
@@ -2475,6 +2506,52 @@
         "countability": "countable"
       },
       "tools": []
+    },
+    {
+      "id": "fr:enlever:verb",
+      "word": "enlever",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/ɑ̃l.ve/",
+      "definitions": [
+        "Ôter un vêtement."
+      ],
+      "examples": [
+        "Enlève tes chaussures.",
+        "Il a enlevé sa veste."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Actions & Verbes",
+      "sub_theme": "Général",
+      "grammar": {
+        "conjugation": true,
+        "group": "1er groupe",
+        "present": [
+          "j'enlève",
+          "tu enlèves",
+          "il/elle enlève",
+          "nous enlevons",
+          "vous enlevez",
+          "ils/elles enlèvent"
+        ],
+        "note": "Verbe transitif direct : on enlève un vêtement, sans préposition.",
+        "preposition": "none",
+        "pattern": "enlever [un vêtement]"
+      },
+      "tools": [
+        {
+          "label": "Ouvrir la conjugaison",
+          "practiceLabel": "Pratiquer la conjugaison",
+          "href": "conjugeur/?verb=enlever"
+        },
+        {
+          "label": "Ouvrir les prépositions",
+          "practiceLabel": "Pratiquer les prépositions",
+          "href": "regime/?q=enlever"
+        }
+      ]
     },
     {
       "id": "fr:ennemi:noun",

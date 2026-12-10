@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSY English — Dictionary &amp; grammar</title>
+    <meta name="description" content="English: Dictionary &amp; grammar.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/en/index.html">
+    <meta property="og:title" content="COSY English — Dictionary &amp; grammar">
+    <meta property="og:description" content="English: Dictionary &amp; grammar.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/en/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_GB">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="COSY English — Dictionary &amp; grammar">
+    <meta name="twitter:description" content="English: Dictionary &amp; grammar.">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+
+    <script src="../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link rel="stylesheet" href="../../shared/css/components.css">
+    <link rel="stylesheet" href="../../shared/css/language-app.css">
+    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
+    <script src="../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional" data-language-app="en">
+    <!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="en"></div>
+<!-- /Shared Ecosystem Strip -->
+
+    <header class="la-header">
+        <div class="la-header-inner">
+            <a class="la-brand" href="./">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
+                <span class="la-brand-text">
+                    <strong>COSY English</strong>
+                    <small>English · Dictionary &amp; grammar</small>
+                </span>
+            </a>
+            <nav class="la-header-actions" aria-label="App-Aktionen">
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>Install app</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang=en">All tools</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="la-main">
+        <section class="la-hero" aria-labelledby="la-hero-title">
+            <p class="la-kicker">Dictionary · Grammar · Practice</p>
+            <h1 id="la-hero-title">Type a word.<br>See the whole card.</h1>
+            <p class="la-lede">Search a word, a form or a beginning. The card connects meaning, examples and the matching grammar tools.</p>
+
+            <div class="la-search-wrap">
+                <label class="la-sr-only" for="la-search">Search a word</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="house, houses, went …" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">Loading the dictionary …</p>
+            </div>
+
+            <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
+
+            <div class="la-shortcuts" aria-label="Schnellzugriff">
+                <span class="la-shortcut-label">Quick:</span>
+                <button type="button" class="la-chip" data-la-query="house">house</button>
+                <button type="button" class="la-chip" data-la-query="go">go</button>
+                <button type="button" class="la-chip" data-la-query="be">be</button>
+                <button type="button" class="la-chip" data-la-query="houses">houses</button>
+            </div>
+
+            <div class="la-recent" id="la-recent-wrap" hidden>
+                <p class="la-shortcut-label">Recently viewed</p>
+                <ul class="la-results" id="la-recent"></ul>
+            </div>
+        </section>
+
+        <section id="la-card" class="la-card" hidden tabindex="-1" aria-labelledby="la-card-word">
+            <div class="la-card-head">
+                <div>
+                    <p class="la-card-kicker" id="la-card-kicker"></p>
+                    <h2 class="la-card-word" id="la-card-word"></h2>
+                    <p class="la-card-meta" id="la-card-meta"></p>
+                </div>
+                <button type="button" class="la-save" id="la-save" aria-pressed="false" aria-label="Wort merken">☆</button>
+            </div>
+            <p class="la-transcription" id="la-transcription"></p>
+            <div class="la-card-body">
+                <section class="la-card-section" aria-labelledby="la-definitions-title">
+                    <h3 id="la-definitions-title">Meaning</h3>
+                    <div id="la-definitions"></div>
+                </section>
+                <section class="la-card-section" aria-labelledby="la-examples-title">
+                    <h3 id="la-examples-title">Examples</h3>
+                    <div id="la-examples"></div>
+                </section>
+                <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
+                    <h3 id="la-grammar-title">Grammar</h3>
+                    <div id="la-grammar"></div>
+                </section>
+                <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
+                    <h3 id="la-related-title">Related</h3>
+                    <div id="la-related"></div>
+                </section>
+            </div>
+            <div class="la-card-actions" id="la-card-actions"></div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-tools-title">
+            <div class="la-section-head">
+                <div>
+                    <p class="la-kicker">Tools</p>
+                    <h2 id="la-tools-title">Grammar tools</h2>
+                </div>
+                <a class="la-text-link" href="../../index.html?lang=en">See all tools →</a>
+            </div>
+            <div class="la-tool-grid">
+                <a class="la-tool" href="irregular-verbs/">
+                    <span class="la-tool-kicker">Conjugation</span>
+                    <h3>English Verb Conjugator</h3>
+                    <p>English verb conjugation for irregular and regular verbs: principal parts, full tense tables, questions, negatives and practice.</p>
+                    <span class="la-tool-cta">Stable · Open →</span>
+                </a>
+                <a class="la-tool" href="speaking-bot/">
+                    <span class="la-tool-kicker">Speaking</span>
+                    <h3>English Speaking Practice Bot</h3>
+                    <p>Interactive English conversation practice bot for grammar and vocabulary.</p>
+                    <span class="la-tool-cta">Stable · Open →</span>
+                </a>
+                <a class="la-tool" href="verb-prep/">
+                    <span class="la-tool-kicker">Prepositions</span>
+                    <h3>English Dependent Prepositions</h3>
+                    <p>English dependent prepositions, phrasal verbs, and prepositional patterns.</p>
+                    <span class="la-tool-cta">Stable · Open →</span>
+                </a>
+                <a class="la-tool" href="particles/">
+                    <span class="la-tool-kicker">Prepositions</span>
+                    <h3>English Core Prepositions</h3>
+                    <p>English prepositions of place, time and movement, plus dependent patterns, with examples and a quick quiz.</p>
+                    <span class="la-tool-cta">Stable · Open →</span>
+                </a>
+                <a class="la-tool" href="nouns/">
+                    <span class="la-tool-kicker">Nouns</span>
+                    <h3>English Nouns &amp; Articles</h3>
+                    <p>English noun plurals, countable and uncountable nouns, a/an/the and quantifiers, with examples and a quick quiz.</p>
+                    <span class="la-tool-cta">Stable · Open →</span>
+                </a>
+                <a class="la-tool" href="syntax/">
+                    <span class="la-tool-kicker">Syntax</span>
+                    <h3>English Syntax &amp; Word Order</h3>
+                    <p>English questions, negatives, word order, relative clauses, conditionals and reported speech, with examples and a quick quiz.</p>
+                    <span class="la-tool-cta">Stable · Open →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-practice-title">
+            <div class="la-practice-card">
+                <div>
+                    <p class="la-kicker">Practice</p>
+                    <h2 id="la-practice-title">Five minutes</h2>
+                    <p>Open a card and practise the forms you see. The full exercises stay in the tools.</p>
+                </div>
+                <div class="la-practice-actions">
+                    <a class="la-btn la-btn-primary" href="irregular-verbs/">Practise conjugation</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">Practice area</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="la-section la-meta" aria-label="Datenstand">
+            <p>13,859 entries · Updated 2026-12-08 · Source: COSYdata 63844f66</p>
+        </section>
+    </main>
+
+    <!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
+    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+  </div>
+</footer>
+
+    <script type="application/json" id="la-ui">{"tagline":"Dictionary & grammar","kicker":"Dictionary · Grammar · Practice","heroTitle":"Type a word.\u003cbr>See the whole card.","heroLede":"Search a word, a form or a beginning. The card connects meaning, examples and the matching grammar tools.","searchLabel":"Search a word","searchPlaceholder":"house, houses, went …","loading":"Loading the dictionary …","quick":"Quick:","quickWords":["house","go","be","houses"],"recent":"Recently viewed","meaning":"Meaning","examples":"Examples","grammar":"Grammar","related":"Related","synonyms":"Synonyms","antonyms":"Antonyms","relatedForms":"Related forms","noExample":"No example yet.","toolsKicker":"Tools","toolsTitle":"Grammar tools","allTools":"See all tools →","practiceKicker":"Practice","practiceTitle":"Five minutes","practiceBody":"Open a card and practise the forms you see. The full exercises stay in the tools.","practiceCta":"Practise conjugation","practiceAll":"Practice area","install":"Install app","allToolsShort":"All tools","meta":"{count} entries · Updated {date} · Source: COSYdata {commit}","status":{"ready":"{count} entries ready.","noResults":"No entry found for “{query}”.","hits":"{count} matches. Use the arrow keys to choose, Enter to open.","loadingCard":"Loading the card …","loadError":"The card could not be loaded. Please try again.","offline":"Offline — saved cards stay available."},"save":"Save word","unsave":"Remove saved word","practiceCard":"Practise this card","openConjugation":"Open verb guide","practiceConjugation":"Practise verbs","openGender":"Open noun guide","practiceGender":"Practise nouns","openPrepositions":"Open prepositions","practicePrepositions":"Practise prepositions","present":"Present","open":"Open →","formLabels":{"noun":"Noun","verb":"Verb","adjective":"Adjective","adverb":"Adverb","number":"Number","pronoun":"Pronoun","preposition":"Preposition","conjunction":"Conjunction","interjection":"Interjection","phrase":"Phrase","idiom":"Idiom","article":"Article"},"grammarLabels":{"article":"Article","gender":"Gender","plural":"Plural","countability":"Countability","group":"Group","preposition":"Preposition","case":"Case","pattern":"Pattern"},"toolTypes":{"conjugation":"Conjugation","gender":"Gender","gender-case":"Gender & cases","case":"Cases","nouns":"Nouns","prepositions":"Prepositions","syntax":"Syntax","speaking":"Speaking"},"statusLabels":{"stable":"Stable","beta":"Beta","stub":"In development"},"manifestShortcuts":[{"name":"Search a word","short_name":"Search","url":"./index.html"},{"name":"Irregular verbs","short_name":"Verbs","url":"./irregular-verbs/"},{"name":"Practice area","short_name":"Practice","url":"../../practice/index.html"}],"footer":"Language reference tools across 14 languages. 100% client-side &amp; private.","footerSub":"Open language reference tools.","themeToggle":"Switch theme","countabilityLabels":{"countable":"Countable","uncountable":"Uncountable","pluralia_tantum":"Pluralia tantum","invariable":"Invariable","false_plural":"False plural"}}</script>
+    <script src="../../shared/js/shell.js" defer></script>
+    <script src="../../shared/js/language-app.js" defer></script>
+</body>
+</html>

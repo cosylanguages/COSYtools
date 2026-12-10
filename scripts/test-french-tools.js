@@ -146,12 +146,18 @@ async function load(page) {
   for (const [label, file] of [['nouns', 'tools/fr/genre/data/nouns.json'], ['regime verbs', 'tools/fr/regime/data/verbs.json']]) {
     const entries = JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
     const ids = new Set();
+    let mapped = 0;
     for (const [lemma, entry] of Object.entries(entries)) {
-      assert.match(entry.cosydata_id || '', /^fr:/, `${label}: ${lemma} has a COSYdata id`);
+      // COSYdata is a separate dictionary and does not carry every tool lemma.
+      // Only a claimed id must resolve; never leave a stale one behind.
+      if (!entry.cosydata_id) continue;
+      assert.match(entry.cosydata_id, /^fr:/, `${label}: ${lemma} has a malformed COSYdata id`);
       assert.ok(!ids.has(entry.cosydata_id), `${label}: ${lemma} reuses ${entry.cosydata_id}`);
       ids.add(entry.cosydata_id);
       if (cosydataIndex) assert.ok(cosydataIndex[entry.cosydata_id], `${label}: ${lemma} maps to a missing COSYdata id`);
+      mapped += 1;
     }
+    if (label === 'nouns') assert.equal(mapped, Object.keys(entries).length, 'every noun maps to COSYdata');
   }
 
   for (const page of [genre, conjugeur, regime]) {

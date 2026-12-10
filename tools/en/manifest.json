@@ -1,0 +1,53 @@
+{
+  "id": "./",
+  "name": "COSY English",
+  "short_name": "COSY EN",
+  "description": "English: Dictionary & grammar.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0ABBB5",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Search a word",
+      "short_name": "Search",
+      "url": "./index.html"
+    },
+    {
+      "name": "Irregular verbs",
+      "short_name": "Verbs",
+      "url": "./irregular-verbs/"
+    },
+    {
+      "name": "Practice area",
+      "short_name": "Practice",
+      "url": "../../practice/index.html"
+    }
+  ],
+  "categories": [
+    "education",
+    "reference"
+  ]
+}

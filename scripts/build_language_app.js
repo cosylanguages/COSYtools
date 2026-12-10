@@ -91,13 +91,17 @@ function readToolData(lang, catalog) {
         };
 
         if (tool.type === 'conjugation') {
-            for (const [lemma, record] of Object.entries(read('verbs.json'))) data.conjugation.set(lemma.toLowerCase(), record);
+            for (const [lemma, record] of Object.entries(read('verbs.json'))) data.conjugation.set(foldKey(lemma), record);
         } else if (['gender', 'gender-case', 'nouns'].includes(tool.type)) {
-            for (const [lemma, record] of Object.entries(read('nouns.json'))) data.gender.set(lemma.toLowerCase(), record);
+            const records = read('nouns.json');
+            const pairs = Array.isArray(records)
+                ? records.filter((record) => record && record.word).map((record) => [record.word, record])
+                : Object.entries(records);
+            for (const [lemma, record] of pairs) data.gender.set(foldKey(lemma), record);
         } else if (['prepositions', 'syntax'].includes(tool.type)) {
             for (const file of ['verbs.json', 'nouns.json', 'adjectives.json']) {
                 for (const [lemma, record] of Object.entries(read(file))) {
-                    const key = lemma.toLowerCase().replace(/\s*\(sich\)$/i, '').replace(/^sich\s+/i, '').trim();
+                    const key = foldKey(lemma).replace(/\s*\(sich\)$/i, '').replace(/^sich\s+/i, '').trim();
                     data.prepositions.set(key, record);
                 }
             }
@@ -111,10 +115,23 @@ function normalize(value) {
     return String(value || '')
         .normalize('NFC')
         .toLowerCase()
+        .replace(/[ӑă]/g, 'a')
+        .replace(/[ӗĕ]/g, 'e')
+        .replace(/[ҫç]/g, 'c')
         .replace(/ß/g, 'ss')
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '')
-        .replace(/[^a-z0-9]+/g, ' ')
+        .replace(/[^\p{L}\p{N}]+/gu, ' ')
+        .trim();
+}
+
+function foldKey(value) {
+    return String(value || '')
+        .normalize('NFC')
+        .toLowerCase()
+        .replace(/[ӑă]/g, 'a')
+        .replace(/[ӗĕ]/g, 'e')
+        .replace(/[ҫç]/g, 'c')
         .trim();
 }
 
@@ -137,7 +154,7 @@ function visibleValues(values) {
 }
 
 function buildCard(entry, toolData, toolsByType, ui) {
-    const wordKey = entry.word.toLowerCase();
+    const wordKey = foldKey(entry.word);
     const prepKey = wordKey.replace(/\s*\(sich\)$/i, '').replace(/^sich\s+/i, '').trim();
     const conjugation = entry.form === 'verb' ? toolData.conjugation.get(wordKey) : null;
     const gender = entry.form === 'noun' ? toolData.gender.get(wordKey) : null;
@@ -170,6 +187,7 @@ function buildCard(entry, toolData, toolsByType, ui) {
         grammar.article = gender.article || entry.article;
         grammar.gender = gender.gender || entry.gender;
         grammar.plural = gender.plural || entry.plural_form;
+        addForm(forms, grammar.plural);
         const tool = toolsByType.gender;
         if (tool) tools.push({ label: ui.openGender, practiceLabel: ui.practiceGender, href: `${tool.href}/?noun=${encodeURIComponent(entry.word)}` });
     } else if (entry.form === 'noun') {
@@ -236,9 +254,10 @@ function renderToolCards(lang, catalog, ui) {
 }
 
 function renderStrip(lang, ui) {
+    const shellLanguages = new Set(['en', 'de', 'fr', 'es', 'it', 'pt', 'ru', 'el']);
     return fs
         .readFileSync(path.join(ROOT, 'shared/templates/strip.html'), 'utf8')
-        .replace('{{LANG}}', lang)
+        .replace('{{LANG}}', shellLanguages.has(lang) ? lang : 'en')
         .replace('{{THEME_TOGGLE_LABEL}}', ui.themeToggle)
         .trim();
 }

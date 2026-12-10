@@ -68,10 +68,13 @@
         return String(value || '')
             .normalize('NFC')
             .toLowerCase()
+            .replace(/[ӑă]/g, 'a')
+            .replace(/[ӗĕ]/g, 'e')
+            .replace(/[ҫç]/g, 'c')
             .replace(/ß/g, 'ss')
             .normalize('NFD')
             .replace(/[\u0300-\u036f]/g, '')
-            .replace(/[^a-z0-9]+/g, ' ')
+            .replace(/[^\p{L}\p{N}]+/gu, ' ')
             .trim();
     }
 
@@ -271,7 +274,7 @@
         grammarRow(list, labels.article || 'Article', grammar.article);
         grammarRow(list, labels.gender || 'Gender', grammar.gender);
         grammarRow(list, labels.plural || 'Plural', grammar.plural);
-        grammarRow(list, labels.countability || 'Countability', grammar.countability);
+        grammarRow(list, labels.countability || 'Countability', (ui.countabilityLabels || {})[grammar.countability] || grammar.countability);
         grammarRow(list, labels.group || 'Group', grammar.group);
         grammarRow(list, labels.preposition || 'Preposition', grammar.preposition);
         grammarRow(list, labels.case || 'Case', grammar.case);

@@ -47,11 +47,11 @@ is not mounted on the COSYtools hub.
 ### Per-language apps
 
 `tools/<lang>/index.html` is a generated, installable app page for one language. It is
-not a tool and must not be added to `catalog.json`. German, French, Spanish and Italian are built.
+not a tool and must not be added to `catalog.json`. All fourteen dictionary languages are built.
 
-- Build: `npm run build:language-app` builds all current apps; `:de`, `:fr`, `:es`
-  and `:it` build one. The script accepts `--lang <code> --cosydata <path>` for the
-  remaining languages.
+- Build: `npm run build:language-app` builds all fourteen apps; each `:de`, `:fr`,
+  `:es`, `:it`, `:en`, `:pt`, `:ru`, `:el`, `:hy`, `:ka`, `:br`, `:ba`, `:cv` and `:tt`
+  target builds one. The script accepts `--lang <code> --cosydata <path>`.
 - Icons: `npm run build:language-app-icons` writes `tools/<lang>/icons/` from a
   local Chromium screenshot; the manifest and page use those per-language icons.
 - Freshness: `npm run check:language-app` rebuilds in memory and fails when the
@@ -72,10 +72,13 @@ not a tool and must not be added to `catalog.json`. German, French, Spanish and 
   install payload does not grow with every dictionary. Bump `VERSION` in `sw.js`
   when the app shell or data contract changes.
 - `npm run test:language-app` runs static data checks and a JSDOM search → card →
-  tool-link test for German, French, Spanish and Italian. It is part of `npm test`.
+  tool-link test for all fourteen languages. It is part of `npm test`.
 - The app card must stay monolingual: theme keys and other canonical identifiers are
   not shown as learner-facing labels. `related_forms` values beginning `COSYtools:`
   are internal references and are filtered before rendering.
+- Search normalization is Unicode-aware, so Cyrillic, Greek, Armenian and Georgian
+  queries work. Chuvash datasets mix Cyrillic `ӑ`/`ӗ`/`ҫ` with Latin `ă`/`ĕ`/`ç`;
+  `normalize` and `foldKey` fold both spellings before matching.
 
 ### Verb families / prefixed derivatives
 

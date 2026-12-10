@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSY ქართული — ლექსიკონი და გრამატიკა</title>
+    <meta name="description" content="ქართული: ლექსიკონი და გრამატიკა.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/ka/index.html">
+    <meta property="og:title" content="COSY ქართული — ლექსიკონი და გრამატიკა">
+    <meta property="og:description" content="ქართული: ლექსიკონი და გრამატიკა.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/ka/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ka_GE">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="COSY ქართული — ლექსიკონი და გრამატიკა">
+    <meta name="twitter:description" content="ქართული: ლექსიკონი და გრამატიკა.">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+
+    <script src="../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link rel="stylesheet" href="../../shared/css/components.css">
+    <link rel="stylesheet" href="../../shared/css/language-app.css">
+    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
+    <script src="../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional" data-language-app="ka">
+    <!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="en"></div>
+<!-- /Shared Ecosystem Strip -->
+
+    <header class="la-header">
+        <div class="la-header-inner">
+            <a class="la-brand" href="./">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
+                <span class="la-brand-text">
+                    <strong>COSY ქართული</strong>
+                    <small>ქართული · ლექსიკონი და გრამატიკა</small>
+                </span>
+            </a>
+            <nav class="la-header-actions" aria-label="App-Aktionen">
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>აპის დაყენება</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang=ka">ყველა ხელსაწყო</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="la-main">
+        <section class="la-hero" aria-labelledby="la-hero-title">
+            <p class="la-kicker">ლექსიკონი · გრამატიკა · ვარჯიში</p>
+            <h1 id="la-hero-title">შეიყვანეთ სიტყვა.<br>ნახეთ სრული ბარათი.</h1>
+            <p class="la-lede">მოძებნეთ სიტყვა, ფორმა ან დასაწყისი. ბარათი აერთიანებს მნიშვნელობას, მაგალითებსა და შესაბამის გრამატიკულ ხელსაწყოებს.</p>
+
+            <div class="la-search-wrap">
+                <label class="la-sr-only" for="la-search">სიტყვის ძიება</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="სახლი, სახლები, წერდა …" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">ლექსიკონი იტვირთება …</p>
+            </div>
+
+            <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
+
+            <div class="la-shortcuts" aria-label="Schnellzugriff">
+                <span class="la-shortcut-label">სწრაფად:</span>
+                <button type="button" class="la-chip" data-la-query="სახლი">სახლი</button>
+                <button type="button" class="la-chip" data-la-query="წერს">წერს</button>
+                <button type="button" class="la-chip" data-la-query="ყოფნა">ყოფნა</button>
+                <button type="button" class="la-chip" data-la-query="სახლები">სახლები</button>
+            </div>
+
+            <div class="la-recent" id="la-recent-wrap" hidden>
+                <p class="la-shortcut-label">ბოლოს ნანახი</p>
+                <ul class="la-results" id="la-recent"></ul>
+            </div>
+        </section>
+
+        <section id="la-card" class="la-card" hidden tabindex="-1" aria-labelledby="la-card-word">
+            <div class="la-card-head">
+                <div>
+                    <p class="la-card-kicker" id="la-card-kicker"></p>
+                    <h2 class="la-card-word" id="la-card-word"></h2>
+                    <p class="la-card-meta" id="la-card-meta"></p>
+                </div>
+                <button type="button" class="la-save" id="la-save" aria-pressed="false" aria-label="Wort merken">☆</button>
+            </div>
+            <p class="la-transcription" id="la-transcription"></p>
+            <div class="la-card-body">
+                <section class="la-card-section" aria-labelledby="la-definitions-title">
+                    <h3 id="la-definitions-title">მნიშვნელობა</h3>
+                    <div id="la-definitions"></div>
+                </section>
+                <section class="la-card-section" aria-labelledby="la-examples-title">
+                    <h3 id="la-examples-title">მაგალითები</h3>
+                    <div id="la-examples"></div>
+                </section>
+                <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
+                    <h3 id="la-grammar-title">გრამატიკა</h3>
+                    <div id="la-grammar"></div>
+                </section>
+                <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
+                    <h3 id="la-related-title">დაკავშირებული</h3>
+                    <div id="la-related"></div>
+                </section>
+            </div>
+            <div class="la-card-actions" id="la-card-actions"></div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-tools-title">
+            <div class="la-section-head">
+                <div>
+                    <p class="la-kicker">ხელსაწყოები</p>
+                    <h2 id="la-tools-title">ქართული გრამატიკა</h2>
+                </div>
+                <a class="la-text-link" href="../../index.html?lang=ka">ყველა ხელსაწყო →</a>
+            </div>
+            <div class="la-tool-grid">
+                <a class="la-tool" href="cases/">
+                    <span class="la-tool-kicker">ბრუნვები</span>
+                    <h3>ქართული ბრუნება</h3>
+                    <p>არსებითი სახელების ბრუნების ცხრილები და ნიშნები.</p>
+                    <span class="la-tool-cta">მუშავდება · გახსნა →</span>
+                </a>
+                <a class="la-tool" href="conjugeur/">
+                    <span class="la-tool-kicker">უღვლილება</span>
+                    <h3>ქართული ზმნების უღვლილება</h3>
+                    <p>ქართული ზმნების უღვლილების ცხრილები და მწკრივები.</p>
+                    <span class="la-tool-cta">მუშავდება · გახსნა →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-practice-title">
+            <div class="la-practice-card">
+                <div>
+                    <p class="la-kicker">ვარჯიში</p>
+                    <h2 id="la-practice-title">ხუთი წუთი ქართულად</h2>
+                    <p>გახსენით ბარათი და იმუშავეთ ნანახ ფორმებზე. სრული სავარჯიშოები ხელსაწყოებში რჩება.</p>
+                </div>
+                <div class="la-practice-actions">
+                    <a class="la-btn la-btn-primary" href="conjugeur/">უღვლილების ვარჯიში</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">სავარჯიშოების განყოფილება</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="la-section la-meta" aria-label="Datenstand">
+            <p>2809 ჩანაწერი · განახლდა 2026-12-09 · წყარო: COSYdata 63844f66</p>
+        </section>
+    </main>
+
+    <!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
+    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+  </div>
+</footer>
+
+    <script type="application/json" id="la-ui">{"tagline":"ლექსიკონი და გრამატიკა","kicker":"ლექსიკონი · გრამატიკა · ვარჯიში","heroTitle":"შეიყვანეთ სიტყვა.\u003cbr>ნახეთ სრული ბარათი.","heroLede":"მოძებნეთ სიტყვა, ფორმა ან დასაწყისი. ბარათი აერთიანებს მნიშვნელობას, მაგალითებსა და შესაბამის გრამატიკულ ხელსაწყოებს.","searchLabel":"სიტყვის ძიება","searchPlaceholder":"სახლი, სახლები, წერდა …","loading":"ლექსიკონი იტვირთება …","quick":"სწრაფად:","quickWords":["სახლი","წერს","ყოფნა","სახლები"],"recent":"ბოლოს ნანახი","meaning":"მნიშვნელობა","examples":"მაგალითები","grammar":"გრამატიკა","related":"დაკავშირებული","synonyms":"სინონიმები","antonyms":"ანტონიმები","relatedForms":"ფორმები","noExample":"მაგალითი ჯერ არ არის.","toolsKicker":"ხელსაწყოები","toolsTitle":"ქართული გრამატიკა","allTools":"ყველა ხელსაწყო →","practiceKicker":"ვარჯიში","practiceTitle":"ხუთი წუთი ქართულად","practiceBody":"გახსენით ბარათი და იმუშავეთ ნანახ ფორმებზე. სრული სავარჯიშოები ხელსაწყოებში რჩება.","practiceCta":"უღვლილების ვარჯიში","practiceAll":"სავარჯიშოების განყოფილება","install":"აპის დაყენება","allToolsShort":"ყველა ხელსაწყო","meta":"{count} ჩანაწერი · განახლდა {date} · წყარო: COSYdata {commit}","status":{"ready":"{count} ჩანაწერი მზადაა.","noResults":"«{query}»-ისთვის ჩანაწერი ვერ მოიძებნა.","hits":"{count} შედეგი. აირჩიეთ ისრებით, გახსენით Enter-ით.","loadingCard":"ბარათი იტვირთება …","loadError":"ბარათი ვერ ჩაიტვირთა. სცადეთ ხელახლა.","offline":"ხაზგარეშე — შენახული ბარათები ხელმისაწვდომია."},"save":"სიტყვის შენახვა","unsave":"შენახულიდან წაშლა","practiceCard":"ამ ბარათის ვარჯიში","openConjugation":"უღვლილების გახსნა","practiceConjugation":"უღვლილების ვარჯიში","openGender":"სქესის გახსნა","practiceGender":"სქესის ვარჯიში","openPrepositions":"წინდებულების გახსნა","practicePrepositions":"წინდებულების ვარჯიში","present":"აწმყო","open":"გახსნა →","formLabels":{"noun":"არსებითი სახელი","verb":"ზმნა","adjective":"ზედსართავი სახელი","adverb":"ზმნიზედა","number":"რიცხვითი სახელი","pronoun":"ნაცვალსახელი","preposition":"წინდებული","conjunction":"კავშირი","interjection":"შორისდებული","phrase":"ფრაზა","idiom":"იდიომა","article":"არტიკლი"},"grammarLabels":{"article":"არტიკლი","gender":"სქესი","plural":"მრავლობითი","countability":"თვლადობა","group":"ჯგუფი","preposition":"წინდებული","case":"ბრუნვა","pattern":"ნიმუში"},"toolTypes":{"conjugation":"უღვლილება","gender":"სქესი","gender-case":"სქესი და ბრუნვები","case":"ბრუნვები","nouns":"არსებითი სახელები","prepositions":"წინდებულები","syntax":"სინტაქსი","speaking":"მეტყველება"},"statusLabels":{"stable":"სტაბილური","beta":"ბეტა","stub":"მუშავდება"},"manifestShortcuts":[{"name":"სიტყვის ძიება","short_name":"ძიება","url":"./index.html"},{"name":"უღვლილება","short_name":"ზმნები","url":"./conjugeur/"},{"name":"სავარჯიშოების განყოფილება","short_name":"ვარჯიში","url":"../../practice/index.html"}],"footer":"Language reference tools across 14 languages. 100% client-side &amp; private.","footerSub":"Open language reference tools.","themeToggle":"Switch theme","countabilityLabels":{"countable":"თვლადი","uncountable":"უთვლადი","pluralia_tantum":"Pluralia tantum","invariable":"უცვლელი","false_plural":"ცრუ მრავლობითი"}}</script>
+    <script src="../../shared/js/shell.js" defer></script>
+    <script src="../../shared/js/language-app.js" defer></script>
+</body>
+</html>
