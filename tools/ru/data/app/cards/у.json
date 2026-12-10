@@ -132,8 +132,26 @@
       "related_forms": [],
       "theme": "crime",
       "sub_theme": "offenses",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я убива́ю",
+          "ты убива́ешь",
+          "он/она убива́ет",
+          "мы убива́ем",
+          "вы убива́ете",
+          "они убива́ют"
+        ],
+        "note": "Причинять смерть кому-либо или чему-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%B1%D0%B8%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:ubirat:verb",
@@ -254,11 +272,16 @@
       "theme": "work",
       "sub_theme": "professions_jobs",
       "grammar": {
-        "gender": "masculine",
-        "plural": "уборщики",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "уборщики"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:ubrat:verb",
@@ -357,8 +380,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я увели́чиваю",
+          "ты увели́чиваешь",
+          "он/она увели́чивает",
+          "мы увели́чиваем",
+          "вы увели́чиваете",
+          "они увели́чивают"
+        ],
+        "note": "Становиться или делать что-либо больше."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:uverennyi:adjective",
@@ -650,11 +691,16 @@
       "theme": "navigation",
       "sub_theme": "cardinal_directions",
       "grammar": {
-        "gender": "masculine",
-        "plural": "углы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "углы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D0%B3%D0%BE%D0%BB"
+        }
+      ]
     },
     {
       "id": "ru:ugroza:noun",
@@ -674,11 +720,16 @@
       "theme": "environment",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "угрозы",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "угрозы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:udarit:verb",
@@ -697,8 +748,19 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "physical_actions",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (СВ)",
+        "present": [],
+        "note": "Нанести удар кому-либо или чему-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%B4%D0%B0%D1%80%D0%B8%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:udaryat-v-gryaz-litsom:idiom",
@@ -887,8 +949,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "physical_movement",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я уезжа́ю",
+          "ты уезжа́ешь",
+          "он/она уезжа́ет",
+          "мы уезжа́ем",
+          "вы уезжа́ете",
+          "они уезжа́ют"
+        ],
+        "note": "Отправляться на транспорте из города."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%B5%D0%B7%D0%B6%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:uekhat:verb",
@@ -909,8 +989,19 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "physical_movement",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (СВ)",
+        "present": [],
+        "note": "Отбыть на транспорте в другое место."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%B5%D1%85%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:uzhasnyy:adjective",
@@ -972,11 +1063,16 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "ужины",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "ужины"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D0%B6%D0%B8%D0%BD"
+        }
+      ]
     },
     {
       "id": "ru:uzhinat:verb",
@@ -1129,10 +1225,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:ukrainets:noun",
@@ -1152,11 +1253,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "masculine",
-        "plural": "украинцы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "украинцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5%D1%86"
+        }
+      ]
     },
     {
       "id": "ru:ukrainka:noun",
@@ -1176,11 +1282,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "plural": "украинки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "украинки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:ukrainskiy:adjective",
@@ -1219,8 +1330,26 @@
       "related_forms": [],
       "theme": "housing",
       "sub_theme": "daily_life",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я украша́ю",
+          "ты украша́ешь",
+          "он/она украша́ет",
+          "мы украша́ем",
+          "вы украша́ете",
+          "они украша́ют"
+        ],
+        "note": "Делать место более привлекательным, особенно с помощью покраски."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%BA%D1%80%D0%B0%D1%88%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:ulazhivat:verb",
@@ -1239,8 +1368,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я ула́живаю",
+          "ты ула́живаешь",
+          "он/она ула́живает",
+          "мы ула́живаем",
+          "вы ула́живаете",
+          "они ула́живают"
+        ],
+        "note": "Решать проблему или справляться с чем-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%BB%D0%B0%D0%B6%D0%B8%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:ulitsa:noun",
@@ -1288,8 +1435,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я улучша́ю",
+          "ты улучша́ешь",
+          "он/она улучша́ет",
+          "мы улучша́ем",
+          "вы улучша́ете",
+          "они улучша́ют"
+        ],
+        "note": "Делать что-либо лучше, повышать качество."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%BB%D1%83%D1%87%D1%88%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:uluchshat-navyki:verb",
@@ -1401,8 +1566,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я уменьша́ю",
+          "ты уменьша́ешь",
+          "он/она уменьша́ет",
+          "мы уменьша́ем",
+          "вы уменьша́ете",
+          "они уменьша́ют"
+        ],
+        "note": "Делать что-либо меньше по размеру или количеству."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%BC%D0%B5%D0%BD%D1%8C%D1%88%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:umeret:verb",
@@ -1425,8 +1608,19 @@
       ],
       "theme": "health",
       "sub_theme": "conditions",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (СВ)",
+        "present": [],
+        "note": "Переставать жить."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%BC%D0%B5%D1%80%D0%B5%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:umet:verb",
@@ -1644,11 +1838,16 @@
       "theme": "travel",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "университеты",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "университеты"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:upakovka:noun",
@@ -1668,11 +1867,16 @@
       "theme": "shopping",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "упаковки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "упаковки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:upast-perfective:verb",
@@ -1840,8 +2044,26 @@
       "related_forms": [],
       "theme": "work",
       "sub_theme": "office_business",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я управля́ю",
+          "ты управля́ешь",
+          "он/она управля́ет",
+          "мы управля́ем",
+          "вы управля́ете",
+          "они управля́ют"
+        ],
+        "note": "Руководить людьми или ситуацией."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:upravlyayushchiy-nedvizhimostyu:noun",
@@ -1976,11 +2198,16 @@
       "theme": "education",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "уровни",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "уровни"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D1%80%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:usadba:noun",
@@ -2024,11 +2251,16 @@
       "theme": "general",
       "sub_theme": "abstract_concepts",
       "grammar": {
-        "gender": "neuter",
-        "plural": "условия",
-        "countability": "countable"
+        "gender": "Средний",
+        "plural": "условия"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:uslyshat:verb",
@@ -2147,10 +2379,15 @@
       "theme": "health",
       "sub_theme": "conditions",
       "grammar": {
-        "gender": "feminine",
-        "countability": "invariable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D1%81%D1%82%D0%B0%D0%BB%D0%BE%D1%81%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:ustalyy:adjective",
@@ -2189,8 +2426,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "physical_actions",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я устана́вливаю",
+          "ты устана́вливаешь",
+          "он/она устана́вливает",
+          "мы устана́вливаем",
+          "вы устана́вливаете",
+          "они устана́вливают"
+        ],
+        "note": "Помещать, ставить в определенное положение."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B2%D0%BB%D0%B8%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:ustoychivoe-razvitie:noun",
@@ -2320,10 +2575,15 @@
       "theme": "objects",
       "sub_theme": "personal_items",
       "grammar": {
-        "gender": "plural",
-        "countability": "pluralia_tantum"
+        "gender": "Не имеет"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D1%81%D1%8B"
+        }
+      ]
     },
     {
       "id": "ru:utverzhdat-chto:verb",
@@ -2435,11 +2695,16 @@
       "theme": "animals",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "утки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "утки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D1%82%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:utro:noun",
@@ -2664,11 +2929,16 @@
       "theme": "work",
       "sub_theme": "office_business",
       "grammar": {
-        "gender": "masculine",
-        "plural": "участники",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "участники"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:ucheba:noun",

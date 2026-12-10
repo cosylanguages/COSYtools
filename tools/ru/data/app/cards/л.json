@@ -20,11 +20,16 @@
       "theme": "technology",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "лайки",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "лайки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BB%D0%B0%D0%B9%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:lakmusovaya-bumazhka:idiom",
@@ -117,11 +122,16 @@
       "theme": "animals",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "львы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "львы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BB%D0%B5%D0%B2"
+        }
+      ]
     },
     {
       "id": "ru:levyi:adjective",
@@ -366,11 +376,16 @@
       "theme": "education",
       "sub_theme": "learning_activities",
       "grammar": {
-        "gender": "feminine",
-        "plural": "лекции",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "лекции"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:lenivyi:adjective",
@@ -733,11 +748,16 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "лимоны",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "лимоны"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BB%D0%B8%D0%BC%D0%BE%D0%BD"
+        }
+      ]
     },
     {
       "id": "ru:lisa:noun",
@@ -757,11 +777,16 @@
       "theme": "animals",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "лисы",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "лисы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BB%D0%B8%D1%81%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:list:noun",
@@ -781,11 +806,16 @@
       "theme": "nature",
       "sub_theme": "plants_trees",
       "grammar": {
-        "gender": "masculine",
-        "plural": "листья",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "листья"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BB%D0%B8%D1%81%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:literatura:noun",
@@ -1144,8 +1174,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "physical_actions",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (НСВ)",
+        "present": [
+          "я ловлю́",
+          "ты ло́вишь",
+          "он/она ло́вит",
+          "мы ло́вим",
+          "вы ло́вите",
+          "они ло́вят"
+        ],
+        "note": "Схватить что-то движущееся."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BB%D0%BE%D0%B2%D0%B8%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:logika:noun",
@@ -1222,11 +1270,16 @@
       "theme": "travel",
       "sub_theme": "vehicles_transportation",
       "grammar": {
-        "gender": "feminine",
-        "plural": "лодки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "лодки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BB%D0%BE%D0%B4%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:lozhitsya:verb",
@@ -1497,11 +1550,16 @@
       "theme": "animals",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "лошади",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "лошади"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BB%D0%BE%D1%88%D0%B0%D0%B4%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:luk:noun",
@@ -1521,10 +1579,15 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "countability": "uncountable"
+        "gender": "Мужской"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BB%D1%83%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:luna:noun",

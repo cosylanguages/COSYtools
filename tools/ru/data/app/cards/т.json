@@ -20,11 +20,16 @@
       "theme": "health",
       "sub_theme": "medical_care",
       "grammar": {
-        "gender": "feminine",
-        "plural": "таблетки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "таблетки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:tavtologichnyy:adjective",
@@ -134,11 +139,16 @@
       "theme": "travel",
       "sub_theme": "transit_booking",
       "grammar": {
-        "gender": "feminine",
-        "plural": "таможни",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "таможни"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D0%B0%D0%BC%D0%BE%D0%B6%D0%BD%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:tanatos:noun",
@@ -181,11 +191,16 @@
       "theme": "leisure",
       "sub_theme": "sports",
       "grammar": {
-        "gender": "masculine",
-        "plural": "танцы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "танцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D0%B0%D0%BD%D0%B5%D1%86"
+        }
+      ]
     },
     {
       "id": "ru:tantsevat:verb",
@@ -506,11 +521,16 @@
       "theme": "shopping",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "тележки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "тележки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D0%B5%D0%BB%D0%B5%D0%B6%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:teleologiya:noun",
@@ -1125,11 +1145,16 @@
       "theme": "family",
       "sub_theme": "extended_family",
       "grammar": {
-        "gender": "masculine",
-        "plural": "тести",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "тести"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D0%B5%D1%81%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:tetrad:noun",
@@ -1249,11 +1274,16 @@
       "theme": "family",
       "sub_theme": "extended_family",
       "grammar": {
-        "gender": "feminine",
-        "plural": "тёщи",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "тёщи"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D1%91%D1%89%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:tigr:noun",
@@ -1273,11 +1303,16 @@
       "theme": "animals",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "тигры",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "тигры"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D0%B8%D0%B3%D1%80"
+        }
+      ]
     },
     {
       "id": "ru:tipichnyi:adjective",
@@ -1517,8 +1552,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "physical_actions",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я толка́ю",
+          "ты толка́ешь",
+          "он/она толка́ет",
+          "мы толка́ем",
+          "вы толка́ете",
+          "они толка́ют"
+        ],
+        "note": "Перемещать что-либо от себя."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%82%D0%BE%D0%BB%D0%BA%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:tolkat-na-shag:idiom",
@@ -1583,8 +1636,26 @@
       "related_forms": [],
       "theme": "activities",
       "sub_theme": "daily_life",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (НСВ)",
+        "present": [
+          "я тороплю́сь",
+          "ты торо́пишься",
+          "он/она торо́пится",
+          "мы торо́пимся",
+          "вы торо́питесь",
+          "они торо́пятся"
+        ],
+        "note": "Двигаться очень быстро, боясь опоздать куда-то."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%82%D0%BE%D1%80%D0%BE%D0%BF%D0%B8%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:tort:noun",
@@ -1604,11 +1675,16 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "торты",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "торты"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D0%BE%D1%80%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:toster:noun",
@@ -1757,10 +1833,15 @@
       "theme": "health",
       "sub_theme": "illness_symptoms",
       "grammar": {
-        "gender": "feminine",
-        "countability": "invariable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D0%BE%D1%88%D0%BD%D0%BE%D1%82%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:trava:noun",
@@ -1780,10 +1861,15 @@
       "theme": "nature",
       "sub_theme": "plants_trees",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D1%80%D0%B0%D0%B2%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:travma:noun",
@@ -1803,11 +1889,16 @@
       "theme": "health",
       "sub_theme": "conditions",
       "grammar": {
-        "gender": "feminine",
-        "plural": "травмы",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "травмы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D1%80%D0%B0%D0%B2%D0%BC%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:traditsionnyi:adjective",
@@ -1847,11 +1938,16 @@
       "theme": "society",
       "sub_theme": "culture",
       "grammar": {
-        "gender": "feminine",
-        "plural": "традиции",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "традиции"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:transport:noun",
@@ -2062,8 +2158,26 @@
       "related_forms": [],
       "theme": "sports",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я трениру́юсь",
+          "ты трениру́ешься",
+          "он/она трениру́ется",
+          "мы трениру́емся",
+          "вы трениру́етесь",
+          "они трениру́ются"
+        ],
+        "note": "Заниматься физической активностью, чтобы оставаться здоровым."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:trenirovka:noun",
@@ -2083,11 +2197,16 @@
       "theme": "health",
       "sub_theme": "fitness_hygiene",
       "grammar": {
-        "gender": "feminine",
-        "plural": "тренировки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "тренировки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:tretiy:number",
@@ -2387,11 +2506,16 @@
       "theme": "navigation",
       "sub_theme": "cardinal_directions",
       "grammar": {
-        "gender": "masculine",
-        "plural": "тротуары",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "тротуары"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D1%80%D0%BE%D1%82%D1%83%D0%B0%D1%80"
+        }
+      ]
     },
     {
       "id": "ru:troyanskiy-kon:idiom",
@@ -2569,11 +2693,16 @@
       "theme": "travel",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "туристы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "туристы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D1%83%D1%80%D0%B8%D1%81%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:turok:noun",
@@ -2593,11 +2722,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "masculine",
-        "plural": "турки",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "турки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D1%83%D1%80%D0%BE%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:turtsiya:noun",
@@ -2617,10 +2751,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:turchanka:noun",
@@ -2640,11 +2779,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "plural": "турчанки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "турчанки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%82%D1%83%D1%80%D1%87%D0%B0%D0%BD%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:tshchatelnaya-proverka:noun",
@@ -2804,8 +2948,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "physical_actions",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я тяну́",
+          "ты тя́нешь",
+          "он/она тя́нет",
+          "мы тя́нем",
+          "вы тя́нете",
+          "они тя́нут"
+        ],
+        "note": "Перемещать что-либо к себе."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%82%D1%8F%D0%BD%D1%83%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:tyanut-vremya:idiom",

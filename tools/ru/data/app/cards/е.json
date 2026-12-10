@@ -20,10 +20,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "masculine",
-        "countability": "uncountable"
+        "gender": "Мужской"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:eda:noun",
@@ -43,10 +48,15 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B5%D0%B4%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:ezhednevnyi:adjective",

@@ -146,11 +146,16 @@
       "theme": "business",
       "sub_theme": "commerce",
       "grammar": {
-        "gender": "feminine",
-        "plural": "гарантии",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "гарантии"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D0%B0%D1%80%D0%B0%D0%BD%D1%82%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:garderob:noun",
@@ -331,10 +336,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:germenevtika:noun",
@@ -461,11 +471,16 @@
       "theme": "travel",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "гиды",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "гиды"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D0%B8%D0%B4"
+        }
+      ]
     },
     {
       "id": "ru:gipoteza:noun",
@@ -509,11 +524,16 @@
       "theme": "leisure",
       "sub_theme": "sports",
       "grammar": {
-        "gender": "feminine",
-        "plural": "гитары",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "гитары"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:glavnaya-ulitsa:noun",
@@ -869,10 +889,15 @@
       "theme": "emotions",
       "sub_theme": "negative_feelings",
       "grammar": {
-        "gender": "masculine",
-        "countability": "uncountable"
+        "gender": "Мужской"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D0%BD%D0%B5%D0%B2"
+        }
+      ]
     },
     {
       "id": "ru:gnut-svoyu-liniyu:idiom",
@@ -1117,8 +1142,26 @@
       "related_forms": [],
       "theme": "society",
       "sub_theme": "culture",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я голосу́ю",
+          "ты голосу́ешь",
+          "он/она голосу́ет",
+          "мы голосу́ем",
+          "вы голосу́ете",
+          "они голосу́ют"
+        ],
+        "note": "Отдавать свой голос за кандидата на выборах."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%B3%D0%BE%D0%BB%D0%BE%D1%81%D0%BE%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:gonyat-chertey:idiom",
@@ -1462,11 +1505,16 @@
       "theme": "family",
       "sub_theme": "extended_family",
       "grammar": {
-        "gender": "masculine",
-        "plural": "гости",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "гости"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D0%BE%D1%81%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:gosudarstvo-vseobshchego-blagosostoyaniya:noun",
@@ -1626,11 +1674,16 @@
       "theme": "weather",
       "sub_theme": "precipitation_sky",
       "grammar": {
-        "gender": "masculine",
-        "plural": "градусы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "градусы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D1%80%D0%B0%D0%B4%D1%83%D1%81"
+        }
+      ]
     },
     {
       "id": "ru:grazhdanin:noun",
@@ -1650,11 +1703,16 @@
       "theme": "society",
       "sub_theme": "culture",
       "grammar": {
-        "gender": "masculine",
-        "plural": "граждане",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "граждане"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8%D0%BD"
+        }
+      ]
     },
     {
       "id": "ru:grazhdanskiy:adjective",
@@ -1764,11 +1822,16 @@
       "theme": "travel",
       "sub_theme": "transit_booking",
       "grammar": {
-        "gender": "feminine",
-        "plural": "границы",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "границы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:grafik:noun",
@@ -1788,11 +1851,16 @@
       "theme": "work",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "графики",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "графики"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:grafik-priyema:phrase",
@@ -1832,11 +1900,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "masculine",
-        "plural": "греки",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "греки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D1%80%D0%B5%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:gresti:verb",
@@ -1916,10 +1989,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%93%D1%80%D0%B5%D1%86%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:grechanka:noun",
@@ -1939,11 +2017,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "plural": "гречанки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "гречанки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D1%80%D0%B5%D1%87%D0%B0%D0%BD%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:grecheskiy:adjective",
@@ -1983,11 +2066,16 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "грибы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "грибы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D1%80%D0%B8%D0%B1"
+        }
+      ]
     },
     {
       "id": "ru:groza:noun",
@@ -2126,10 +2214,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%93%D1%80%D1%83%D0%B7%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:gruppa:noun",
@@ -2149,11 +2242,16 @@
       "theme": "education",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "группы",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "группы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:grustit:verb",
@@ -2235,10 +2333,15 @@
       "theme": "emotions",
       "sub_theme": "negative_feelings",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B3%D1%80%D1%83%D1%81%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:gryaznyi:adjective",

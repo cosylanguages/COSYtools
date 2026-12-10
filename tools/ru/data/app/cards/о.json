@@ -201,11 +201,16 @@
       "theme": "animals",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "обезьяны",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "обезьяны"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D0%B1%D0%B5%D0%B7%D1%8C%D1%8F%D0%BD%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:obespokoyennyi:adjective",
@@ -379,8 +384,19 @@
       "related_forms": [],
       "theme": "shopping",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (СВ)",
+        "present": [],
+        "note": "Отдать товар и получить другой."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD%D1%8F%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:obnazhat-problemy:idiom",
@@ -582,11 +598,16 @@
       "theme": "education",
       "sub_theme": "general",
       "grammar": {
-        "gender": "neuter",
-        "plural": "образования",
-        "countability": "countable"
+        "gender": "Средний",
+        "plural": "образования"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:obratitsya-za-pomoshchyu:phrase",
@@ -717,11 +738,16 @@
       "theme": "work",
       "sub_theme": "office_business",
       "grammar": {
-        "gender": "neuter",
-        "plural": "обсуждения",
-        "countability": "countable"
+        "gender": "Средний",
+        "plural": "обсуждения"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D0%B1%D1%81%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:obuv:noun",
@@ -1085,11 +1111,16 @@
       "theme": "work",
       "sub_theme": "general",
       "grammar": {
-        "gender": "plural",
-        "plural": "обязанностей",
-        "countability": "countable"
+        "gender": "Не имеет",
+        "plural": "обязанностей"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8"
+        }
+      ]
     },
     {
       "id": "ru:obyazyvat:verb",
@@ -1158,11 +1189,16 @@
       "theme": "animals",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "овцы",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "овцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D0%B2%D1%86%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:ogo:interjection",
@@ -1270,11 +1306,16 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "огурцы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "огурцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D0%B3%D1%83%D1%80%D0%B5%D1%86"
+        }
+      ]
     },
     {
       "id": "ru:odevatsya:verb",
@@ -1633,11 +1674,16 @@
       "theme": "objects",
       "sub_theme": "personal_items",
       "grammar": {
-        "gender": "neuter",
-        "plural": "ожерелья",
-        "countability": "countable"
+        "gender": "Средний",
+        "plural": "ожерелья"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D0%B6%D0%B5%D1%80%D0%B5%D0%BB%D1%8C%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:ozhidanie:noun",
@@ -1680,8 +1726,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "mental_cognition",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я ожида́ю",
+          "ты ожида́ешь",
+          "он/она ожида́ет",
+          "мы ожида́ем",
+          "вы ожида́ете",
+          "они ожида́ют"
+        ],
+        "note": "Думать, что что-то произойдет."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:ozhirenie:noun",
@@ -1753,10 +1817,15 @@
       "theme": "health",
       "sub_theme": "illness_symptoms",
       "grammar": {
-        "gender": "masculine",
-        "countability": "invariable"
+        "gender": "Мужской"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D0%B7%D0%BD%D0%BE%D0%B1"
+        }
+      ]
     },
     {
       "id": "ru:oi:interjection",
@@ -1844,8 +1913,19 @@
       "related_forms": [],
       "theme": "education",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (СВ)",
+        "present": [],
+        "note": "Закончить учёбу полностью."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D0%BA%D0%BE%D0%BD%D1%87%D0%B8%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:okraina:noun",
@@ -2073,8 +2153,26 @@
       "related_forms": [],
       "theme": "activities",
       "sub_theme": "daily_life",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я опа́здываю",
+          "ты опа́здываешь",
+          "он/она опа́здывает",
+          "мы опа́здываем",
+          "вы опа́здываете",
+          "они опа́здывают"
+        ],
+        "note": "Приходить позже назначенного срока на встречу."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D0%BF%D0%B0%D0%B7%D0%B4%D1%8B%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:opasnyi:adjective",
@@ -2115,8 +2213,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "mental_cognition",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я опи́сываю",
+          "ты опи́сываешь",
+          "он/она опи́сывает",
+          "мы опи́сываем",
+          "вы опи́сываете",
+          "они опи́сывают"
+        ],
+        "note": "Изображать словами особенности и свойства предмета."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D0%BF%D0%B8%D1%81%D1%8B%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:oplata-nalichnymi:phrase",
@@ -2220,11 +2336,16 @@
       "theme": "communication",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "опросы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "опросы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D0%BF%D1%80%D0%BE%D1%81"
+        }
+      ]
     },
     {
       "id": "ru:optimizm:noun",
@@ -2393,10 +2514,15 @@
       "theme": "work",
       "sub_theme": "professions_jobs",
       "grammar": {
-        "gender": "masculine",
-        "countability": "uncountable"
+        "gender": "Мужской"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D0%BF%D1%8B%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:opytnyi:adjective",
@@ -2475,8 +2601,26 @@
       "related_forms": [],
       "theme": "work",
       "sub_theme": "office_business",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я организу́ю",
+          "ты организу́ешь",
+          "он/она организу́ет",
+          "мы организу́ем",
+          "вы организу́ете",
+          "они организу́ют"
+        ],
+        "note": "Упорядочить или спланировать что-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:orekh:noun",
@@ -2496,11 +2640,16 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "орехи",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "орехи"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%80%D0%B5%D1%85"
+        }
+      ]
     },
     {
       "id": "ru:oriyentir:noun",
@@ -2520,11 +2669,16 @@
       "theme": "navigation",
       "sub_theme": "cardinal_directions",
       "grammar": {
-        "gender": "masculine",
-        "plural": "ориентиры",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "ориентиры"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B8%D1%80"
+        }
+      ]
     },
     {
       "id": "ru:orkestr:noun",
@@ -2620,11 +2774,16 @@
       "theme": "health",
       "sub_theme": "medical_care",
       "grammar": {
-        "gender": "masculine",
-        "plural": "осмотры",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "осмотры"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80"
+        }
+      ]
     },
     {
       "id": "ru:osmotr-pomeshcheniya:noun",
@@ -2707,8 +2866,26 @@
       "related_forms": [],
       "theme": "work",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я осно́вываю",
+          "ты осно́вываешь",
+          "он/она осно́вывает",
+          "мы осно́вываем",
+          "вы осно́вываете",
+          "они осно́вывают"
+        ],
+        "note": "Начинать или создавать что-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:osobennyi:adjective",
@@ -2907,8 +3084,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "physical_movement",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я остана́вливаюсь",
+          "ты остана́вливаешься",
+          "он/она остана́вливается",
+          "мы остана́вливаемся",
+          "вы остана́вливаетесь",
+          "они остана́вливаются"
+        ],
+        "note": "Прекращать своё движение на пути."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B2%D0%BB%D0%B8%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:ostanovitsya:verb",
@@ -2927,8 +3122,19 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "physical_movement",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (СВ)",
+        "present": [],
+        "note": "Завершить движение, встать на месте."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:ostanovka:noun",
@@ -2948,11 +3154,16 @@
       "theme": "travel",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "остановки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "остановки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:ostatsya-s-nosom:idiom",
@@ -3062,8 +3273,19 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (СВ)",
+        "present": [],
+        "note": "Воплотить план или мечту в жизнь."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:ot-a-do-ya:phrase",
@@ -3143,11 +3365,16 @@
       "theme": "education",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "отборы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "отборы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%82%D0%B1%D0%BE%D1%80"
+        }
+      ]
     },
     {
       "id": "ru:otvesti:verb",
@@ -3628,8 +3855,19 @@
       "related_forms": [],
       "theme": "communication",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (СВ)",
+        "present": [],
+        "note": "Твёрдо выразить нежелание принимать предложение."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:otkazyvatsya:verb",
@@ -3650,8 +3888,26 @@
       "related_forms": [],
       "theme": "communication",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я отка́зываюсь",
+          "ты отка́зываешься",
+          "он/она отка́зывается",
+          "мы отка́зываемся",
+          "вы отка́зываетесь",
+          "они отка́зываются"
+        ],
+        "note": "Выражать нежелание брать предложенный предмет или подарок."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BA%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:otkladyvat:verb",
@@ -3670,8 +3926,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я откла́дываю",
+          "ты откла́дываешь",
+          "он/она откла́дывает",
+          "мы откла́дываем",
+          "вы откла́дываете",
+          "они откла́дывают"
+        ],
+        "note": "Переносить что-либо на более позднее время."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BA%D0%BB%D0%B0%D0%B4%D1%8B%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:otkladyvat-v-dolgiy-yashchik:idiom",
@@ -3710,8 +3984,26 @@
       "related_forms": [],
       "theme": "communication",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я отклоня́ю",
+          "ты отклоня́ешь",
+          "он/она отклоня́ет",
+          "мы отклоня́ем",
+          "вы отклоня́ете",
+          "они отклоня́ют"
+        ],
+        "note": "Отказываться от предложения или просьбы."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BA%D0%BB%D0%BE%D0%BD%D1%8F%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:otkroite-knigu:phrase",
@@ -3835,11 +4127,16 @@
       "theme": "communication",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "открытки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "открытки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:otkrytyi:adjective",
@@ -4013,8 +4310,19 @@
       "related_forms": [],
       "theme": "work",
       "sub_theme": "office_business",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (СВ)",
+        "present": [],
+        "note": "Сказать, что событие не будет."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:otmenyat:verb",
@@ -4033,8 +4341,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я отменя́ю",
+          "ты отменя́ешь",
+          "он/она отменя́ет",
+          "мы отменя́ем",
+          "вы отменя́ете",
+          "они отменя́ют"
+        ],
+        "note": "Решать, что запланированное не состоится."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BC%D0%B5%D0%BD%D1%8F%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:otmechat:verb",
@@ -4053,8 +4379,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "social_interaction",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я отмеча́ю",
+          "ты отмеча́ешь",
+          "он/она отмеча́ет",
+          "мы отмеча́ем",
+          "вы отмеча́ете",
+          "они отмеча́ют"
+        ],
+        "note": "Праздновать что-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BC%D0%B5%D1%87%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:otnimat-khleb-u-drugikh:idiom",
@@ -4200,8 +4544,19 @@
       "related_forms": [],
       "theme": "navigation",
       "sub_theme": "cardinal_directions",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (СВ)",
+        "present": [],
+        "note": "Уйти немного в сторону."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BE%D0%B9%D1%82%D0%B8"
+        }
+      ]
     },
     {
       "id": "ru:otoplenie:noun",
@@ -4246,8 +4601,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "physical_actions",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я отпира́ю",
+          "ты отпира́ешь",
+          "он/она отпира́ет",
+          "мы отпира́ем",
+          "вы отпира́ете",
+          "они отпира́ют"
+        ],
+        "note": "Открывать запертую дверь ключом."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BF%D0%B8%D1%80%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:otpravit:verb",
@@ -4266,8 +4639,19 @@
       "related_forms": [],
       "theme": "technology",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (СВ)",
+        "present": [],
+        "note": "Дать письму или файлу уйти адресату."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:otpravitsya:verb",
@@ -4286,8 +4670,19 @@
       "related_forms": [],
       "theme": "travel",
       "sub_theme": "transit_booking",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (СВ)",
+        "present": [],
+        "note": "Начать путь куда-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:otpravleniye:noun",
@@ -4307,11 +4702,16 @@
       "theme": "travel",
       "sub_theme": "transit_booking",
       "grammar": {
-        "gender": "neuter",
-        "plural": "отправления",
-        "countability": "countable"
+        "gender": "Средний",
+        "plural": "отправления"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:otpravlyat:verb",
@@ -4371,11 +4771,16 @@
       "theme": "work",
       "sub_theme": "professions_jobs",
       "grammar": {
-        "gender": "masculine",
-        "plural": "отпуска",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "отпуска"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%82%D0%BF%D1%83%D1%81%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:otritsanie:noun",
@@ -4438,11 +4843,16 @@
       "theme": "weather",
       "sub_theme": "precipitation_sky",
       "grammar": {
-        "gender": "feminine",
-        "plural": "оттепели",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "оттепели"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%82%D1%82%D0%B5%D0%BF%D0%B5%D0%BB%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:otkhody:noun",
@@ -4540,11 +4950,16 @@
       "theme": "work",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "отчёты",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "отчёты"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%82%D1%87%D1%91%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:otchuzhdat:verb",
@@ -4607,11 +5022,16 @@
       "theme": "travel",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "офисы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "офисы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%84%D0%B8%D1%81"
+        }
+      ]
     },
     {
       "id": "ru:ofitsiant:noun",
@@ -4631,11 +5051,16 @@
       "theme": "work",
       "sub_theme": "professions_jobs",
       "grammar": {
-        "gender": "masculine",
-        "plural": "официанты",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "официанты"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BD%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:okh:interjection",
@@ -4675,10 +5100,15 @@
       "theme": "environment",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "countability": "invariable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:okhranyaemyy-kottedzhnyy-posyolok:noun",
@@ -4721,8 +5151,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "mental_cognition",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я оце́ниваю",
+          "ты оце́ниваешь",
+          "он/она оце́нивает",
+          "мы оце́ниваем",
+          "вы оце́ниваете",
+          "они оце́нивают"
+        ],
+        "note": "Судить о качестве или ценности чего-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:otsenka:noun",
@@ -4742,11 +5190,16 @@
       "theme": "education",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "оценки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "оценки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:ochen:adverb",
@@ -4806,10 +5259,15 @@
       "theme": "objects",
       "sub_theme": "personal_items",
       "grammar": {
-        "gender": "plural",
-        "countability": "pluralia_tantum"
+        "gender": "Не имеет"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BE%D1%87%D0%BA%D0%B8"
+        }
+      ]
     },
     {
       "id": "ru:oshibka:noun",

@@ -68,11 +68,16 @@
       "theme": "objects",
       "sub_theme": "personal_items",
       "grammar": {
-        "gender": "feminine",
-        "plural": "химчистки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "химчистки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%85%D0%B8%D0%BC%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:khleb:noun",
@@ -140,10 +145,15 @@
       "theme": "leisure",
       "sub_theme": "sports",
       "grammar": {
-        "gender": "neuter",
-        "countability": "invariable"
+        "gender": "Средний"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%85%D0%BE%D0%B1%D0%B1%D0%B8"
+        }
+      ]
     },
     {
       "id": "ru:khodit:verb",
@@ -301,11 +311,16 @@
       "theme": "housing",
       "sub_theme": "daily_life",
       "grammar": {
-        "gender": "masculine",
-        "plural": "хозяева",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "хозяева"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%85%D0%BE%D0%B7%D1%8F%D0%B8%D0%BD"
+        }
+      ]
     },
     {
       "id": "ru:kholm:noun",
@@ -612,8 +627,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (НСВ)",
+        "present": [
+          "я храню́",
+          "ты храни́шь",
+          "он/она храни́т",
+          "мы храни́м",
+          "вы храни́те",
+          "они храня́т"
+        ],
+        "note": "Сохранять что-либо в течение времени."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:khronicheskiy:adjective",
@@ -675,8 +708,26 @@
       "related_forms": [],
       "theme": "health",
       "sub_theme": "conditions",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я худе́ю",
+          "ты худе́ешь",
+          "он/она худе́ет",
+          "мы худе́ем",
+          "вы худе́ете",
+          "они худе́ют"
+        ],
+        "note": "Терять вес, становиться стройнее."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%85%D1%83%D0%B4%D0%B5%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:khudozhnik:noun",
@@ -696,11 +747,16 @@
       "theme": "work",
       "sub_theme": "professions_jobs",
       "grammar": {
-        "gender": "masculine",
-        "plural": "художники",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "художники"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:khuzhe:adverb",

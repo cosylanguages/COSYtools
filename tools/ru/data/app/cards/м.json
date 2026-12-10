@@ -365,11 +365,16 @@
       "theme": "travel",
       "sub_theme": "transit_booking",
       "grammar": {
-        "gender": "masculine",
-        "plural": "маршруты",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "маршруты"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:maska:noun",
@@ -505,11 +510,16 @@
       "theme": "objects",
       "sub_theme": "personal_items",
       "grammar": {
-        "gender": "feminine",
-        "plural": "мастерские",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "мастерские"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:matematika:noun",
@@ -829,10 +839,15 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "countability": "uncountable"
+        "gender": "Мужской"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D1%91%D0%B4"
+        }
+      ]
     },
     {
       "id": "ru:medved:noun",
@@ -1052,10 +1067,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%9C%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:meksikanets:noun",
@@ -1075,11 +1095,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "masculine",
-        "plural": "мексиканцы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "мексиканцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%B0%D0%BD%D0%B5%D1%86"
+        }
+      ]
     },
     {
       "id": "ru:meksikanka:noun",
@@ -1099,11 +1124,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "plural": "мексиканки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "мексиканки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%B0%D0%BD%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:meksikanskiy:adjective",
@@ -1191,11 +1221,16 @@
       "theme": "work",
       "sub_theme": "professions_jobs",
       "grammar": {
-        "gender": "masculine",
-        "plural": "менеджеры",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "менеджеры"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80"
+        }
+      ]
     },
     {
       "id": "ru:mentalnoe-zdorove:noun",
@@ -1260,10 +1295,15 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "neuter",
-        "countability": "invariable"
+        "gender": "Средний"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%B5%D0%BD%D1%8E"
+        }
+      ]
     },
     {
       "id": "ru:menyat:verb",
@@ -1340,8 +1380,26 @@
       "related_forms": [],
       "theme": "clothing",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (НСВ)",
+        "present": [
+          "я ме́рю",
+          "ты ме́ришь",
+          "он/она ме́рит",
+          "мы ме́рим",
+          "вы ме́рите",
+          "они ме́рят"
+        ],
+        "note": "Определять размер одежды или обуви."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%BC%D0%B5%D1%80%D0%B8%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:mestnaya-kukhnya:noun",
@@ -1435,11 +1493,16 @@
       "theme": "time",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "месяцы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "месяцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%B5%D1%81%D1%8F%D1%86"
+        }
+      ]
     },
     {
       "id": "ru:metallicheskii-material:noun",
@@ -1626,11 +1689,16 @@
       "theme": "work",
       "sub_theme": "professions_jobs",
       "grammar": {
-        "gender": "masculine",
-        "plural": "механики",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "механики"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:mekhanicheskaya-nepoladka:noun",
@@ -1674,11 +1742,16 @@
       "theme": "emotions",
       "sub_theme": "positive_feelings",
       "grammar": {
-        "gender": "feminine",
-        "plural": "мечты",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "мечты"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%B5%D1%87%D1%82%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:mechtatelnost:noun",
@@ -1978,11 +2051,16 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "миски",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "миски"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%B8%D1%81%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:missiya:noun",
@@ -2026,11 +2104,16 @@
       "theme": "family",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "младенцы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "младенцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD%D0%B5%D1%86"
+        }
+      ]
     },
     {
       "id": "ru:mneniye:noun",
@@ -2450,11 +2533,16 @@
       "theme": "weather",
       "sub_theme": "precipitation_sky",
       "grammar": {
-        "gender": "feminine",
-        "plural": "молнии",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "молнии"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%BE%D0%BB%D0%BD%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:molodoi:adjective",
@@ -2524,11 +2612,16 @@
       "theme": "time",
       "sub_theme": "time_periods",
       "grammar": {
-        "gender": "masculine",
-        "plural": "моменты",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "моменты"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%BE%D0%BC%D0%B5%D0%BD%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:moneta:noun",
@@ -2548,11 +2641,16 @@
       "theme": "shopping",
       "sub_theme": "money_currency",
       "grammar": {
-        "gender": "feminine",
-        "plural": "монеты",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "монеты"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%BE%D0%BD%D0%B5%D1%82%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:monitor-kompyutera:noun",
@@ -2703,10 +2801,15 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%BE%D1%80%D0%BA%D0%BE%D0%B2%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:morozhenoe:noun",
@@ -2726,10 +2829,15 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "neuter",
-        "countability": "uncountable"
+        "gender": "Средний"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%BE%D1%80%D0%BE%D0%B6%D0%B5%D0%BD%D0%BE%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:moroz:noun",
@@ -2749,11 +2857,16 @@
       "theme": "weather",
       "sub_theme": "precipitation_sky",
       "grammar": {
-        "gender": "masculine",
-        "plural": "морозы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "морозы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%BE%D1%80%D0%BE%D0%B7"
+        }
+      ]
     },
     {
       "id": "ru:moroz-po-kozhe:idiom",
@@ -2817,11 +2930,16 @@
       "theme": "food",
       "sub_theme": "drinks",
       "grammar": {
-        "gender": "masculine",
-        "plural": "морсы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "морсы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D0%BE%D1%80%D1%81"
+        }
+      ]
     },
     {
       "id": "ru:most:noun",
@@ -3154,10 +3272,15 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%BC%D1%83%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:musornoe-vedro:noun",

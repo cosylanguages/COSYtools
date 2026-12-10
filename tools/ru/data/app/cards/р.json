@@ -129,11 +129,16 @@
       "theme": "work",
       "sub_theme": "professions_jobs",
       "grammar": {
-        "gender": "masculine",
-        "plural": "рабочие",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "рабочие"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9"
+        }
+      ]
     },
     {
       "id": "ru:ravenstvo:noun",
@@ -216,10 +221,15 @@
       "theme": "emotions",
       "sub_theme": "positive_feelings",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:raz-i-navsegda:phrase",
@@ -422,8 +432,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я развива́ю",
+          "ты развива́ешь",
+          "он/она развива́ет",
+          "мы развива́ем",
+          "вы развива́ете",
+          "они развива́ют"
+        ],
+        "note": "Способствовать росту или переходу к чему-то более сложному."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:razvod:noun",
@@ -488,8 +516,26 @@
       "related_forms": [],
       "theme": "family",
       "sub_theme": "relationships",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "2-е спряжение (НСВ)",
+        "present": [
+          "я развожу́сь",
+          "ты разво́дишься",
+          "он/она разво́дится",
+          "мы разво́димся",
+          "вы разво́дитесь",
+          "они разво́дятся"
+        ],
+        "note": "Официально расторгать брак с супругой."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%80%D0%B0%D0%B7%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:razvyazat-ruki:idiom",
@@ -607,11 +653,16 @@
       "theme": "shopping",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "размеры",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "размеры"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80"
+        }
+      ]
     },
     {
       "id": "ru:razmer-veshchi:noun",
@@ -771,8 +822,26 @@
       "related_forms": [],
       "theme": "communication",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я разреша́ю",
+          "ты разреша́ешь",
+          "он/она разреша́ет",
+          "мы разреша́ем",
+          "вы разреша́ете",
+          "они разреша́ют"
+        ],
+        "note": "Давать позволение на что-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:razrushat:verb",
@@ -909,11 +978,16 @@
       "theme": "geography",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "районы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "районы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B0%D0%B9%D0%BE%D0%BD"
+        }
+      ]
     },
     {
       "id": "ru:rakovina:noun",
@@ -1099,11 +1173,16 @@
       "theme": "activities",
       "sub_theme": "daily_life",
       "grammar": {
-        "gender": "neuter",
-        "plural": "расписания",
-        "countability": "countable"
+        "gender": "Средний",
+        "plural": "расписания"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:rasporyadok:noun",
@@ -1123,11 +1202,16 @@
       "theme": "activities",
       "sub_theme": "daily_life",
       "grammar": {
-        "gender": "masculine",
-        "plural": "распорядки",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "распорядки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA"
+        }
+      ]
     },
     {
       "id": "ru:rasprodazha:noun",
@@ -1147,11 +1231,16 @@
       "theme": "shopping",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "распродажи",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "распродажи"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:rasprostranyat:verb",
@@ -1309,8 +1398,26 @@
       "related_forms": [],
       "theme": "activities",
       "sub_theme": "daily_life",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я расслабля́юсь",
+          "ты расслабля́ешься",
+          "он/она расслабля́ется",
+          "мы расслабля́емся",
+          "вы расслабля́етесь",
+          "они расслабля́ются"
+        ],
+        "note": "Снимать физическое и психическое напряжение после работы."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%80%D0%B0%D1%81%D1%81%D0%BB%D0%B0%D0%B1%D0%BB%D1%8F%D1%82%D1%8C%D1%81%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:rassmatrivat:verb",
@@ -1329,8 +1436,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "mental_cognition",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я рассма́триваю",
+          "ты рассма́триваешь",
+          "он/она рассма́тривает",
+          "мы рассма́триваем",
+          "вы рассма́триваете",
+          "они рассма́тривают"
+        ],
+        "note": "Внимательно обдумывать что-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%80%D0%B0%D1%81%D1%81%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:rasstoyaniye:noun",
@@ -1350,11 +1475,16 @@
       "theme": "navigation",
       "sub_theme": "cardinal_directions",
       "grammar": {
-        "gender": "neuter",
-        "plural": "расстояния",
-        "countability": "countable"
+        "gender": "Средний",
+        "plural": "расстояния"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B0%D1%81%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:rasstroystvo:noun",
@@ -1398,11 +1528,16 @@
       "theme": "nature",
       "sub_theme": "plants_trees",
       "grammar": {
-        "gender": "neuter",
-        "plural": "растения",
-        "countability": "countable"
+        "gender": "Средний",
+        "plural": "растения"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B0%D1%81%D1%82%D0%B5%D0%BD%D0%B8%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:rasti:verb",
@@ -1504,8 +1639,26 @@
       "related_forms": [],
       "theme": "money",
       "sub_theme": "finance",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я растра́чиваю",
+          "ты растра́чиваешь",
+          "он/она растра́чивает",
+          "мы растра́чиваем",
+          "вы растра́чиваете",
+          "они растра́чивают"
+        ],
+        "note": "Напрасно тратить деньги или время."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%80%D0%B0%D1%81%D1%82%D1%80%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:raskhlebyvat-kashu:idiom",
@@ -1545,11 +1698,16 @@
       "theme": "money",
       "sub_theme": "finance",
       "grammar": {
-        "gender": "plural",
-        "plural": "расходов",
-        "countability": "countable"
+        "gender": "Не имеет",
+        "plural": "расходов"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D1%8B"
+        }
+      ]
     },
     {
       "id": "ru:rastsvesti:verb",
@@ -1739,10 +1897,15 @@
       "theme": "emotions",
       "sub_theme": "negative_feelings",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:registr:noun",
@@ -1786,11 +1949,16 @@
       "theme": "travel",
       "sub_theme": "general",
       "grammar": {
-        "gender": "feminine",
-        "plural": "регистрации",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "регистрации"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:regulyarnyi:adjective",
@@ -1894,11 +2062,16 @@
       "theme": "society",
       "sub_theme": "culture",
       "grammar": {
-        "gender": "masculine",
-        "plural": "режиссёры",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "режиссёры"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B5%D0%B6%D0%B8%D1%81%D1%81%D1%91%D1%80"
+        }
+      ]
     },
     {
       "id": "ru:rezat:verb",
@@ -1976,10 +2149,15 @@
       "theme": "work",
       "sub_theme": "office_business",
       "grammar": {
-        "gender": "neuter",
-        "countability": "invariable"
+        "gender": "Средний"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:reis:noun",
@@ -1999,11 +2177,16 @@
       "theme": "travel",
       "sub_theme": "transit_booking",
       "grammar": {
-        "gender": "masculine",
-        "plural": "рейсы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "рейсы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B5%D0%B9%D1%81"
+        }
+      ]
     },
     {
       "id": "ru:reifikatsiya:noun",
@@ -2123,8 +2306,26 @@
       "related_forms": [],
       "theme": "communication",
       "sub_theme": "social_expressions",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я рекоменду́ю",
+          "ты рекоменду́ешь",
+          "он/она рекоменду́ет",
+          "мы рекоменду́ем",
+          "вы рекоменду́ете",
+          "они рекоменду́ют"
+        ],
+        "note": "Предлагать образ действий как хороший или подходящий."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D1%80%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:rekruter:noun",
@@ -2191,11 +2392,16 @@
       "theme": "clothing",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "ремни",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "ремни"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:remeslo:noun",
@@ -2448,11 +2654,16 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "рецепты",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "рецепты"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:retsessiya:noun",
@@ -2534,11 +2745,16 @@
       "theme": "communication",
       "sub_theme": "general",
       "grammar": {
-        "gender": "neuter",
-        "plural": "решения",
-        "countability": "countable"
+        "gender": "Средний",
+        "plural": "решения"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5"
+        }
+      ]
     },
     {
       "id": "ru:reshitelnost:noun",
@@ -2726,11 +2942,16 @@
       "theme": "family",
       "sub_theme": "immediate_family",
       "grammar": {
-        "gender": "masculine",
-        "plural": "родители",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "родители"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:rozovyi:adjective",
@@ -2770,11 +2991,16 @@
       "theme": "society",
       "sub_theme": "culture",
       "grammar": {
-        "gender": "masculine",
-        "plural": "романы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "романы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D0%BE%D0%BC%D0%B0%D0%BD"
+        }
+      ]
     },
     {
       "id": "ru:rossiya:noun",
@@ -2794,10 +3020,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:rost:noun",
@@ -3027,11 +3258,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "plural": "русские",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "русские"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:russkii:adjective",
@@ -3071,11 +3307,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "masculine",
-        "plural": "русские",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "русские"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9"
+        }
+      ]
     },
     {
       "id": "ru:ruchka:noun",

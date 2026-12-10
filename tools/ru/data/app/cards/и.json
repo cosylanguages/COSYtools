@@ -307,11 +307,16 @@
       "theme": "general",
       "sub_theme": "common_things",
       "grammar": {
-        "gender": "feminine",
-        "plural": "идеи",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "идеи"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D0%B4%D0%B5%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:idite-pryamo:phrase",
@@ -1061,8 +1066,26 @@
       "related_forms": [],
       "theme": "money",
       "sub_theme": "finance",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я инвести́рую",
+          "ты инвести́руешь",
+          "он/она инвести́рует",
+          "мы инвести́руем",
+          "вы инвести́руете",
+          "они инвести́руют"
+        ],
+        "note": "Вкладывать деньги во что-либо в ожидании будущей прибыли."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:investitsiya:noun",
@@ -1106,11 +1129,16 @@
       "theme": "food",
       "sub_theme": "general",
       "grammar": {
-        "gender": "masculine",
-        "plural": "ингредиенты",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "ингредиенты"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D0%BD%D0%B3%D1%80%D0%B5%D0%B4%D0%B8%D0%B5%D0%BD%D1%82"
+        }
+      ]
     },
     {
       "id": "ru:indianka:noun",
@@ -1130,11 +1158,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "plural": "индианки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "индианки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D0%BD%D0%B4%D0%B8%D0%B0%D0%BD%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:indiets:noun",
@@ -1154,11 +1187,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "masculine",
-        "plural": "индийцы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "индийцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D0%BD%D0%B4%D0%B8%D0%B5%D1%86"
+        }
+      ]
     },
     {
       "id": "ru:indiya:noun",
@@ -1381,11 +1419,16 @@
       "theme": "emotions",
       "sub_theme": "positive_feelings",
       "grammar": {
-        "gender": "masculine",
-        "plural": "интересы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "интересы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81"
+        }
+      ]
     },
     {
       "id": "ru:interesnyi:adjective",
@@ -1564,11 +1607,16 @@
       "theme": "general",
       "sub_theme": "common_things",
       "grammar": {
-        "gender": "feminine",
-        "plural": "информации",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "информации"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:infrastruktura:noun",
@@ -1612,11 +1660,16 @@
       "theme": "money",
       "sub_theme": "banking",
       "grammar": {
-        "gender": "feminine",
-        "plural": "ипотеки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "ипотеки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:irlandets:noun",
@@ -1636,11 +1689,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "masculine",
-        "plural": "ирландцы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "ирландцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B5%D1%86"
+        }
+      ]
     },
     {
       "id": "ru:irlandiya:noun",
@@ -1660,10 +1718,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:irlandka:noun",
@@ -1683,11 +1746,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "plural": "ирландки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "ирландки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:irlandskiy:adjective",
@@ -1895,11 +1963,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "masculine",
-        "plural": "испанцы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "испанцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D1%81%D0%BF%D0%B0%D0%BD%D0%B5%D1%86"
+        }
+      ]
     },
     {
       "id": "ru:ispaniya:noun",
@@ -1919,10 +1992,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:ispanka:noun",
@@ -1942,11 +2020,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "plural": "испанки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "испанки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D1%81%D0%BF%D0%B0%D0%BD%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:ispanskiy:adjective",
@@ -2073,8 +2156,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я испо́льзую",
+          "ты испо́льзуешь",
+          "он/она испо́льзует",
+          "мы испо́льзуем",
+          "вы испо́льзуете",
+          "они испо́льзуют"
+        ],
+        "note": "Пользоваться чем-либо."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:ispravit:verb",
@@ -2291,8 +2392,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "1-е спряжение (НСВ)",
+        "present": [
+          "я исчеза́ю",
+          "ты исчеза́ешь",
+          "он/она исчеза́ет",
+          "мы исчеза́ем",
+          "вы исчеза́ете",
+          "они исчеза́ют"
+        ],
+        "note": "Переставать быть видимым для глаз человека."
+      },
+      "tools": [
+        {
+          "label": "Открыть спряжение",
+          "practiceLabel": "Тренировать спряжение",
+          "href": "spryazhenie/?verb=%D0%B8%D1%81%D1%87%D0%B5%D0%B7%D0%B0%D1%82%D1%8C"
+        }
+      ]
     },
     {
       "id": "ru:italiya:noun",
@@ -2312,10 +2431,15 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "countability": "uncountable"
+        "gender": "Женский"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F"
+        }
+      ]
     },
     {
       "id": "ru:italyanets:noun",
@@ -2335,11 +2459,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "masculine",
-        "plural": "итальянцы",
-        "countability": "countable"
+        "gender": "Мужской",
+        "plural": "итальянцы"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D1%82%D0%B0%D0%BB%D1%8C%D1%8F%D0%BD%D0%B5%D1%86"
+        }
+      ]
     },
     {
       "id": "ru:italyanka:noun",
@@ -2359,11 +2488,16 @@
       "theme": "geography",
       "sub_theme": "nationalities_languages",
       "grammar": {
-        "gender": "feminine",
-        "plural": "итальянки",
-        "countability": "countable"
+        "gender": "Женский",
+        "plural": "итальянки"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Открыть род",
+          "practiceLabel": "Тренировать род",
+          "href": "sklonenie/?noun=%D0%B8%D1%82%D0%B0%D0%BB%D1%8C%D1%8F%D0%BD%D0%BA%D0%B0"
+        }
+      ]
     },
     {
       "id": "ru:italyanskiy:adjective",
