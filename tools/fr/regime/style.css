@@ -1020,3 +1020,86 @@ button.suggestion-item:last-child { border-bottom: none; }
     outline-offset: -3px;
     background: var(--sage-mist, #dcfce7);
 }
+
+/* Class-based hiding used by the regime views and feedback boxes. */
+.hidden { display: none; }
+
+/* Practice card: keep generated questions inside the same visual card as the launcher. */
+#srs-practice-card {
+    background: var(--cream-card);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 1.8rem;
+    box-shadow: var(--shadow-soft);
+    margin-bottom: 1.25rem;
+}
+
+#srs-practice-card .question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+#srs-practice-card .meta-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+#srs-practice-card .choice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 0.75rem;
+    margin: 1rem 0;
+}
+
+#srs-practice-card .mc-prompt h3,
+#srs-practice-card .blank-prompt h3 {
+    font-size: 1.7rem;
+    color: var(--sage-dark);
+    margin: 0.35rem 0;
+}
+
+#srs-practice-card .prompt-badge {
+    display: inline-block;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    background: var(--sage-light);
+    color: var(--sage-dark);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+#srs-practice-card .sentence-box,
+#srs-practice-card .mistake-line {
+    background: var(--cream);
+    border: 1px dashed var(--border-color);
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    margin: 0.75rem 0;
+}
+
+#srs-practice-card .inline-feedback-card {
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+    margin: 0.75rem 0;
+    border: 1px solid var(--border-color);
+}
+
+#srs-practice-card .feedback-correct {
+    background: var(--green-light);
+    color: var(--sage-dark);
+}
+
+#srs-practice-card .feedback-wrong {
+    background: var(--rose-light);
+    color: var(--cosy-ink-rose);
+}
+
+#srs-practice-card .session-summary-box {
+    text-align: center;
+}

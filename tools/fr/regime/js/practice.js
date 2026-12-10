@@ -11,6 +11,7 @@ class PracticeManager extends PracticeEngine {
             engine: engine,
             srsStore: srsStore,
             containerId: 'practice-card-content',
+            practiceModes: ['mc', 'blank', 'type', 'spot_mistake'],
             sessionLength: 10,
             onSessionComplete: () => this.renderSessionSummary()
         });

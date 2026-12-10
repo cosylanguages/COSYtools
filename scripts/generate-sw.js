@@ -19,6 +19,23 @@ const BEGIN = '// BEGIN GENERATED PRECACHE (scripts/generate-sw.js)';
 const END = '// END GENERATED PRECACHE';
 
 const ROOT_FILES = ['./', './index.html', './offline.html', './404.html', './catalog.json', './manifest.json', './shared/js/daily-manifest.json'];
+
+/** Language app shells are precached so an installed language opens offline. */
+function languageAppFiles() {
+  const toolsRoot = path.join(ROOT, 'tools');
+  const urls = [];
+  for (const entry of fs.readdirSync(toolsRoot, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const langRoot = path.join(toolsRoot, entry.name);
+    if (!fs.existsSync(path.join(langRoot, 'index.html'))) continue;
+    urls.push(`./tools/${entry.name}/index.html`);
+    if (fs.existsSync(path.join(langRoot, 'manifest.json'))) urls.push(`./tools/${entry.name}/manifest.json`);
+    for (const icon of ['icons/icon-192.png', 'icons/apple-touch-icon.png']) {
+      if (fs.existsSync(path.join(langRoot, icon))) urls.push(`./tools/${entry.name}/${icon}`);
+    }
+  }
+  return urls.sort();
+}
 const SHELL_DIRS = [
   { dir: 'shared/css', ext: /\.css$/ },
   { dir: 'shared/js', ext: /\.js$/ },
@@ -31,7 +48,7 @@ const SHELL_DIRS = [
 ];
 
 function collect() {
-  const urls = [...ROOT_FILES];
+  const urls = [...ROOT_FILES, ...languageAppFiles()];
   for (const { dir, ext } of SHELL_DIRS) {
     const full = path.join(ROOT, dir);
     if (!fs.existsSync(full)) continue;

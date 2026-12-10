@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="cv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSY Чӑвашла — Сӑмахсар тата грамматика</title>
+    <meta name="description" content="Чӑвашла: Сӑмахсар тата грамматика.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/cv/index.html">
+    <meta property="og:title" content="COSY Чӑвашла — Сӑмахсар тата грамматика">
+    <meta property="og:description" content="Чӑвашла: Сӑмахсар тата грамматика.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/cv/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="cv_RU">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="COSY Чӑвашла — Сӑмахсар тата грамматика">
+    <meta name="twitter:description" content="Чӑвашла: Сӑмахсар тата грамматика.">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+
+    <script src="../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link rel="stylesheet" href="../../shared/css/components.css">
+    <link rel="stylesheet" href="../../shared/css/language-app.css">
+    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
+    <script src="../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional" data-language-app="cv">
+    <!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="en"></div>
+<!-- /Shared Ecosystem Strip -->
+
+    <header class="la-header">
+        <div class="la-header-inner">
+            <a class="la-brand" href="./">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
+                <span class="la-brand-text">
+                    <strong>COSY Чӑвашла</strong>
+                    <small>Чӑвашла · Сӑмахсар тата грамматика</small>
+                </span>
+            </a>
+            <nav class="la-header-actions" aria-label="App-Aktionen">
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>Программӑна вырнаҫтар</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang=cv">Пур хатӗрсем</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="la-main">
+        <section class="la-hero" aria-labelledby="la-hero-title">
+            <p class="la-kicker">Сӑмахсар · Грамматика · Хӑнӑхтарӑвӗ</p>
+            <h1 id="la-hero-title">Сӑмах ҫырӑр.<br>Тулли карточкӑна курӑр.</h1>
+            <p class="la-lede">Сӑмах, форми е пуҫламӑш шырар. Карточка пӗлтерӗшне, тӗслӗхсене тата кирлӗ грамматика хатӗрӗсене пӗрлештерет.</p>
+
+            <div class="la-search-wrap">
+                <label class="la-sr-only" for="la-search">Сӑмах шыравӗ</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ҫурт, ҫуртсем, пулатӑп …" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">Сӑмахсар тиевлӗнет …</p>
+            </div>
+
+            <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
+
+            <div class="la-shortcuts" aria-label="Schnellzugriff">
+                <span class="la-shortcut-label">Хӑвӑрт:</span>
+                <button type="button" class="la-chip" data-la-query="ҫурт">ҫурт</button>
+                <button type="button" class="la-chip" data-la-query="пулни">пулни</button>
+                <button type="button" class="la-chip" data-la-query="пулатӑп">пулатӑп</button>
+                <button type="button" class="la-chip" data-la-query="ҫуртсем">ҫуртсем</button>
+            </div>
+
+            <div class="la-recent" id="la-recent-wrap" hidden>
+                <p class="la-shortcut-label">Юлашкинчен пӑхнисем</p>
+                <ul class="la-results" id="la-recent"></ul>
+            </div>
+        </section>
+
+        <section id="la-card" class="la-card" hidden tabindex="-1" aria-labelledby="la-card-word">
+            <div class="la-card-head">
+                <div>
+                    <p class="la-card-kicker" id="la-card-kicker"></p>
+                    <h2 class="la-card-word" id="la-card-word"></h2>
+                    <p class="la-card-meta" id="la-card-meta"></p>
+                </div>
+                <button type="button" class="la-save" id="la-save" aria-pressed="false" aria-label="Wort merken">☆</button>
+            </div>
+            <p class="la-transcription" id="la-transcription"></p>
+            <div class="la-card-body">
+                <section class="la-card-section" aria-labelledby="la-definitions-title">
+                    <h3 id="la-definitions-title">Пӗлтерӗш</h3>
+                    <div id="la-definitions"></div>
+                </section>
+                <section class="la-card-section" aria-labelledby="la-examples-title">
+                    <h3 id="la-examples-title">Тӗслӗхсем</h3>
+                    <div id="la-examples"></div>
+                </section>
+                <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
+                    <h3 id="la-grammar-title">Грамматика</h3>
+                    <div id="la-grammar"></div>
+                </section>
+                <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
+                    <h3 id="la-related-title">Ҫыхӑннӑ</h3>
+                    <div id="la-related"></div>
+                </section>
+            </div>
+            <div class="la-card-actions" id="la-card-actions"></div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-tools-title">
+            <div class="la-section-head">
+                <div>
+                    <p class="la-kicker">Хатӗрсем</p>
+                    <h2 id="la-tools-title">Чӑваш грамматики</h2>
+                </div>
+                <a class="la-text-link" href="../../index.html?lang=cv">Пур хатӗрсене курӑр →</a>
+            </div>
+            <div class="la-tool-grid">
+                <a class="la-tool" href="cases/">
+                    <span class="la-tool-kicker">Падежсем</span>
+                    <h3>Чӑваш ятсен падежĕсем</h3>
+                    <p>Чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем.</p>
+                    <span class="la-tool-cta">Хатӗрленет · Уҫ →</span>
+                </a>
+                <a class="la-tool" href="conjugeur/">
+                    <span class="la-tool-kicker">Глагол формисем</span>
+                    <h3>Чӑваш глаголĕсен сăпăрланăвĕ</h3>
+                    <p>Чӑваш глаголĕсен сăпăрлану таблицисем тата вăхăт хушăмĕсем.</p>
+                    <span class="la-tool-cta">Хатӗрленет · Уҫ →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-practice-title">
+            <div class="la-practice-card">
+                <div>
+                    <p class="la-kicker">Хӑнӑхтарӑвӗ</p>
+                    <h2 id="la-practice-title">Пилек минут чӑвашла</h2>
+                    <p>Карточкӑна уҫӑр та курнӑ формӑсемпе ӗҫлӗр. Тулли хӑнӑхтарусем хатӗрсенче юлаҫҫӗ.</p>
+                </div>
+                <div class="la-practice-actions">
+                    <a class="la-btn la-btn-primary" href="conjugeur/">Глагол формисене хӑнӑхтар</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">Хӑнӑхтарӑвӗ уйӗ</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="la-section la-meta" aria-label="Datenstand">
+            <p>654 ҫыру · Ҫӗнетнӗ 2026-12-09 · Ҫӑлкуҫ: COSYdata 63844f66</p>
+        </section>
+    </main>
+
+    <!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
+    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+  </div>
+</footer>
+
+    <script type="application/json" id="la-ui">{"tagline":"Сӑмахсар тата грамматика","kicker":"Сӑмахсар · Грамматика · Хӑнӑхтарӑвӗ","heroTitle":"Сӑмах ҫырӑр.\u003cbr>Тулли карточкӑна курӑр.","heroLede":"Сӑмах, форми е пуҫламӑш шырар. Карточка пӗлтерӗшне, тӗслӗхсене тата кирлӗ грамматика хатӗрӗсене пӗрлештерет.","searchLabel":"Сӑмах шыравӗ","searchPlaceholder":"ҫурт, ҫуртсем, пулатӑп …","loading":"Сӑмахсар тиевлӗнет …","quick":"Хӑвӑрт:","quickWords":["ҫурт","пулни","пулатӑп","ҫуртсем"],"recent":"Юлашкинчен пӑхнисем","meaning":"Пӗлтерӗш","examples":"Тӗслӗхсем","grammar":"Грамматика","related":"Ҫыхӑннӑ","synonyms":"Синонимсем","antonyms":"Антонимсем","relatedForms":"Формӑсем","noExample":"Тӗслӗх халлӗ те ҫук.","toolsKicker":"Хатӗрсем","toolsTitle":"Чӑваш грамматики","allTools":"Пур хатӗрсене курӑр →","practiceKicker":"Хӑнӑхтарӑвӗ","practiceTitle":"Пилек минут чӑвашла","practiceBody":"Карточкӑна уҫӑр та курнӑ формӑсемпе ӗҫлӗр. Тулли хӑнӑхтарусем хатӗрсенче юлаҫҫӗ.","practiceCta":"Глагол формисене хӑнӑхтар","practiceAll":"Хӑнӑхтарӑвӗ уйӗ","install":"Программӑна вырнаҫтар","allToolsShort":"Пур хатӗрсем","meta":"{count} ҫыру · Ҫӗнетнӗ {date} · Ҫӑлкуҫ: COSYdata {commit}","status":{"ready":"{count} ҫыру хатӗр.","noResults":"«{query}» валли ҫыру тупӑнмарӗ.","hits":"{count} результата. Суйлама стрелкасем, уҫма Enter.","loadingCard":"Карточка тиевлӗнет …","loadError":"Карточкӑна тиеме май ҫук. Кайран тӑрӑх кӑтартӑр.","offline":"Ҫыхӑну ҫук — упранӑ карточкӑсем пур."},"save":"Сӑмах упра","unsave":"Упранӑ сӑмаха кӑлар","practiceCard":"Ку карточкӑпа хӑнӑхтар","openConjugation":"Глагол формисене уҫ","practiceConjugation":"Глагол формисене хӑнӑхтар","openGender":"Грамматика родне уҫ","practiceGender":"Грамматика родне хӑнӑхтар","openPrepositions":"Предлогсене уҫ","practicePrepositions":"Предлогсене хӑнӑхтар","present":"Хальхи вӑхӑт","open":"Уҫ →","formLabels":{"noun":"Ят","verb":"Глагол","adjective":"Паллӑ ят","adverb":"Наречи","number":"Хисеп","pronoun":"Местоимени","preposition":"Предлог","conjunction":"Союз","interjection":"Ырӑ сӑмах","phrase":"Фраза","idiom":"Идиома","article":"Артикль"},"grammarLabels":{"article":"Артикль","gender":"Род","plural":"Нумайлӑх","countability":"Шутлану","group":"Ушкӑн","preposition":"Предлог","case":"Падеж","pattern":"Схема"},"toolTypes":{"conjugation":"Глагол формисем","gender":"Род","gender-case":"Род тата падежсем","case":"Падежсем","nouns":"Ятсем","prepositions":"Предлогсем","syntax":"Синтаксис","speaking":"Калаҫу"},"statusLabels":{"stable":"Тӗреклӗ","beta":"Бета","stub":"Хатӗрленет"},"manifestShortcuts":[{"name":"Сӑмах шыравӗ","short_name":"Шырав","url":"./index.html"},{"name":"Глагол формисем","short_name":"Глаголсем","url":"./conjugeur/"},{"name":"Хӑнӑхтарӑвӗ уйӗ","short_name":"Хӑнӑхтарӑвӗ","url":"../../practice/index.html"}],"footer":"Language reference tools across 14 languages. 100% client-side &amp; private.","footerSub":"Open language reference tools.","themeToggle":"Switch theme","countabilityLabels":{"countable":"Шутланакан","uncountable":"Шутланмакан","pluralia_tantum":"Pluralia tantum","invariable":"Улшӑнман","false_plural":"Йӑнӑш нумайлӑх"}}</script>
+    <script src="../../shared/js/shell.js" defer></script>
+    <script src="../../shared/js/language-app.js" defer></script>
+</body>
+</html>

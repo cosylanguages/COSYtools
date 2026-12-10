@@ -195,9 +195,15 @@ class EnglishVerbPrepEngine {
             if (this.activeFilter === 'phrasal') {
                 this.filteredKeys = this.verbKeys.filter(k => this.verbDb[k].is_phrasal);
             } else if (this.activeFilter === 'prep') {
-                this.filteredKeys = this.verbKeys.filter(k => !this.verbDb[k].is_phrasal);
+                this.filteredKeys = this.verbKeys.filter(k => {
+                    const preps = (this.verbDb[k].prepositions || []).filter(p => p !== 'none');
+                    return !this.verbDb[k].is_phrasal && preps.length > 0;
+                });
             } else if (this.activeFilter === 'double') {
-                this.filteredKeys = this.verbKeys.filter(k => this.verbDb[k].preposition_structure === 'double_phrasal');
+                this.filteredKeys = this.verbKeys.filter(k => {
+                    const preps = (this.verbDb[k].prepositions || []).filter(p => p !== 'none');
+                    return preps.length > 1;
+                });
             } else {
                 this.filteredKeys = [...this.verbKeys];
             }
@@ -265,7 +271,9 @@ class EnglishVerbPrepEngine {
                 if (data.is_phrasal) {
                     typeLabel = 'Phrasal Verb';
                 } else if (data.transitivity_code) {
-                    typeLabel = `${data.transitivity || ''} (${data.transitivity_code})`;
+                    typeLabel = data.transitivity && data.transitivity !== data.transitivity_code
+                        ? `${data.transitivity} (${data.transitivity_code})`
+                        : (data.transitivity || data.transitivity_code);
                 } else if (data.word_type) {
                     typeLabel = data.word_type.toUpperCase();
                 } else {
@@ -371,7 +379,9 @@ class EnglishVerbPrepEngine {
         if (transBadge) {
             if (data.transitivity_code) {
                 transBadge.style.display = 'inline-block';
-                transBadge.textContent = `${data.transitivity || ''} (${data.transitivity_code})`;
+                transBadge.textContent = data.transitivity && data.transitivity !== data.transitivity_code
+                    ? `${data.transitivity} (${data.transitivity_code})`
+                    : (data.transitivity || data.transitivity_code);
                 if (data.transitivity_code === 'VT') {
                     transBadge.className = 'badge trans-vt';
                 } else if (data.transitivity_code === 'VI') {
@@ -386,8 +396,17 @@ class EnglishVerbPrepEngine {
 
         const prepBadge = document.getElementById('prep-badge');
         if (prepBadge) {
-            const prepList = (data.prepositions || []).join(' / ');
-            prepBadge.textContent = prepList === 'none' ? 'No preposition (Direct Object)' : (data.is_phrasal ? `Particle: ${prepList}` : `Prep: ${prepList}`);
+            const allPreps = data.prepositions || [];
+            const preps = allPreps.filter(p => p !== 'none');
+            if (data.is_phrasal && data.particle) {
+                prepBadge.textContent = `Particle: ${data.particle}`;
+            } else if (preps.length === 0) {
+                prepBadge.textContent = 'No preposition (Direct Object)';
+            } else if (allPreps.includes('none')) {
+                prepBadge.textContent = `No prep / ${preps.join(' / ')}`;
+            } else {
+                prepBadge.textContent = `Prep: ${preps.join(' / ')}`;
+            }
         }
 
         const cefrBadge = document.getElementById('verb-cefr-badge');

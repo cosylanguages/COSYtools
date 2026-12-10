@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSY Русский — Словарь и грамматика</title>
+    <meta name="description" content="Русский: Словарь и грамматика.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/ru/index.html">
+    <meta property="og:title" content="COSY Русский — Словарь и грамматика">
+    <meta property="og:description" content="Русский: Словарь и грамматика.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/ru/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="COSY Русский — Словарь и грамматика">
+    <meta name="twitter:description" content="Русский: Словарь и грамматика.">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+
+    <script src="../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link rel="stylesheet" href="../../shared/css/components.css">
+    <link rel="stylesheet" href="../../shared/css/language-app.css">
+    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
+    <script src="../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional" data-language-app="ru">
+    <!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="ru"></div>
+<!-- /Shared Ecosystem Strip -->
+
+    <header class="la-header">
+        <div class="la-header-inner">
+            <a class="la-brand" href="./">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
+                <span class="la-brand-text">
+                    <strong>COSY Русский</strong>
+                    <small>Русский · Словарь и грамматика</small>
+                </span>
+            </a>
+            <nav class="la-header-actions" aria-label="App-Aktionen">
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>Установить приложение</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang=ru">Все инструменты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="la-main">
+        <section class="la-hero" aria-labelledby="la-hero-title">
+            <p class="la-kicker">Словарь · Грамматика · Практика</p>
+            <h1 id="la-hero-title">Введите слово.<br>Откройте всю карточку.</h1>
+            <p class="la-lede">Найдите слово, форму или начало. Карточка объединяет значение, примеры и подходящие грамматические инструменты.</p>
+
+            <div class="la-search-wrap">
+                <label class="la-sr-only" for="la-search">Поиск слова</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="дом, дома, читал …" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">Загрузка словаря …</p>
+            </div>
+
+            <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
+
+            <div class="la-shortcuts" aria-label="Schnellzugriff">
+                <span class="la-shortcut-label">Быстро:</span>
+                <button type="button" class="la-chip" data-la-query="дом">дом</button>
+                <button type="button" class="la-chip" data-la-query="читать">читать</button>
+                <button type="button" class="la-chip" data-la-query="быть">быть</button>
+                <button type="button" class="la-chip" data-la-query="дома">дома</button>
+            </div>
+
+            <div class="la-recent" id="la-recent-wrap" hidden>
+                <p class="la-shortcut-label">Недавно просмотренные</p>
+                <ul class="la-results" id="la-recent"></ul>
+            </div>
+        </section>
+
+        <section id="la-card" class="la-card" hidden tabindex="-1" aria-labelledby="la-card-word">
+            <div class="la-card-head">
+                <div>
+                    <p class="la-card-kicker" id="la-card-kicker"></p>
+                    <h2 class="la-card-word" id="la-card-word"></h2>
+                    <p class="la-card-meta" id="la-card-meta"></p>
+                </div>
+                <button type="button" class="la-save" id="la-save" aria-pressed="false" aria-label="Wort merken">☆</button>
+            </div>
+            <p class="la-transcription" id="la-transcription"></p>
+            <div class="la-card-body">
+                <section class="la-card-section" aria-labelledby="la-definitions-title">
+                    <h3 id="la-definitions-title">Значение</h3>
+                    <div id="la-definitions"></div>
+                </section>
+                <section class="la-card-section" aria-labelledby="la-examples-title">
+                    <h3 id="la-examples-title">Примеры</h3>
+                    <div id="la-examples"></div>
+                </section>
+                <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
+                    <h3 id="la-grammar-title">Грамматика</h3>
+                    <div id="la-grammar"></div>
+                </section>
+                <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
+                    <h3 id="la-related-title">Связанное</h3>
+                    <div id="la-related"></div>
+                </section>
+            </div>
+            <div class="la-card-actions" id="la-card-actions"></div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-tools-title">
+            <div class="la-section-head">
+                <div>
+                    <p class="la-kicker">Инструменты</p>
+                    <h2 id="la-tools-title">Грамматика русского языка</h2>
+                </div>
+                <a class="la-text-link" href="../../index.html?lang=ru">Все инструменты →</a>
+            </div>
+            <div class="la-tool-grid">
+                <a class="la-tool" href="rod-padezhi/">
+                    <span class="la-tool-kicker">Род и падежи</span>
+                    <h3>Род и 6 падежей имен существительных</h3>
+                    <p>Определитель рода и таблица 6 падежей существительных русского языка.</p>
+                    <span class="la-tool-cta">Стабильно · Открыть →</span>
+                </a>
+                <a class="la-tool" href="sklonenie/">
+                    <span class="la-tool-kicker">Род и падежи</span>
+                    <h3>Склонение прилагательных и местоимений</h3>
+                    <p>Падежные формы русских прилагательных, местоимений и правила для числительных.</p>
+                    <span class="la-tool-cta">Стабильно · Открыть →</span>
+                </a>
+                <a class="la-tool" href="particles/">
+                    <span class="la-tool-kicker">Предлоги</span>
+                    <h3>Предлоги и падежное управление русского языка</h3>
+                    <p>Русские предлоги места, времени и направления, а также предложное управление глаголов с падежами и примерами.</p>
+                    <span class="la-tool-cta">Стабильно · Открыть →</span>
+                </a>
+                <a class="la-tool" href="spryazhenie/">
+                    <span class="la-tool-kicker">Спряжение</span>
+                    <h3>Спряжение глаголов русского языка</h3>
+                    <p>Таблицы спряжения русских глаголов, видовые пары и ударения.</p>
+                    <span class="la-tool-cta">Стабильно · Открыть →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-practice-title">
+            <div class="la-practice-card">
+                <div>
+                    <p class="la-kicker">Практика</p>
+                    <h2 id="la-practice-title">Пять минут русского</h2>
+                    <p>Откройте карточку и проработайте формы. Полные упражнения остаются в инструментах.</p>
+                </div>
+                <div class="la-practice-actions">
+                    <a class="la-btn la-btn-primary" href="spryazhenie/">Тренировать спряжение</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">Раздел упражнений</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="la-section la-meta" aria-label="Datenstand">
+            <p>3 568 слов · Обновлено 2026-12-09 · Источник: COSYdata 39294b9f</p>
+        </section>
+    </main>
+
+    <!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Языковые справочные инструменты для 14 языков. 100% на стороне клиента и конфиденциально.</p>
+    <p><small>© COSYlanguages. Открытые языковые справочные инструменты.</small></p>
+  </div>
+</footer>
+
+    <script type="application/json" id="la-ui">{"tagline":"Словарь и грамматика","kicker":"Словарь · Грамматика · Практика","heroTitle":"Введите слово.\u003cbr>Откройте всю карточку.","heroLede":"Найдите слово, форму или начало. Карточка объединяет значение, примеры и подходящие грамматические инструменты.","searchLabel":"Поиск слова","searchPlaceholder":"дом, дома, читал …","loading":"Загрузка словаря …","quick":"Быстро:","quickWords":["дом","читать","быть","дома"],"recent":"Недавно просмотренные","meaning":"Значение","examples":"Примеры","grammar":"Грамматика","related":"Связанное","synonyms":"Синонимы","antonyms":"Антонимы","relatedForms":"Формы","noExample":"Пример пока не добавлен.","toolsKicker":"Инструменты","toolsTitle":"Грамматика русского языка","allTools":"Все инструменты →","practiceKicker":"Практика","practiceTitle":"Пять минут русского","practiceBody":"Откройте карточку и проработайте формы. Полные упражнения остаются в инструментах.","practiceCta":"Тренировать спряжение","practiceAll":"Раздел упражнений","install":"Установить приложение","allToolsShort":"Все инструменты","meta":"{count} слов · Обновлено {date} · Источник: COSYdata {commit}","status":{"ready":"{count} слов готово.","noResults":"По запросу «{query}» ничего не найдено.","hits":"{count} результатов. Стрелки — выбор, Enter — открыть.","loadingCard":"Загрузка карточки …","loadError":"Не удалось загрузить карточку. Попробуйте ещё раз.","offline":"Нет сети — сохранённые карточки доступны."},"save":"Сохранить слово","unsave":"Убрать слово из сохранённых","practiceCard":"Тренировать карточку","openConjugation":"Открыть спряжение","practiceConjugation":"Тренировать спряжение","openGender":"Открыть род","practiceGender":"Тренировать род","openPrepositions":"Открыть предлоги","practicePrepositions":"Тренировать предлоги","present":"Настоящее время","open":"Открыть →","formLabels":{"noun":"Существительное","verb":"Глагол","adjective":"Прилагательное","adverb":"Наречие","number":"Числительное","pronoun":"Местоимение","preposition":"Предлог","conjunction":"Союз","interjection":"Междометие","phrase":"Выражение","idiom":"Идиома","article":"Артикль"},"grammarLabels":{"article":"Артикль","gender":"Род","plural":"Множественное число","countability":"Исчисляемость","group":"Группа","preposition":"Предлог","case":"Падеж","pattern":"Схема"},"toolTypes":{"conjugation":"Спряжение","gender":"Род","gender-case":"Род и падежи","case":"Падежи","nouns":"Существительные","prepositions":"Предлоги","syntax":"Синтаксис","speaking":"Говорение"},"statusLabels":{"stable":"Стабильно","beta":"Бета","stub":"В разработке"},"manifestShortcuts":[{"name":"Поиск слова","short_name":"Поиск","url":"./index.html"},{"name":"Спряжение","short_name":"Глаголы","url":"./spryazhenie/"},{"name":"Раздел упражнений","short_name":"Упражнения","url":"../../practice/index.html"}],"footer":"Языковые справочные инструменты для 14 языков. 100% на стороне клиента и конфиденциально.","footerSub":"Открытые языковые справочные инструменты.","themeToggle":"Переключить тему","countabilityLabels":{"countable":"Исчисляемое","uncountable":"Неисчисляемое","pluralia_tantum":"Pluralia tantum","invariable":"Неизменяемое","false_plural":"Ложное множественное"}}</script>
+    <script src="../../shared/js/shell.js" defer></script>
+    <script src="../../shared/js/language-app.js" defer></script>
+</body>
+</html>

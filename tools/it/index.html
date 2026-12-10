@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSY Italiano — Dizionario e grammatica</title>
+    <meta name="description" content="Italiano: Dizionario e grammatica.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/it/index.html">
+    <meta property="og:title" content="COSY Italiano — Dizionario e grammatica">
+    <meta property="og:description" content="Italiano: Dizionario e grammatica.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/it/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="it_IT">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="COSY Italiano — Dizionario e grammatica">
+    <meta name="twitter:description" content="Italiano: Dizionario e grammatica.">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+
+    <script src="../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link rel="stylesheet" href="../../shared/css/components.css">
+    <link rel="stylesheet" href="../../shared/css/language-app.css">
+    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
+    <script src="../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional" data-language-app="it">
+    <!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="it"></div>
+<!-- /Shared Ecosystem Strip -->
+
+    <header class="la-header">
+        <div class="la-header-inner">
+            <a class="la-brand" href="./">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
+                <span class="la-brand-text">
+                    <strong>COSY Italiano</strong>
+                    <small>Italiano · Dizionario e grammatica</small>
+                </span>
+            </a>
+            <nav class="la-header-actions" aria-label="App-Aktionen">
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>Installa l’app</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang=it">Tutti gli strumenti</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="la-main">
+        <section class="la-hero" aria-labelledby="la-hero-title">
+            <p class="la-kicker">Dizionario · Grammatica · Pratica</p>
+            <h1 id="la-hero-title">Digita una parola.<br>Guarda la scheda completa.</h1>
+            <p class="la-lede">Cerca una parola, una forma o un inizio. La scheda riunisce significato, esempi e gli strumenti di grammatica adatti.</p>
+
+            <div class="la-search-wrap">
+                <label class="la-sr-only" for="la-search">Cerca una parola</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="casa, case, parlava …" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">Caricamento del dizionario …</p>
+            </div>
+
+            <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
+
+            <div class="la-shortcuts" aria-label="Schnellzugriff">
+                <span class="la-shortcut-label">Rapido:</span>
+                <button type="button" class="la-chip" data-la-query="casa">casa</button>
+                <button type="button" class="la-chip" data-la-query="parlare">parlare</button>
+                <button type="button" class="la-chip" data-la-query="essere">essere</button>
+                <button type="button" class="la-chip" data-la-query="case">case</button>
+            </div>
+
+            <div class="la-recent" id="la-recent-wrap" hidden>
+                <p class="la-shortcut-label">Visti di recente</p>
+                <ul class="la-results" id="la-recent"></ul>
+            </div>
+        </section>
+
+        <section id="la-card" class="la-card" hidden tabindex="-1" aria-labelledby="la-card-word">
+            <div class="la-card-head">
+                <div>
+                    <p class="la-card-kicker" id="la-card-kicker"></p>
+                    <h2 class="la-card-word" id="la-card-word"></h2>
+                    <p class="la-card-meta" id="la-card-meta"></p>
+                </div>
+                <button type="button" class="la-save" id="la-save" aria-pressed="false" aria-label="Wort merken">☆</button>
+            </div>
+            <p class="la-transcription" id="la-transcription"></p>
+            <div class="la-card-body">
+                <section class="la-card-section" aria-labelledby="la-definitions-title">
+                    <h3 id="la-definitions-title">Significato</h3>
+                    <div id="la-definitions"></div>
+                </section>
+                <section class="la-card-section" aria-labelledby="la-examples-title">
+                    <h3 id="la-examples-title">Esempi</h3>
+                    <div id="la-examples"></div>
+                </section>
+                <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
+                    <h3 id="la-grammar-title">Grammatica</h3>
+                    <div id="la-grammar"></div>
+                </section>
+                <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
+                    <h3 id="la-related-title">Correlati</h3>
+                    <div id="la-related"></div>
+                </section>
+            </div>
+            <div class="la-card-actions" id="la-card-actions"></div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-tools-title">
+            <div class="la-section-head">
+                <div>
+                    <p class="la-kicker">Strumenti</p>
+                    <h2 id="la-tools-title">Grammatica dell’italiano</h2>
+                </div>
+                <a class="la-text-link" href="../../index.html?lang=it">Vedi tutti gli strumenti →</a>
+            </div>
+            <div class="la-tool-grid">
+                <a class="la-tool" href="coniugatore/">
+                    <span class="la-tool-kicker">Coniugazione</span>
+                    <h3>Coniugatore di Verbi Italiani</h3>
+                    <p>Tabelle di coniugazione dei verbi italiani in tutti i tempi e modi.</p>
+                    <span class="la-tool-cta">Stabile · Apri →</span>
+                </a>
+                <a class="la-tool" href="genere/">
+                    <span class="la-tool-kicker">Genere</span>
+                    <h3>Genere dei Nomi e Articoli Italiani</h3>
+                    <p>Guida al genere dei nomi italiani, regole ed eccezioni.</p>
+                    <span class="la-tool-cta">Stabile · Apri →</span>
+                </a>
+                <a class="la-tool" href="reggenza/">
+                    <span class="la-tool-kicker">Preposizioni</span>
+                    <h3>Reggenza Preposizionale Italiana</h3>
+                    <p>Preposizioni dei verbi e aggettivi italiani e sintassi.</p>
+                    <span class="la-tool-cta">Stabile · Apri →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-practice-title">
+            <div class="la-practice-card">
+                <div>
+                    <p class="la-kicker">Pratica</p>
+                    <h2 id="la-practice-title">Cinque minuti di italiano</h2>
+                    <p>Apri una scheda e lavora sulle forme che vedi. Gli esercizi completi restano negli strumenti.</p>
+                </div>
+                <div class="la-practice-actions">
+                    <a class="la-btn la-btn-primary" href="coniugatore/">Esercita la coniugazione</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">Area esercizi</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="la-section la-meta" aria-label="Datenstand">
+            <p>4030 voci · Aggiornato 2026-12-08 · Fonte: COSYdata 63844f66</p>
+        </section>
+    </main>
+
+    <!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Strumenti di consultazione linguistica in 14 lingue. 100% lato client e privato.</p>
+    <p><small>© COSYlanguages. Strumenti di consultazione linguistica aperti.</small></p>
+  </div>
+</footer>
+
+    <script type="application/json" id="la-ui">{"tagline":"Dizionario e grammatica","kicker":"Dizionario · Grammatica · Pratica","heroTitle":"Digita una parola.\u003cbr>Guarda la scheda completa.","heroLede":"Cerca una parola, una forma o un inizio. La scheda riunisce significato, esempi e gli strumenti di grammatica adatti.","searchLabel":"Cerca una parola","searchPlaceholder":"casa, case, parlava …","loading":"Caricamento del dizionario …","quick":"Rapido:","quickWords":["casa","parlare","essere","case"],"recent":"Visti di recente","meaning":"Significato","examples":"Esempi","grammar":"Grammatica","related":"Correlati","synonyms":"Sinonimi","antonyms":"Contrari","relatedForms":"Forme correlate","noExample":"Nessun esempio disponibile.","toolsKicker":"Strumenti","toolsTitle":"Grammatica dell’italiano","allTools":"Vedi tutti gli strumenti →","practiceKicker":"Pratica","practiceTitle":"Cinque minuti di italiano","practiceBody":"Apri una scheda e lavora sulle forme che vedi. Gli esercizi completi restano negli strumenti.","practiceCta":"Esercita la coniugazione","practiceAll":"Area esercizi","install":"Installa l’app","allToolsShort":"Tutti gli strumenti","meta":"{count} voci · Aggiornato {date} · Fonte: COSYdata {commit}","status":{"ready":"{count} voci pronte.","noResults":"Nessuna voce trovata per «{query}».","hits":"{count} risultati. Usa le frecce per scegliere, Invio per aprire.","loadingCard":"Caricamento della scheda …","loadError":"Impossibile caricare la scheda. Riprova.","offline":"Offline: le schede salvate restano disponibili."},"save":"Salva parola","unsave":"Rimuovi parola salvata","practiceCard":"Esercita questa scheda","openConjugation":"Apri la coniugazione","practiceConjugation":"Esercita la coniugazione","openGender":"Apri il genere","practiceGender":"Esercita il genere","openPrepositions":"Apri le preposizioni","practicePrepositions":"Esercita le preposizioni","present":"Presente","open":"Apri →","formLabels":{"noun":"Nome","verb":"Verbo","adjective":"Aggettivo","adverb":"Avverbio","number":"Numero","pronoun":"Pronome","preposition":"Preposizione","conjunction":"Congiunzione","interjection":"Interiezione","phrase":"Espressione","idiom":"Modo di dire","article":"Articolo"},"grammarLabels":{"article":"Articolo","gender":"Genere","plural":"Plurale","countability":"Numerabilità","group":"Gruppo","preposition":"Preposizione","case":"Caso","pattern":"Schema"},"toolTypes":{"conjugation":"Coniugazione","gender":"Genere","gender-case":"Genere e casi","case":"Casi","nouns":"Nomi","prepositions":"Preposizioni","syntax":"Sintassi","speaking":"Espressione orale"},"statusLabels":{"stable":"Stabile","beta":"Beta","stub":"In sviluppo"},"manifestShortcuts":[{"name":"Cerca una parola","short_name":"Cerca","url":"./index.html"},{"name":"Coniugazione","short_name":"Verbi","url":"./coniugatore/"},{"name":"Area esercizi","short_name":"Esercizi","url":"../../practice/index.html"}],"footer":"Strumenti di consultazione linguistica in 14 lingue. 100% lato client e privato.","footerSub":"Strumenti di consultazione linguistica aperti.","themeToggle":"Cambia tema","countabilityLabels":{"countable":"Numerabile","uncountable":"Non numerabile","pluralia_tantum":"Pluralia tantum","invariable":"Invariabile","false_plural":"Falso plurale"}}</script>
+    <script src="../../shared/js/shell.js" defer></script>
+    <script src="../../shared/js/language-app.js" defer></script>
+</body>
+</html>

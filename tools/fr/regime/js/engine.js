@@ -141,15 +141,17 @@ class FrenchRegimeEngine {
     }
 
     startSrsSession() {
+        if (!this.practice) return;
+
         const typeFilter = (this.sessionFilter === 'mixed' || this.sessionFilter === 'weak') ? 'all' : this.sessionFilter;
         const isWeak = (this.sessionFilter === 'weak');
 
         const launcherCard = document.getElementById('session-launcher-card');
         if (launcherCard) launcherCard.style.display = 'none';
+        const practiceCard = document.getElementById('srs-practice-card');
+        if (practiceCard) practiceCard.style.display = 'block';
 
-        if (this.practice) {
-            this.practice.startSession('all', typeFilter, isWeak);
-        }
+        this.practice.startSession('all', typeFilter, isWeak);
     }
 
     nextSrsQuestion() {

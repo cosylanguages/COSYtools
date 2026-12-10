@@ -657,7 +657,9 @@ class PracticeEngine {
             const match = rawForm.match(prefixRegex);
             let label = match ? match[0].trim() : null;
             if (!label) {
-                const defaults = (this.labels.pronouns && this.labels.pronouns[forms.length]) ||
+                const tensePronouns = tenseName === 'imperatif' ? this.labels.imperativePronouns : null;
+                const defaults = (tensePronouns && tensePronouns[forms.length]) ||
+                    (this.labels.pronouns && this.labels.pronouns[forms.length]) ||
                     defaultPronounMap[forms.length] || defaultPronounMap[6];
                 label = defaults[idx] || `Form ${idx + 1}`;
             }

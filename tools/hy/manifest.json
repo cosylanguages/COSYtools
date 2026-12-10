@@ -1,0 +1,53 @@
+{
+  "id": "./",
+  "name": "COSY Հայերեն",
+  "short_name": "COSY HY",
+  "description": "Հայերեն: Բառարան և քերականություն.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0ABBB5",
+  "lang": "hy",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Որոնել բառ",
+      "short_name": "Որոնում",
+      "url": "./index.html"
+    },
+    {
+      "name": "Խոնարհում",
+      "short_name": "Բայեր",
+      "url": "./conjugeur/"
+    },
+    {
+      "name": "Վարժությունների բաժին",
+      "short_name": "Վարժություններ",
+      "url": "../../practice/index.html"
+    }
+  ],
+  "categories": [
+    "education",
+    "reference"
+  ]
+}

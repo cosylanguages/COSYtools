@@ -30,8 +30,8 @@ DROP = {'вести переговоры', 'чувствовать себя', '�
 MIXED = {'хотеть', 'захотеть', 'бежать', 'побежать'}
 SPECIAL = {'есть', 'съесть', 'дать', 'отдать', 'продать', 'быть'}
 CONJ_LABEL = {
-    'I': '1-е спряжение',
-    'II': '2-е спряжение',
+    '1-е': '1-е спряжение',
+    '2-е': '2-е спряжение',
     'разноспрягаемое': 'Разноспрягаемое',
     'особое': 'Особое спряжение',
 }
@@ -122,6 +122,12 @@ def align_second_plural(forms, lemma):
     return forms
 
 
+# Past gerunds whose stress does not follow the past tense stem.
+GERUND_OVERRIDE = {
+    'умереть': ['', 'умере́в'],
+    'принять': ['', 'приня́в'],
+}
+
 # Perfective futures whose pymorphy3 paradigm is non-standard (стелить is I).
 FUTURE_OVERRIDE = {
     'постелить': ['я постелю́', 'ты посте́лешь', 'он/она посте́лет',
@@ -205,6 +211,9 @@ def ensure_stress(text):
 
 
 def stress_imperative(form, h):
+    got = ru_accent(form)
+    if got and '\u0301' in got:
+        return got
     inf = ru_accent_word(h)
     got = apply_ordinal(strip_accents(form), stress_ordinal(inf))
     if got and '\u0301' in got:
@@ -219,7 +228,9 @@ def imperative_pair(h, reflexive, s, pl):
     if reflexive and base in IMPERATIVE_OVERRIDE:
         bs, bp = IMPERATIVE_OVERRIDE[base]
         return transfer(bs, s), transfer(bp, pl)
-    return stress_imperative(s, h), stress_imperative(pl, h)
+    singular = stress_imperative(s, h)
+    plural = transfer(singular, pl) or stress_imperative(pl, h)
+    return singular, plural
 
 
 def transfer(template, target):
@@ -271,9 +282,9 @@ def conjugation_of(lemma, tenses, t, aspect):
     if second.endswith(('ся', 'сь')):
         second = second[:-2]
     if second.endswith('ишь'):
-        return 'II'
+        return '2-е'
     if second.endswith(('ешь', 'ёшь')):
-        return 'I'
+        return '1-е'
     return 'особое'
 
 
@@ -423,6 +434,10 @@ def past_stress(lemma_head, forms):
         if 'ё' in form.lower():
             out.append(form)
             continue
+        accented = ru_accent_word(form)
+        if accented and '\u0301' in accented:
+            out.append(accented)
+            continue
         if base in FULL_PAST_OVERRIDE:
             ov = FULL_PAST_OVERRIDE[base][i]
             out.append(ov + form[len(strip_accents(ov)):] if form.startswith(strip_accents(ov)) else form)
@@ -448,7 +463,7 @@ def dump_json(path, data):
 def write_derived(data):
     base = os.path.dirname(OUT)
     irr = {k: v for k, v in data.items() if v.get('irregular')}
-    second = {k: v for k, v in data.items() if k not in irr and v.get('conjugation') == 'II'}
+    second = {k: v for k, v in data.items() if k not in irr and v.get('conjugation') == '2-е'}
     first = {k: v for k, v in data.items() if k not in irr and k not in second}
     dump_json(os.path.join(base, 'by-group', 'irregular.json'), irr)
     dump_json(os.path.join(base, 'by-group', '2nd_conjugation.json'), second)
@@ -508,11 +523,12 @@ def main():
                         form = strip_tail(raw, t)
                     else:
                         form = pres_new[i] or ''
-                    if form and not re.match(r'^(я|ты|он/она|он|она|мы|вы|они)\s+', form):
-                        form = pronouns[i] + ' ' + form
-                    pres.append(ensure_stress(form) if form else '')
+                    form = re.sub(r'^(я|ты|он/она|он|она|мы|вы|они)\s+', '', form or '')
+                    if form:
+                        form = pronouns[i] + ' ' + ensure_stress(form)
+                    pres.append(form)
                 tenses['pres'] = [(x + (' ' + t if t and x else '')) for x in pres]
-        align_second_plural(tenses['pres'], lemma)
+        align_second_plural(tenses.get('pres', []), lemma)
 
         # ---- past ----
         ex_past = data.get('tenses', {}).get('past', [])
@@ -588,7 +604,10 @@ def main():
             part_pres = 'могу́щий'
         part_past = transfer(past_ref, prt['past']) if prt.get('past') and past_ref else ''
         ger_pres = ru_accent(grd['pres']) if (not perf and grd.get('pres')) else ''
-        ger_past = transfer(past_ref, grd['past']) if grd.get('past') and past_ref else ''
+        if h in GERUND_OVERRIDE:
+            ger_past = GERUND_OVERRIDE[h][1]
+        else:
+            ger_past = transfer(past_ref, grd['past']) if grd.get('past') and past_ref else ''
         suffixes = (' ' + t) if t else ''
         tenses['part'] = [part_pres + suffixes if part_pres else '', part_past + suffixes if part_past else '']
         tenses['ger'] = [ger_pres + suffixes if ger_pres else '', ger_past + suffixes if ger_past else '']

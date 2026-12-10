@@ -47,7 +47,7 @@ The central inventory is maintained in `catalog.json`. Each entry defines:
 | :--- | :--- | :--- |
 | `id` | `string` | Unique tool identifier (e.g. `fr-conjugeur`, `ru-rod-padezhi`). |
 | `language` | `string` | Two-letter ISO 639-1 language code (e.g. `fr`, `ru`, `de`). |
-| `type` | `string` | Task category: `conjugation`, `gender`, `case`, `gender-case`, `prepositions`, `syntax`, or `speaking`. Use `gender` for gender-only tools, `case` for case-only tools, and `gender-case` only when the tool covers both. |
+| `type` | `string` | Task category: `conjugation`, `gender`, `case`, `gender-case`, `nouns`, `prepositions`, `syntax`, or `speaking`. Use `gender` for gender-only tools, `case` for case-only tools, and `gender-case` only when the tool covers both. |
 | `status` | `string` | Maturity level: `stable`, `beta`, or `stub`. |
 | `title` | `string` | Native-language display title. |
 | `description` | `string` | Native-language summary of features. |
@@ -76,6 +76,16 @@ All COSYtools engines accept headword query parameters on page load to link dire
   *Example:* `https://cosylanguages.github.io/COSYtools/tools/it/reggenza/?q=pensare`
 - **Hub Page Filtering:** `?lang=<code>`, `?type=<type>`, `?q=<search>`, `?dev=1`
   *Example:* `https://cosylanguages.github.io/COSYtools/?lang=de&type=conjugation`
+
+### English language tools
+
+- `tools/en/irregular-verbs/` — principal parts, full conjugation tables, pattern groups and practice.
+- `tools/en/verb-prep/` — 553 dependent prepositions for verbs, nouns and adjectives, including phrasal verbs.
+- `tools/en/speaking-bot/` — nine CEFR-levelled role-play scenarios with instant feedback.
+- `tools/en/nouns/` — plurals, countable/uncountable nouns, articles and quantifiers.
+- `tools/en/particles/` — core prepositions of place, time and movement, plus dependent patterns.
+- `tools/en/syntax/` — questions, negatives, word order, clauses and sentence patterns.
+- `verb-patterns/index.html` — cross-language verb pattern guide.
 
 ### Daily verb practice (hub element)
 The daily practice lives on the hub itself. `index.html` mounts `shared/js/daily-tools.js` above the tool filters: one self-contained element with three tabs — verb forms, verb + preposition and phrasal verb — and the exercise happens in the card. There is no separate `/practice/daily/` page any more; old links to that path are redirected to `/#daily` by `404.html`.

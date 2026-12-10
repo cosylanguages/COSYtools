@@ -1,0 +1,53 @@
+{
+  "id": "./",
+  "name": "COSY Ελληνικά",
+  "short_name": "COSY EL",
+  "description": "Ελληνικά: Λεξικό και γραμματική.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0ABBB5",
+  "lang": "el",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Αναζήτηση λέξης",
+      "short_name": "Αναζήτηση",
+      "url": "./index.html"
+    },
+    {
+      "name": "Κλίση",
+      "short_name": "Ρήματα",
+      "url": "./klisi-rimaton/"
+    },
+    {
+      "name": "Χώρος ασκήσεων",
+      "short_name": "Ασκήσεις",
+      "url": "../../practice/index.html"
+    }
+  ],
+  "categories": [
+    "education",
+    "reference"
+  ]
+}

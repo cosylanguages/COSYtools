@@ -95,8 +95,8 @@ if (root) {
     ok(resolvesTo('el', 'η ανάγκη', 'nouns', 'el:anagki:noun'), 'resolver: Greek article is ignored');
     ok(resolvesTo('el', 'πιστεύω σε', 'verbs', 'el:pisteyo:verb'), 'resolver: Greek preposition is ignored');
     ok(resolvesTo('el', 'πάω', 'conjugate', 'el:pigaino:verb'), 'resolver: declared COSYdata id wins over spelling');
-    ok(resolvesTo('fr', 'se laver', 'verbs', 'fr:laver:verb'), 'resolver: French reflexive maps to its base verb');
-    ok(resolvesTo('fr', "s'obliger", 'verbs', 'fr:obliger:verb'), 'resolver: French elided reflexive maps to its base verb');
+    ok(resolvesTo('fr', 'se laver', 'verbs', 'fr:se-laver:verb'), 'resolver: French reflexive maps to its own entry');
+    ok(resolvesTo('fr', "s'obliger", 'verbs', 'fr:s-obliger:verb'), 'resolver: French elided reflexive maps to its own entry');
     ok(resolvesTo('fr', 'se fier', 'verbs', 'fr:se-fier:verb'), 'resolver: a reflexive verb maps to its own entry');
     ok(resolvesTo('it', 'ricordarsi di', 'verbs', 'it:ricordare:verb'), 'resolver: Italian reflexive maps to its base verb');
     ok(resolvesTo('en', 'call off', 'verbs', 'en:call-off:phrasal_verb'), 'resolver: a phrasal verb maps to its phrasal entry');

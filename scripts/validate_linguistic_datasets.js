@@ -73,7 +73,15 @@ function main() {
       }
 
       const isArray = Array.isArray(data);
-      const entries = isArray ? data : Object.entries(data);
+      // Some preposition files are category objects with a rules array rather
+      // than a map of lemma -> entry. Validate the rules themselves.
+      const ruleEntries = !isArray && Array.isArray(data.rules)
+        ? data.rules.map((rule, index) => [rule.preposition || `Rule ${index + 1}`, rule])
+        : null;
+      const scenarioEntries = !isArray && Array.isArray(data.scenarios)
+        ? data.scenarios.map((scenario, index) => [scenario.id || `Scenario ${index + 1}`, scenario])
+        : null;
+      const entries = isArray ? data : (ruleEntries || scenarioEntries || Object.entries(data));
 
       entries.forEach((item, index) => {
         checkedRecords++;

@@ -11,12 +11,66 @@ class ConjugationEngine {
         this.isGameActive = false;
         this.groupFilter = 'all';
         this.srsStore = typeof SpacedRepetitionStore !== 'undefined' ? new SpacedRepetitionStore('cosy-fr-conjugeur') : null;
+        this.emptyFilterMessage = 'Aucun verbe ne correspond à ce filtre.';
         this.practice = typeof PracticeEngine !== 'undefined' ? new PracticeEngine({
             engine: this,
             srsStore: this.srsStore,
             containerId: 'practice-card-content',
             practiceModes: ['conjugate'],
-            labelOverrides: { part: ['Participe présent', 'Participe passé'], imperatif: ['(tu)', '(nous)', '(vous)'] }
+            labels: {
+                practiceTitle: 'Entraînement',
+                typeBadge: 'CONJUGAISON',
+                level: 'Niveau',
+                round: 'Manche',
+                of: 'sur',
+                conjugatePrompt: '✍️ Conjuguez le verbe',
+                tense: 'Temps',
+                placeholder: 'Tapez la forme conjuguée...',
+                submit: 'Valider / Vérifier les formes ➔',
+                continue: 'Continuer ➔',
+                correct: 'Correct',
+                incorrectExpected: 'Incorrect, attendu :',
+                perfect: '🎉 Conjugaison parfaite !',
+                roundResults: '📊 Résultat de la manche :',
+                formsCorrect: 'formes correctes',
+                mastery: '⭐ Maîtrise SRS',
+                masteryLevel: 'Niveau',
+                completeTitle: 'Manche terminée !',
+                completeText: 'Bravo ! Vous avez répondu',
+                outOf: 'sur',
+                correctly: 'correctement.',
+                points: 'Points gagnés',
+                mastered: 'Éléments maîtrisés',
+                streak: 'Série quotidienne',
+                reviewWeak: '🔁 Réviser les points faibles',
+                done: "✅ Terminé pour aujourd'hui",
+                form: 'forme',
+                pronouns: {
+                    1: ['il'],
+                    2: ['Participe présent', 'Participe passé'],
+                    3: ['je', 'tu', 'il/elle'],
+                    6: ['je', 'tu', 'il/elle', 'nous', 'vous', 'ils/elles']
+                },
+                imperativePronouns: {
+                    1: ['(tu)'],
+                    3: ['(tu)', '(nous)', '(vous)']
+                },
+                tenseNames: {
+                    indicatif_present: 'Présent',
+                    indicatif_imparfait: 'Imparfait',
+                    indicatif_passe_simple: 'Passé simple',
+                    pc: 'Passé composé',
+                    pqp: 'Plus-que-parfait',
+                    indicatif_futur_simple: 'Futur simple',
+                    fut_ant: 'Futur antérieur',
+                    conditionnel_present: 'Conditionnel présent',
+                    cond_pass: 'Conditionnel passé',
+                    subjonctif_present: 'Subjonctif présent',
+                    subj_pass: 'Subjonctif passé',
+                    imperatif: 'Impératif',
+                    part: 'Participe'
+                }
+            }
         }) : null;
         if (this.practice) this.practice.defaultExtraParams = { group: this.groupFilter };
         this.init();
