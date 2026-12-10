@@ -1,1 +1,194 @@
-{"language":"ru","letter":"ц","units":[{"lemma":"цена","kind":"nouns","source":"tools/ru/rod-padezhi/data/nouns.json","data":{"gender":"Женский","level":"A2","definition":"Стоимость товара в деньгах.","antonyms":[],"cases":{"nom_sing":"цена́","gen_sing":"цены́","dat_sing":"цене́","acc_sing":"це́ну","ins_sing":"цено́й","pre_sing":"цене́","nom_plur":"це́ны","gen_plur":"цен","dat_plur":"це́нам","acc_plur":"це́ны","ins_plur":"це́нами","pre_plur":"це́нах"},"irregular":false,"declension":"1-е","group":"1-е склонение","pattern":"стандартное","regular":true,"animacy":"Неодушевлённое","cosydata_id":"ru:tsena:noun"}},{"lemma":"церковь","kind":"nouns","source":"tools/ru/rod-padezhi/data/nouns.json","data":{"gender":"Женский","level":"A1","definition":"Здание для христианских богослужений.","antonyms":[],"cases":{"nom_sing":"це́рковь","gen_sing":"це́ркви","dat_sing":"це́ркви","acc_sing":"це́рковь","ins_sing":"це́рковью","pre_sing":"це́ркви","nom_plur":"це́ркви","gen_plur":"церкве́й","dat_plur":"церквя́м","acc_plur":"це́ркви","ins_plur":"церквя́ми","pre_plur":"церквя́х"},"grammar_rule":"💡 ЗАПОМНИТЕ: Существительное 3-го склонения на ь (церкви, церковью, церквей).","irregular":true,"declension":"3-е","group":"3-е склонение","pattern":"беглая гласная","regular":false,"animacy":"Неодушевлённое","cosydata_id":"ru:tserkov:noun"}},{"lemma":"цвести","kind":"verbs","source":"tools/ru/spryazhenie/data/verbs.json","data":{"aspect":"НСВ","conjugation":"I","group":"1-е спряжение (НСВ)","pair":"расцвести","level":"A2","definition":"Распускать цветы.","antonyms":["увядать"],"tenses":{"pres":["я цвету́","ты цветёшь","он/она цветёт","мы цветём","вы цветёте","они цвету́т"],"past":["он цвёл","она цвела́","оно цвело́","они цвели́"],"fut":["я бу́ду цвести́","ты бу́дешь цвести́","он/она бу́дет цвести́","мы бу́дем цвести́","вы бу́дете цвести́","они бу́дут цвести́"],"cond":["я бы цвёл","ты бы цвёл","он бы цвёл / она бы цвела́","мы бы цвели́","вы бы цвели́","они бы цвели́"],"impv":["цвети́!","цвети́те!"],"part":["цвету́щий","цве́тший"],"ger":["цветя́","цве́тши"]},"usage_hint":"в + предложный (где?)","irregular":false,"infinitive":"цвести́","pair_infinitive":"расцвести́","cosydata_id":"ru:tsvesti:verb"}}]}
+{
+  "language": "ru",
+  "letter": "ц",
+  "units": [
+    {
+      "lemma": "цвести",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "цвести",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "цвёл",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "цвела",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "цвело",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "цвели",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "цвети",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "цветите",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "цвету",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "цветёшь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "цветёт",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "цветём",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "цветёте",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "цветут",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "cosydata_id": "ru:tsvesti:verb",
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "цена",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A2",
+        "definition": "Стоимость товара в деньгах.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "цена́",
+          "gen_sing": "цены́",
+          "dat_sing": "цене́",
+          "acc_sing": "це́ну",
+          "ins_sing": "цено́й",
+          "pre_sing": "цене́",
+          "nom_plur": "це́ны",
+          "gen_plur": "цен",
+          "dat_plur": "це́нам",
+          "acc_plur": "це́ны",
+          "ins_plur": "це́нами",
+          "pre_plur": "це́нах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое",
+        "cosydata_id": "ru:tsena:noun"
+      }
+    },
+    {
+      "lemma": "церковь",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Здание для христианских богослужений.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "це́рковь",
+          "gen_sing": "це́ркви",
+          "dat_sing": "це́ркви",
+          "acc_sing": "це́рковь",
+          "ins_sing": "це́рковью",
+          "pre_sing": "це́ркви",
+          "nom_plur": "це́ркви",
+          "gen_plur": "церкве́й",
+          "dat_plur": "церквя́м",
+          "acc_plur": "це́ркви",
+          "ins_plur": "церквя́ми",
+          "pre_plur": "церквя́х"
+        },
+        "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное 3-го склонения на ь (церкви, церковью, церквей).",
+        "irregular": true,
+        "declension": "3-е",
+        "group": "3-е склонение",
+        "pattern": "беглая гласная",
+        "regular": false,
+        "animacy": "Неодушевлённое",
+        "cosydata_id": "ru:tserkov:noun"
+      }
+    }
+  ]
+}

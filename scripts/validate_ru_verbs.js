@@ -32,7 +32,7 @@ for (const [verb, data] of Object.entries(verbs)) {
 
     const t = data.tenses;
     assert(data.aspect === 'НСВ' || data.aspect === 'СВ', `Verb ${verb} has invalid aspect "${data.aspect}"`);
-    assert(['I', 'II', 'разноспрягаемое', 'особое'].includes(data.conjugation),
+    assert(['1-е', '2-е', 'разноспрягаемое', 'особое'].includes(data.conjugation),
         `Verb ${verb} has invalid conjugation "${data.conjugation}"`);
     assert(!verb.includes(' '), `Verb ${verb} is a phrase; only the head verb belongs in the dataset`);
     assert(!data.pair || !data.pair.includes(' '), `Verb ${verb} has a phrase as its aspect pair: ${data.pair}`);
@@ -53,8 +53,8 @@ for (const [verb, data] of Object.entries(verbs)) {
     assert(typeof data.irregular === 'boolean', `Verb ${verb} missing boolean irregular flag`);
 
     const labels = {
-        I: '1-е спряжение',
-        II: '2-е спряжение',
+        '1-е': '1-е спряжение',
+        '2-е': '2-е спряжение',
         'разноспрягаемое': 'Разноспрягаемое',
         'особое': 'Особое спряжение',
     };
@@ -91,10 +91,10 @@ for (const [verb, data] of Object.entries(verbs)) {
     if (!isSpecial) {
         const forms = isPerfective ? t.fut : t.pres;
         const second = firstWord(forms[1]).replace(/(ся|сь)$/, '');
-        if (data.conjugation === 'II') {
-            assert(second.endsWith('ишь'), `Verb ${verb}: conjugation II but 2sg is "${second}"`);
+        if (data.conjugation === '2-е') {
+            assert(second.endsWith('ишь'), `Verb ${verb}: 2-е спряжение, but 2sg is "${second}"`);
         } else {
-            assert(/(ешь|ёшь)$/.test(second), `Verb ${verb}: conjugation I but 2sg is "${second}"`);
+            assert(/(ешь|ёшь)$/.test(second), `Verb ${verb}: 1-е спряжение, but 2sg is "${second}"`);
         }
     }
 

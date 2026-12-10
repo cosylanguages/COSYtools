@@ -1,1 +1,297 @@
-{"language":"ru","letter":"ф","units":[{"lemma":"фамилия","kind":"nouns","source":"tools/ru/rod-padezhi/data/nouns.json","data":{"gender":"Женский","level":"A1","definition":"Наследуемое семейное наименование человека.","antonyms":["имя"],"cases":{"nom_sing":"фами́лия","gen_sing":"фами́лии","dat_sing":"фами́лии","acc_sing":"фами́лию","ins_sing":"фами́лией","pre_sing":"фами́лии","nom_plur":"фами́лии","gen_plur":"фами́лий","dat_plur":"фами́лиям","acc_plur":"фами́лии","ins_plur":"фами́лиями","pre_plur":"фами́лиях"},"irregular":false,"declension":"1-е","group":"1-е склонение","pattern":"стандартное","regular":true,"animacy":"Неодушевлённое","cosydata_id":"ru:familiya:noun"}},{"lemma":"февраль","kind":"nouns","source":"tools/ru/rod-padezhi/data/nouns.json","data":{"gender":"Мужской","level":"A1","definition":"Второй месяц календарного года.","antonyms":[],"cases":{"nom_sing":"февра́ль","gen_sing":"февраля́","dat_sing":"февралю́","acc_sing":"февра́ль","ins_sing":"февралём","pre_sing":"феврале́","nom_plur":"феврали́","gen_plur":"феврале́й","dat_plur":"февраля́м","acc_plur":"феврали́","ins_plur":"февраля́ми","pre_plur":"февраля́х"},"irregular":false,"declension":"2-е","group":"2-е склонение","pattern":"стандартное","regular":true,"animacy":"Неодушевлённое","cosydata_id":"ru:fevral:noun"}},{"lemma":"фильм","kind":"nouns","source":"tools/ru/rod-padezhi/data/nouns.json","data":{"gender":"Мужской","level":"A1","definition":"Кинокартина с движущимся видеорядом.","antonyms":[],"cases":{"nom_sing":"фильм","gen_sing":"фи́льма","dat_sing":"фи́льму","acc_sing":"фильм","ins_sing":"фи́льмом","pre_sing":"фи́льме","nom_plur":"фи́льмы","gen_plur":"фи́льмов","dat_plur":"фи́льмам","acc_plur":"фи́льмы","ins_plur":"фи́льмами","pre_plur":"фи́льмах"},"irregular":false,"declension":"2-е","group":"2-е склонение","pattern":"стандартное","regular":true,"animacy":"Неодушевлённое","cosydata_id":"ru:film:noun"}},{"lemma":"фирма","kind":"nouns","source":"tools/ru/rod-padezhi/data/nouns.json","data":{"gender":"Женский","level":"A1","definition":"Торговое предприятие.","antonyms":["завод"],"cases":{"nom_sing":"фи́рма","gen_sing":"фи́рмы","dat_sing":"фи́рме","acc_sing":"фи́рму","ins_sing":"фи́рмой","pre_sing":"фи́рме","nom_plur":"фи́рмы","gen_plur":"фи́рм","dat_plur":"фи́рмам","acc_plur":"фи́рмы","ins_plur":"фи́рмами","pre_plur":"фи́рмах"},"irregular":false,"declension":"1-е","group":"1-е склонение","pattern":"стандартное","regular":true,"animacy":"Неодушевлённое","cosydata_id":"ru:firma:noun"}},{"lemma":"фото","kind":"nouns","source":"tools/ru/rod-padezhi/data/nouns.json","data":{"gender":"Средний","level":"A1","definition":"Снимок, изображение.","antonyms":["рисунок"],"cases":{"nom_sing":"фо́то","gen_sing":"фо́то","dat_sing":"фо́то","acc_sing":"фо́то","ins_sing":"фо́то","pre_sing":"фо́то","nom_plur":"фо́то","gen_plur":"фо́то","dat_plur":"фо́то","acc_plur":"фо́то","ins_plur":"фо́то","pre_plur":"фо́то"},"irregular":true,"declension":"несклоняемое","group":"Несклоняемое","pattern":"несклоняемое","regular":false,"animacy":"Неодушевлённое","cosydata_id":"ru:foto:noun"}},{"lemma":"фрукт","kind":"nouns","source":"tools/ru/rod-padezhi/data/nouns.json","data":{"gender":"Мужской","level":"A1","definition":"Сладкие плоды деревьев.","antonyms":["овощ"],"cases":{"nom_sing":"фрукт","gen_sing":"фру́кта","dat_sing":"фру́кту","acc_sing":"фрукт","ins_sing":"фру́ктом","pre_sing":"фру́кте","nom_plur":"фру́кты","gen_plur":"фру́ктов","dat_plur":"фру́ктам","acc_plur":"фру́кты","ins_plur":"фру́ктами","pre_plur":"фру́ктах"},"irregular":false,"declension":"2-е","group":"2-е склонение","pattern":"стандартное","regular":true,"animacy":"Неодушевлённое","cosydata_id":"ru:frukt:noun"}}]}
+{
+  "language": "ru",
+  "letter": "ф",
+  "units": [
+    {
+      "lemma": "фамилия",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Наследуемое семейное наименование человека.",
+        "antonyms": [
+          "имя"
+        ],
+        "cases": {
+          "nom_sing": "фами́лия",
+          "gen_sing": "фами́лии",
+          "dat_sing": "фами́лии",
+          "acc_sing": "фами́лию",
+          "ins_sing": "фами́лией",
+          "pre_sing": "фами́лии",
+          "nom_plur": "фами́лии",
+          "gen_plur": "фами́лий",
+          "dat_plur": "фами́лиям",
+          "acc_plur": "фами́лии",
+          "ins_plur": "фами́лиями",
+          "pre_plur": "фами́лиях"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое",
+        "cosydata_id": "ru:familiya:noun"
+      }
+    },
+    {
+      "lemma": "февраль",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Второй месяц календарного года.",
+        "antonyms": [],
+        "cases": {
+          "nom_sing": "февра́ль",
+          "gen_sing": "февраля́",
+          "dat_sing": "февралю́",
+          "acc_sing": "февра́ль",
+          "ins_sing": "февралём",
+          "pre_sing": "феврале́",
+          "nom_plur": "феврали́",
+          "gen_plur": "феврале́й",
+          "dat_plur": "февраля́м",
+          "acc_plur": "феврали́",
+          "ins_plur": "февраля́ми",
+          "pre_plur": "февраля́х"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое",
+        "cosydata_id": "ru:fevral:noun"
+      }
+    },
+    {
+      "lemma": "фирма",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Женский",
+        "level": "A1",
+        "definition": "Торговое предприятие.",
+        "antonyms": [
+          "завод"
+        ],
+        "cases": {
+          "nom_sing": "фи́рма",
+          "gen_sing": "фи́рмы",
+          "dat_sing": "фи́рме",
+          "acc_sing": "фи́рму",
+          "ins_sing": "фи́рмой",
+          "pre_sing": "фи́рме",
+          "nom_plur": "фи́рмы",
+          "gen_plur": "фи́рм",
+          "dat_plur": "фи́рмам",
+          "acc_plur": "фи́рмы",
+          "ins_plur": "фи́рмами",
+          "pre_plur": "фи́рмах"
+        },
+        "irregular": false,
+        "declension": "1-е",
+        "group": "1-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое",
+        "cosydata_id": "ru:firma:noun"
+      }
+    },
+    {
+      "lemma": "фото",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Средний",
+        "level": "A1",
+        "definition": "Снимок, изображение.",
+        "antonyms": [
+          "рисунок"
+        ],
+        "cases": {
+          "nom_sing": "фо́то",
+          "gen_sing": "фо́то",
+          "dat_sing": "фо́то",
+          "acc_sing": "фо́то",
+          "ins_sing": "фо́то",
+          "pre_sing": "фо́то",
+          "nom_plur": "фо́то",
+          "gen_plur": "фо́то",
+          "dat_plur": "фо́то",
+          "acc_plur": "фо́то",
+          "ins_plur": "фо́то",
+          "pre_plur": "фо́то"
+        },
+        "irregular": true,
+        "declension": "несклоняемое",
+        "group": "Несклоняемое",
+        "pattern": "несклоняемое",
+        "regular": false,
+        "animacy": "Неодушевлённое",
+        "cosydata_id": "ru:foto:noun"
+      }
+    },
+    {
+      "lemma": "фрукт",
+      "kind": "nouns",
+      "source": "tools/ru/rod-padezhi/data/nouns.json",
+      "data": {
+        "gender": "Мужской",
+        "level": "A1",
+        "definition": "Сладкие плоды деревьев.",
+        "antonyms": [
+          "овощ"
+        ],
+        "cases": {
+          "nom_sing": "фрукт",
+          "gen_sing": "фру́кта",
+          "dat_sing": "фру́кту",
+          "acc_sing": "фрукт",
+          "ins_sing": "фру́ктом",
+          "pre_sing": "фру́кте",
+          "nom_plur": "фру́кты",
+          "gen_plur": "фру́ктов",
+          "dat_plur": "фру́ктам",
+          "acc_plur": "фру́кты",
+          "ins_plur": "фру́ктами",
+          "pre_plur": "фру́ктах"
+        },
+        "irregular": false,
+        "declension": "2-е",
+        "group": "2-е склонение",
+        "pattern": "стандартное",
+        "regular": true,
+        "animacy": "Неодушевлённое",
+        "cosydata_id": "ru:frukt:noun"
+      }
+    },
+    {
+      "lemma": "фотографировать",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "фотографировать",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "фотографировал",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "фотографировала",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "фотографировало",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "фотографировали",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "фотографируй",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "фотографируйте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "фотографирую",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "фотографируешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "фотографирует",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "фотографируем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "фотографируете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "фотографируют",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "cosydata_id": "ru:fotografirovat:verb",
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    }
+  ]
+}

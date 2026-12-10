@@ -1,1 +1,234 @@
-{"language":"ru","letter":"е","units":[{"lemma":"есть","kind":"verbs","source":"tools/ru/spryazhenie/data/verbs.json","data":{"aspect":"НСВ","conjugation":"особое","group":"Особое спряжение (НСВ)","pair":"съесть","level":"A1","definition":"Принимать пищу.","antonyms":["голодать"],"tenses":{"pres":["я е́м","ты е́шь","он/она е́ст","мы еди́м","вы еди́те","они едя́т"],"past":["он е́л","она е́ла","оно е́ло","они е́ли"],"fut":["я бу́ду е́сть","ты бу́дешь е́сть","он/она бу́дет е́сть","мы бу́дем е́сть","вы бу́дете е́сть","они бу́дут е́сть"],"cond":["я бы е́л","ты бы е́л","он бы е́л / она бы е́ла","мы бы е́ли","вы бы е́ли","они бы е́ли"],"impv":["е́шь!","е́шьте!"],"part":["едя́щий","е́вший"],"ger":["едя́","е́в"]},"usage_hint":"+ винительный падеж (что?)","grammar_rule":"💡 ЗАПОМНИТЕ: Особое архаичное спряжение: ем, ешь, ест, едим, едите, едят.","irregular":true,"infinitive":"е́сть","pair_infinitive":"съе́сть","cosydata_id":"ru:est:verb"}},{"lemma":"ехать","kind":"verbs","source":"tools/ru/spryazhenie/data/verbs.json","data":{"aspect":"НСВ","conjugation":"I","group":"1-е спряжение (НСВ)","pair":"поехать","level":"A1","definition":"Двигаться на транспорте.","antonyms":["идти"],"tenses":{"pres":["я е́ду","ты е́дешь","он/она е́дет","мы е́дем","вы е́дете","они е́дут"],"past":["он е́хал","она е́хала","оно е́хало","они е́хали"],"fut":["я бу́ду е́хать","ты бу́дешь е́хать","он/она бу́дет е́хать","мы бу́дем е́хать","вы бу́дете е́хать","они бу́дут е́хать"],"cond":["я бы е́хал","ты бы е́хал","он бы е́хал / она бы е́хала","мы бы е́хали","вы бы е́хали","они бы е́хали"],"impv":["—"],"part":["е́дущий","е́хавший"],"ger":["е́дучи","е́хав"]},"usage_hint":"в/на + винительный (куда?) / из/с + родительный (откуда?)","irregular":false,"infinitive":"е́хать","pair_infinitive":"пое́хать","cosydata_id":"ru:ekhat:verb","grammar_rule":"У глагола «ехать» нет общеупотребительной формы повелительного наклонения; используют «поезжа́й» (от парного «поеха́ть»)."}}]}
+{
+  "language": "ru",
+  "letter": "е",
+  "units": [
+    {
+      "lemma": "есть",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "есть",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "ел",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "ела",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "ело",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "ели",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "ешь",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "ешьте",
+          "features": [
+            "V",
+            "IMP",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "ем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "ешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "ест",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "едим",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "едите",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "едят",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "cosydata_id": "ru:est:verb",
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    },
+    {
+      "lemma": "ехать",
+      "pos": "V",
+      "forms": [
+        {
+          "form": "ехать",
+          "features": [
+            "V",
+            "NFIN"
+          ]
+        },
+        {
+          "form": "ехал",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "MASC"
+          ]
+        },
+        {
+          "form": "ехала",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "FEM"
+          ]
+        },
+        {
+          "form": "ехало",
+          "features": [
+            "V",
+            "PST",
+            "SG",
+            "NEUT"
+          ]
+        },
+        {
+          "form": "ехали",
+          "features": [
+            "V",
+            "PST",
+            "PL"
+          ]
+        },
+        {
+          "form": "еду",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "SG"
+          ]
+        },
+        {
+          "form": "едешь",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "SG"
+          ]
+        },
+        {
+          "form": "едет",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "SG"
+          ]
+        },
+        {
+          "form": "едем",
+          "features": [
+            "V",
+            "PRS",
+            "1",
+            "PL"
+          ]
+        },
+        {
+          "form": "едете",
+          "features": [
+            "V",
+            "PRS",
+            "2",
+            "PL"
+          ]
+        },
+        {
+          "form": "едут",
+          "features": [
+            "V",
+            "PRS",
+            "3",
+            "PL"
+          ]
+        }
+      ],
+      "cosydata_id": "ru:ekhat:verb",
+      "source": "COSYdata",
+      "source_url": "https://cosylanguages.github.io/COSYdata/"
+    }
+  ]
+}
