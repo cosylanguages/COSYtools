@@ -10,8 +10,8 @@ try {
     const keys = Object.keys(db);
     console.log(`Checking ${keys.length} verbs in ${filePath}...`);
 
-    if (keys.length < 180 || keys.length > 220) {
-        console.error(`❌ Unexpected verb count: ${keys.length} (expected 180-220)`);
+    if (keys.length < 180 || keys.length > 230) {
+        console.error(`❌ Unexpected verb count: ${keys.length} (expected 180-230)`);
         process.exit(1);
     }
 

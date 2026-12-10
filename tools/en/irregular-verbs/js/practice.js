@@ -68,7 +68,7 @@ class PracticeManager extends PracticeEngine {
         this.selectedPatternGroup = 'all';
         this.selectedFormPattern = 'all';
 
-        this.top10Lemmas = ['be', 'have', 'think', 'know', 'like', 'want', 'work', 'study', 'go', 'can', 'eat', 'drink'];
+        this.top10Lemmas = ['be', 'have', 'do', 'say', 'go', 'get', 'make', 'know', 'think', 'take'];
 
         this.registerFormat('present_top10', (item, format, container) => this.renderPresentTop10Question(item, item.entry || item.data));
         this.registerFormat('flashcard', (item, format, container) => this.renderFlashcardQuestion(item, item.entry || item.data));
@@ -110,7 +110,7 @@ class PracticeManager extends PracticeEngine {
     setFormPatternFilter(pattern) {
         this.selectedFormPattern = pattern;
 
-        ['all', 'aaa', 'aba', 'abb', 'abc'].forEach(key => {
+        ['all', 'aaa', 'aab', 'aba', 'abb', 'abc'].forEach(key => {
             const chip = document.getElementById(`fpchip-${key}`);
             if (chip) chip.classList.toggle('active', key === pattern);
         });
@@ -256,6 +256,41 @@ class PracticeManager extends PracticeEngine {
                 "he/she/it": { sentence: "He [___] black coffee in the morning.", expected: "drinks" },
                 we: { sentence: "We [___] hot tea in winter.", expected: "drink" },
                 they: { sentence: "They [___] fresh orange juice.", expected: "drink" }
+            },
+            do: {
+                I: { sentence: "I [___] my homework every evening.", expected: "do" },
+                you: { sentence: "What do you [___] on weekends?", expected: "do" },
+                "he/she/it": { sentence: "She [___] her chores after dinner.", expected: "does" },
+                we: { sentence: "We [___] the dishes together.", expected: "do" },
+                they: { sentence: "They [___] their best every day.", expected: "do" }
+            },
+            say: {
+                I: { sentence: "I [___] hello to my neighbours every morning.", expected: "say" },
+                you: { sentence: "What do you [___] when you meet new people?", expected: "say" },
+                "he/she/it": { sentence: "She [___] thank you politely.", expected: "says" },
+                we: { sentence: "We [___] goodbye before leaving.", expected: "say" },
+                they: { sentence: "They [___] the truth.", expected: "say" }
+            },
+            get: {
+                I: { sentence: "I [___] up at seven every morning.", expected: "get" },
+                you: { sentence: "How do you [___] to work?", expected: "get" },
+                "he/she/it": { sentence: "He [___] good marks in English.", expected: "gets" },
+                we: { sentence: "We [___] together every Friday.", expected: "get" },
+                they: { sentence: "They [___] ready for school.", expected: "get" }
+            },
+            make: {
+                I: { sentence: "I [___] breakfast for my family.", expected: "make" },
+                you: { sentence: "Do you [___] your bed every morning?", expected: "make" },
+                "he/she/it": { sentence: "She [___] delicious cakes.", expected: "makes" },
+                we: { sentence: "We [___] plans for the weekend.", expected: "make" },
+                they: { sentence: "They [___] a lot of noise.", expected: "make" }
+            },
+            take: {
+                I: { sentence: "I [___] the bus to work.", expected: "take" },
+                you: { sentence: "How long does it [___] to get there?", expected: "take" },
+                "he/she/it": { sentence: "She [___] her dog for a walk.", expected: "takes" },
+                we: { sentence: "We [___] a break at noon.", expected: "take" },
+                they: { sentence: "They [___] photos of the sunset.", expected: "take" }
             }
         };
 

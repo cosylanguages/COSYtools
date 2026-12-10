@@ -8,59 +8,158 @@
       "botRole": "Waiter",
       "learnerRole": "Customer",
       "objective": "Order a meal and a drink, then ask for the bill.",
-      "functions": ["ordering", "polite requests", "numbers"],
+      "functions": [
+        "ordering",
+        "polite requests",
+        "numbers"
+      ],
       "turns": [
         {
           "bot": "Good evening! A table for how many people?",
-          "accept": { "anyOf": [["one","1"],["two","2"],["three","3"],["four","4"],["five","5"]] },
+          "accept": {
+            "anyOf": [
+              [
+                "one",
+                "1"
+              ],
+              [
+                "two",
+                "2"
+              ],
+              [
+                "three",
+                "3"
+              ],
+              [
+                "four",
+                "4"
+              ],
+              [
+                "five",
+                "5"
+              ]
+            ]
+          },
           "hint": "Tell the waiter how many people — e.g. \"A table for two.\"",
           "model": "A table for two, please."
         },
         {
           "bot": "Perfect. Are you ready to order, or would you like to see the menu first?",
-          "accept": { "contains": ["menu", "ready", "order", "yes", "no", "minute", "moment"] },
+          "accept": {
+            "contains": [
+              "menu",
+              "ready",
+              "order",
+              "yes",
+              "no",
+              "minute",
+              "moment"
+            ]
+          },
           "hint": "You can say you'd like to see the menu, or that you're ready to order.",
           "model": "Could we see the menu, please?"
         },
         {
           "bot": "Of course. What would you like to drink?",
-          "accept": { "contains": ["water", "wine", "beer", "coffee", "tea", "juice", "cola", "milk"] },
+          "accept": {
+            "contains": [
+              "water",
+              "wine",
+              "beer",
+              "coffee",
+              "tea",
+              "juice",
+              "cola",
+              "milk"
+            ]
+          },
           "hint": "Name a drink — e.g. \"I'll have a water, please.\"",
           "model": "I'll have a sparkling water, please."
         },
         {
           "bot": "And for your main course?",
-          "accept": { "contains": ["pasta", "steak", "fish", "chicken", "salad", "burger", "pizza", "soup", "risotto"] },
+          "accept": {
+            "contains": [
+              "pasta",
+              "steak",
+              "fish",
+              "chicken",
+              "salad",
+              "burger",
+              "pizza",
+              "soup",
+              "risotto"
+            ]
+          },
           "hint": "Name a dish — e.g. \"I'd like the pasta.\"",
           "model": "I'd like the mushroom risotto, please."
         },
         {
           "bot": "Excellent choice. Anything else?",
-          "accept": { "contains": ["no", "nothing", "that's", "all", "yes", "dessert"] },
+          "accept": {
+            "contains": [
+              "no",
+              "nothing",
+              "that's",
+              "all",
+              "yes",
+              "dessert",
+              "that is"
+            ]
+          },
           "hint": "Say \"that's all, thank you\" or add something.",
           "model": "That's all, thank you."
         },
         {
           "bot": "Here is your food. Enjoy your meal! ... How was everything?",
-          "accept": { "contains": ["good", "great", "fine", "delicious", "okay", "nice", "lovely", "tasty"] },
+          "accept": {
+            "contains": [
+              "good",
+              "great",
+              "fine",
+              "delicious",
+              "okay",
+              "nice",
+              "lovely",
+              "tasty"
+            ]
+          },
           "hint": "Say how the meal was — e.g. \"It was delicious.\"",
           "model": "It was delicious, thank you."
         },
         {
           "bot": "I'm glad. Would you like the bill?",
-          "accept": { "contains": ["yes", "bill", "check", "please", "sure"] },
+          "accept": {
+            "contains": [
+              "yes",
+              "bill",
+              "check",
+              "please",
+              "sure"
+            ]
+          },
           "hint": "Ask for the bill — e.g. \"Yes, the bill, please.\"",
           "model": "Yes, could we have the bill, please?"
         },
         {
           "bot": "Certainly. Here it is. How would you like to pay?",
-          "accept": { "contains": ["card", "cash", "credit", "visa", "mastercard", "cash"] },
+          "accept": {
+            "contains": [
+              "card",
+              "cash",
+              "credit",
+              "visa",
+              "mastercard"
+            ]
+          },
           "hint": "Say card or cash — e.g. \"By card, please.\"",
           "model": "By card, please."
         },
         {
           "bot": "Thank you very much. Have a lovely evening!",
-          "accept": { "any": true },
+          "accept": {
+            "any": true
+          },
           "hint": "Say goodbye / thank you.",
           "model": "Thank you, goodbye!"
         }
@@ -74,47 +173,121 @@
       "botRole": "Stranger",
       "learnerRole": "Guest",
       "objective": "Make small talk: greet, introduce yourself, talk about where you're from and what you do.",
-      "functions": ["greetings", "introductions", "present simple", "questions"],
+      "functions": [
+        "greetings",
+        "introductions",
+        "present simple",
+        "questions"
+      ],
       "turns": [
         {
           "bot": "Hi! I don't think we've met. I'm Alex. And you are...?",
-          "accept": { "contains": ["i'm", "im", "my name", "name's", "call me", "i am"] },
+          "accept": {
+            "contains": [
+              "i'm",
+              "im",
+              "my name",
+              "name's",
+              "call me",
+              "i am"
+            ]
+          },
           "hint": "Introduce yourself — e.g. \"I'm Maria.\"",
           "model": "I'm Maria, nice to meet you."
         },
         {
           "bot": "Nice to meet you, Maria! So, where are you from?",
-          "accept": { "contains": ["from", "i live", "originally", "i'm", "live in"] },
+          "accept": {
+            "contains": [
+              "from",
+              "i live",
+              "originally",
+              "i'm",
+              "live in"
+            ]
+          },
           "hint": "Say where you're from — e.g. \"I'm from Brest.\"",
           "model": "I'm from Brest, in Brittany."
         },
         {
           "bot": "Oh, Brittany! Beautiful coast. And what do you do there?",
-          "accept": { "contains": ["work", "i'm", "student", "teacher", "engineer", "manager", "designer", "developer", "nurse", "i study", "i am"] },
+          "accept": {
+            "contains": [
+              "work",
+              "i'm",
+              "student",
+              "teacher",
+              "engineer",
+              "manager",
+              "designer",
+              "developer",
+              "nurse",
+              "i study",
+              "i am"
+            ]
+          },
           "hint": "Talk about your job or studies — e.g. \"I work as a designer.\"",
           "model": "I work as a graphic designer."
         },
         {
           "bot": "That sounds creative! Do you enjoy it?",
-          "accept": { "contains": ["yes", "yeah", "love", "enjoy", "it's", "no", "not really", "okay", "fine"] },
+          "accept": {
+            "contains": [
+              "yes",
+              "yeah",
+              "love",
+              "enjoy",
+              "it's",
+              "no",
+              "not really",
+              "okay",
+              "fine",
+              "it is"
+            ]
+          },
           "hint": "Say whether you like it — e.g. \"Yes, I really enjoy it.\"",
           "model": "Yes, I really enjoy it."
         },
         {
           "bot": "Great. So how do you know the host, Sam?",
-          "accept": { "contains": ["friend", "work", "school", "met", "university", "colleague", "know", "from"] },
+          "accept": {
+            "contains": [
+              "friend",
+              "work",
+              "school",
+              "met",
+              "university",
+              "colleague",
+              "know",
+              "from"
+            ]
+          },
           "hint": "Explain the connection — e.g. \"We used to work together.\"",
           "model": "We used to work together."
         },
         {
           "bot": "Small world! Well, can I get you a drink?",
-          "accept": { "contains": ["yes", "sure", "water", "wine", "beer", "juice", "no", "thanks", "please"] },
+          "accept": {
+            "contains": [
+              "yes",
+              "sure",
+              "water",
+              "wine",
+              "beer",
+              "juice",
+              "no",
+              "thanks",
+              "please"
+            ]
+          },
           "hint": "Accept or decline — e.g. \"I'd love a water, thanks.\"",
           "model": "I'd love a water, thanks."
         },
         {
           "bot": "Coming right up. Lovely chatting with you!",
-          "accept": { "any": true },
+          "accept": {
+            "any": true
+          },
           "hint": "Close politely — e.g. \"You too, nice meeting you!\"",
           "model": "You too — really nice meeting you!"
         }
@@ -128,43 +301,789 @@
       "botRole": "Interviewer",
       "learnerRole": "Candidate",
       "objective": "Introduce your experience, describe a strength, and ask a question about the role.",
-      "functions": ["present perfect", "past simple", "describing experience", "polite questions"],
+      "functions": [
+        "present perfect",
+        "past simple",
+        "describing experience",
+        "polite questions"
+      ],
       "turns": [
         {
           "bot": "Thanks for coming in. Could you start by telling me a bit about yourself?",
-          "accept": { "contains": ["i'm", "i am", "i've", "years", "experience", "i work", "background", "currently", "i studied"] },
+          "accept": {
+            "contains": [
+              "i'm",
+              "i am",
+              "i've",
+              "years",
+              "experience",
+              "i work",
+              "background",
+              "currently",
+              "i studied",
+              "i have"
+            ]
+          },
           "hint": "Summarise your background — e.g. \"I'm a marketing specialist with five years' experience.\"",
           "model": "I'm a marketing specialist with about five years of experience, mostly in tech."
         },
         {
           "bot": "Great. Why are you interested in this role?",
-          "accept": { "contains": ["because", "i want", "i'd like", "interested", "opportunity", "grow", "challenge", "role", "company", "i'm looking"] },
+          "accept": {
+            "contains": [
+              "because",
+              "i want",
+              "i'd like",
+              "interested",
+              "opportunity",
+              "grow",
+              "challenge",
+              "role",
+              "company",
+              "i'm looking",
+              "i would like"
+            ]
+          },
           "hint": "Give a reason — e.g. \"I'm looking for a role with more responsibility.\"",
           "model": "I'm looking for a role where I can take on more responsibility."
         },
         {
           "bot": "And what would you say is your greatest strength?",
-          "accept": { "contains": ["good at", "strong", "organised", "organized", "communicat", "problem", "leadership", "reliable", "creative", "i'm"] },
+          "accept": {
+            "contains": [
+              "good at",
+              "strong",
+              "organised",
+              "organized",
+              "communicat",
+              "problem",
+              "leadership",
+              "reliable",
+              "creative",
+              "i'm",
+              "i am"
+            ]
+          },
           "hint": "Name a strength with evidence — e.g. \"I'm very organised.\"",
           "model": "I'd say I'm a strong communicator — I'm good at simplifying complex ideas."
         },
         {
           "bot": "Can you give me an example of a challenge you overcame?",
-          "accept": { "contains": ["last", "project", "we", "deadline", "had to", "i had", "team", "problem", "solution", "managed"] },
+          "accept": {
+            "contains": [
+              "last",
+              "project",
+              "we",
+              "deadline",
+              "had to",
+              "i had",
+              "team",
+              "problem",
+              "solution",
+              "managed"
+            ]
+          },
           "hint": "Describe a specific situation — e.g. \"Last year we missed a deadline, so I...\"",
           "model": "Last year our team missed a deadline, so I reorganised the workflow and we caught up."
         },
         {
           "bot": "That's a good example. Do you have any questions for us?",
-          "accept": { "contains": ["yes", "what", "how", "team", "role", "day", "typical", "growth", "when", "where", "could"] },
+          "accept": {
+            "contains": [
+              "yes",
+              "what",
+              "how",
+              "team",
+              "role",
+              "day",
+              "typical",
+              "growth",
+              "when",
+              "where",
+              "could"
+            ]
+          },
           "hint": "Ask a question — e.g. \"What does a typical day look like?\"",
           "model": "Yes — what does a typical day in this role look like?"
         },
         {
           "bot": "Great question. A typical day involves... We'll be in touch next week. Thanks for coming.",
-          "accept": { "any": true },
+          "accept": {
+            "any": true
+          },
           "hint": "Close politely — e.g. \"Thank you, I look forward to hearing from you.\"",
           "model": "Thank you, I look forward to hearing from you."
+        }
+      ]
+    },
+    {
+      "id": "directions-a2",
+      "title": "Asking for Directions",
+      "level": "A2",
+      "language": "en",
+      "botRole": "Local",
+      "learnerRole": "Visitor",
+      "objective": "Ask for directions, understand the route, and confirm the bus line.",
+      "functions": [
+        "asking for directions",
+        "imperatives",
+        "transport",
+        "polite requests"
+      ],
+      "turns": [
+        {
+          "bot": "Excuse me, you look a little lost. Can I help you?",
+          "accept": {
+            "contains": [
+              "yes",
+              "lost",
+              "help",
+              "looking",
+              "museum"
+            ]
+          },
+          "hint": "Say what you are looking for — e.g. \"Yes, I'm looking for the museum.\"",
+          "model": "Yes, I'm looking for the museum."
+        },
+        {
+          "bot": "It's about ten minutes from here. Go straight, then turn left at the bank.",
+          "accept": {
+            "contains": [
+              "thank",
+              "straight",
+              "left",
+              "bank",
+              "okay",
+              "got"
+            ]
+          },
+          "hint": "Repeat the key instructions to confirm — e.g. \"Straight, then left at the bank.\"",
+          "model": "Straight, then left at the bank. Thank you."
+        },
+        {
+          "bot": "Do you want to walk, or would you rather take the bus?",
+          "accept": {
+            "contains": [
+              "walk",
+              "bus",
+              "tube",
+              "metro",
+              "train"
+            ]
+          },
+          "hint": "Choose one — e.g. \"I'd rather take the bus.\"",
+          "model": "I'd rather take the bus, please."
+        },
+        {
+          "bot": "The bus stop is over there, next to the café. Which line do you need?",
+          "accept": {
+            "contains": [
+              "number",
+              "line",
+              "bus",
+              "7",
+              "seven",
+              "10",
+              "ten"
+            ]
+          },
+          "hint": "Ask which line goes to the museum — e.g. \"Which line goes to the museum?\"",
+          "model": "Which line goes to the museum?"
+        },
+        {
+          "bot": "Line 7 stops right outside the museum. Anything else I can help with?",
+          "accept": {
+            "contains": [
+              "no",
+              "thank",
+              "where",
+              "toilet",
+              "restroom",
+              "café",
+              "cafe"
+            ]
+          },
+          "hint": "Say thank you, or ask one more question — e.g. \"No, that's all. Thank you!\"",
+          "model": "No, that's all. Thank you!"
+        },
+        {
+          "bot": "You're welcome. Enjoy your visit!",
+          "accept": {
+            "any": true
+          },
+          "hint": "Say goodbye.",
+          "model": "Thanks again. Goodbye!"
+        }
+      ]
+    },
+    {
+      "id": "shopping-a2",
+      "title": "Returning an Item",
+      "level": "A2",
+      "language": "en",
+      "botRole": "Shop assistant",
+      "learnerRole": "Customer",
+      "objective": "Explain a problem with a purchase and ask for a refund or exchange.",
+      "functions": [
+        "shopping",
+        "describing problems",
+        "polite requests",
+        "refunds"
+      ],
+      "turns": [
+        {
+          "bot": "Hello! Can I help you with anything?",
+          "accept": {
+            "contains": [
+              "yes",
+              "help",
+              "return",
+              "looking",
+              "exchange"
+            ]
+          },
+          "hint": "Say why you are there — e.g. \"Yes, I'd like to return this shirt.\"",
+          "model": "Yes, I'd like to return this shirt."
+        },
+        {
+          "bot": "Of course. What's the problem with it?",
+          "accept": {
+            "contains": [
+              "small",
+              "big",
+              "large",
+              "damaged",
+              "broken",
+              "wrong",
+              "fit",
+              "colour",
+              "color"
+            ]
+          },
+          "hint": "Explain the problem — e.g. \"It's too small.\"",
+          "model": "It's too small. I need a larger size."
+        },
+        {
+          "bot": "Do you have the receipt?",
+          "accept": {
+            "contains": [
+              "yes",
+              "here",
+              "receipt",
+              "no",
+              "haven't",
+              "have not"
+            ]
+          },
+          "hint": "Say yes and offer it, or explain that you don't have it.",
+          "model": "Yes, here's the receipt."
+        },
+        {
+          "bot": "Thank you. Would you like a refund or an exchange?",
+          "accept": {
+            "contains": [
+              "refund",
+              "exchange",
+              "credit",
+              "money",
+              "different"
+            ]
+          },
+          "hint": "Choose one — e.g. \"I'd prefer an exchange, please.\"",
+          "model": "I'd prefer an exchange, please."
+        },
+        {
+          "bot": "No problem. Would you like the same colour in a larger size?",
+          "accept": {
+            "contains": [
+              "yes",
+              "no",
+              "same",
+              "different",
+              "blue",
+              "black",
+              "white",
+              "large"
+            ]
+          },
+          "hint": "Answer and add a preference — e.g. \"Yes, the same colour, please.\"",
+          "model": "Yes, the same colour in a large, please."
+        },
+        {
+          "bot": "Here you are. Please sign here. Is there anything else?",
+          "accept": {
+            "contains": [
+              "no",
+              "thank",
+              "that's all",
+              "thats all",
+              "good",
+              "that is all"
+            ]
+          },
+          "hint": "Say you're done — e.g. \"No, that's all. Thank you.\"",
+          "model": "No, that's all. Thank you."
+        },
+        {
+          "bot": "You're welcome. Have a nice day!",
+          "accept": {
+            "any": true
+          },
+          "hint": "Say goodbye.",
+          "model": "You too. Goodbye!"
+        }
+      ]
+    },
+    {
+      "id": "doctor-b1",
+      "title": "At the Doctor",
+      "level": "B1",
+      "language": "en",
+      "botRole": "Doctor",
+      "learnerRole": "Patient",
+      "objective": "Describe symptoms, answer questions about duration and medication, and understand advice.",
+      "functions": [
+        "health",
+        "present perfect",
+        "duration",
+        "advice"
+      ],
+      "turns": [
+        {
+          "bot": "Good morning. What seems to be the problem?",
+          "accept": {
+            "contains": [
+              "pain",
+              "hurt",
+              "fever",
+              "cough",
+              "sore",
+              "headache",
+              "throat",
+              "stomach"
+            ]
+          },
+          "hint": "Describe your main symptom — e.g. \"I have a sore throat and a headache.\"",
+          "model": "I have a sore throat and a headache."
+        },
+        {
+          "bot": "How long have you had these symptoms?",
+          "accept": {
+            "contains": [
+              "day",
+              "days",
+              "since",
+              "yesterday",
+              "week",
+              "two",
+              "three",
+              "four"
+            ]
+          },
+          "hint": "Give a duration — e.g. \"For about three days.\"",
+          "model": "For about three days."
+        },
+        {
+          "bot": "Do you have a temperature or a cough?",
+          "accept": {
+            "contains": [
+              "yes",
+              "no",
+              "fever",
+              "temperature",
+              "cough",
+              "slight"
+            ]
+          },
+          "hint": "Answer both parts — e.g. \"Yes, I have a slight fever, but no cough.\"",
+          "model": "Yes, I have a slight fever, but no cough."
+        },
+        {
+          "bot": "Are you taking any medication at the moment?",
+          "accept": {
+            "contains": [
+              "yes",
+              "no",
+              "medication",
+              "medicine",
+              "pills",
+              "tablets",
+              "none"
+            ]
+          },
+          "hint": "Say yes and name it, or say no — e.g. \"No, nothing at the moment.\"",
+          "model": "No, nothing at the moment."
+        },
+        {
+          "bot": "I'll prescribe some medicine. Take it twice a day after meals.",
+          "accept": {
+            "contains": [
+              "thank",
+              "okay",
+              "understand",
+              "twice",
+              "after",
+              "meal"
+            ]
+          },
+          "hint": "Confirm the instructions — e.g. \"Twice a day after meals. Thank you.\"",
+          "model": "Twice a day after meals. Thank you."
+        },
+        {
+          "bot": "If you don't feel better in three days, please come back.",
+          "accept": {
+            "contains": [
+              "thank",
+              "okay",
+              "understand",
+              "three",
+              "back"
+            ]
+          },
+          "hint": "Acknowledge the advice — e.g. \"Okay, I'll come back if I don't feel better.\"",
+          "model": "Okay, I'll come back if I don't feel better."
+        },
+        {
+          "bot": "Take care, and get well soon.",
+          "accept": {
+            "any": true
+          },
+          "hint": "Say thank you and goodbye.",
+          "model": "Thank you, doctor. Goodbye!"
+        }
+      ]
+    },
+    {
+      "id": "hotel-b1",
+      "title": "Checking into a Hotel",
+      "level": "B1",
+      "language": "en",
+      "botRole": "Receptionist",
+      "learnerRole": "Guest",
+      "objective": "Check in, confirm booking details, and ask about hotel facilities.",
+      "functions": [
+        "hotel",
+        "reservations",
+        "polite requests",
+        "facilities"
+      ],
+      "turns": [
+        {
+          "bot": "Good evening. Welcome to the Riverside Hotel. Do you have a reservation?",
+          "accept": {
+            "contains": [
+              "yes",
+              "no",
+              "reservation",
+              "booking",
+              "name"
+            ]
+          },
+          "hint": "Say yes and give your name, or ask about availability — e.g. \"Yes, it's under Chen.\"",
+          "model": "Yes, it's under Chen."
+        },
+        {
+          "bot": "Could I see your passport, please?",
+          "accept": {
+            "contains": [
+              "here",
+              "yes",
+              "passport",
+              "sure",
+              "of course"
+            ]
+          },
+          "hint": "Hand it over politely — e.g. \"Here you are.\"",
+          "model": "Here you are."
+        },
+        {
+          "bot": "You're in room 304 on the third floor. Breakfast is from 7 to 10.",
+          "accept": {
+            "contains": [
+              "thank",
+              "okay",
+              "what time",
+              "where",
+              "breakfast"
+            ]
+          },
+          "hint": "Confirm or ask a follow-up — e.g. \"Thank you. What time is breakfast?\"",
+          "model": "Thank you. What time is breakfast?"
+        },
+        {
+          "bot": "Breakfast is served in the dining room on the ground floor. Is there anything else you need?",
+          "accept": {
+            "contains": [
+              "wifi",
+              "wi-fi",
+              "password",
+              "towel",
+              "wake-up",
+              "no",
+              "thank"
+            ]
+          },
+          "hint": "Ask about Wi-Fi or another facility — e.g. \"Could I have the Wi-Fi password?\"",
+          "model": "Could I have the Wi-Fi password, please?"
+        },
+        {
+          "bot": "Of course. The password is on your key card. Anything else?",
+          "accept": {
+            "contains": [
+              "no",
+              "thank",
+              "that's all",
+              "thats all",
+              "good"
+            ]
+          },
+          "hint": "Say you're fine — e.g. \"No, that's all. Thank you.\"",
+          "model": "No, that's all. Thank you."
+        },
+        {
+          "bot": "Enjoy your stay!",
+          "accept": {
+            "any": true
+          },
+          "hint": "Say thank you.",
+          "model": "Thank you. Good night!"
+        }
+      ]
+    },
+    {
+      "id": "phone-b1",
+      "title": "Making a Phone Appointment",
+      "level": "B1",
+      "language": "en",
+      "botRole": "Receptionist",
+      "learnerRole": "Caller",
+      "objective": "Make an appointment by phone, negotiate a time, and confirm details.",
+      "functions": [
+        "telephone",
+        "appointments",
+        "time",
+        "confirming"
+      ],
+      "turns": [
+        {
+          "bot": "Good morning, City Dental Clinic. How can I help you?",
+          "accept": {
+            "contains": [
+              "appointment",
+              "book",
+              "help",
+              "yes",
+              "check-up",
+              "checkup"
+            ]
+          },
+          "hint": "Say you want an appointment — e.g. \"I'd like to book an appointment, please.\"",
+          "model": "I'd like to book an appointment, please."
+        },
+        {
+          "bot": "Have you been here before?",
+          "accept": {
+            "contains": [
+              "yes",
+              "no",
+              "first time",
+              "before",
+              "new"
+            ]
+          },
+          "hint": "Answer — e.g. \"No, this is my first time.\"",
+          "model": "No, this is my first time."
+        },
+        {
+          "bot": "What day would suit you?",
+          "accept": {
+            "contains": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "next",
+              "week",
+              "morning",
+              "afternoon"
+            ]
+          },
+          "hint": "Give a day or time — e.g. \"Thursday afternoon, if possible.\"",
+          "model": "Thursday afternoon, if possible."
+        },
+        {
+          "bot": "We have a slot at 3 p.m. on Thursday. Does that work?",
+          "accept": {
+            "contains": [
+              "yes",
+              "no",
+              "works",
+              "good",
+              "three",
+              "3",
+              "fine"
+            ]
+          },
+          "hint": "Accept or ask for another time — e.g. \"Yes, that works for me.\"",
+          "model": "Yes, that works for me."
+        },
+        {
+          "bot": "Can I have your name and phone number?",
+          "accept": {
+            "contains": [
+              "name",
+              "number",
+              "anna",
+              "chen",
+              "555",
+              "my name",
+              "it's",
+              "it is"
+            ]
+          },
+          "hint": "Give both — e.g. \"It's Anna Chen, and my number is 555-0134.\"",
+          "model": "It's Anna Chen, and my number is 555-0134."
+        },
+        {
+          "bot": "You're booked for Thursday at 3. Please arrive ten minutes early.",
+          "accept": {
+            "contains": [
+              "thank",
+              "okay",
+              "see you",
+              "ten",
+              "early"
+            ]
+          },
+          "hint": "Confirm — e.g. \"Thank you. I'll be there ten minutes early.\"",
+          "model": "Thank you. I'll be there ten minutes early."
+        },
+        {
+          "bot": "Perfect. See you on Thursday.",
+          "accept": {
+            "any": true
+          },
+          "hint": "Say goodbye.",
+          "model": "See you then. Goodbye!"
+        }
+      ]
+    },
+    {
+      "id": "airport-b2",
+      "title": "A Flight Problem",
+      "level": "B2",
+      "language": "en",
+      "botRole": "Airline staff",
+      "learnerRole": "Passenger",
+      "objective": "Explain a flight problem, understand the options, and rebook a flight.",
+      "functions": [
+        "travel",
+        "complaining politely",
+        "negotiating",
+        "passive voice"
+      ],
+      "turns": [
+        {
+          "bot": "Good afternoon. How can I help you?",
+          "accept": {
+            "contains": [
+              "flight",
+              "cancelled",
+              "canceled",
+              "delayed",
+              "luggage",
+              "lost",
+              "help",
+              "problem"
+            ]
+          },
+          "hint": "Explain the problem — e.g. \"My flight has been delayed.\"",
+          "model": "My flight to Rome has been delayed."
+        },
+        {
+          "bot": "Which flight are you on?",
+          "accept": {
+            "contains": [
+              "flight",
+              "number",
+              "rome",
+              "6",
+              "six",
+              "pm",
+              "this evening"
+            ]
+          },
+          "hint": "Give the flight details — e.g. \"Flight 620 to Rome at 4 p.m.\"",
+          "model": "Flight 620 to Rome at 4 p.m."
+        },
+        {
+          "bot": "I'm sorry, that flight has been delayed by two hours.",
+          "accept": {
+            "contains": [
+              "why",
+              "what",
+              "alternative",
+              "another",
+              "okay",
+              "connection",
+              "miss"
+            ]
+          },
+          "hint": "Ask about options or a connection — e.g. \"Will I miss my connection?\"",
+          "model": "Will I miss my connection?"
+        },
+        {
+          "bot": "I can rebook you on the 6 p.m. flight, or you can wait for the delayed flight.",
+          "accept": {
+            "contains": [
+              "rebook",
+              "6",
+              "six",
+              "wait",
+              "yes",
+              "please",
+              "delayed"
+            ]
+          },
+          "hint": "Choose an option — e.g. \"Could you rebook me on the 6 p.m. flight, please?\"",
+          "model": "Could you rebook me on the 6 p.m. flight, please?"
+        },
+        {
+          "bot": "Done. Would you like a meal voucher while you wait?",
+          "accept": {
+            "contains": [
+              "yes",
+              "no",
+              "thank",
+              "voucher",
+              "please"
+            ]
+          },
+          "hint": "Accept or decline politely — e.g. \"Yes, please. Thank you.\"",
+          "model": "Yes, please. Thank you."
+        },
+        {
+          "bot": "Your new boarding pass will be at gate 12. Have a good flight.",
+          "accept": {
+            "contains": [
+              "thank",
+              "okay",
+              "gate",
+              "good",
+              "appreciate"
+            ]
+          },
+          "hint": "Confirm the gate and thank them — e.g. \"Gate 12. Thank you for your help.\"",
+          "model": "Gate 12. Thank you for your help."
+        },
+        {
+          "bot": "You're welcome. Enjoy your trip.",
+          "accept": {
+            "any": true
+          },
+          "hint": "Say goodbye.",
+          "model": "Thank you. Goodbye!"
         }
       ]
     }

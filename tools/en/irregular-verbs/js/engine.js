@@ -4,6 +4,27 @@
  * pedagogical pattern grouping, spaced-repetition practice modes & dashboard.
  */
 
+// Regular verbs whose final consonant doubles before -ed. This covers the common
+// stress and British -l cases that a simple CVC-length rule gets wrong.
+const DOUBLE_FINAL = new Set([
+    'abet', 'acquit', 'admit', 'chat', 'commit', 'compel', 'concur', 'confer',
+    'cancel', 'control', 'counsel', 'defer', 'deter', 'dial', 'distil', 'emit', 'enrol', 'excel', 'expel', 'extol',
+    'format', 'fuel', 'fulfil', 'handicap', 'incur', 'infer', 'initial', 'instal', 'kidnap', 'label', 'level',
+    'marshal', 'model', 'occur', 'omit', 'patrol', 'pedal', 'permit', 'plan',
+    'prefer', 'propel', 'rebel', 'recur', 'refer', 'refuel', 'regret', 'remit',
+    'repel', 'revel', 'shovel', 'signal', 'snorkel', 'spiral', 'submit', 'total', 'transfer', 'travel', 'worship',
+    'tunnel', 'unravel', 'embed', 'transmit', 'program', 'equip', 'input', 'output'
+]);
+
+// Bases whose -ing form doubles the final consonant even though the past form
+// is supplied by the irregular dataset (begin -> beginning, forget -> forgetting).
+const ING_DOUBLE = new Set([
+    ...DOUBLE_FINAL,
+    'begin', 'forget', 'forbid', 'upset', 'output', 'input', 'reset', 'quit',
+    'split', 'equip', 'bid', 'dig', 'spit', 'rid', 'embed', 'transmit',
+    'offset', 'preset', 'typeset', 'program'
+]);
+
 class EnglishIrregularVerbsEngine {
     constructor() {
         this.verbDb = {};
@@ -120,6 +141,7 @@ class EnglishIrregularVerbsEngine {
         const [base, past, participle] = forms;
 
         if (base === past && past === participle) return { key: 'aaa', label: 'A-A-A (cut-cut-cut)' };
+        if (base === past) return { key: 'aab', label: 'A-A-B (beat-beat-beaten)' };
         if (base === participle) return { key: 'aba', label: 'A-B-A (come-came-come)' };
         if (past === participle) return { key: 'abb', label: 'A-B-B (buy-bought-bought)' };
         return { key: 'abc', label: 'A-B-C (go-went-gone)' };
@@ -251,6 +273,180 @@ class EnglishIrregularVerbsEngine {
         if (suggestionsBox) suggestionsBox.style.display = 'none';
     }
 
+    getRegularForms(base) {
+        const lower = String(base || '').toLowerCase();
+        const third = /[^aeiou]y$/.test(lower)
+            ? `${lower.slice(0, -1)}ies`
+            : /(s|x|z|ch|sh|o)$/.test(lower) ? `${lower}es` : `${lower}s`;
+        let past;
+        if (/[^aeiou]y$/.test(lower)) past = `${lower.slice(0, -1)}ied`;
+        else if (/e$/.test(lower)) past = `${lower}d`;
+        else if (DOUBLE_FINAL.has(lower) || (lower.length <= 4 && /[^aeiou][aeiou][bdgklmnprt]$/.test(lower) && !/en$/.test(lower))) {
+            past = `${lower}${lower.slice(-1)}ed`;
+        } else if (/c$/.test(lower)) {
+            past = `${lower}ked`;
+        } else past = `${lower}ed`;
+        return { third, past };
+    }
+
+    firstForm(value) {
+        return String(value || '').split('/')[0].trim();
+    }
+
+    getIngForm(base) {
+        const lower = String(base || '').toLowerCase();
+        if (lower === 'be') return 'being';
+        if (/ie$/.test(lower)) return `${lower.slice(0, -2)}ying`;
+        if (/(ee|oe|ye)$/.test(lower)) return `${lower}ing`;
+        if (/e$/.test(lower)) return `${lower.slice(0, -1)}ing`;
+        if (ING_DOUBLE.has(lower) || (lower.length <= 4 && /[^aeiou][aeiou][bdgklmnprt]$/.test(lower) && !/en$/.test(lower))) {
+            if (/c$/.test(lower)) return `${lower}king`;
+            return `${lower}${lower.slice(-1)}ing`;
+        }
+        if (/c$/.test(lower)) return `${lower}king`;
+        return `${lower}ing`;
+    }
+
+    buildConjugation(data) {
+        const base = this.firstForm(data.base);
+        const regular = this.getRegularForms(base);
+        const past = this.firstForm(data.past_simple) || regular.past;
+        const participle = this.firstForm(data.past_participle) || past;
+        const third = this.firstForm(data.third_person_singular) || regular.third;
+        const ing = this.getIngForm(base);
+        const isBe = base === 'be';
+
+        const persons = [
+            { label: 'I', be: 'am', pastBe: 'was', have: 'have' },
+            { label: 'You', be: 'are', pastBe: 'were', have: 'have' },
+            { label: 'He / She / It', be: 'is', pastBe: 'was', have: 'has' },
+            { label: 'We', be: 'are', pastBe: 'were', have: 'have' },
+            { label: 'They', be: 'are', pastBe: 'were', have: 'have' }
+        ];
+
+        const rows = persons.map(person => {
+            const thirdPerson = person.label === 'He / She / It';
+            const present = isBe ? person.be : (thirdPerson ? third : base);
+            const pastSimple = isBe ? person.pastBe : past;
+            return {
+                label: person.label,
+                cells: {
+                    present,
+                    present_cont: `${person.be} ${ing}`,
+                    present_perfect: `${person.have} ${participle}`,
+                    present_perfect_cont: isBe ? '—' : `${person.have} been ${ing}`,
+                    past: pastSimple,
+                    past_cont: `${person.pastBe} ${ing}`,
+                    past_perfect: `had ${participle}`,
+                    past_perfect_cont: isBe ? '—' : `had been ${ing}`,
+                    future: `will ${base}`,
+                    future_cont: isBe ? '—' : `will be ${ing}`,
+                    future_perfect: `will have ${participle}`,
+                    future_perfect_cont: isBe ? '—' : `will have been ${ing}`,
+                    conditional: `would ${base}`,
+                    conditional_perfect: `would have ${participle}`
+                }
+            };
+        });
+
+        const core = [
+            { key: 'present', label: 'Present simple' },
+            { key: 'present_cont', label: 'Present continuous' },
+            { key: 'present_perfect', label: 'Present perfect' },
+            { key: 'past', label: 'Past simple' },
+            { key: 'past_cont', label: 'Past continuous' },
+            { key: 'past_perfect', label: 'Past perfect' },
+            { key: 'future', label: 'Future simple' },
+            { key: 'conditional', label: 'Conditional' }
+        ];
+
+        const extended = [
+            { key: 'present_perfect_cont', label: 'Present perfect continuous' },
+            { key: 'past_perfect_cont', label: 'Past perfect continuous' },
+            { key: 'future_cont', label: 'Future continuous' },
+            { key: 'future_perfect', label: 'Future perfect' },
+            { key: 'future_perfect_cont', label: 'Future perfect continuous' },
+            { key: 'conditional_perfect', label: 'Conditional perfect' }
+        ];
+
+        const patterns = [
+            {
+                label: 'Present simple',
+                question: isBe ? 'Is she ____?' : `Does she ${base} ____?`,
+                negative: isBe ? 'She is not ____.' : `She does not ${base} ____.`
+            },
+            {
+                label: 'Present continuous',
+                question: `Is she ${ing} ____?`,
+                negative: `She is not ${ing} ____.`
+            },
+            {
+                label: 'Present perfect',
+                question: `Has she ${participle} ____?`,
+                negative: `She has not ${participle} ____.`
+            },
+            {
+                label: 'Past simple',
+                question: isBe ? 'Was she ____?' : `Did she ${base} ____?`,
+                negative: isBe ? 'She was not ____.' : `She did not ${base} ____.`
+            },
+            {
+                label: 'Future',
+                question: `Will she ${base} ____?`,
+                negative: `She will not ${base} ____.`
+            },
+            {
+                label: 'Conditional',
+                question: `Would she ${base} ____?`,
+                negative: `She would not ${base} ____.`
+            }
+        ];
+
+        return { rows, core, extended, patterns };
+    }
+
+    renderConjugation(data) {
+        const container = document.getElementById('full-conjugation-content');
+        if (!container) return;
+
+        const esc = window.COSYEscape ? COSYEscape.escapeHtml : (value) => String(value);
+        const conjugation = this.buildConjugation(data);
+        const table = (tenses) => `
+            <div class="conj-scroll">
+                <table class="conj-table">
+                    <thead><tr><th scope="col">Subject</th>${tenses.map(t => `<th scope="col">${esc(t.label)}</th>`).join('')}</tr></thead>
+                    <tbody>
+                        ${conjugation.rows.map(row => `<tr><th scope="row">${esc(row.label)}</th>${tenses.map(t => `<td>${esc(row.cells[t.key])}</td>`).join('')}</tr>`).join('')}
+                    </tbody>
+                </table>
+            </div>`;
+
+        container.innerHTML = `
+            <div class="conj-block">
+                <h4>Core tenses</h4>
+                ${table(conjugation.core)}
+            </div>
+            <div class="conj-block">
+                <h4>Perfect, continuous and conditional forms</h4>
+                ${table(conjugation.extended)}
+            </div>
+            <div class="conj-patterns">
+                <h4>Questions and negatives</h4>
+                <div class="conj-pattern-grid">
+                    ${conjugation.patterns.map(pattern => `
+                        <div class="conj-pattern">
+                            <span class="conj-pattern-label">${esc(pattern.label)}</span>
+                            <p><strong>Question:</strong> ${esc(pattern.question)}</p>
+                            <p><strong>Negative:</strong> ${esc(pattern.negative)}</p>
+                        </div>`).join('')}
+                </div>
+            </div>
+            <p class="conj-footnote">Use the base form after <em>do / does / did</em> and <em>will</em>. The blank stands for the rest of the sentence.</p>`;
+
+        const details = document.getElementById('full-conjugation');
+        if (details) details.open = true;
+    }
+
     searchVerb(query) {
         if (!query) return;
 
@@ -258,11 +454,14 @@ class EnglishIrregularVerbsEngine {
         let matchedKey = this.verbKeys.find(k => k.toLowerCase() === cleanQuery);
 
         if (!matchedKey) {
+            const matchesForm = (value, query) => String(value || '')
+                .toLowerCase().split('/').map(part => part.trim()).includes(query);
             matchedKey = this.verbKeys.find(k => {
                 const verb = this.verbDb[k];
                 return k.toLowerCase().startsWith(cleanQuery) ||
-                       verb.past_simple.toLowerCase() === cleanQuery ||
-                       verb.past_participle.toLowerCase() === cleanQuery;
+                       matchesForm(verb.past_simple, cleanQuery) ||
+                       matchesForm(verb.past_participle, cleanQuery) ||
+                       matchesForm(verb.third_person_singular, cleanQuery);
             });
         }
 
@@ -272,18 +471,19 @@ class EnglishIrregularVerbsEngine {
             this.renderVerbResult(matchedKey, this.verbDb[matchedKey]);
         } else {
             this.currentIndex = -1;
+            const regular = this.getRegularForms(cleanQuery);
             const fallbackData = {
                 base: cleanQuery,
-                past_simple: `${cleanQuery}ed`,
-                past_participle: `${cleanQuery}ed`,
-                third_person_singular: `${cleanQuery}s`,
+                past_simple: regular.past,
+                past_participle: regular.past,
+                third_person_singular: regular.third,
                 pattern_group: "regular_fallback",
                 level: "A2",
-                definition: `Action or verb '${cleanQuery}'.`,
+                definition: `Regular verb '${cleanQuery}' (estimated forms).`,
                 examples: [
-                    `She ${cleanQuery}s regularly.`,
-                    `He ${cleanQuery}ed yesterday.`,
-                    `They have ${cleanQuery}ed before.`
+                    `I ${cleanQuery} every day.`,
+                    `She ${regular.past} yesterday.`,
+                    `They have ${regular.past} before.`
                 ]
             };
             this.renderVerbResult(cleanQuery, fallbackData);
@@ -309,7 +509,8 @@ class EnglishIrregularVerbsEngine {
             "vowel_change": "Vowel Change (sing-sang-sung)",
             "same_past_participle": "Same Past Participle (buy-bought-bought)",
             "totally_irregular": "Totally Irregular (go-went-gone)",
-            "add_en_or_n": "Add -en / -n (speak-spoke-spoken)"
+            "add_en_or_n": "Add -en / -n (speak-spoke-spoken)",
+            "regular_fallback": "Regular Verb (estimated forms)"
         };
 
         const patternBadge = document.getElementById('verb-pattern-badge');
@@ -334,6 +535,7 @@ class EnglishIrregularVerbsEngine {
         } else {
             document.getElementById('examples-container').style.display = 'none';
         }
+        this.renderConjugation(data);
         if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('en', data.base || verbKey, resultCard, v => this.searchVerb(v));
     }
 
