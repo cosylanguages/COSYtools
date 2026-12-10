@@ -6,6 +6,11 @@ class RussianGenderCasesEngine {
         this.gameStreak = 0;
         this.currentQuestion = null;
         this.gamePracticeMode = 'gender';
+        this.gameAnswered = false;
+        this.gameQuestionNumber = 0;
+        this.gameAnsweredCount = 0;
+        this.gameCorrectCount = 0;
+        this.lastNoun = null;
         this.nounFilters = { declension: 'all', regularity: 'all' };
         this.srsStore = typeof SpacedRepetitionStore !== 'undefined' ? new SpacedRepetitionStore('cosy-ru-rod-padezhi') : null;
         this.init();
@@ -69,6 +74,24 @@ class RussianGenderCasesEngine {
             input.addEventListener('input', (e) => this.handleInput(e.target.value));
             input.addEventListener('keydown', (e) => { if (e.key === 'Enter') this.searchNoun(input.value); });
         }
+        document.addEventListener('keydown', (event) => this.handleGameKey(event));
+    }
+
+    handleGameKey(event) {
+        if (!this.isGameActive || event.target.matches('input, select, textarea')) return;
+        if (event.key === 'Enter' && this.gameAnswered) {
+            event.preventDefault();
+            this.nextGameQuestion();
+            return;
+        }
+        if (this.gameAnswered) return;
+        const options = [...document.querySelectorAll('#game-mc-options .mc-option-btn, .game-choice-group .choice-btn')]
+            .filter((button) => button.offsetParent !== null);
+        const index = Number(event.key) - 1;
+        if (Number.isInteger(index) && index >= 0 && index < options.length) {
+            event.preventDefault();
+            options[index].click();
+        }
     }
 
     handleInput(query) {
@@ -128,7 +151,8 @@ class RussianGenderCasesEngine {
                 group: '—',
                 pattern: '—',
                 regular: false,
-                irregular: false
+                irregular: false,
+                notFound: true
             });
         }
     }
@@ -168,18 +192,18 @@ class RussianGenderCasesEngine {
             'Мужской / Женский': 'Общий род (Он/Она)',
             'Мужской (Мн.ч.)': 'Мужской род (только мн. ч.)'
         };
-        badge.textContent = genderLabels[data.gender] || `${data.gender} род`;
+        badge.textContent = data.notFound ? '—' : (genderLabels[data.gender] || `${data.gender} род`);
         badge.className = `badge ${data.gender === 'Мужской' ? 'gender-masc' : (data.gender === 'Женский' ? 'gender-fem' : 'gender-neut')}`;
         document.getElementById('animacy-badge').textContent = data.animacy;
         const declBadge = document.getElementById('declension-badge');
-        if (declBadge) declBadge.textContent = data.group || '—';
+        if (declBadge) declBadge.textContent = data.notFound ? '—' : (data.group || '—');
         const regBadge = document.getElementById('regularity-badge');
         if (regBadge) {
-            regBadge.textContent = data.regular ? 'Правильное' : 'Неправильное';
+            regBadge.textContent = data.notFound ? '—' : (data.regular ? 'Правильное' : 'Неправильное');
             regBadge.className = `badge ${data.regular ? 'regular-badge' : 'irregular-badge'}`;
         }
         const patternBadge = document.getElementById('gender-pattern-badge');
-        if (patternBadge) patternBadge.textContent = this.getEndingClass(noun, data).label;
+        if (patternBadge) patternBadge.textContent = data.notFound ? '—' : this.getEndingClass(noun, data).label;
 
         let levelBadge = document.getElementById('noun-cefr-badge');
         if (!levelBadge) {
@@ -189,16 +213,19 @@ class RussianGenderCasesEngine {
             const animacyBadge = document.getElementById('animacy-badge');
             if (animacyBadge) animacyBadge.insertAdjacentElement('afterend', levelBadge);
         }
-        if (levelBadge) levelBadge.textContent = `Уровень: ${data.level || 'A1'}`;
+        if (levelBadge) levelBadge.textContent = data.notFound ? '—' : `Уровень: ${data.level || 'A1'}`;
 
         document.getElementById('noun-definition').textContent = data.definition;
 
         const casesCaption = document.getElementById('cases-caption');
+        const casesTable = document.querySelector('.cases-table');
         if (casesCaption) {
-            if (data.singularOnly) casesCaption.textContent = 'Падежные окончания существительного в единственном числе';
+            if (data.notFound) casesCaption.textContent = 'Формы не найдены.';
+            else if (data.singularOnly) casesCaption.textContent = 'Падежные окончания существительного в единственном числе';
             else if (data.pluralOnly) casesCaption.textContent = 'Падежные окончания существительного во множественном числе';
             else casesCaption.textContent = 'Падежные окончания существительного в единственном и множественном числе';
         }
+        if (casesTable) casesTable.style.display = data.notFound ? 'none' : '';
 
         const ruleBox = document.getElementById('grammar-rule-container');
         const ruleTextEl = document.getElementById('grammar-rule-text');
@@ -249,14 +276,6 @@ class RussianGenderCasesEngine {
 
     setPracticeMode(mode) {
         this.gamePracticeMode = mode;
-        const gBtn = document.getElementById('mode-gender-btn');
-        const eBtn = document.getElementById('mode-ending-btn');
-        const cBtn = document.getElementById('mode-cases-btn');
-        if (gBtn && cBtn) {
-            gBtn.className = mode === 'gender' ? 'badge active-mode' : 'badge';
-            cBtn.className = mode === 'cases' ? 'badge active-mode' : 'badge';
-        }
-        if (eBtn) eBtn.className = mode === 'ending' ? 'badge active-mode' : 'badge';
         this.nextGameQuestion();
     }
 
@@ -266,10 +285,140 @@ class RussianGenderCasesEngine {
         document.getElementById('search-section-container').style.display = this.isGameActive ? 'none' : 'block';
         document.getElementById('noun-result-container').style.display = 'none';
         document.getElementById('empty-state').style.display = this.isGameActive ? 'none' : 'block';
-        if (this.isGameActive) this.nextGameQuestion();
+        if (this.isGameActive) {
+            this.resetGameSession();
+            this.nextGameQuestion();
+        }
+    }
+
+    resetGameSession() {
+        this.gameScore = 0;
+        this.gameStreak = 0;
+        this.gameQuestionNumber = 0;
+        this.gameAnsweredCount = 0;
+        this.gameCorrectCount = 0;
+        this.lastNoun = null;
+        this.gameAnswered = false;
+        this.updateGameStats();
+    }
+
+    setModeUi(mode) {
+        const titles = {
+            gender: '🎮 Тренажёр рода',
+            ending: '🎮 Тренажёр окончаний',
+            cases: '🎮 Тренажёр падежей'
+        };
+        const help = {
+            gender: 'Выберите род существительного. После ответа появится объяснение.',
+            ending: 'Определите класс окончания и род. Ошибиться не страшно — объяснение поможет запомнить.',
+            cases: 'Выберите правильную падежную форму. Обратите внимание на число и вопрос.'
+        };
+        const title = document.getElementById('game-title');
+        const helpEl = document.getElementById('game-help');
+        const keyboardHint = document.getElementById('game-keyboard-hint');
+        if (title) title.textContent = titles[mode] || titles.gender;
+        if (helpEl) helpEl.textContent = help[mode] || help.gender;
+        if (keyboardHint) {
+            const keys = mode === 'ending' ? '1–6' : (mode === 'cases' ? '1–4' : '1–3');
+            keyboardHint.textContent = `Клавиши ${keys} выбирают ответ, «Ввод» открывает следующий вопрос.`;
+        }
+        const active = {
+            gender: document.getElementById('mode-gender-btn'),
+            ending: document.getElementById('mode-ending-btn'),
+            cases: document.getElementById('mode-cases-btn')
+        };
+        Object.entries(active).forEach(([key, button]) => {
+            if (!button) return;
+            button.className = key === mode ? 'badge active-mode' : 'badge';
+        });
+    }
+
+    updateGameStats() {
+        const progress = document.getElementById('game-progress');
+        const correct = document.getElementById('game-correct');
+        const answered = document.getElementById('game-answered');
+        const accuracy = document.getElementById('game-accuracy');
+        if (progress) progress.textContent = Math.max(1, this.gameQuestionNumber);
+        if (correct) correct.textContent = this.gameCorrectCount;
+        if (answered) answered.textContent = this.gameAnsweredCount;
+        if (accuracy) accuracy.textContent = this.gameAnsweredCount
+            ? `${Math.round((this.gameCorrectCount / this.gameAnsweredCount) * 100)}%`
+            : '—';
+        const score = document.getElementById('game-score');
+        const streak = document.getElementById('game-streak');
+        if (score) score.textContent = this.gameScore;
+        if (streak) streak.textContent = this.gameStreak;
+    }
+
+    pickNoun(nouns) {
+        const pool = nouns.length > 1 && this.lastNoun ? nouns.filter((noun) => noun !== this.lastNoun) : nouns;
+        const noun = pool[Math.floor(Math.random() * pool.length)];
+        this.lastNoun = noun;
+        return noun;
+    }
+
+    clearOptions() {
+        document.querySelectorAll('#game-mc-options .mc-option-btn, .game-choice-group .choice-btn').forEach((button) => {
+            button.disabled = false;
+            button.classList.remove('is-correct', 'is-wrong');
+            button.removeAttribute('aria-pressed');
+        });
+    }
+
+    markOptions(selected, expected) {
+        document.querySelectorAll('#game-mc-options .mc-option-btn, .game-choice-group .choice-btn').forEach((button) => {
+            const choice = button.dataset.choice;
+            if (choice === expected) button.classList.add('is-correct');
+            if (choice === selected && selected !== expected) button.classList.add('is-wrong');
+            button.disabled = true;
+        });
+    }
+
+    ensureMcGroup() {
+        let mcGroup = document.getElementById('game-mc-options');
+        if (!mcGroup) {
+            mcGroup = document.createElement('div');
+            mcGroup.id = 'game-mc-options';
+            mcGroup.className = 'mc-options-grid';
+            document.querySelector('.game-prompt-box').insertAdjacentElement('afterend', mcGroup);
+        }
+        mcGroup.style.display = 'grid';
+        return mcGroup;
+    }
+
+    showFeedback(isCorrect, html) {
+        this.gameAnswered = true;
+        this.gameAnsweredCount += 1;
+        if (isCorrect) {
+            this.gameScore += 10;
+            this.gameStreak += 1;
+            this.gameCorrectCount += 1;
+        } else {
+            this.gameStreak = 0;
+        }
+        const feedback = document.getElementById('game-feedback-box');
+        if (feedback) {
+            feedback.style.display = 'block';
+            feedback.className = `feedback-card ${isCorrect ? 'correct' : 'wrong'}`;
+            feedback.innerHTML = html;
+        }
+        this.updateGameStats();
+        const next = document.getElementById('game-next-btn');
+        if (next) {
+            next.style.display = 'block';
+            next.focus();
+        }
     }
 
     nextGameQuestion() {
+        this.gameAnswered = false;
+        this.gameQuestionNumber += 1;
+        this.clearOptions();
+        this.setModeUi(this.gamePracticeMode);
+        const feedback = document.getElementById('game-feedback-box');
+        if (feedback) feedback.style.display = 'none';
+        const next = document.getElementById('game-next-btn');
+        if (next) next.style.display = 'none';
         if (this.gamePracticeMode === 'ending') {
             this.nextEndingQuestion();
             return;
@@ -282,13 +431,14 @@ class RussianGenderCasesEngine {
         const mcGroup = document.getElementById('game-mc-options');
         if (choiceGroup) choiceGroup.style.display = 'flex';
         if (mcGroup) mcGroup.style.display = 'none';
+        const promptLabel = document.getElementById('game-prompt-label');
+        if (promptLabel) promptLabel.textContent = 'Какого рода слово:';
         const nouns = this.filteredNounKeys(true);
         if (!nouns.length) { this.showFilterEmpty(); return; }
-        const randomNoun = nouns[Math.floor(Math.random() * nouns.length)];
-        this.currentQuestion = { noun: randomNoun, expectedGender: this.nounDb[randomNoun].gender };
+        const randomNoun = this.pickNoun(nouns);
+        this.currentQuestion = { noun: randomNoun, expectedGender: this.nounDb[randomNoun].gender, mode: 'gender' };
         document.getElementById('game-noun-prompt').textContent = randomNoun;
-        document.getElementById('game-feedback-box').style.display = 'none';
-        document.getElementById('game-next-btn').style.display = 'none';
+        this.updateGameStats();
     }
 
     genderFeedback(gender) {
@@ -317,65 +467,55 @@ class RussianGenderCasesEngine {
         return { key: 'ambiguous', label: 'Неоднозначное окончание' };
     }
 
+    escapeHtml(value) {
+        return String(value).replace(/[&<>"']/g, (char) => ({
+            '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        }[char]));
+    }
+
+    stripStress(value) {
+        return String(value).replace(/[\u0300-\u036f]/g, '');
+    }
+
     nextEndingQuestion() {
         const choiceGroup = document.querySelector('.game-choice-group');
-        let mcGroup = document.getElementById('game-mc-options');
         if (choiceGroup) choiceGroup.style.display = 'none';
-        if (!mcGroup) {
-            mcGroup = document.createElement('div');
-            mcGroup.id = 'game-mc-options';
-            mcGroup.className = 'mc-options-grid';
-            document.querySelector('.game-prompt-box').insertAdjacentElement('afterend', mcGroup);
-        }
-        mcGroup.style.display = 'grid';
+        const mcGroup = this.ensureMcGroup();
         const nouns = this.filteredNounKeys(false);
         if (!nouns.length) { this.showFilterEmpty(); return; }
-        const noun = nouns[Math.floor(Math.random() * nouns.length)];
+        const noun = this.pickNoun(nouns);
         const pattern = this.getEndingClass(noun, this.nounDb[noun]);
         const keys = ['masculine', 'feminine', 'neuter', 'common', 'ambiguous', 'exception'];
         const labels = ['Мужской род', 'Женский род', 'Средний род', 'Общий род', 'Мягкий знак / неоднозначно', 'Исключение'];
-        this.currentQuestion = { noun, expectedPattern: pattern.key };
+        this.currentQuestion = { noun, expectedPattern: pattern.key, mode: 'ending' };
         document.getElementById('game-noun-prompt').textContent = noun;
-        const label = document.querySelector('.prompt-label');
+        const label = document.getElementById('game-prompt-label');
         if (label) label.textContent = 'Какой класс окончания?';
-        mcGroup.innerHTML = labels.map((option, index) => `<button class="mc-option-btn" onclick="appEngine.checkEndingChoice('${keys[index]}')">${option}</button>`).join('');
-        document.getElementById('game-feedback-box').style.display = 'none';
-        document.getElementById('game-next-btn').style.display = 'none';
+        mcGroup.innerHTML = labels.map((option, index) =>
+            `<button type="button" class="mc-option-btn" data-choice="${keys[index]}" onclick="appEngine.checkEndingChoice(this.dataset.choice)">${option}</button>`
+        ).join('');
+        this.updateGameStats();
     }
 
     checkEndingChoice(selected) {
-        if (!this.currentQuestion) return;
+        if (!this.currentQuestion || this.currentQuestion.mode !== 'ending' || this.gameAnswered) return;
         const data = this.nounDb[this.currentQuestion.noun];
         const expected = this.getEndingClass(this.currentQuestion.noun, data);
         const isCorrect = selected === expected.key;
-        const feedback = document.getElementById('game-feedback-box');
-        feedback.style.display = 'block';
-        feedback.className = `feedback-card ${isCorrect ? 'correct' : 'wrong'}`;
+        this.markOptions(selected, expected.key);
         const genderText = this.genderFeedback(data.gender);
-        feedback.innerHTML = isCorrect
-            ? `✅ Правильно! ${expected.label}. ${genderText}`
-            : `❌ Правильный класс: <strong>${expected.label}</strong>. ${genderText}`;
-        this.gameScore += isCorrect ? 10 : 0;
-        this.gameStreak = isCorrect ? this.gameStreak + 1 : 0;
-        if (this.srsStore) {
-            this.srsStore.recordAnswer(`ending:${this.currentQuestion.noun}`, isCorrect);
-        }
-        document.getElementById('game-score').textContent = this.gameScore;
-        document.getElementById('game-streak').textContent = this.gameStreak;
-        document.getElementById('game-next-btn').style.display = 'block';
+        const definition = data.definition ? `<span class="feedback-note">${this.escapeHtml(data.definition)}</span>` : '';
+        const html = isCorrect
+            ? `✅ Верно! <strong>${this.escapeHtml(expected.label)}</strong>. ${genderText}${definition}`
+            : `❌ Правильный класс: <strong>${this.escapeHtml(expected.label)}</strong>. ${genderText}${definition}`;
+        this.showFeedback(isCorrect, html);
+        if (this.srsStore) this.srsStore.recordAnswer(`ending:${this.currentQuestion.noun}`, isCorrect);
     }
 
     nextCasesQuestion() {
         const choiceGroup = document.querySelector('.game-choice-group');
-        let mcGroup = document.getElementById('game-mc-options');
         if (choiceGroup) choiceGroup.style.display = 'none';
-        if (!mcGroup) {
-            mcGroup = document.createElement('div');
-            mcGroup.id = 'game-mc-options';
-            mcGroup.className = 'mc-options-grid';
-            document.querySelector('.game-prompt-box').insertAdjacentElement('afterend', mcGroup);
-        }
-        mcGroup.style.display = 'grid';
+        const mcGroup = this.ensureMcGroup();
 
         const caseMeta = [
             { key: 'gen_sing', legacyKey: 'gen', legacyIdx: 0, name: 'Родительный п. (ед.ч.)' },
@@ -394,16 +534,16 @@ class RussianGenderCasesEngine {
             ? (data.cases[c.key] || (data.cases[c.legacyKey] ? data.cases[c.legacyKey][c.legacyIdx] : null))
             : null;
 
-        const nouns = this.filteredNounKeys(false).filter(n => caseMeta.some(c => {
-            const value = caseValue(this.nounDb[n], c);
+        const nouns = this.filteredNounKeys(false).filter((noun) => caseMeta.some((c) => {
+            const value = caseValue(this.nounDb[noun], c);
             return value && value !== '—';
         }));
         if (nouns.length === 0) { this.showFilterEmpty(); return; }
 
-        const targetNoun = nouns[Math.floor(Math.random() * nouns.length)];
+        const targetNoun = this.pickNoun(nouns);
         const data = this.nounDb[targetNoun];
 
-        const availableCases = caseMeta.filter(c => {
+        const availableCases = caseMeta.filter((c) => {
             const value = caseValue(data, c);
             return value && value !== '—';
         });
@@ -412,91 +552,83 @@ class RussianGenderCasesEngine {
         const targetCase = availableCases[Math.floor(Math.random() * availableCases.length)];
         const rawCorrect = caseValue(data, targetCase);
         if (!rawCorrect || rawCorrect === '—') return;
-        const correctVal = rawCorrect.replace(/[\u0300-\u036f]/g, "");
+        const correctVal = rawCorrect;
+        const correctNorm = this.stripStress(rawCorrect);
+        const seenForms = new Set([correctNorm]);
 
-        const distractors = new Set();
-        availableCases.forEach(c => {
-            let value = caseValue(data, c);
-            if (value && value !== '—') {
-                value = value.replace(/[\u0300-\u036f]/g, "");
-                if (value !== correctVal) distractors.add(value);
-            }
-        });
+        const addDistractor = (target, value) => {
+            if (!value || value === '—') return;
+            const normalized = this.stripStress(value);
+            if (seenForms.has(normalized)) return;
+            seenForms.add(normalized);
+            target.add(value);
+        };
 
-        let distractorList = Array.from(distractors).sort(() => 0.5 - Math.random());
+        const sameNounForms = new Set();
+        availableCases.forEach((c) => addDistractor(sameNounForms, caseValue(data, c)));
+        const otherNounForms = new Set();
+        for (const otherNoun of nouns) {
+            if (otherNoun === targetNoun) continue;
+            addDistractor(otherNounForms, caseValue(this.nounDb[otherNoun], targetCase));
+        }
+
+        let distractorList = [
+            ...Array.from(sameNounForms).sort(() => 0.5 - Math.random()),
+            ...Array.from(otherNounForms).sort(() => 0.5 - Math.random())
+        ];
 
         if (distractorList.length < 3) {
-            const cleanStem = targetNoun.endsWith('а') || targetNoun.endsWith('я') || targetNoun.endsWith('о') || targetNoun.endsWith('е') || targetNoun.endsWith('ь') ? targetNoun.slice(0, -1) : targetNoun;
+            const cleanStem = /[аяоеь]$/.test(targetNoun) ? targetNoun.slice(0, -1) : targetNoun;
             const syntheticEndings = ['а', 'у', 'ом', 'е', 'ы', 'ов', 'ам', 'ами', 'ах'];
-            for (let end of syntheticEndings) {
-                let synthVal = cleanStem + end;
-                if (synthVal !== correctVal && !distractorList.includes(synthVal)) {
+            for (const end of syntheticEndings) {
+                const synthVal = cleanStem + end;
+                if (!seenForms.has(this.stripStress(synthVal))) {
+                    seenForms.add(this.stripStress(synthVal));
                     distractorList.push(synthVal);
                     if (distractorList.length >= 3) break;
                 }
             }
         }
 
-        distractorList = distractorList.slice(0, 3);
-        const options = [correctVal, ...distractorList].sort(() => 0.5 - Math.random());
+        const options = [...new Set([correctVal, ...distractorList.slice(0, 3)])]
+            .sort(() => 0.5 - Math.random());
 
-        this.currentQuestion = { noun: targetNoun, caseName: targetCase.name, expected: correctVal, isCases: true };
+        this.currentQuestion = { noun: targetNoun, caseName: targetCase.name, expected: correctVal, mode: 'cases' };
 
         document.getElementById('game-noun-prompt').textContent = targetNoun;
-        let labelEl = document.querySelector('.prompt-label');
+        const labelEl = document.getElementById('game-prompt-label');
         if (labelEl) labelEl.textContent = `Форма: ${targetCase.name}`;
 
-        mcGroup.innerHTML = options.map(opt => `
-            <button class="mc-option-btn" onclick="appEngine.checkCasesChoice('${opt.replace(/'/g, "\'")}')">${opt}</button>
+        mcGroup.innerHTML = options.map((option) => `
+            <button type="button" class="mc-option-btn" data-choice="${this.escapeHtml(option)}" onclick="appEngine.checkCasesChoice(this.dataset.choice)">${this.escapeHtml(option)}</button>
         `).join('');
-
-        document.getElementById('game-feedback-box').style.display = 'none';
-        document.getElementById('game-next-btn').style.display = 'none';
+        this.updateGameStats();
     }
 
     checkCasesChoice(selected) {
-        if (!this.currentQuestion) return;
+        if (!this.currentQuestion || this.currentQuestion.mode !== 'cases' || this.gameAnswered) return;
+        const data = this.nounDb[this.currentQuestion.noun];
         const isCorrect = selected === this.currentQuestion.expected;
-        const feedback = document.getElementById('game-feedback-box');
-        feedback.style.display = 'block';
-
-        if (isCorrect) {
-            this.gameScore += 10; this.gameStreak += 1;
-            feedback.className = 'feedback-card correct';
-            feedback.innerHTML = `✅ Отлично! <strong>${this.currentQuestion.noun}</strong> (${this.currentQuestion.caseName}) ➔ <strong>${selected}</strong> (+10 очков).`;
-        } else {
-            this.gameStreak = 0;
-            feedback.className = 'feedback-card wrong';
-            feedback.innerHTML = `❌ Ошибка! Правильно: <strong>${this.currentQuestion.noun}</strong> (${this.currentQuestion.caseName}) ➔ <strong>${this.currentQuestion.expected}</strong>.`;
-        }
-        if (this.srsStore) {
-            this.srsStore.recordAnswer(`cases:${this.currentQuestion.caseName}:${this.currentQuestion.noun}`, isCorrect);
-        }
-        document.getElementById('game-score').textContent = this.gameScore;
-        document.getElementById('game-streak').textContent = this.gameStreak;
-        document.getElementById('game-next-btn').style.display = 'block';
+        this.markOptions(selected, this.currentQuestion.expected);
+        const definition = data && data.definition ? `<span class="feedback-note">${this.escapeHtml(data.definition)}</span>` : '';
+        const html = isCorrect
+            ? `✅ Верно! <strong>${this.escapeHtml(this.currentQuestion.noun)}</strong> (${this.escapeHtml(this.currentQuestion.caseName)}) → <strong>${this.escapeHtml(selected)}</strong>.${definition}`
+            : `❌ Правильно: <strong>${this.escapeHtml(this.currentQuestion.noun)}</strong> (${this.escapeHtml(this.currentQuestion.caseName)}) → <strong>${this.escapeHtml(this.currentQuestion.expected)}</strong>.${definition}`;
+        this.showFeedback(isCorrect, html);
+        if (this.srsStore) this.srsStore.recordAnswer(`cases:${this.currentQuestion.caseName}:${this.currentQuestion.noun}`, isCorrect);
     }
 
     checkGameChoice(gender) {
-        if (!this.currentQuestion) return;
+        if (!this.currentQuestion || this.currentQuestion.mode !== 'gender' || this.gameAnswered) return;
         const isCorrect = gender === this.currentQuestion.expectedGender;
-        const feedback = document.getElementById('game-feedback-box');
-        feedback.style.display = 'block';
-        if (isCorrect) {
-            this.gameScore += 10; this.gameStreak += 1;
-            feedback.className = 'feedback-card correct';
-            feedback.innerHTML = `✅ Отлично! Слово <strong>${this.currentQuestion.noun}</strong> — ${this.genderFeedback(gender).toLowerCase()}`;
-        } else {
-            this.gameStreak = 0;
-            feedback.className = 'feedback-card wrong';
-            feedback.innerHTML = `❌ Ошибка! Слово <strong>${this.currentQuestion.noun}</strong> — ${this.genderFeedback(this.currentQuestion.expectedGender).toLowerCase()}`;
-        }
-        if (this.srsStore) {
-            this.srsStore.recordAnswer(`gender:${this.currentQuestion.noun}`, isCorrect);
-        }
-        document.getElementById('game-score').textContent = this.gameScore;
-        document.getElementById('game-streak').textContent = this.gameStreak;
-        document.getElementById('game-next-btn').style.display = 'block';
+        this.markOptions(gender, this.currentQuestion.expectedGender);
+        const data = this.nounDb[this.currentQuestion.noun];
+        const definition = data && data.definition ? `<span class="feedback-note">${this.escapeHtml(data.definition)}</span>` : '';
+        const html = isCorrect
+            ? `✅ Верно! <strong>${this.escapeHtml(this.currentQuestion.noun)}</strong> — ${this.genderFeedback(gender).toLowerCase()}${definition}`
+            : `❌ Правильно: <strong>${this.escapeHtml(this.currentQuestion.noun)}</strong> — ${this.genderFeedback(this.currentQuestion.expectedGender).toLowerCase()}${definition}`;
+        this.showFeedback(isCorrect, html);
+        if (this.srsStore) this.srsStore.recordAnswer(`gender:${this.currentQuestion.noun}`, isCorrect);
     }
 }
 

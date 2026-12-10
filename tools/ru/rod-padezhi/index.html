@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="../../../shared/css/cosy-tokens.css">
     <link rel="stylesheet" href="../../../shared/css/tokens.css">
     <link rel="stylesheet" href="../../../shared/css/tool-lookup.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261212">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="../../../shared/images/pwa/apple-touch-icon.png">
     <meta name="theme-color" content="#0ABBB5">
@@ -81,7 +81,7 @@
                 </div>
                 <div class="game-header">
                     <div class="game-title">
-                        <h2>🎮 Тренажёр рода</h2>
+                        <h2 id="game-title">🎮 Тренажёр рода</h2>
                         <div class="game-mode-selector" style="margin-top: 6px;"><button id="mode-gender-btn" class="badge active-mode" onclick="appEngine.setPracticeMode('gender')">🏷️ Род</button> <button id="mode-ending-btn" class="badge" onclick="appEngine.setPracticeMode('ending')">🔤 Окончания</button> <button id="mode-cases-btn" class="badge" onclick="appEngine.setPracticeMode('cases')">📌 Падежи и окончания</button></div>
                     </div>
                     <div class="score-badge">
@@ -89,16 +89,23 @@
                         <span class="streak">🔥 Серия: <strong id="game-streak">0</strong></span>
                     </div>
                 </div>
+                <p id="game-help" class="game-help">Выберите род существительного. После ответа появится объяснение.</p>
+                <div class="game-stats-row" aria-live="polite">
+                    <span>Вопрос: <strong id="game-progress">1</strong></span>
+                    <span>Верно: <strong id="game-correct">0</strong> из <strong id="game-answered">0</strong></span>
+                    <span>Точность: <strong id="game-accuracy">—</strong></span>
+                </div>
                 <div class="game-prompt-box">
-                    <span class="prompt-label">Какого рода слово:</span>
+                    <span id="game-prompt-label" class="prompt-label">Какого рода слово:</span>
                     <h3 id="game-noun-prompt">стол</h3>
                 </div>
                 <div class="game-choice-group">
-                    <button class="choice-btn masc-btn" onclick="appEngine.checkGameChoice('Мужской')">Мужской род (Он)</button>
-                    <button class="choice-btn fem-btn" onclick="appEngine.checkGameChoice('Женский')">Женский род (Она)</button>
-                    <button class="choice-btn neut-btn" onclick="appEngine.checkGameChoice('Средний')">Средний род (Оно)</button>
+                    <button class="choice-btn masc-btn" data-choice="Мужской" onclick="appEngine.checkGameChoice('Мужской')">Мужской род (Он)</button>
+                    <button class="choice-btn fem-btn" data-choice="Женский" onclick="appEngine.checkGameChoice('Женский')">Женский род (Она)</button>
+                    <button class="choice-btn neut-btn" data-choice="Средний" onclick="appEngine.checkGameChoice('Средний')">Средний род (Оно)</button>
                 </div>
-                <div id="game-feedback-box" class="feedback-card" style="display: none;"></div>
+                <div id="game-feedback-box" class="feedback-card" role="status" aria-live="polite" style="display: none;"></div>
+                <p id="game-keyboard-hint" class="game-keyboard-hint">Клавиши 1–3 выбирают ответ, «Ввод» открывает следующий вопрос.</p>
                 <button id="game-next-btn" class="game-btn secondary-btn" style="display: none;" onclick="appEngine.nextGameQuestion()">Следующий вопрос ➔</button>
             </section>
 
@@ -169,7 +176,7 @@
 </footer>
     </div>
     <script src="../../../shared/js/speech.js"></script>
-    <script src="js/engine.js?v=20261210"></script>
+    <script src="js/engine.js?v=20261212"></script>
 <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
   <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>

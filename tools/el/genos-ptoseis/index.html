@@ -81,9 +81,9 @@
                 <div class="game-choice-group">
                     <button class="choice-btn masc-btn" onclick="appEngine.checkGameChoice('Αρσενικό')">Αρσενικό (Ο)</button>
                     <button class="choice-btn fem-btn" onclick="appEngine.checkGameChoice('Θηλυκό')">Θηλυκό (Η)</button>
-                    <button class="choice-btn neut-btn" onclick="appEngine.checkGameChoice('Oυδέτερο')">Ουδέτερο (Το)</button>
+                    <button class="choice-btn neut-btn" onclick="appEngine.checkGameChoice('Ουδέτερο')">Ουδέτερο (Το)</button>
                 </div>
-                <div id="game-feedback-box" class="feedback-card hidden"></div>
+                <div id="game-feedback-box" class="feedback-card hidden" role="status" aria-live="polite"></div>
                 <button id="game-next-btn" class="game-btn secondary-btn hidden" onclick="appEngine.nextGameQuestion()">Επόμενη Ερώτηση ➔</button>
             </section>
 
@@ -151,7 +151,7 @@
 </footer>
     </div>
     <script src="../../../shared/js/greek-search.js"></script>
-    <script src="js/engine.js?v=20261209c"></script>
+    <script src="js/engine.js?v=20261209d"></script>
 <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
   <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>

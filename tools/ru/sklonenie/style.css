@@ -10,6 +10,15 @@
 .decl-card-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.4rem; }
 .decl-card h2 { margin: 0; color: var(--ref-primary-dark); font-family: var(--ref-font-serif); font-size: 1.45rem; }
 .decl-type { background: var(--sage-mist); color: var(--ref-primary-dark); border-radius: 999px; padding: 0.2rem 0.65rem; font-size: 0.8rem; font-weight: 800; white-space: nowrap; }
+.decl-rule-note {
+    margin: 0.4rem 0 0.8rem;
+    padding: 0.6rem 0.75rem;
+    border-left: 3px solid var(--accent, #0ABBB5);
+    background: var(--surface-2, #f4f7f7);
+    border-radius: 0.35rem;
+    font-size: 0.92rem;
+}
+
 .decl-meaning { margin: 0 0 0.75rem; color: var(--ref-text-muted); }
 .decl-table-wrap { overflow-x: auto; border: 1px solid var(--ref-border); border-radius: 10px; }
 .decl-table { width: 100%; min-width: 620px; border-collapse: collapse; text-align: left; }
@@ -27,7 +36,28 @@
 .decl-numbers { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
 .decl-number { background: var(--sage-mist); border-radius: 8px; padding: 0.4rem 0.65rem; font-weight: 700; color: var(--ref-primary-dark); }
 .decl-empty { background: var(--ref-surface); border: 1px solid var(--ref-border); border-radius: 16px; padding: 1.5rem; color: var(--ref-text-muted); }
+.decl-quiz-box { background: var(--ref-surface); border: 1px solid var(--ref-border); border-radius: 16px; padding: 1.25rem; margin: 1rem 0; box-shadow: var(--shadow-sm); }
+.decl-quiz-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+.decl-quiz-kicker { display: block; color: var(--ref-primary-dark); font-size: 0.8rem; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase; }
+.decl-quiz-head h2 { margin: 0.2rem 0 0; color: var(--ref-primary-dark); font-family: var(--ref-font-serif); font-size: 1.45rem; }
+.decl-quiz-head p { margin: 0.2rem 0 0; color: var(--ref-text-muted); }
+.decl-quiz-stats { display: flex; flex-wrap: wrap; gap: 0.45rem 0.9rem; color: var(--ref-text-muted); font-size: 0.85rem; }
+.decl-quiz-stats strong { color: var(--ref-primary-dark); }
+.decl-quiz-options { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin: 1rem 0; }
+.decl-quiz-option { display: flex; align-items: center; gap: 0.55rem; padding: 0.75rem 0.85rem; border: 2px solid var(--ref-border); border-radius: 10px; background: var(--ref-surface); color: var(--ref-text); font: inherit; font-weight: 600; text-align: left; cursor: pointer; transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease; }
+.decl-quiz-option:not(:disabled):hover { transform: translateY(-2px); border-color: var(--ref-primary); box-shadow: var(--shadow-sm); }
+.decl-quiz-option.is-correct { border-color: var(--cosy-semantic-success, #2f855a) !important; box-shadow: 0 0 0 3px rgba(47, 133, 90, 0.18); }
+.decl-quiz-option.is-wrong { border-color: var(--cosy-semantic-error, #c53030) !important; box-shadow: 0 0 0 3px rgba(197, 48, 48, 0.16); }
+.decl-quiz-option:disabled { cursor: default; opacity: 0.72; }
+.decl-quiz-option.is-correct:disabled { opacity: 1; }
+.decl-quiz-number { display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--sage-mist); color: var(--ref-primary-dark); font-size: 0.8rem; font-weight: 800; flex: none; }
+.decl-quiz-feedback { padding: 0.75rem 1rem; border-radius: 10px; font-weight: 600; margin-bottom: 0.75rem; }
+.decl-quiz-feedback.correct { background: var(--green-light, #e8f5ec); color: var(--cosy-ink-sage, #416b49); }
+.decl-quiz-feedback.wrong { background: var(--rose-light, #f8e7e7); color: var(--cosy-ink-rose, #8f3f3f); }
+.decl-quiz-hint { margin: 0.65rem 0 0; color: var(--ref-text-muted); font-size: 0.8rem; }
+.decl-quiz-empty { padding: 0.75rem; color: var(--ref-text-muted); }
 @media (max-width: 640px) {
   .decl-card { padding: 1rem; }
   .decl-card h2 { font-size: 1.25rem; }
+  .decl-quiz-options { grid-template-columns: 1fr; }
 }

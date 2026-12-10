@@ -210,10 +210,12 @@ class PracticeEngine {
 
     startSession(targetLevel = 'all', targetType = 'all', isWeakSpotOnly = false, extraParams = {}) {
         const params = { ...(this.defaultExtraParams || {}), ...(extraParams || {}) };
-        let pool = this.poolProvider(targetLevel, targetType, isWeakSpotOnly, params) || [];
+        let pool = Array.isArray(params.presetPool) && params.presetPool.length
+            ? params.presetPool.slice()
+            : (this.poolProvider(targetLevel, targetType, isWeakSpotOnly, params) || []);
 
         const hasGroupFilter = params.group && params.group !== 'all';
-        if (pool.length === 0 && !hasGroupFilter && this.srsStore && this.engine) {
+        if (pool.length === 0 && !hasGroupFilter && !this.disableSrsFallback && this.srsStore && this.engine) {
             const dbMap = this.engine.dbMap || this.engine.verbDb;
             pool = this.srsStore.getDueCandidatePool(dbMap, 'all', 'all') || [];
             if (this.engine && typeof this.engine.matchesPracticeFilter === 'function') {
@@ -1307,7 +1309,7 @@ class PracticeEngine {
                     <button class="game-btn secondary-btn" onclick="appEngine.practice.startSession('all', 'all', true)">
                         ${this.label('reviewWeak', '🔁 Review Weak Spots Now')}
                     </button>
-                    <button class="game-btn" onclick="appEngine.setAppMode('practice')">
+                    <button class="game-btn" onclick="appEngine.exitPractice ? appEngine.exitPractice() : appEngine.setAppMode('practice')">
                         ${this.label('done', '✅ Done for Today')}
                     </button>
                 </div>

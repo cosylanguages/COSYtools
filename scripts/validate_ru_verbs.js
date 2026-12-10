@@ -53,8 +53,8 @@ for (const [verb, data] of Object.entries(verbs)) {
     assert(typeof data.irregular === 'boolean', `Verb ${verb} missing boolean irregular flag`);
 
     const labels = {
-        I: 'I спряжение',
-        II: 'II спряжение',
+        I: '1-е спряжение',
+        II: '2-е спряжение',
         'разноспрягаемое': 'Разноспрягаемое',
         'особое': 'Особое спряжение',
     };
