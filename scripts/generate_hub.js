@@ -27,6 +27,7 @@ const TYPE_GROUP = {
   gender: 'gender',
   case: 'case',
   'gender-case': 'gender-case',
+  nouns: 'nouns',
   prepositions: 'syntax',
   syntax: 'syntax',
   speaking: 'speaking'
@@ -36,6 +37,7 @@ const GROUPS = [
   { id: 'gender', i18n: 'type_gender', label: 'Noun gender', icon: 'icon-scale' },
   { id: 'case', i18n: 'type_case', label: 'Noun cases', icon: 'icon-scale' },
   { id: 'gender-case', i18n: 'type_gender_case', label: 'Gender & cases', icon: 'icon-scale' },
+  { id: 'nouns', i18n: 'type_nouns', label: 'Nouns & articles', icon: 'icon-scale' },
   { id: 'syntax', i18n: 'type_syntax', label: 'Prepositions & syntax', icon: 'icon-puzzle' },
   { id: 'speaking', i18n: 'type_speaking', label: 'Speaking practice', icon: 'icon-speech' }
 ];
@@ -169,7 +171,7 @@ function renderCard(t, langMap) {
                   <h3>${esc(t.title)}</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">${esc(l.native)} (${esc(l.name)})</span>
-                    <span class="card-type-tag" data-i18n="${groupObj.i18n}">${esc(groupObj.label)}</span>${statusBadge ? `\n                    ${statusBadge}` : ''}
+                    <span class="card-type-tag" data-i18n="${groupObj.i18n}">${esc(groupObj.label)}</span>${statusBadge}
                   </div>
                 </div>
               </div>

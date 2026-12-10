@@ -13,7 +13,12 @@
       "The repairs have cost a lot of money."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "cut": {
     "base": "cut",
@@ -29,7 +34,12 @@
       "He has cut the grass in the garden."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "hit": {
     "base": "hit",
@@ -45,7 +55,12 @@
       "The storm has hit the coast hard."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "i-i-i",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "hurt": {
     "base": "hurt",
@@ -61,7 +76,12 @@
       "Nobody has hurt themselves."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "let": {
     "base": "let",
@@ -77,7 +97,33 @@
       "They have let us stay at their apartment."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "let",
+      "members": [
+        {
+          "verb": "let",
+          "prefix": null,
+          "gloss": "To allow or permit.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "sublet",
+          "prefix": "sub-",
+          "gloss": "To lease property to tenant.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "put": {
     "base": "put",
@@ -93,7 +139,12 @@
       "We have put the furniture in place."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "set": {
     "base": "set",
@@ -109,7 +160,57 @@
       "He has set the alarm for six AM."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "set",
+      "members": [
+        {
+          "verb": "set",
+          "prefix": null,
+          "gloss": "To put or place in a specified state.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "beset",
+          "prefix": "be-",
+          "gloss": "To trouble or harass persistently.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "offset",
+          "prefix": "off-",
+          "gloss": "To balance or counteract effect.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "reset",
+          "prefix": "re-",
+          "gloss": "To set again or restore default.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "upset",
+          "prefix": "up-",
+          "gloss": "To disturb, distress, or overturn.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "bet": {
     "base": "bet",
@@ -125,7 +226,12 @@
       "They have bet on the winning team."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "burst": {
     "base": "burst",
@@ -141,7 +247,12 @@
       "The river has burst its banks."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "cast": {
     "base": "cast",
@@ -157,7 +268,41 @@
       "She has cast a spell of enchantment."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "a-a-a",
+    "family": {
+      "root": "cast",
+      "members": [
+        {
+          "verb": "cast",
+          "prefix": null,
+          "gloss": "To throw or project light/shadow/vote.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "forecast",
+          "prefix": "fore-",
+          "gloss": "To predict weather or trend.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2+"
+        },
+        {
+          "verb": "recast",
+          "prefix": "re-",
+          "gloss": "To reformulate arguments or roles.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2+"
+        }
+      ]
+    },
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "fit": {
     "base": "fit",
@@ -173,7 +318,12 @@
       "The piece has fit into the puzzle."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "i-i-i",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "quit": {
     "base": "quit",
@@ -189,7 +339,12 @@
       "They have quit the tournament."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "shut": {
     "base": "shut",
@@ -205,7 +360,12 @@
       "They have shut down the shop."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "split": {
     "base": "split",
@@ -221,7 +381,12 @@
       "We have split into two groups."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "i-i-i",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "spread": {
     "base": "spread",
@@ -237,7 +402,12 @@
       "The fire has spread to nearby trees."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "bid": {
     "base": "bid",
@@ -249,11 +419,16 @@
     "definition": "To offer a price at auction.",
     "examples": [
       "He bids generously at art auctions.",
-      "She bid five hundred euros for painting.",
+      "She bid five hundred euros for the painting.",
       "They have bid higher than competitors."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "i-i-i",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "broadcast": {
     "base": "broadcast",
@@ -269,7 +444,12 @@
       "The news has been broadcast globally."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "a-a-a",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "offset": {
     "base": "offset",
@@ -280,12 +460,63 @@
     "level": "B1",
     "definition": "To balance or counteract effect.",
     "examples": [
-      "Gains offset losses in portfolio.",
+      "Gains offset losses in the portfolio.",
       "Lower costs offset reduced revenues.",
       "Tax credits have offset the expense."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "set",
+      "members": [
+        {
+          "verb": "set",
+          "prefix": null,
+          "gloss": "To put or place in a specified state.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "beset",
+          "prefix": "be-",
+          "gloss": "To trouble or harass persistently.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "offset",
+          "prefix": "off-",
+          "gloss": "To balance or counteract effect.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "reset",
+          "prefix": "re-",
+          "gloss": "To set again or restore default.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "upset",
+          "prefix": "up-",
+          "gloss": "To disturb, distress, or overturn.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "set",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "slit": {
     "base": "slit",
@@ -297,11 +528,16 @@
     "definition": "To make long narrow cut in.",
     "examples": [
       "She slits open the envelope carefully.",
-      "He slit the tape on package box.",
+      "He slit the tape on the package.",
       "The curtain has been slit open."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "i-i-i",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "beset": {
     "base": "beset",
@@ -313,27 +549,62 @@
     "definition": "To trouble or harass persistently.",
     "examples": [
       "Doubts beset his restless mind.",
-      "Problems beset project from start.",
+      "Problems beset the project from the start.",
       "Poverty has beset the village."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "e-e-e"
-  },
-  "betide": {
-    "base": "betide",
-    "past_simple": "betid",
-    "past_participle": "betid",
-    "third_person_singular": "betides",
-    "pattern_group": "no_change",
-    "level": "B2",
-    "definition": "To happen or occur to.",
-    "examples": [
-      "Woe betides anyone who cheats.",
-      "Whatever betid, they remained calm.",
-      "Fate has betid them well."
-    ],
-    "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "set",
+      "members": [
+        {
+          "verb": "set",
+          "prefix": null,
+          "gloss": "To put or place in a specified state.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "beset",
+          "prefix": "be-",
+          "gloss": "To trouble or harass persistently.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "offset",
+          "prefix": "off-",
+          "gloss": "To balance or counteract effect.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "reset",
+          "prefix": "re-",
+          "gloss": "To set again or restore default.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "upset",
+          "prefix": "up-",
+          "gloss": "To disturb, distress, or overturn.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "set",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "recast": {
     "base": "recast",
@@ -344,12 +615,47 @@
     "level": "B2+",
     "definition": "To reformulate arguments or roles.",
     "examples": [
-      "Philosopher recasts classic debate.",
-      "Author recast narrative structure.",
+      "The philosopher recasts a classic debate.",
+      "The author recast the narrative structure.",
       "Premise has been recast entirely."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "a-a-a",
+    "family": {
+      "root": "cast",
+      "members": [
+        {
+          "verb": "cast",
+          "prefix": null,
+          "gloss": "To throw or project light/shadow/vote.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "forecast",
+          "prefix": "fore-",
+          "gloss": "To predict weather or trend.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2+"
+        },
+        {
+          "verb": "recast",
+          "prefix": "re-",
+          "gloss": "To reformulate arguments or roles.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2+"
+        }
+      ]
+    },
+    "family_root": "cast",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "reset": {
     "base": "reset",
@@ -361,11 +667,62 @@
     "definition": "To set again or restore default.",
     "examples": [
       "System resets automatically overnight.",
-      "He reset router to restore connection.",
+      "He reset the router to restore the connection.",
       "Timer has been reset to zero."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "set",
+      "members": [
+        {
+          "verb": "set",
+          "prefix": null,
+          "gloss": "To put or place in a specified state.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "beset",
+          "prefix": "be-",
+          "gloss": "To trouble or harass persistently.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "offset",
+          "prefix": "off-",
+          "gloss": "To balance or counteract effect.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "reset",
+          "prefix": "re-",
+          "gloss": "To set again or restore default.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "upset",
+          "prefix": "up-",
+          "gloss": "To disturb, distress, or overturn.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "set",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "sublet": {
     "base": "sublet",
@@ -376,12 +733,39 @@
     "level": "B2",
     "definition": "To lease property to tenant.",
     "examples": [
-      "Tenant sublets apartment summer.",
-      "She sublet room while traveling abroad.",
-      "Flat has been sublet for month."
+      "The tenant sublets the apartment for the summer.",
+      "She sublet a room while traveling abroad.",
+      "The flat has been sublet for a month."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "let",
+      "members": [
+        {
+          "verb": "let",
+          "prefix": null,
+          "gloss": "To allow or permit.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "sublet",
+          "prefix": "sub-",
+          "gloss": "To lease property to tenant.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "let",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "thrust": {
     "base": "thrust",
@@ -392,12 +776,17 @@
     "level": "B2",
     "definition": "To push or shove forcefully.",
     "examples": [
-      "He thrusts hands into pockets.",
-      "She thrust letter into his hands.",
-      "Sword was thrust through target."
+      "He thrusts his hands into his pockets.",
+      "She thrust the letter into his hands.",
+      "The sword was thrust through the target."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "upset": {
     "base": "upset",
@@ -409,11 +798,62 @@
     "definition": "To disturb, distress, or overturn.",
     "examples": [
       "Bad news upsets her deeply.",
-      "Cat upset glass of water table.",
+      "The cat upset a glass of water on the table.",
       "Plans have been upset completely."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "set",
+      "members": [
+        {
+          "verb": "set",
+          "prefix": null,
+          "gloss": "To put or place in a specified state.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "beset",
+          "prefix": "be-",
+          "gloss": "To trouble or harass persistently.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "offset",
+          "prefix": "off-",
+          "gloss": "To balance or counteract effect.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "reset",
+          "prefix": "re-",
+          "gloss": "To set again or restore default.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "upset",
+          "prefix": "up-",
+          "gloss": "To disturb, distress, or overturn.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "set",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   },
   "forecast": {
     "base": "forecast",
@@ -424,11 +864,109 @@
     "level": "B2+",
     "definition": "To predict weather or trend.",
     "examples": [
-      "Meteorologist forecasts rain tomorrow.",
+      "The meteorologist forecasts rain tomorrow.",
       "Analysts forecast economic growth.",
-      "Traders have forecast market dip."
+      "Traders have forecast a market dip."
     ],
     "subgroup": "no_change",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "a-a-a",
+    "family": {
+      "root": "cast",
+      "members": [
+        {
+          "verb": "cast",
+          "prefix": null,
+          "gloss": "To throw or project light/shadow/vote.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "forecast",
+          "prefix": "fore-",
+          "gloss": "To predict weather or trend.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2+"
+        },
+        {
+          "verb": "recast",
+          "prefix": "re-",
+          "gloss": "To reformulate arguments or roles.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2+"
+        }
+      ]
+    },
+    "family_root": "cast",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "shed": {
+    "base": "shed",
+    "past_simple": "shed",
+    "past_participle": "shed",
+    "third_person_singular": "sheds",
+    "pattern_group": "no_change",
+    "level": "B2",
+    "definition": "To lose or cast off something naturally.",
+    "examples": [
+      "The tree sheds its leaves in autumn.",
+      "The snake shed its skin last week.",
+      "They have shed tears of joy."
+    ],
+    "subgroup": "no_change",
+    "vowel_pattern": "e-e-e",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "rid": {
+    "base": "rid",
+    "past_simple": "rid",
+    "past_participle": "rid",
+    "third_person_singular": "rids",
+    "pattern_group": "no_change",
+    "level": "B2",
+    "definition": "To free oneself or someone from something unwanted.",
+    "examples": [
+      "She rids the house of clutter every spring.",
+      "He rid the garden of weeds last weekend.",
+      "They have rid the company of inefficient practices."
+    ],
+    "subgroup": "no_change",
+    "vowel_pattern": "i-i-i",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "read": {
+    "base": "read",
+    "past_simple": "read",
+    "past_participle": "read",
+    "third_person_singular": "reads",
+    "pattern_group": "no_change",
+    "level": "A1",
+    "definition": "To look at and comprehend written text.",
+    "examples": [
+      "He reads the newspaper every morning.",
+      "She read three books last month.",
+      "I have read that novel twice."
+    ],
+    "subgroup": "no_change",
+    "vowel_pattern": "e-e-e",
+    "group": "no_change",
+    "group_label": "No Change",
+    "group_id": "no_change",
+    "regularity": "irregular",
+    "irregular": true
   }
 }

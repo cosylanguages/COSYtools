@@ -1,0 +1,30 @@
+{
+  "name": "English Nouns & Articles",
+  "short_name": "EN Nouns",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#416b49",
+  "description": "English noun plurals, countable and uncountable nouns, a/an/the and quantifiers, with examples and a quick quiz.",
+  "practiceModes": ["mc"],
+  "icons": [
+    {
+      "src": "../../../shared/images/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../../../shared/images/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../../../shared/images/pwa/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

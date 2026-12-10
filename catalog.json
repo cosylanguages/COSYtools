@@ -29,9 +29,9 @@
       "tools/ba/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 57,
+      "total": 55,
       "by_file": {
-        "tools/ba/conjugeur/data/verbs.json": 57
+        "tools/ba/conjugeur/data/verbs.json": 55
       }
     }
   },
@@ -47,9 +47,9 @@
       "tools/br/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 61,
+      "total": 58,
       "by_file": {
-        "tools/br/conjugeur/data/verbs.json": 61
+        "tools/br/conjugeur/data/verbs.json": 58
       }
     }
   },
@@ -101,9 +101,9 @@
       "tools/cv/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 53,
+      "total": 52,
       "by_file": {
-        "tools/cv/conjugeur/data/verbs.json": 53
+        "tools/cv/conjugeur/data/verbs.json": 52
       }
     }
   },
@@ -137,9 +137,9 @@
       "tools/de/konjugation/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 167,
+      "total": 165,
       "by_file": {
-        "tools/de/konjugation/data/verbs.json": 167
+        "tools/de/konjugation/data/verbs.json": 165
       }
     }
   },
@@ -230,17 +230,17 @@
     "language": "en",
     "type": "conjugation",
     "status": "stable",
-    "title": "English Irregular Verbs Engine",
-    "description": "English irregular verb forms, vowel patterns, and practice drills.",
-    "keywords": "english en irregular verbs principal parts base past simple past participle pattern groups conjugation",
+    "title": "English Verb Conjugator",
+    "description": "English verb conjugation for irregular and regular verbs: principal parts, full tense tables, questions, negatives and practice.",
+    "keywords": "english en verbs irregular regular conjugation principal parts base past simple past participle present perfect continuous tenses pattern groups",
     "entry_url": "tools/en/irregular-verbs/index.html",
     "data_file_paths": [
       "tools/en/irregular-verbs/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 215,
+      "total": 221,
       "by_file": {
-        "tools/en/irregular-verbs/data/verbs.json": 215
+        "tools/en/irregular-verbs/data/verbs.json": 221
       }
     }
   },
@@ -256,9 +256,9 @@
       "tools/en/speaking-bot/data/scenarios.json"
     ],
     "entry_counts": {
-      "total": 3,
+      "total": 9,
       "by_file": {
-        "tools/en/speaking-bot/data/scenarios.json": 3
+        "tools/en/speaking-bot/data/scenarios.json": 9
       }
     }
   },
@@ -277,11 +277,11 @@
       "tools/en/verb-prep/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 554,
+      "total": 553,
       "by_file": {
         "tools/en/verb-prep/data/adjectives.json": 161,
         "tools/en/verb-prep/data/nouns.json": 144,
-        "tools/en/verb-prep/data/verbs.json": 249
+        "tools/en/verb-prep/data/verbs.json": 248
       }
     }
   },
@@ -297,9 +297,9 @@
       "tools/es/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 117,
+      "total": 113,
       "by_file": {
-        "tools/es/conjugeur/data/verbs.json": 117
+        "tools/es/conjugeur/data/verbs.json": 113
       }
     }
   },
@@ -412,9 +412,9 @@
       "tools/hy/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 59,
+      "total": 58,
       "by_file": {
-        "tools/hy/conjugeur/data/verbs.json": 59
+        "tools/hy/conjugeur/data/verbs.json": 58
       }
     }
   },
@@ -509,9 +509,9 @@
       "tools/ka/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 87,
+      "total": 86,
       "by_file": {
-        "tools/ka/conjugeur/data/verbs.json": 87
+        "tools/ka/conjugeur/data/verbs.json": 86
       }
     }
   },
@@ -527,9 +527,9 @@
       "tools/pt/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 116,
+      "total": 114,
       "by_file": {
-        "tools/pt/conjugeur/data/verbs.json": 116
+        "tools/pt/conjugeur/data/verbs.json": 114
       }
     }
   },
@@ -663,9 +663,72 @@
       "tools/tt/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
+      "total": 55,
+      "by_file": {
+        "tools/tt/conjugeur/data/verbs.json": 55
+      }
+    }
+  },
+  {
+    "id": "en-core-prepositions",
+    "language": "en",
+    "type": "prepositions",
+    "status": "stable",
+    "title": "English Core Prepositions",
+    "description": "English prepositions of place, time and movement, plus dependent patterns, with examples and a quick quiz.",
+    "keywords": "english en prepositions place time movement direction dependent in on at since through quiz",
+    "entry_url": "tools/en/particles/index.html",
+    "data_file_paths": [
+      "tools/en/particles/prepositions_place.json",
+      "tools/en/particles/prepositions_time.json",
+      "tools/en/particles/prepositions_direction.json",
+      "tools/en/particles/dependent_prepositions.json"
+    ],
+    "entry_counts": {
+      "total": 53,
+      "by_file": {
+        "tools/en/particles/prepositions_place.json": 13,
+        "tools/en/particles/prepositions_time.json": 13,
+        "tools/en/particles/prepositions_direction.json": 13,
+        "tools/en/particles/dependent_prepositions.json": 14
+      }
+    }
+  },
+  {
+    "id": "en-nouns",
+    "language": "en",
+    "type": "nouns",
+    "status": "stable",
+    "title": "English Nouns & Articles",
+    "description": "English noun plurals, countable and uncountable nouns, a/an/the and quantifiers, with examples and a quick quiz.",
+    "keywords": "english en nouns plurals countable uncountable articles a an the quantifiers irregular plural",
+    "entry_url": "tools/en/nouns/index.html",
+    "data_file_paths": [
+      "tools/en/nouns/data/nouns.json"
+    ],
+    "entry_counts": {
       "total": 57,
       "by_file": {
-        "tools/tt/conjugeur/data/verbs.json": 57
+        "tools/en/nouns/data/nouns.json": 57
+      }
+    }
+  },
+  {
+    "id": "en-syntax",
+    "language": "en",
+    "type": "syntax",
+    "status": "stable",
+    "title": "English Syntax & Word Order",
+    "description": "English questions, negatives, word order, relative clauses, conditionals and reported speech, with examples and a quick quiz.",
+    "keywords": "english en syntax word order questions negation relative clauses conditionals reported speech passive",
+    "entry_url": "tools/en/syntax/index.html",
+    "data_file_paths": [
+      "tools/en/syntax/data/patterns.json"
+    ],
+    "entry_counts": {
+      "total": 24,
+      "by_file": {
+        "tools/en/syntax/data/patterns.json": 24
       }
     }
   }

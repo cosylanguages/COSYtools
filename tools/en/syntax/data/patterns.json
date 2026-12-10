@@ -1,0 +1,578 @@
+[
+  {
+    "id": "present-simple-questions",
+    "category": "Questions",
+    "level": "A1",
+    "pattern": "Do / Does + subject + base verb?",
+    "explanation": "Use do with I/you/we/they and does with he/she/it. The main verb stays in the base form.",
+    "examples": [
+      "Do you work here?",
+      "Does she work here?",
+      "Do they live in London?"
+    ],
+    "common_error": "Not: Does she works here?",
+    "quiz": {
+      "prompt": "Choose the correct question.",
+      "options": [
+        "Does she work here?",
+        "Does she works here?",
+        "She does work here?",
+        "Do she work here?"
+      ],
+      "answer": 0,
+      "explanation": "After does, use the base verb: does she work."
+    }
+  },
+  {
+    "id": "present-simple-negatives",
+    "category": "Negation",
+    "level": "A1",
+    "pattern": "Subject + do/does not + base verb",
+    "explanation": "Use do not (don't) or does not (doesn't) before the base verb.",
+    "examples": [
+      "I don't like coffee.",
+      "She doesn't like coffee.",
+      "They don't work on Sundays."
+    ],
+    "common_error": "Not: She doesn't likes coffee.",
+    "quiz": {
+      "prompt": "Choose the correct negative sentence.",
+      "options": [
+        "She doesn't like tea.",
+        "She doesn't likes tea.",
+        "She not like tea.",
+        "She don't like tea."
+      ],
+      "answer": 0,
+      "explanation": "Use doesn't + base verb for he/she/it."
+    }
+  },
+  {
+    "id": "past-simple-questions",
+    "category": "Questions",
+    "level": "A1",
+    "pattern": "Did + subject + base verb?",
+    "explanation": "Use did for every subject in past simple questions. The main verb stays in the base form.",
+    "examples": [
+      "Did you see the film?",
+      "Did she call you?",
+      "Did they arrive on time?"
+    ],
+    "common_error": "Not: Did you saw the film?",
+    "quiz": {
+      "prompt": "Choose the correct past question.",
+      "options": [
+        "Did you see the film?",
+        "Did you saw the film?",
+        "Do you saw the film?",
+        "You did see the film?"
+      ],
+      "answer": 0,
+      "explanation": "After did, use the base verb: did you see."
+    }
+  },
+  {
+    "id": "past-simple-negatives",
+    "category": "Negation",
+    "level": "A1",
+    "pattern": "Subject + did not + base verb",
+    "explanation": "Use did not (didn't) before the base verb. Do not use the past form after did.",
+    "examples": [
+      "I didn't see him.",
+      "She didn't call me.",
+      "They didn't arrive on time."
+    ],
+    "common_error": "Not: I didn't saw him.",
+    "quiz": {
+      "prompt": "Choose the correct negative sentence.",
+      "options": [
+        "I didn't see him.",
+        "I didn't saw him.",
+        "I not saw him.",
+        "I don't saw him."
+      ],
+      "answer": 0,
+      "explanation": "Use didn't + base verb."
+    }
+  },
+  {
+    "id": "be-questions",
+    "category": "Questions",
+    "level": "A1",
+    "pattern": "Am / Is / Are + subject + complement?",
+    "explanation": "Put the form of be before the subject. Do not use do/does with be.",
+    "examples": [
+      "Are you ready?",
+      "Is she a teacher?",
+      "Are they at home?"
+    ],
+    "common_error": "Not: Do you be ready?",
+    "quiz": {
+      "prompt": "Choose the correct question.",
+      "options": [
+        "Are you ready?",
+        "Do you ready?",
+        "You are ready?",
+        "Does you ready?"
+      ],
+      "answer": 0,
+      "explanation": "Be questions invert be and the subject: Are you ready?"
+    }
+  },
+  {
+    "id": "be-negatives",
+    "category": "Negation",
+    "level": "A1",
+    "pattern": "Subject + am/is/are + not + complement",
+    "explanation": "Add not after the form of be. Do not use don't/doesn't with be.",
+    "examples": [
+      "I am not tired.",
+      "She isn't at home.",
+      "They aren't ready."
+    ],
+    "common_error": "Not: She doesn't be at home.",
+    "quiz": {
+      "prompt": "Choose the correct negative sentence.",
+      "options": [
+        "She isn't at home.",
+        "She doesn't be at home.",
+        "She not at home.",
+        "She don't at home."
+      ],
+      "answer": 0,
+      "explanation": "Use be + not: She is not / isn't at home."
+    }
+  },
+  {
+    "id": "wh-questions",
+    "category": "Questions",
+    "level": "A2",
+    "pattern": "Wh-word + auxiliary + subject + main verb?",
+    "explanation": "Put the wh-word first, then the auxiliary, then the subject. Keep the main verb in its base form after do/does/did.",
+    "examples": [
+      "Where do you live?",
+      "What did she buy?",
+      "Why are they late?"
+    ],
+    "common_error": "Not: Where you live?",
+    "quiz": {
+      "prompt": "Choose the correct question.",
+      "options": [
+        "Where do you live?",
+        "Where you live?",
+        "Where do you lives?",
+        "Where does you live?"
+      ],
+      "answer": 0,
+      "explanation": "Wh-word + do + subject + base verb: Where do you live?"
+    }
+  },
+  {
+    "id": "question-tags",
+    "category": "Questions",
+    "level": "B1",
+    "pattern": "Statement + auxiliary + pronoun?",
+    "explanation": "Use a positive tag after a negative statement and a negative tag after a positive statement. Repeat the auxiliary.",
+    "examples": [
+      "You're coming, aren't you?",
+      "She doesn't smoke, does she?",
+      "They can swim, can't they?"
+    ],
+    "common_error": "Not: You're coming, isn't it?",
+    "quiz": {
+      "prompt": "Choose the correct tag.",
+      "options": [
+        "You're coming, aren't you?",
+        "You're coming, isn't it?",
+        "You're coming, don't you?",
+        "You're coming, are you?"
+      ],
+      "answer": 0,
+      "explanation": "The statement uses are, so the tag is aren't you?"
+    }
+  },
+  {
+    "id": "present-continuous-questions",
+    "category": "Questions",
+    "level": "A2",
+    "pattern": "Am / Is / Are + subject + verb-ing?",
+    "explanation": "Invert be and the subject. The main verb takes -ing.",
+    "examples": [
+      "Are you working now?",
+      "Is she studying?",
+      "Are they coming?"
+    ],
+    "common_error": "Not: Do you working now?",
+    "quiz": {
+      "prompt": "Choose the correct question.",
+      "options": [
+        "Are you working now?",
+        "Do you working now?",
+        "Are you work now?",
+        "You are working now?"
+      ],
+      "answer": 0,
+      "explanation": "Present continuous questions use be + subject + -ing."
+    }
+  },
+  {
+    "id": "present-perfect-questions",
+    "category": "Questions",
+    "level": "B1",
+    "pattern": "Have / Has + subject + past participle?",
+    "explanation": "Use have with I/you/we/they and has with he/she/it, followed by the past participle.",
+    "examples": [
+      "Have you finished?",
+      "Has she arrived?",
+      "Have they eaten?"
+    ],
+    "common_error": "Not: Did you finished?",
+    "quiz": {
+      "prompt": "Choose the correct question.",
+      "options": [
+        "Have you finished?",
+        "Did you finished?",
+        "Have you finish?",
+        "Has you finished?"
+      ],
+      "answer": 0,
+      "explanation": "Present perfect questions use have/has + past participle."
+    }
+  },
+  {
+    "id": "future-will-questions",
+    "category": "Questions",
+    "level": "A2",
+    "pattern": "Will + subject + base verb?",
+    "explanation": "Put will before the subject and keep the main verb in the base form.",
+    "examples": [
+      "Will you come tomorrow?",
+      "Will she help us?",
+      "Will they be here?"
+    ],
+    "common_error": "Not: Will you to come?",
+    "quiz": {
+      "prompt": "Choose the correct question.",
+      "options": [
+        "Will you come tomorrow?",
+        "Will you to come tomorrow?",
+        "Do you will come tomorrow?",
+        "Will you coming tomorrow?"
+      ],
+      "answer": 0,
+      "explanation": "Will + subject + base verb."
+    }
+  },
+  {
+    "id": "modal-questions",
+    "category": "Questions",
+    "level": "A2",
+    "pattern": "Modal + subject + base verb?",
+    "explanation": "Modals such as can, could, should and must go before the subject. Do not add do/does.",
+    "examples": [
+      "Can you swim?",
+      "Could you help me?",
+      "Should we leave now?"
+    ],
+    "common_error": "Not: Do you can swim?",
+    "quiz": {
+      "prompt": "Choose the correct question.",
+      "options": [
+        "Can you swim?",
+        "Do you can swim?",
+        "Can you swimming?",
+        "You can swim?"
+      ],
+      "answer": 0,
+      "explanation": "Modal + subject + base verb: Can you swim?"
+    }
+  },
+  {
+    "id": "used-to",
+    "category": "Tenses",
+    "level": "B1",
+    "pattern": "Subject + used to + base verb",
+    "explanation": "Use used to for past habits or states that are no longer true. Questions and negatives use did.",
+    "examples": [
+      "I used to live in Rome.",
+      "She didn't use to smoke.",
+      "Did you use to play tennis?"
+    ],
+    "common_error": "Not: I am used to live in Rome. (Use 'I used to live' for a past habit; 'I am used to living' means accustomed.)",
+    "quiz": {
+      "prompt": "Choose the correct sentence about a past habit.",
+      "options": [
+        "I used to live in Rome.",
+        "I am used to live in Rome.",
+        "I use to lived in Rome.",
+        "I used live in Rome."
+      ],
+      "answer": 0,
+      "explanation": "Used to + base verb describes a past habit."
+    }
+  },
+  {
+    "id": "passive-present",
+    "category": "Passive",
+    "level": "B1",
+    "pattern": "Subject + am/is/are + past participle",
+    "explanation": "Use be + past participle when the action matters more than the person who does it.",
+    "examples": [
+      "English is spoken here.",
+      "The rooms are cleaned every day.",
+      "This song is loved by many people."
+    ],
+    "common_error": "Not: English is speak here.",
+    "quiz": {
+      "prompt": "Choose the correct passive sentence.",
+      "options": [
+        "English is spoken here.",
+        "English is speak here.",
+        "English speaks here.",
+        "English is speaking here."
+      ],
+      "answer": 0,
+      "explanation": "Passive present = am/is/are + past participle."
+    }
+  },
+  {
+    "id": "adverb-frequency",
+    "category": "Word order",
+    "level": "A2",
+    "pattern": "Subject + adverb of frequency + main verb",
+    "explanation": "Put always, usually, often, sometimes and never before the main verb, but after the verb be.",
+    "examples": [
+      "I always drink coffee.",
+      "She is usually late.",
+      "They never eat meat."
+    ],
+    "common_error": "Not: I drink always coffee.",
+    "quiz": {
+      "prompt": "Choose the correct word order.",
+      "options": [
+        "I always drink coffee.",
+        "I drink always coffee.",
+        "Always I drink coffee.",
+        "I drink coffee always."
+      ],
+      "answer": 0,
+      "explanation": "Frequency adverbs go before the main verb."
+    }
+  },
+  {
+    "id": "adjective-order",
+    "category": "Word order",
+    "level": "B1",
+    "pattern": "Opinion + size + age + shape + colour + origin + material + noun",
+    "explanation": "When several adjectives come before a noun, use this general order.",
+    "examples": [
+      "A beautiful small old wooden table.",
+      "A long black leather coat.",
+      "A lovely little French café."
+    ],
+    "common_error": "Not: A wooden beautiful small table.",
+    "quiz": {
+      "prompt": "Choose the most natural order.",
+      "options": [
+        "A beautiful small old table.",
+        "A small beautiful old table.",
+        "An old beautiful small table.",
+        "A table beautiful small old."
+      ],
+      "answer": 0,
+      "explanation": "Opinion comes before size and age."
+    }
+  },
+  {
+    "id": "there-is-are",
+    "category": "Word order",
+    "level": "A1",
+    "pattern": "There is + singular / There are + plural",
+    "explanation": "Use there is for one thing and there are for more than one. Use there isn't / there aren't for negatives.",
+    "examples": [
+      "There is a bank near here.",
+      "There are two cafés on this street.",
+      "There aren't any tickets left."
+    ],
+    "common_error": "Not: There is two cafés.",
+    "quiz": {
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "There are two cafés on this street.",
+        "There is two cafés on this street.",
+        "There have two cafés on this street.",
+        "There are a café on this street."
+      ],
+      "answer": 0,
+      "explanation": "Use there are with a plural noun."
+    }
+  },
+  {
+    "id": "indirect-questions",
+    "category": "Word order",
+    "level": "B1",
+    "pattern": "Could you tell me + wh-word + subject + verb?",
+    "explanation": "In indirect questions, do not invert the subject and verb. Use statement word order after the wh-word.",
+    "examples": [
+      "Could you tell me where the station is?",
+      "Do you know what time it starts?",
+      "I wonder if she is coming."
+    ],
+    "common_error": "Not: Could you tell me where is the station?",
+    "quiz": {
+      "prompt": "Choose the correct indirect question.",
+      "options": [
+        "Could you tell me where the station is?",
+        "Could you tell me where is the station?",
+        "Could you tell me where does the station?",
+        "Could you tell me where the station?"
+      ],
+      "answer": 0,
+      "explanation": "Indirect questions use statement order: where the station is."
+    }
+  },
+  {
+    "id": "preposition-at-end",
+    "category": "Word order",
+    "level": "B1",
+    "pattern": "Wh-word + auxiliary + subject + verb + preposition?",
+    "explanation": "In everyday English, a preposition can stay at the end of a wh-question.",
+    "examples": [
+      "Who are you waiting for?",
+      "What are you looking at?",
+      "Which city do you live in?"
+    ],
+    "common_error": "Not: For who are you waiting? (Use 'Who are you waiting for?' in everyday English; 'For whom are you waiting?' is very formal.)",
+    "quiz": {
+      "prompt": "Choose the natural question.",
+      "options": [
+        "Who are you waiting for?",
+        "For who are you waiting?",
+        "Who for you are waiting?",
+        "Who do you waiting for?"
+      ],
+      "answer": 0,
+      "explanation": "The preposition can stay at the end: Who are you waiting for?"
+    }
+  },
+  {
+    "id": "relative-clauses",
+    "category": "Complex sentences",
+    "level": "B1",
+    "pattern": "Noun + who/which/that + clause",
+    "explanation": "Use who for people, which for things, and that for either in defining relative clauses.",
+    "examples": [
+      "The woman who lives next door is a doctor.",
+      "The book which I bought is excellent.",
+      "The film that we saw was funny."
+    ],
+    "common_error": "Not: The woman which lives next door...",
+    "quiz": {
+      "prompt": "Choose the correct relative pronoun.",
+      "options": [
+        "The woman who lives next door is a doctor.",
+        "The woman which lives next door is a doctor.",
+        "The woman whose lives next door is a doctor.",
+        "The woman what lives next door is a doctor."
+      ],
+      "answer": 0,
+      "explanation": "Use who for people."
+    }
+  },
+  {
+    "id": "first-conditional",
+    "category": "Complex sentences",
+    "level": "B1",
+    "pattern": "If + present simple, will + base verb",
+    "explanation": "Use the first conditional for a real or likely future situation.",
+    "examples": [
+      "If it rains, we will stay at home.",
+      "If you study, you will pass.",
+      "I'll call you if I need help."
+    ],
+    "common_error": "Not: If it will rain, we will stay...",
+    "quiz": {
+      "prompt": "Choose the correct first conditional.",
+      "options": [
+        "If it rains, we will stay at home.",
+        "If it will rain, we will stay at home.",
+        "If it rains, we would stay at home.",
+        "If it rained, we will stay at home."
+      ],
+      "answer": 0,
+      "explanation": "Use present simple after if and will in the result."
+    }
+  },
+  {
+    "id": "second-conditional",
+    "category": "Complex sentences",
+    "level": "B1",
+    "pattern": "If + past simple, would + base verb",
+    "explanation": "Use the second conditional for an unreal or unlikely present/future situation.",
+    "examples": [
+      "If I had more time, I would travel.",
+      "If she knew, she would tell us.",
+      "What would you do if you won?"
+    ],
+    "common_error": "Not: If I would have more time...",
+    "quiz": {
+      "prompt": "Choose the correct second conditional.",
+      "options": [
+        "If I had more time, I would travel.",
+        "If I have more time, I would travel.",
+        "If I would have more time, I would travel.",
+        "If I had more time, I will travel."
+      ],
+      "answer": 0,
+      "explanation": "Use past simple after if and would + base verb."
+    }
+  },
+  {
+    "id": "reported-speech",
+    "category": "Complex sentences",
+    "level": "B1",
+    "pattern": "She said (that) + subject + verb (backshift)",
+    "explanation": "When reporting past speech, the tense often moves back: present → past, will → would, can → could.",
+    "examples": [
+      "She said she was tired.",
+      "He told me he would call.",
+      "They said they couldn't come."
+    ],
+    "common_error": "Not: She said she is tired. (when reporting a past conversation)",
+    "quiz": {
+      "prompt": "Choose the correct reported sentence for a past conversation.",
+      "options": [
+        "She said she was tired.",
+        "She said she is tired.",
+        "She said she were tired.",
+        "She said she tired."
+      ],
+      "answer": 0,
+      "explanation": "Present 'is' backshifts to 'was' in reported speech."
+    }
+  },
+  {
+    "id": "gerund-infinitive",
+    "category": "Complex sentences",
+    "level": "B1",
+    "pattern": "Verb + -ing or verb + to + base verb",
+    "explanation": "Some verbs take a gerund (enjoy, avoid, finish) and some take an infinitive (want, decide, hope). Learn the verb pattern.",
+    "examples": [
+      "I enjoy reading.",
+      "She wants to travel.",
+      "They decided to stay."
+    ],
+    "common_error": "Not: I enjoy to read.",
+    "quiz": {
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "I enjoy reading.",
+        "I enjoy to read.",
+        "I enjoy read.",
+        "I enjoy to reading."
+      ],
+      "answer": 0,
+      "explanation": "Enjoy is followed by a gerund: enjoy reading."
+    }
+  }
+]
