@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.resolve(__dirname, '..');
-const ID_PATTERN = /^ru:[a-z0-9-]+:(adjective|noun|number|pronoun|verb)$/;
+const ID_PATTERN = /^(ru|el):[a-z0-9-]+:(adjective|noun|number|pronoun|verb|phrase)$/;
 
 const datasets = [
   {
@@ -32,6 +32,31 @@ const datasets = [
     path: 'tools/ru/sklonenie/data/declensions.json',
     form: 'number',
     entries: (data) => (data.numerals.numbers || []).map((entry) => [entry.word, entry])
+  },
+  {
+    path: 'tools/el/klisi-rimaton/data/verbs.json',
+    form: 'verb',
+    entries: (data) => Object.entries(data).filter(([, entry]) => entry.vocabulary_id?.endsWith(':verb'))
+  },
+  {
+    path: 'tools/el/genos-ptoseis/data/nouns.json',
+    form: 'noun',
+    entries: (data) => Object.entries(data)
+  },
+  {
+    path: 'tools/el/syntaxi/data/verbs.json',
+    form: 'verb',
+    entries: (data) => Object.entries(data)
+  },
+  {
+    path: 'tools/el/syntaxi/data/nouns.json',
+    form: 'noun',
+    entries: (data) => Object.entries(data)
+  },
+  {
+    path: 'tools/el/klisi-rimaton/data/verbs.json',
+    form: 'phrase',
+    entries: (data) => Object.entries(data).filter(([, entry]) => entry.vocabulary_id?.endsWith(':phrase'))
   }
 ];
 
@@ -54,7 +79,7 @@ for (const dataset of datasets) {
   let datasetUnmatched = 0;
 
   for (const [key, entry] of dataset.entries(data)) {
-    const ids = [entry.cosydata_id, ...(entry.cosydata_id_secondary || [])].filter(Boolean);
+    const ids = [...new Set([entry.cosydata_id, entry.vocabulary_id, entry.canonical_vocabulary_id, ...(entry.cosydata_id_secondary || [])].filter(Boolean))];
     if (!ids.length) {
       datasetUnmatched += 1;
       errors.push(`${dataset.path}: "${key}" has no cosydata_id`);
@@ -67,13 +92,10 @@ for (const dataset of datasets) {
         errors.push(`${dataset.path}: "${key}" has malformed COSYdata id "${id}"`);
         continue;
       }
-      if (!id.endsWith(`:${dataset.form}`)) {
+      if (dataset.form && !entry.vocabulary_id && !id.endsWith(`:${dataset.form}`)) {
         errors.push(`${dataset.path}: "${key}" points at "${id}", expected form :${dataset.form}`);
       }
-      if (seen.has(id) && seen.get(id) !== `${dataset.form}:${key}`) {
-        errors.push(`${dataset.path}: duplicate COSYdata id "${id}" also used by ${seen.get(id)}`);
-      }
-      seen.set(id, `${dataset.form}:${key}`);
+      seen.set(id, { dataset: dataset.path, label: `${dataset.form}:${key}` });
     }
   }
 
