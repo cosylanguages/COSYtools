@@ -36,6 +36,7 @@ class GreekSyntaxiEngine {
             if (nounsRes && nounsRes.ok) {
                 this.nounDb = await nounsRes.json();
             }
+            this.buildNounIndex();
 
             this.srsStore = new SpacedRepetitionStore('cosy-el-syntaxi');
             this.practice = new PracticeManager(this, this.srsStore);
@@ -66,6 +67,19 @@ class GreekSyntaxiEngine {
 
     get dbMap() {
         return { verbs: this.verbDb };
+    }
+
+    buildNounIndex() {
+        this.nounIndex = new Map();
+        for (const [key, entry] of Object.entries(this.nounDb)) {
+            const bare = key.replace(/^(ο\/η|ο|η|το|οι|τα)\s+/i, '').trim();
+            this.nounIndex.set(foldGreek(bare), key);
+        }
+    }
+
+    resolveLinkedNoun(nounKey) {
+        const key = this.nounIndex.get(foldGreek(nounKey));
+        return key ? { key, entry: this.nounDb[key] } : { key: nounKey, entry: null };
     }
 
     setFilter(filterType) {
@@ -273,7 +287,17 @@ class GreekSyntaxiEngine {
             contrastHtml += `<div style="margin-top: 0.5rem; display: flex; gap: 0.4rem; flex-wrap: wrap; align-items: center;">`;
             contrastHtml += `<span style="font-size: 0.85rem; font-weight: 700; color: var(--ink-muted);">Συνδεδεμένα ουσιαστικά:</span>`;
             data.linked_noun_keys.forEach(nounKey => {
-                contrastHtml += `<span class="xref-chip" style="cursor: default;">📦 ${nounKey}</span>`;
+                const resolved = this.resolveLinkedNoun(nounKey);
+                const label = COSYEscape.escapeHtml(resolved.key);
+                const vocabularyId = resolved.entry && resolved.entry.vocabulary_id
+                    ? ` data-vocabulary-id="${COSYEscape.escapeHtml(resolved.entry.vocabulary_id)}"`
+                    : '';
+                if (resolved.entry) {
+                    const href = `../genos-ptoseis/index.html?noun=${encodeURIComponent(resolved.key)}`;
+                    contrastHtml += `<a class="xref-chip" href="${href}"${vocabularyId} title="Άνοιγμα στο Γένος & Πτώσεις">📦 ${label}</a>`;
+                } else {
+                    contrastHtml += `<span class="xref-chip" style="cursor: default;"${vocabularyId}>📦 ${label}</span>`;
+                }
             });
             contrastHtml += `</div>`;
         }

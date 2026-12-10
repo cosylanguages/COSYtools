@@ -783,7 +783,10 @@
     "antonyms": [
       "αγνοώ"
     ],
-    "vocabulary_id": "el:xaireto:verb"
+    "vocabulary_id": "el:xaireto:verb",
+    "canonical_lemma": "χαιρετώ",
+    "canonical_vocabulary_id": "el:xaireto:verb",
+    "lemma_variant_of": "χαιρετώ"
   },
   "στέλνω": {
     "government": [
@@ -5487,7 +5490,9 @@
     "common_mistake": "❌ Μου αρέσει για το παγωτό. ➜ ✅ Μου αρέσει το σοκολατένιο παγωτό.",
     "synonyms": [],
     "antonyms": [],
-    "vocabulary_id": "el:areso:verb"
+    "vocabulary_id": "el:areso:verb",
+    "canonical_lemma": "αρέσω",
+    "canonical_vocabulary_id": "el:areso:verb"
   },
   "αγαπώ": {
     "government": [
@@ -5648,7 +5653,9 @@
     "synonyms": [],
     "antonyms": [],
     "display": "πιστεύω (σε)",
-    "vocabulary_id": "el:pisteyo:verb"
+    "vocabulary_id": "el:pisteyo:verb",
+    "canonical_lemma": "πιστεύω",
+    "canonical_vocabulary_id": "el:pisteyo:verb"
   },
   "νιώθω": {
     "government": [
@@ -5691,7 +5698,9 @@
     "synonyms": [],
     "antonyms": [],
     "display": "ελπίζω (σε)",
-    "vocabulary_id": "el:elpizo:verb"
+    "vocabulary_id": "el:elpizo:verb",
+    "canonical_lemma": "ελπίζω",
+    "canonical_vocabulary_id": "el:elpizo:verb"
   },
   "φαντάζομαι": {
     "government": [
@@ -5759,7 +5768,9 @@
     "synonyms": [],
     "antonyms": [],
     "display": "αποφασίζω (για)",
-    "vocabulary_id": "el:apofasizo:verb"
+    "vocabulary_id": "el:apofasizo:verb",
+    "canonical_lemma": "αποφασίζω",
+    "canonical_vocabulary_id": "el:apofasizo:verb"
   },
   "ταυτίζομαι με": {
     "government": [
@@ -5781,23 +5792,29 @@
     "synonyms": [],
     "antonyms": [],
     "display": "ταυτίζομαι (με)",
-    "vocabulary_id": "el:tavtizomai:verb"
+    "vocabulary_id": "el:tavtizomai:verb",
+    "canonical_lemma": "ταυτίζομαι",
+    "canonical_vocabulary_id": "el:tavtizomai:verb"
   },
   "ξυπνάω": {
     "government": [
       {
         "case": "αιτιατική",
+        "preposition": null
+      },
+      {
+        "case": "αιτιατική",
         "preposition": "σε"
       }
     ],
-    "pattern": "ξυπνάω + σε + αιτιατική (ώρα) / + αιτιατική (κάποιον)",
+    "pattern": "ξυπνάω + αιτιατική (κάποιον) / σε + αιτιατική (ώρα)",
     "level": "A1",
-    "definition": "Σταματώ να κοιμάμαι.",
-    "grammar_rule": "Συντάσσεται με την ώρα.",
+    "definition": "Σταματώ να κοιμάμαι ή κάνω κάποιον να σταματήσει να κοιμάται.",
+    "grammar_rule": "Με άμεσο αντικείμενο σημαίνει «ξυπνάω κάποιον»· με «σε + αιτιατική» δηλώνεται η ώρα.",
     "linked_noun_keys": [],
     "examples": [
       "Ξυπνάω στις επτά το πρωί.",
-      "Ξύπνησε νωρίς."
+      "Ξυπνάω τον αδελφό μου στις επτά."
     ],
     "common_mistake": "❌ Ξυπνάω σε επτά το πρωί. ➜ ✅ Ξυπνάω στις επτά το πρωί.",
     "synonyms": [],
@@ -6005,7 +6022,9 @@
     "common_mistake": "❌ Σηκώσου σε όρθιος. ➜ ✅ Σηκώσου όρθιος.",
     "synonyms": [],
     "antonyms": [],
-    "vocabulary_id": "el:sikonomai:verb"
+    "vocabulary_id": "el:sikonomai:verb",
+    "canonical_lemma": "σηκώνομαι",
+    "canonical_vocabulary_id": "el:sikonomai:verb"
   },
   "σταματάω": {
     "government": [
@@ -6115,7 +6134,9 @@
     "synonyms": [],
     "antonyms": [],
     "display": "πηγαίνω (σε)",
-    "vocabulary_id": "el:pigaino:verb"
+    "vocabulary_id": "el:pigaino:verb",
+    "canonical_lemma": "πηγαίνω",
+    "canonical_vocabulary_id": "el:pigaino:verb"
   },
   "έρχομαι από": {
     "government": [
@@ -6137,7 +6158,9 @@
     "synonyms": [],
     "antonyms": [],
     "display": "έρχομαι (από)",
-    "vocabulary_id": "el:erchomai:verb"
+    "vocabulary_id": "el:erchomai:verb",
+    "canonical_lemma": "έρχομαι",
+    "canonical_vocabulary_id": "el:erchomai:verb"
   },
   "φτάνω σε": {
     "government": [
@@ -6159,7 +6182,9 @@
     "synonyms": [],
     "antonyms": [],
     "display": "φτάνω (σε)",
-    "vocabulary_id": "el:ftano:verb"
+    "vocabulary_id": "el:ftano:verb",
+    "canonical_lemma": "φτάνω",
+    "canonical_vocabulary_id": "el:ftano:verb"
   },
   "μιλάω σε": {
     "government": [
@@ -6181,7 +6206,9 @@
     "synonyms": [],
     "antonyms": [],
     "display": "μιλάω (σε)",
-    "vocabulary_id": "el:milao:verb"
+    "vocabulary_id": "el:milao:verb",
+    "canonical_lemma": "μιλάω",
+    "canonical_vocabulary_id": "el:milao:verb"
   },
   "δουλεύω πάνω σε": {
     "government": [
@@ -6203,7 +6230,9 @@
     "synonyms": [],
     "antonyms": [],
     "display": "δουλεύω (πάνω σε)",
-    "vocabulary_id": "el:doyleyo:verb"
+    "vocabulary_id": "el:doyleyo:verb",
+    "canonical_lemma": "δουλεύω",
+    "canonical_vocabulary_id": "el:doyleyo:verb"
   },
   "ταξιδεύω σε": {
     "government": [
@@ -6224,7 +6253,9 @@
     "synonyms": [],
     "antonyms": [],
     "display": "ταξιδεύω (σε)",
-    "vocabulary_id": "el:taxideyo:verb"
+    "vocabulary_id": "el:taxideyo:verb",
+    "canonical_lemma": "ταξιδεύω",
+    "canonical_vocabulary_id": "el:taxideyo:verb"
   },
   "γνωρίζω": {
     "government": [
@@ -6540,18 +6571,22 @@
     "government": [
       {
         "case": "αιτιατική",
+        "preposition": null
+      },
+      {
+        "case": "αιτιατική",
         "preposition": "για"
       }
     ],
-    "pattern": "κλαίω για + αιτιατική",
+    "pattern": "κλαίω + αιτιατική (κάποιον/κάτι) / για + αιτιατική",
     "level": "A1",
-    "definition": "Χύνω δάκρυα.",
-    "grammar_rule": "Συντάσσεται με «για + αιτιατική» (κλαίω για κάτι).",
+    "definition": "Χύνω δάκρυα για κάποιον ή κάτι.",
+    "grammar_rule": "Συντάσσεται με άμεσο αντικείμενο («κλαίω κάποιον») ή με «για + αιτιατική» («κλαίω για κάτι»).",
     "examples": [
-      "Κλαίω για την απώλεια του φίλου μου.",
+      "Κλαίω τον φίλο μου.",
       "Το μωρό κλαίει για το παιχνίδι του."
     ],
-    "common_mistake": "❌ Κλαίω την απώλεια. ➜ ✅ Κλαίω για την απώλεια.",
+    "common_mistake": "❌ Κλαίω σε την απώλεια. ➜ ✅ Κλαίω την απώλεια / για την απώλεια.",
     "vocabulary_id": "el:klaio:verb"
   },
   "κρατάω": {
