@@ -91,6 +91,12 @@ async function load(page) {
   assert.equal(conjugation.verbDb['agréger'].tenses.conditionnel_present[0], "j'agrégerais", 'agréger keeps é in the conditional stem');
   assert.equal(conjugation.verbDb.léguer.tenses.indicatif_futur_simple[0], 'je léguerai', 'léguer keeps é in the future stem');
   assert.equal(conjugation.verbDb['déléguer'].tenses.indicatif_futur_simple[0], 'je déléguerai', 'déléguer keeps é in the future stem');
+  for (const verb of ['rentrer', 'ressortir', 'remonter', 'redescendre']) {
+    assert.equal(conjugation.verbDb[verb].auxiliary, 'both', `${verb} records both auxiliaries`);
+  }
+  assert.equal(conjugation.verbDb.rentrer.tenses.indicatif_present[0], 'je rentre', 'rentrer present is regular');
+  assert.equal(conjugation.verbDb.ressortir.tenses.indicatif_present[0], 'je ressors', 'ressortir keeps the doubled s');
+  assert.equal(conjugation.verbDb.redescendre.tenses.pc[0], 'je suis redescendu(e)', 'redescendre uses être in the compound past');
   conjugation.practice.startSession('all', 'all', false);
   const practiceHtml = conjugeur.document.getElementById('practice-card-content').innerHTML;
   assert.match(practiceHtml, /Entraînement|CONJUGAISON|Manche/, 'conjugation practice renders French labels');
