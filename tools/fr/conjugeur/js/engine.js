@@ -33,6 +33,9 @@ class ConjugationEngine {
                 fetch('data/phrase-map.json').catch(() => null)
             ]);
             this.verbDb = await verbsResponse.json();
+            if (typeof COSYDataLexicon !== 'undefined') {
+                this.verbDb = await COSYDataLexicon.apply(this.verbDb, 'cosy-fr-conjugeur', ['conjugate']);
+            }
             this.phraseMap = phrasesResponse?.ok ? ((await phrasesResponse.json()).entries || {}) : {};
             this.buildLemmatizationIndex();
             this.indexPhrases();

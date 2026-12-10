@@ -23,6 +23,7 @@ const SHELL_DIRS = [
   { dir: 'shared/css', ext: /\.css$/ },
   { dir: 'shared/js', ext: /\.js$/ },
   { dir: 'shared/engines', ext: /\.js$/ },
+  { dir: 'shared/data', ext: /\.js$/ },
   { dir: 'shared/styles', ext: /\.css$/ },
   { dir: 'shared/assets', ext: /\.png$/ },
   { dir: 'shared/images', ext: /\.png$/ },

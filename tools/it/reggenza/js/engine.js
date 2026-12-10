@@ -34,12 +34,21 @@ class ItalianReggenzaEngine {
             this.dbMap.verbs = await verbsRes.json();
             this.dbMap.nouns = await nounsRes.json();
             this.dbMap.adjectives = await adjRes.json();
+            if (typeof COSYDataLexicon !== 'undefined') {
+                this.dbMap = await COSYDataLexicon.applyAll(this.dbMap, 'cosy-it-reggenza', ['verbs', 'nouns', 'adjectives']);
+            }
 
             this.srsStore = new SpacedRepetitionStore('cosy-it-reggenza');
             this.practice = new PracticeManager(this, this.srsStore);
             this.dashboard = new DashboardManager(this, this.srsStore);
 
             this.setWordType('verbs');
+            const initialType = new URLSearchParams(location.search).get('type');
+            if (initialType && this.dbMap[initialType]) {
+                this.setWordType(initialType);
+                const typeSelect = document.getElementById('practice-type-select');
+                if (typeSelect) typeSelect.value = initialType;
+            }
             this.bindEvents();
             this.handleInitialQueryParams();
             if (!location.search) this.setAppMode('practice');

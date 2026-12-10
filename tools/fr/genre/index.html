@@ -42,9 +42,7 @@
                 </div>
             </div>
             <div class="header-actions">
-                <button id="toggle-game-btn" class="mode-toggle-btn" onclick="appEngine.toggleGameMode()">
-                    🎮 Mode Entraînement
-                </button>
+                <a class="mode-toggle-btn" href="https://cosylanguages.github.io/COSYdata/products/word-lab/" style="text-decoration:none; display:inline-flex; align-items:center;">🎯 Practise in Word Lab</a>
             </div>
         </header>
 
@@ -56,39 +54,6 @@
                     <button id="clear-search-btn" class="clear-btn" aria-label="Effacer la recherche">&times;</button>
                 </div>
                 <div id="search-suggestions" class="suggestions-list"></div>
-            </section>
-
-            <!-- Practice Game View Container -->
-            <section id="game-container" class="game-card" style="display: none;">
-                <div class="game-header">
-                    <div class="game-title">
-                        <h2>🎮 Jeu d'Entraînement : Le ou La ?</h2>
-                        <div class="game-mode-selector" style="margin-top: 6px;"><button id="mode-gender-btn" class="badge active-mode" onclick="appEngine.setPracticeMode('gender')">🏷️ Genre</button> <button id="mode-ending-btn" class="badge" onclick="appEngine.setPracticeMode('ending')">🔤 Terminaisons</button> <button id="mode-cases-btn" class="badge" onclick="appEngine.setPracticeMode('articles')">📌 Articles &amp; Pluriels</button></div>
-                        <div class="game-mode-selector" style="margin-top: 6px;" role="group" aria-label="Filtrer les noms par régularité">
-                            <span class="practice-filter-label">Type de nom :</span>
-                            <button id="regularity-all-btn" class="badge active-mode" onclick="appEngine.setRegularityFilter('all')">Tous</button>
-                            <button id="regularity-regular-btn" class="badge" onclick="appEngine.setRegularityFilter('regular')">Réguliers</button>
-                            <button id="regularity-irregular-btn" class="badge" onclick="appEngine.setRegularityFilter('irregular')">Irréguliers</button>
-                        </div>
-                    </div>
-                    <div class="score-badge">
-                        <span>Score : <strong id="game-score">0</strong></span>
-                        <span class="streak">🔥 Série : <strong id="game-streak">0</strong></span>
-                    </div>
-                </div>
-
-                <div class="game-prompt-box">
-                    <span class="prompt-label">Quel est le genre de :</span>
-                    <h3 id="game-noun-prompt">soleil</h3>
-                </div>
-
-                <div class="game-choice-group">
-                    <button class="choice-btn masc-btn" onclick="appEngine.checkGameChoice('Masculin')">♂️ Masculin (Le)</button>
-                    <button class="choice-btn fem-btn" onclick="appEngine.checkGameChoice('Féminin')">♀️ Féminin (La)</button>
-                </div>
-
-                <div id="game-feedback-box" class="feedback-card" style="display: none;"></div>
-                <button id="game-next-btn" class="game-btn secondary-btn" style="display: none;" onclick="appEngine.nextGameQuestion()">Question Suivante ➔</button>
             </section>
 
             <!-- Result Card -->

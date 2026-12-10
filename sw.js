@@ -13,7 +13,7 @@
  * Bump VERSION when a strategy or cache layout changes. Editing this file (including the precache
  * list) makes browsers install the new worker; old caches are removed on activation.
  */
-const VERSION = 'v17';
+const VERSION = 'v30';
 const PRECACHE = `cosytools-precache-${VERSION}`;
 const RUNTIME = `cosytools-runtime-${VERSION}`;
 const MAX_RUNTIME_ENTRIES = 300;
@@ -46,6 +46,7 @@ const PRECACHE_URLS = [
   './shared/js/cms-editor.js',
   './shared/js/conjugation_table.js',
   './shared/js/cosy-theme.js',
+  './shared/js/cosydata-lexicon.js',
   './shared/js/daily-board.js',
   './shared/js/daily-engine.js',
   './shared/js/daily-feed.js',
@@ -70,12 +71,20 @@ const PRECACHE_URLS = [
   './shared/engines/practice-engine.js',
   './shared/engines/reference-utils.js',
   './shared/engines/srs-store.js',
+  './shared/data/form-entry-ids-de.js',
+  './shared/data/form-entry-ids-el.js',
+  './shared/data/form-entry-ids-en.js',
+  './shared/data/form-entry-ids-fr.js',
+  './shared/data/form-entry-ids-it.js',
+  './shared/data/form-entry-ids-ru.js',
   './shared/styles/reference.css',
   './shared/assets/logo.png',
   './shared/images/cosylanguages-192.png',
   './shared/images/cosylanguages.png',
   './shared/vendor/ecosystem-strip.css',
   './shared/vendor/ecosystem-strip.js',
+  './shared/vendor/practice-kit-scheduler.js',
+  './shared/vendor/practice-kit-store.js',
 ];
 // END GENERATED PRECACHE
 

@@ -36,6 +36,10 @@ class GreekSyntaxiEngine {
             if (nounsRes && nounsRes.ok) {
                 this.nounDb = await nounsRes.json();
             }
+            if (typeof COSYDataLexicon !== 'undefined') {
+                this.verbDb = await COSYDataLexicon.apply(this.verbDb, 'cosy-el-syntaxi', ['verbs']);
+                this.nounDb = await COSYDataLexicon.apply(this.nounDb, 'cosy-el-syntaxi', ['nouns']);
+            }
             this.buildNounIndex();
 
             this.srsStore = new SpacedRepetitionStore('cosy-el-syntaxi');

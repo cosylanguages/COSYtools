@@ -314,7 +314,7 @@ class PracticeManager extends PracticeEngine {
         const feedbackBox = document.getElementById('practice-feedback-box');
         const nextBtn = document.getElementById('practice-next-btn');
 
-        const newProg = this.srsStore.recordAnswer(item.key, isCorrect);
+        const newProg = this.srsStore.recordAnswer(item.key, isCorrect, null, item.entry || item.data || item);
 
         if (isCorrect) {
             this.sessionScore += 10;
@@ -436,7 +436,7 @@ class PracticeManager extends PracticeEngine {
     rateFlashcard(isCorrect) {
         if (!this.activeQuestion) return;
         const item = this.activeQuestion.item;
-        const newProg = this.srsStore.recordAnswer(item.key, isCorrect);
+        const newProg = this.srsStore.recordAnswer(item.key, isCorrect, null, item.entry || item.data || item);
 
         if (isCorrect) {
             this.sessionScore += 10;
@@ -520,7 +520,7 @@ class PracticeManager extends PracticeEngine {
         const feedbackBox = document.getElementById('practice-feedback-box');
         const nextBtn = document.getElementById('practice-next-btn');
 
-        const newProg = this.srsStore.recordAnswer(item.key, isCorrect);
+        const newProg = this.srsStore.recordAnswer(item.key, isCorrect, null, item.entry || item.data || item);
 
         if (isCorrect) {
             this.sessionScore += 10;
@@ -645,7 +645,7 @@ class PracticeManager extends PracticeEngine {
         const v3Correct = expectedV3Opts.includes(typedV3);
         const isCorrect = v2Correct && v3Correct;
 
-        this.srsStore.recordAnswer(item.key, isCorrect);
+        this.srsStore.recordAnswer(item.key, isCorrect, null, item.entry || item.data || item);
 
         if (isCorrect) {
             this.sessionScore += 20;
@@ -730,7 +730,7 @@ class PracticeManager extends PracticeEngine {
         const nextBtn = document.getElementById('practice-next-btn');
         const choiceGrid = document.querySelector('.choice-grid');
 
-        const newProg = this.srsStore.recordAnswer(item.key, isCorrect);
+        const newProg = this.srsStore.recordAnswer(item.key, isCorrect, null, item.entry || item.data || item);
 
         if (isCorrect) {
             this.sessionScore += 10;

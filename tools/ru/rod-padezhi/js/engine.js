@@ -20,6 +20,9 @@ class RussianGenderCasesEngine {
         try {
             const res = await fetch('data/nouns.json');
             this.nounDb = await res.json();
+            if (typeof COSYDataLexicon !== 'undefined') {
+                this.nounDb = await COSYDataLexicon.apply(this.nounDb, 'cosy-ru-rod-padezhi', ['ending', 'cases', 'gender']);
+            }
             this.bindEvents();
             this.bindGameFilters();
         } catch (e) { console.error(e); }
@@ -509,7 +512,7 @@ class RussianGenderCasesEngine {
             ? `✅ Верно! <strong>${this.escapeHtml(expected.label)}</strong>. ${genderText}${definition}`
             : `❌ Правильный класс: <strong>${this.escapeHtml(expected.label)}</strong>. ${genderText}${definition}`;
         this.showFeedback(isCorrect, html);
-        if (this.srsStore) this.srsStore.recordAnswer(`ending:${this.currentQuestion.noun}`, isCorrect);
+        if (this.srsStore) this.srsStore.recordAnswer(`ending:${this.currentQuestion.noun}`, isCorrect, null, this.currentQuestion.data || this.currentQuestion);
     }
 
     nextCasesQuestion() {
@@ -615,7 +618,7 @@ class RussianGenderCasesEngine {
             ? `✅ Верно! <strong>${this.escapeHtml(this.currentQuestion.noun)}</strong> (${this.escapeHtml(this.currentQuestion.caseName)}) → <strong>${this.escapeHtml(selected)}</strong>.${definition}`
             : `❌ Правильно: <strong>${this.escapeHtml(this.currentQuestion.noun)}</strong> (${this.escapeHtml(this.currentQuestion.caseName)}) → <strong>${this.escapeHtml(this.currentQuestion.expected)}</strong>.${definition}`;
         this.showFeedback(isCorrect, html);
-        if (this.srsStore) this.srsStore.recordAnswer(`cases:${this.currentQuestion.caseName}:${this.currentQuestion.noun}`, isCorrect);
+        if (this.srsStore) this.srsStore.recordAnswer(`cases:${this.currentQuestion.caseName}:${this.currentQuestion.noun}`, isCorrect, null, this.currentQuestion.data || this.currentQuestion);
     }
 
     checkGameChoice(gender) {
@@ -628,7 +631,7 @@ class RussianGenderCasesEngine {
             ? `✅ Верно! <strong>${this.escapeHtml(this.currentQuestion.noun)}</strong> — ${this.genderFeedback(gender).toLowerCase()}${definition}`
             : `❌ Правильно: <strong>${this.escapeHtml(this.currentQuestion.noun)}</strong> — ${this.genderFeedback(this.currentQuestion.expectedGender).toLowerCase()}${definition}`;
         this.showFeedback(isCorrect, html);
-        if (this.srsStore) this.srsStore.recordAnswer(`gender:${this.currentQuestion.noun}`, isCorrect);
+        if (this.srsStore) this.srsStore.recordAnswer(`gender:${this.currentQuestion.noun}`, isCorrect, null, this.currentQuestion.data || this.currentQuestion);
     }
 }
 

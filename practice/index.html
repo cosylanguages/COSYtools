@@ -24,6 +24,8 @@
     <link rel="stylesheet" href="../shared/css/fonts.css">
     <link rel="stylesheet" href="../shared/styles/reference.css">
     <script src="../shared/engines/reference-utils.js"></script>
+    <script src="../shared/vendor/practice-kit-scheduler.js"></script>
+    <script src="../shared/vendor/practice-kit-store.js"></script>
     <script src="../shared/engines/srs-store.js"></script>
       <link rel="stylesheet" href="../shared/vendor/ecosystem-strip.css?v=20261202-3">
     <script src="../shared/js/sw-register.js" defer></script>
@@ -42,7 +44,7 @@
         <nav class="ref-nav-links" aria-label="Practice pages">
             <a href="../index.html">Hub</a>
             <a href="../conjugation/template.html">Conjugation</a>
-            <a href="../gender/index.html">Gender</a>
+            <a href="https://cosylanguages.github.io/COSYdata/products/word-lab/" target="_blank" rel="noopener">Word Lab ↗</a>
             <a href="../cases/index.html">Cases</a>
             <a href="../prepositions/index.html">Prepositions</a>
             <a href="quick-drills/index.html">Quick Drills</a>
@@ -54,10 +56,26 @@
 
     <div class="ref-hero" style="padding-bottom:1rem;">
         <h1>Grammar Practice &amp; SRS Memory Review</h1>
-        <p>Test your knowledge with quick fill-the-blank drills, track weak spots, and level up with COSYgames.</p>
+        <p>Test your knowledge with quick fill-the-blank drills, track weak spots, and open the tool that drills each form family.</p>
     </div>
 
     <main style="max-width:1000px; margin:0 auto; padding:0 1.5rem 3rem 1.5rem;">
+
+        <div class="ref-practice-box" style="margin-bottom:2rem;">
+            <h2 style="margin-top:0; color:var(--sage-dark); font-family:var(--ref-font-serif);">Form Lab scope</h2>
+            <p style="color:var(--ref-text-muted); font-size:0.95rem;">
+                Form Lab drills how a word changes or combines. Meaning, gender, number, articles and
+                vocabulary belong to <a href="https://cosylanguages.github.io/COSYdata/products/word-lab/" target="_blank" rel="noopener">Word Lab (COSYdata)</a>.
+            </p>
+            <ul style="color:var(--ref-text-muted); font-size:0.95rem; line-height:1.6; margin-bottom:0;">
+                <li><strong>Conjugation</strong> — one lexical verb, for example <em>parler</em> or <em>se lever</em>. Not a phrase such as <em>κάνω σκι</em>. <span>Practise: <a href="../tools/fr/conjugeur/">French</a> · <a href="../tools/en/irregular-verbs/">English</a> · <a href="../tools/ru/spryazhenie/">Russian</a></span></li>
+                <li><strong>Verb + preposition</strong> — one verb and the preposition it governs, for example <em>dépendre de</em> or <em>depend on</em>. No phrasal verbs. <span>Practise: <a href="../tools/en/verb-prep/">English</a> · <a href="../tools/fr/regime/">French</a> · <a href="../tools/it/reggenza/">Italian</a></span></li>
+                <li><strong>Phrasal verb</strong> — one particle (<em>give up</em>) or two (<em>put up with</em>). A bare verb + preposition is not a phrasal verb. <span>Practise: <a href="../tools/en/verb-prep/">English</a></span></li>
+                <li><strong>Collocation</strong> — verb + noun or adjective + preposition, for example <em>avoir besoin de</em> or <em>be interested in</em>. <span>Practise: <a href="../tools/en/verb-prep/?type=adjectives">English adjectives</a> · <a href="../tools/en/verb-prep/?type=nouns">English nouns</a> · <a href="../tools/fr/regime/?type=adjectives">French adjectives</a> · <a href="../tools/fr/regime/?type=nouns">French nouns</a> · <a href="../tools/it/reggenza/?type=adjectives">Italian adjectives</a> · <a href="../tools/it/reggenza/?type=nouns">Italian nouns</a> · <a href="../tools/de/praepositionen/?type=adjectives">German adjectives</a> · <a href="../tools/de/praepositionen/?type=nouns">German nouns</a></span></li>
+                <li><strong>Declension</strong> — noun and adjective case forms where the language has cases. <span>Practise: <a href="../tools/ru/sklonenie/">Russian adjectives and pronouns</a> · <a href="../tools/ru/rod-padezhi/">Russian nouns</a></span></li>
+                <li><strong>Case government</strong> — the case a preposition or verb governs, for example <em>в Москву</em> (accusative). <span>Practise: <a href="../tools/ru/particles/">Russian prepositions and case government</a></span></li>
+            </ul>
+        </div>
 
         <!-- Dashboard Stats Row -->
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:1rem; margin-bottom:2rem;">
@@ -114,6 +132,14 @@
                 <span style="font-weight:700; color:var(--sage-dark)">Open today’s practice →</span>
             </a>
 
+            <a href="https://cosylanguages.github.io/COSYdata/products/word-lab/" class="ref-card" target="_blank" rel="noopener">
+                <div>
+                    <h2 style="margin-top:0; color:var(--sage-dark)">🔤 Word Lab (COSYdata)</h2>
+                    <p style="color:var(--ref-text-muted); font-size:0.95rem;">Gender, number, plural, article, agreement and vocabulary drills built from the dictionary entries, with shared spaced-repetition progress.</p>
+                </div>
+                <span style="font-weight:700; color:var(--sage-dark, #416b49)">Open Word Lab ↗</span>
+            </a>
+
             <a href="top-verbs/index.html" class="ref-card">
                 <div>
                     <h2 style="margin-top:0; color:var(--sage-dark)">🔥 Top 10 Verbs Practice (14 Languages)</h2>
@@ -125,7 +151,7 @@
             <a href="quick-drills/index.html" class="ref-card">
                 <div>
                     <h2 style="margin-top:0; color:var(--sage-dark)">⚡ Dedicated Quick Drills</h2>
-                    <p style="color:var(--ref-text-muted); font-size:0.95rem;">Rapid-fire timed drills for verb tenses, genders, and case endings.</p>
+                    <p style="color:var(--ref-text-muted); font-size:0.95rem;">Rapid-fire timed drills for verb tenses, case endings and prepositions.</p>
                 </div>
                 <span style="font-weight:700; color:var(--sage-dark, #416b49)">Start Drills →</span>
             </a>
@@ -164,10 +190,10 @@
                 id: 'fr_parler_present'
             },
             {
-                prompt: 'Select article (IT): "________ (libri) sono sul tavolo."',
-                answer: 'I',
-                topic: 'IT Gender & Articles',
-                id: 'it_libri_art'
+                prompt: 'Fill in the blank (IT): "Loro ________ (avere) due libri."',
+                answer: 'hanno',
+                topic: 'IT Conjugation',
+                id: 'it_avere_present_3p'
             },
             {
                 prompt: 'Identify Case (RU): "Мы живем в ________ (Москва)."',

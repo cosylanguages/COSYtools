@@ -40,13 +40,19 @@ class FrenchRegimeEngine {
             this.datasets.verbs = await verbsRes.json();
             this.datasets.nouns = await nounsRes.json();
             this.datasets.adjectives = await adjRes.json();
+            if (typeof COSYDataLexicon !== 'undefined') {
+                this.datasets = await COSYDataLexicon.applyAll(this.datasets, 'cosy-fr-regime', ['verbs', 'nouns', 'adjectives']);
+            }
 
+            const initialType = new URLSearchParams(location.search).get('type');
+            if (initialType && this.datasets[initialType]) this.setWordType(initialType);
             this.renderFilterPills();
             this.updateFilteredKeys();
             this.practice = new PracticeManager(this, this.srs);
 
             this.updateSrsStatsBar();
             this.bindEvents();
+            if (initialType && ['verbs', 'nouns', 'adjectives'].includes(initialType)) this.setSessionFilter(initialType);
             this.handleInitialQueryParams();
             if (!location.search) this.setAppMode('practice');
         } catch (err) {
@@ -269,7 +275,7 @@ class FrenchRegimeEngine {
             isCorrect = true;
         }
 
-        const srsResult = this.srs.recordAnswer(current.type, current.key, isCorrect);
+        const srsResult = this.srs.recordAnswer(current.type, current.key, isCorrect, data);
 
         const feedback = document.getElementById('srs-feedback-box');
         feedback.style.display = 'block';

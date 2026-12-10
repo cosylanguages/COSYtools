@@ -257,17 +257,21 @@
         var entry = pack.prepEntry || {};
         var daily = pack.verbPrepOfDay || {};
         var headword = pack.prepLemma || entry.verb || entry.lemma || entry.word || daily.word || '';
-        var definition = entry.definition || daily.definition || '';
+        var fullDefinition = entry.definition || daily.definition || '';
+        var definition = '';
         var level = entry.level || daily.level || '';
         var ipa = entry.transcription || daily.transcription || '';
         var prepositions = prepositionsOf(entry);
         var correct = prepositions[0] || '';
         var example = firstExample(entry) || daily.example || '';
         var pattern = entry.pattern || daily.pattern || '';
-        var answer = example || pattern || (headword + ' ' + correct);
+        var answer = [example, pattern, fullDefinition].filter(Boolean).join(' · ') || (headword + ' ' + correct);
         var drill = '';
 
-        if (!correct) {
+        if (!FEED.isLexicalVerb(headword)) {
+            state.drill = { kind: 'none' };
+            drill = '<p class="daily-tool-empty">This card is not a single verb + preposition. Try another day, or use the Phrasal verb tab for a phrasal verb.</p>';
+        } else if (!correct) {
             state.drill = { kind: 'none' };
             drill = '<p class="daily-tool-empty">This verb takes a direct object today — there is no preposition to choose.</p>';
         } else {
@@ -311,7 +315,8 @@
         var pack = state.pack;
         var entry = pack.phrasalOfDay;
         var headword = entry && entry.word ? entry.word : '';
-        var definition = entry && entry.definition ? entry.definition : '';
+        var fullDefinition = entry && entry.definition ? entry.definition : '';
+        var definition = '';
         var level = entry && entry.level ? entry.level : '';
         var ipa = entry && entry.transcription ? entry.transcription : '';
         var drill = '';
@@ -330,7 +335,7 @@
                 var example = entry.example || '';
                 var sentence = blankWord(example, particle) || (verb + ' ________');
                 var options = uniqueOptions(particle, PARTICLES);
-                state.drill = { kind: 'choice', expected: particle, answer: headword };
+                state.drill = { kind: 'choice', expected: particle, answer: headword + (fullDefinition ? ' — ' + fullDefinition : '') };
                 drill = '<div class="daily-tool-exercise">' +
                     '<p class="daily-tool-prompt">Complete the phrasal verb: “' + esc(sentence) + '”</p>' +
                     '<div class="daily-tool-choices">' + options.map(function (option) {

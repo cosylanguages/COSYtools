@@ -20,6 +20,9 @@ class GreekGenderCasesEngine {
         try {
             const res = await fetch('data/nouns.json');
             this.nounDb = await res.json();
+            if (typeof COSYDataLexicon !== 'undefined') {
+                this.nounDb = await COSYDataLexicon.apply(this.nounDb, 'cosy-el-genos-ptoseis', ['ending', 'cases', 'gender']);
+            }
             this.bindEvents();
             const params = new URLSearchParams(window.location.search);
             const initial = ['noun', 'word', 'q', 'search'].map((key) => params.get(key)).find((v) => v && v.trim());
@@ -388,7 +391,7 @@ class GreekGenderCasesEngine {
         this.gameScore += isCorrect ? 10 : 0;
         this.gameStreak = isCorrect ? this.gameStreak + 1 : 0;
         if (this.srsStore) {
-            this.srsStore.recordAnswer(`ending:${this.currentQuestion.noun}`, isCorrect);
+            this.srsStore.recordAnswer(`ending:${this.currentQuestion.noun}`, isCorrect, null, this.currentQuestion.data || this.currentQuestion);
         }
         document.getElementById('game-score').textContent = this.gameScore;
         document.getElementById('game-streak').textContent = this.gameStreak;
@@ -484,7 +487,7 @@ class GreekGenderCasesEngine {
             feedback.innerHTML = `❌ Λάθος! Η σωστή απάντηση είναι: <strong>${this.currentQuestion.noun}</strong> (${this.currentQuestion.caseName}) ➔ <strong>${this.currentQuestion.expected}</strong>.`;
         }
         if (this.srsStore) {
-            this.srsStore.recordAnswer(`cases:${this.currentQuestion.caseName}:${this.currentQuestion.noun}`, isCorrect);
+            this.srsStore.recordAnswer(`cases:${this.currentQuestion.caseName}:${this.currentQuestion.noun}`, isCorrect, null, this.currentQuestion.data || this.currentQuestion);
         }
         document.getElementById('game-score').textContent = this.gameScore;
         document.getElementById('game-streak').textContent = this.gameStreak;
@@ -508,7 +511,7 @@ class GreekGenderCasesEngine {
             feedback.innerHTML = `❌ Λάθος! Η λέξη <strong>${this.currentQuestion.noun}</strong> είναι ${this.currentQuestion.expectedGender}.`;
         }
         if (this.srsStore) {
-            this.srsStore.recordAnswer(`gender:${this.currentQuestion.noun}`, isCorrect);
+            this.srsStore.recordAnswer(`gender:${this.currentQuestion.noun}`, isCorrect, null, this.currentQuestion.data || this.currentQuestion);
         }
         document.getElementById('game-score').textContent = this.gameScore;
         document.getElementById('game-streak').textContent = this.gameStreak;

@@ -65,8 +65,9 @@ class PracticeManager extends PracticeEngine {
                     <p class="mistake-line">${data.common_mistake.split('➜')[0] || data.common_mistake}</p>
                 </div>
             `;
-        } else if (format === 'blank' && data.examples?.[0]) {
-            const ex = data.examples[0];
+        } else if (format === 'blank' && data.examples?.length) {
+            const prepReg = primaryPrep !== 'none' ? new RegExp(`\\b${primaryPrep}\\b`, 'i') : null;
+            const ex = (prepReg && data.examples.find((candidate) => prepReg.test(candidate))) || data.examples[0];
             let blankSentence = ex;
             if (primaryPrep !== 'none') {
                 const reg = new RegExp(`\\b${primaryPrep}\\b`, 'i');

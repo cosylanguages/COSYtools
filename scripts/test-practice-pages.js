@@ -68,6 +68,44 @@ async function load(page, before) {
   ok(d.activeElement && d.activeElement.closest('#weak-spots-list'), 'weak-spots: focus kept inside the list after removal');
   ok(pageErrors(errs).length === 0, 'weak-spots: no script errors ' + pageErrors(errs).join('|'));
 
+  // ---------- Form Lab deep links ----------
+  ({ w, d, errs } = await load('tools/en/verb-prep/index.html?type=adjectives'));
+  await sleep(1200);
+  let en = w.eval('appEngine');
+  ok(en && en.currentWordType === 'adjectives' && d.getElementById('practice-type-select').value === 'adjectives', 'verb-prep: ?type=adjectives selects adjective practice');
+  ok(en && en.srsStore && en.srsStore.canonical, 'verb-prep: loads the canonical practice kit');
+  ok(en && en.dbMap.verbs.depend && en.dbMap.verbs.depend.lexicalSource === 'cosydata', 'verb-prep: merges COSYdata lexical metadata');
+  if (en && en.srsStore) {
+    en.srsStore.recordAnswer('verbs', 'depend', true);
+    const blob = JSON.parse(w.localStorage.getItem('cosy_study_v1') || '{}');
+    ok(Boolean(blob.cards && blob.cards['en:depend:verb#verb-preposition:on']), 'verb-prep: answers write cosy_study_v1');
+  }
+  ok(pageErrors(errs).length === 0, 'verb-prep: no script errors ' + pageErrors(errs).join('|'));
+
+  ({ w, d, errs } = await load('tools/fr/regime/index.html?type=nouns'));
+  await sleep(1200);
+  let fr = w.eval('appEngine');
+  ok(fr && fr.currentWordType === 'nouns' && fr.sessionFilter === 'nouns', 'regime: ?type=nouns selects noun session');
+  ok(fr && fr.datasets.verbs.aimer && fr.datasets.verbs.aimer.lexicalSource === 'cosydata', 'regime: merges COSYdata lexical metadata');
+  ok(fr && fr.datasets.verbs.aimer.examples[0] === "J'aime écouter le chant des oiseaux.", 'regime: COSYdata example leads the list');
+  ok(fr && fr.datasets.verbs.aimer.grammar_rule && fr.datasets.verbs.aimer.prepositions[0] === 'none', 'regime: local drill fields survive the merge');
+  ok(fr && fr.datasets.verbs['avoir besoin'] && fr.datasets.verbs['avoir besoin'].lexicalId === 'fr:avoir-besoin-de:phrase', 'regime: uses the real COSYdata phrase id');
+  ok(pageErrors(errs).length === 0, 'regime: no script errors ' + pageErrors(errs).join('|'));
+
+  ({ w, d, errs } = await load('tools/it/reggenza/index.html?type=adjectives'));
+  await sleep(1200);
+  let it = w.eval('appEngine');
+  ok(it && it.currentWordType === 'adjectives' && d.getElementById('practice-type-select').value === 'adjectives', 'reggenza: ?type=adjectives selects adjective practice');
+  ok(it && it.dbMap.verbs['dubitare di'] && it.dbMap.verbs['dubitare di'].lexicalSource === 'cosydata', 'reggenza: merges COSYdata lexical metadata');
+  ok(pageErrors(errs).length === 0, 'reggenza: no script errors ' + pageErrors(errs).join('|'));
+
+  ({ w, d, errs } = await load('tools/de/praepositionen/index.html?type=nouns'));
+  await sleep(1200);
+  let de = w.eval('appEngine');
+  ok(de && de.currentWordType === 'nouns' && de.sessionFilter === 'nouns', 'praepositionen: ?type=nouns selects noun practice');
+  ok(de && de.datasets.verbs.warten && de.datasets.verbs.warten.lexicalSource === 'cosydata', 'praepositionen: merges COSYdata lexical metadata');
+  ok(pageErrors(errs).length === 0, 'praepositionen: no script errors ' + pageErrors(errs).join('|'));
+
   console.log(fails ? 'FAILURES: ' + fails : 'ALL PRACTICE PAGE CHECKS PASSED');
   srv.close(); process.exit(fails ? 1 : 0);
 })();

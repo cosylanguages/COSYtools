@@ -118,6 +118,8 @@ async function runTests() {
     const enPrep = JSON.parse(fs.readFileSync(path.join(root, 'tools/en/verb-prep/data/verbs.json'), 'utf8'));
     const prepEntry = feed.matchPrepositionEntry(enPrep, 'depend');
     ok(prepEntry && prepEntry.prepositions.includes('on'), 'matchPrepositionEntry matches dependent prepositions');
+    ok(feed.isLexicalVerb('parler') && feed.isLexicalVerb('se lever'), 'single verbs and pronominal verbs are lexical');
+    ok(!feed.isLexicalVerb('κάνω σκι') && !feed.isLexicalVerb('look up'), 'phrases with an object or particle are not lexical verbs');
 
     // 5. Deterministic fallback test
     const fb = feed.getFallbackDailyEntry('en', enVerbs, enPrep, '2026-11-15');
@@ -171,6 +173,10 @@ async function runTests() {
         ok(vp.prepLemma === 'depend' && vp.prepEntry && /depend/.test(String(vp.prepEntry.pattern || '')), 'the verb + preposition of the day drives the preposition card');
         ok(vp.verbPrepOfDay && vp.verbPrepOfDay.word === 'depend', 'pack exposes verbPrepOfDay');
         ok(vp.phrasalOfDay && vp.phrasalOfDay.word === 'look up', 'the phrasal verb of the day is still returned separately');
+        calendars['verb-prep'] = { B1: { id: 'en:look-up:verb', word: 'look up', level: 'A2', definition: 'To search for information.', example: 'Look up the word.' } };
+        const ph = await feed.getDailyGrammarPack('en', '2026-11-15', '', 'B1');
+        ok(ph.prepLemma !== 'look up' && !/look up/.test(String(ph.prepEntry && ph.prepEntry.pattern || '')), 'a phrasal verb never drives the verb + preposition card');
+        calendars['verb-prep'] = { B1: { id: 'en:depend:verb', word: 'depend', level: 'A2', definition: 'To rely on something.', example: 'It depends on the weather.' } };
         delete calendars['verb-prep'];
         const noPrep = await feed.getDailyGrammarPack('en', '2026-11-15', '', 'B1');
         ok(noPrep.lemma === 'begin' && noPrep.verbPrepOfDay === null, 'without a verb-prep calendar the verb of the day still works');
@@ -246,6 +252,7 @@ async function runTests() {
         ok(/got/.test(doc.querySelector('[data-daily-forms]').textContent), 'The revealed forms include the correct past forms');
 
         doc.querySelector('[data-daily-tab="verb-prep"]').click();
+        ok(!/to receive or obtain something/.test(doc.querySelector('.daily-card-body').textContent), 'Preposition card hides the definition before answering');
         const prepChoices = Array.from(doc.querySelectorAll('[data-daily-choice]'));
         ok(prepChoices.length >= 2, 'Preposition card renders choice buttons');
         const toChoice = prepChoices.find((button) => button.textContent.trim() === 'to');
@@ -253,8 +260,10 @@ async function runTests() {
         toChoice.click();
         ok(/Correct/.test(doc.querySelector('[data-daily-feedback]').textContent), 'Preposition choice is checked');
         ok(/How do you get to the train station/.test(doc.querySelector('[data-daily-answer]').textContent), 'Preposition answer is revealed after the choice');
+        ok(/to receive or obtain something/.test(doc.querySelector('[data-daily-answer]').textContent), 'Preposition definition is revealed after the choice');
 
         doc.querySelector('[data-daily-tab="phrasal-verb"]').click();
+        ok(!/To spend money freely/.test(doc.querySelector('.daily-card-body').textContent), 'Phrasal card hides the definition before answering');
         const particleChoices = Array.from(doc.querySelectorAll('[data-daily-choice]'));
         ok(particleChoices.length >= 2, 'Phrasal verb card renders particle choices');
         const outChoice = particleChoices.find((button) => button.textContent.trim() === 'out');

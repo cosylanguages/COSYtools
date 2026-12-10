@@ -1,17 +1,6 @@
 class NounGenderEngine extends GenderEngineBase {
     constructor() {
-        super({
-            storeKey: 'cosy-fr-genre',
-            strings: {
-            genderPrompt: 'Quel est le genre de :',
-            genderRight: (noun, gender) => `✅ Bravo ! <strong>${noun}</strong> est bien ${gender}.`,
-            genderWrong: (noun, expected) => `❌ Erreur ! <strong>${noun}</strong> est ${expected}.`,
-            endingRight: (label, gender) => `✅ Correct ! ${label}. Genre : <strong>${gender}</strong>.`,
-            endingWrong: (label, gender) => `❌ Classe attendue : <strong>${label}</strong>. Genre : ${gender}.`,
-            articlesRight: (form, noun) => `✅ Excellent ! <strong>${form} ${noun}</strong> est la forme correcte (+10 pts).`,
-            articlesWrong: (expected, noun) => `❌ Oups ! La forme correcte est : <strong>${expected} ${noun}</strong>.`,
-            },
-        });
+        super({ storeKey: 'cosy-fr-genre' });
     }
 
     searchNoun(query) {
@@ -127,90 +116,6 @@ class NounGenderEngine extends GenderEngineBase {
         ];
         const rule = endingRules.find(candidate => candidate.suffixes.some(suffix => noun.endsWith(suffix)));
         return rule || { key: 'ambiguous', label: 'Terminaison ambiguë : apprendre avec l’article' };
-    }
-
-    nextEndingQuestion() {
-        const choiceGroup = document.querySelector('.game-choice-group');
-        const mcGroup = document.getElementById('game-mc-options');
-        if (choiceGroup) choiceGroup.style.display = 'none';
-        if (!mcGroup) {
-            const group = document.createElement('div');
-            group.id = 'game-mc-options';
-            group.className = 'mc-options-grid';
-            document.querySelector('.game-prompt-box').insertAdjacentElement('afterend', group);
-        }
-        const optionsGroup = document.getElementById('game-mc-options');
-        optionsGroup.style.display = 'grid';
-        const nouns = this.getPracticeNouns();
-        if (nouns.length === 0) return;
-        const noun = nouns[Math.floor(Math.random() * nouns.length)];
-        const pattern = this.getEndingClass(noun, this.nounDb[noun]);
-        const options = [
-            'Terminaison typiquement féminine',
-            'Terminaison typiquement masculine',
-            'Terminaison ambiguë : apprendre avec l’article',
-            'Exception à mémoriser'
-        ];
-        this.currentQuestion = { noun, expectedPattern: pattern.key };
-        document.getElementById('game-noun-prompt').textContent = noun;
-        const label = document.querySelector('.prompt-label');
-        if (label) label.textContent = 'Quelle classe suggère la terminaison ?';
-        optionsGroup.innerHTML = options.map((option, index) => `
-            <button class="mc-option-btn" onclick="appEngine.checkEndingChoice('${['feminine', 'masculine', 'ambiguous', 'exception'][index]}')">${option}</button>
-        `).join('');
-        document.getElementById('game-feedback-box').style.display = 'none';
-        document.getElementById('game-next-btn').style.display = 'none';
-    }
-
-    nextArticlesQuestion() {
-        const choiceGroup = document.querySelector('.game-choice-group');
-        let mcGroup = document.getElementById('game-mc-options');
-        if (choiceGroup) choiceGroup.style.display = 'none';
-        if (!mcGroup) {
-            mcGroup = document.createElement('div');
-            mcGroup.id = 'game-mc-options';
-            mcGroup.className = 'mc-options-grid';
-            document.querySelector('.game-prompt-box').insertAdjacentElement('afterend', mcGroup);
-        }
-        mcGroup.style.display = 'grid';
-
-        const nouns = this.getPracticeNouns();
-        if (nouns.length === 0) return;
-
-        const targetNoun = nouns[Math.floor(Math.random() * nouns.length)];
-        const data = this.nounDb[targetNoun];
-
-        const prepPatterns = [
-            { prep: 'à', combines: { 'le': 'au', 'la': 'à la', "l'": "à l'", 'les': 'aux' } },
-            { prep: 'de', combines: { 'le': 'du', 'la': 'de la', "l'": "de l'", 'les': 'des' } }
-        ];
-
-        const pat = prepPatterns[Math.floor(Math.random() * prepPatterns.length)];
-        const art = data.article || (data.gender === 'Masculin' ? 'le' : 'la');
-        const combined = pat.combines[art] || `${pat.prep} ${art}`;
-        const correctVal = combined;
-
-        const distractors = new Set();
-        const artKeys = ["le", "la", "l'", "les"];
-        for (let a of artKeys) {
-            let comb = pat.combines[a] || `${pat.prep} ${a}`;
-            if (comb !== correctVal) distractors.add(comb);
-        }
-
-        const options = [correctVal, ...Array.from(distractors).slice(0, 3)].sort(() => 0.5 - Math.random());
-
-        this.currentQuestion = { noun: targetNoun, prep: pat.prep, art: art, expected: correctVal };
-
-        document.getElementById('game-noun-prompt').textContent = `${pat.prep} + ${art} (${targetNoun})`;
-        let labelEl = document.querySelector('.prompt-label');
-        if (labelEl) labelEl.textContent = 'Contractez la préposition :';
-
-        mcGroup.innerHTML = options.map(opt => `
-            <button class="mc-option-btn" onclick="appEngine.checkArticlesChoice('${opt.replace(/'/g, "\\'")}')">${opt}</button>
-        `).join('');
-
-        document.getElementById('game-feedback-box').style.display = 'none';
-        document.getElementById('game-next-btn').style.display = 'none';
     }
 
 }
