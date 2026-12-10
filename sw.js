@@ -13,7 +13,7 @@
  * Bump VERSION when a strategy or cache layout changes. Editing this file (including the precache
  * list) makes browsers install the new worker; old caches are removed on activation.
  */
-const VERSION = 'v20';
+const VERSION = 'v21';
 const PRECACHE = `cosytools-precache-${VERSION}`;
 const RUNTIME = `cosytools-runtime-${VERSION}`;
 const MAX_RUNTIME_ENTRIES = 300;
@@ -34,6 +34,11 @@ const PRECACHE_URLS = [
   './tools/de/icons/icon-192.png',
   './tools/de/index.html',
   './tools/de/manifest.json',
+  './tools/fr/data/app/word-index.json',
+  './tools/fr/icons/apple-touch-icon.png',
+  './tools/fr/icons/icon-192.png',
+  './tools/fr/index.html',
+  './tools/fr/manifest.json',
   './shared/css/base.css',
   './shared/css/components.css',
   './shared/css/cosy-icons.css',

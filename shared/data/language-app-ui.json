@@ -1,0 +1,344 @@
+{
+  "en": {
+    "tagline": "Dictionary & grammar",
+    "kicker": "Dictionary · Grammar · Practice",
+    "heroTitle": "Type a word.<br>See the whole card.",
+    "heroLede": "Search a word, a form or a beginning. The card connects meaning, examples and the matching grammar tools.",
+    "searchLabel": "Search a word",
+    "searchPlaceholder": "house, houses, went …",
+    "loading": "Loading the dictionary …",
+    "quick": "Quick:",
+    "quickWords": [
+      "house",
+      "go",
+      "be",
+      "houses"
+    ],
+    "recent": "Recently viewed",
+    "meaning": "Meaning",
+    "examples": "Examples",
+    "grammar": "Grammar",
+    "related": "Related",
+    "synonyms": "Synonyms",
+    "antonyms": "Antonyms",
+    "relatedForms": "Related forms",
+    "noExample": "No example yet.",
+    "toolsKicker": "Tools",
+    "toolsTitle": "Grammar tools",
+    "allTools": "See all tools →",
+    "practiceKicker": "Practice",
+    "practiceTitle": "Five minutes",
+    "practiceBody": "Open a card and practise the forms you see. The full exercises stay in the tools.",
+    "practiceCta": "Practise conjugation",
+    "practiceAll": "Practice area",
+    "install": "Install app",
+    "allToolsShort": "All tools",
+    "meta": "{count} entries · Updated {date} · Source: COSYdata {commit}",
+    "status": {
+      "ready": "{count} entries ready.",
+      "noResults": "No entry found for “{query}”.",
+      "hits": "{count} matches. Use the arrow keys to choose, Enter to open.",
+      "loadingCard": "Loading the card …",
+      "loadError": "The card could not be loaded. Please try again.",
+      "offline": "Offline — saved cards stay available."
+    },
+    "save": "Save word",
+    "unsave": "Remove saved word",
+    "practiceCard": "Practise this card",
+    "openConjugation": "Open conjugation",
+    "practiceConjugation": "Practise conjugation",
+    "openGender": "Open gender",
+    "practiceGender": "Practise gender",
+    "openPrepositions": "Open prepositions",
+    "practicePrepositions": "Practise prepositions",
+    "present": "Present",
+    "open": "Open →",
+    "formLabels": {
+      "noun": "Noun",
+      "verb": "Verb",
+      "adjective": "Adjective",
+      "adverb": "Adverb",
+      "number": "Number",
+      "pronoun": "Pronoun",
+      "preposition": "Preposition",
+      "conjunction": "Conjunction",
+      "interjection": "Interjection",
+      "phrase": "Phrase",
+      "idiom": "Idiom",
+      "article": "Article"
+    },
+    "grammarLabels": {
+      "article": "Article",
+      "gender": "Gender",
+      "plural": "Plural",
+      "countability": "Countability",
+      "group": "Group",
+      "preposition": "Preposition",
+      "case": "Case",
+      "pattern": "Pattern"
+    },
+    "toolTypes": {
+      "conjugation": "Conjugation",
+      "gender": "Gender",
+      "gender-case": "Gender & cases",
+      "case": "Cases",
+      "nouns": "Nouns",
+      "prepositions": "Prepositions",
+      "syntax": "Syntax",
+      "speaking": "Speaking"
+    },
+    "statusLabels": {
+      "stable": "Stable",
+      "beta": "Beta",
+      "stub": "In development"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Search a word",
+        "short_name": "Search",
+        "url": "./index.html"
+      },
+      {
+        "name": "Conjugation",
+        "short_name": "Verbs",
+        "url": "./conjugation/"
+      },
+      {
+        "name": "Practice area",
+        "short_name": "Practice",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Language reference tools across 14 languages. 100% client-side &amp; private.",
+    "footerSub": "Open language reference tools.",
+    "themeToggle": "Switch theme"
+  },
+  "de": {
+    "tagline": "Wörterbuch & Grammatik",
+    "kicker": "Wörterbuch · Grammatik · Übung",
+    "heroTitle": "Ein Wort eintippen.<br>Die ganze Karte sehen.",
+    "heroLede": "Suche ein Wort, eine Form oder einen Anfang. Die Karte verbindet Bedeutung, Beispiele und die passenden Grammatikwerkzeuge.",
+    "searchLabel": "Wort suchen",
+    "searchPlaceholder": "Haus, Häuser, ging …",
+    "loading": "Wörterbuch wird geladen …",
+    "quick": "Schnell:",
+    "quickWords": [
+      "Haus",
+      "gehen",
+      "sein",
+      "Häuser"
+    ],
+    "recent": "Zuletzt angesehen",
+    "meaning": "Bedeutung",
+    "examples": "Beispiele",
+    "grammar": "Grammatik",
+    "related": "Verwandt",
+    "synonyms": "Synonyme",
+    "antonyms": "Antonyme",
+    "relatedForms": "Verwandte Formen",
+    "noExample": "Noch kein Beispiel hinterlegt.",
+    "toolsKicker": "Werkzeuge",
+    "toolsTitle": "Grammatik für Deutsch",
+    "allTools": "Alle Werkzeuge ansehen →",
+    "practiceKicker": "Übung",
+    "practiceTitle": "Fünf Minuten Deutsch",
+    "practiceBody": "Öffne eine Karte und übe die Formen, die du gerade siehst. Die vollständigen Übungen bleiben in den Werkzeugen.",
+    "practiceCta": "Konjugation üben",
+    "practiceAll": "Übungsbereich",
+    "install": "App installieren",
+    "allToolsShort": "Alle Tools",
+    "meta": "{count} Einträge · Stand {date} · Quelle: COSYdata {commit}",
+    "status": {
+      "ready": "{count} Einträge bereit.",
+      "noResults": "Kein Eintrag für „{query}“ gefunden.",
+      "hits": "{count} Treffer. Mit Pfeiltasten wählen, mit Enter öffnen.",
+      "loadingCard": "Karte wird geladen …",
+      "loadError": "Die Karte konnte nicht geladen werden. Bitte erneut versuchen.",
+      "offline": "Offline — gespeicherte Karten bleiben verfügbar."
+    },
+    "save": "Wort merken",
+    "unsave": "Wort nicht mehr merken",
+    "practiceCard": "Diese Karte üben",
+    "openConjugation": "Konjugation öffnen",
+    "practiceConjugation": "Konjugation üben",
+    "openGender": "Genus öffnen",
+    "practiceGender": "Genus üben",
+    "openPrepositions": "Präpositionen öffnen",
+    "practicePrepositions": "Präpositionen üben",
+    "present": "Präsens",
+    "open": "Öffnen →",
+    "formLabels": {
+      "noun": "Nomen",
+      "verb": "Verb",
+      "adjective": "Adjektiv",
+      "adverb": "Adverb",
+      "number": "Zahlwort",
+      "pronoun": "Pronomen",
+      "preposition": "Präposition",
+      "conjunction": "Konjunktion",
+      "interjection": "Interjektion",
+      "phrase": "Wendung",
+      "idiom": "Redewendung",
+      "article": "Artikel"
+    },
+    "grammarLabels": {
+      "article": "Artikel",
+      "gender": "Genus",
+      "plural": "Plural",
+      "countability": "Zählbarkeit",
+      "group": "Gruppe",
+      "preposition": "Präposition",
+      "case": "Kasus",
+      "pattern": "Muster"
+    },
+    "toolTypes": {
+      "conjugation": "Konjugation",
+      "gender": "Genus",
+      "gender-case": "Genus & Fälle",
+      "case": "Fälle",
+      "nouns": "Nomen",
+      "prepositions": "Präpositionen",
+      "syntax": "Syntax",
+      "speaking": "Sprechen"
+    },
+    "statusLabels": {
+      "stable": "Stabil",
+      "beta": "Beta",
+      "stub": "In Entwicklung"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Wort suchen",
+        "short_name": "Suche",
+        "url": "./index.html"
+      },
+      {
+        "name": "Konjugation",
+        "short_name": "Verben",
+        "url": "./konjugation/"
+      },
+      {
+        "name": "Übungsbereich",
+        "short_name": "Üben",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Sprachnachschlagewerke für 14 Sprachen. 100% clientseitig & privat.",
+    "footerSub": "Offene Sprachnachschlagewerke.",
+    "themeToggle": "Design wechseln"
+  },
+  "fr": {
+    "tagline": "Dictionnaire & grammaire",
+    "kicker": "Dictionnaire · Grammaire · Pratique",
+    "heroTitle": "Tapez un mot.<br>Voyez la fiche complète.",
+    "heroLede": "Cherchez un mot, une forme ou un début. La fiche réunit le sens, des exemples et les outils de grammaire adaptés.",
+    "searchLabel": "Chercher un mot",
+    "searchPlaceholder": "maison, maisons, allait …",
+    "loading": "Chargement du dictionnaire …",
+    "quick": "Rapide :",
+    "quickWords": [
+      "maison",
+      "parler",
+      "être",
+      "maisons"
+    ],
+    "recent": "Vus récemment",
+    "meaning": "Sens",
+    "examples": "Exemples",
+    "grammar": "Grammaire",
+    "related": "Lié",
+    "synonyms": "Synonymes",
+    "antonyms": "Antonymes",
+    "relatedForms": "Formes liées",
+    "noExample": "Aucun exemple pour le moment.",
+    "toolsKicker": "Outils",
+    "toolsTitle": "Grammaire du français",
+    "allTools": "Voir tous les outils →",
+    "practiceKicker": "Pratique",
+    "practiceTitle": "Cinq minutes de français",
+    "practiceBody": "Ouvrez une fiche et travaillez les formes que vous voyez. Les exercices complets restent dans les outils.",
+    "practiceCta": "Pratiquer la conjugaison",
+    "practiceAll": "Espace d’exercices",
+    "install": "Installer l’application",
+    "allToolsShort": "Tous les outils",
+    "meta": "{count} entrées · Mise à jour {date} · Source : COSYdata {commit}",
+    "status": {
+      "ready": "{count} entrées prêtes.",
+      "noResults": "Aucune entrée trouvée pour « {query} ».",
+      "hits": "{count} résultats. Utilisez les flèches pour choisir, Entrée pour ouvrir.",
+      "loadingCard": "Chargement de la fiche …",
+      "loadError": "La fiche n’a pas pu être chargée. Veuillez réessayer.",
+      "offline": "Hors ligne — les fiches enregistrées restent disponibles."
+    },
+    "save": "Mémoriser le mot",
+    "unsave": "Ne plus mémoriser le mot",
+    "practiceCard": "Pratiquer cette fiche",
+    "openConjugation": "Ouvrir la conjugaison",
+    "practiceConjugation": "Pratiquer la conjugaison",
+    "openGender": "Ouvrir le genre",
+    "practiceGender": "Pratiquer le genre",
+    "openPrepositions": "Ouvrir les prépositions",
+    "practicePrepositions": "Pratiquer les prépositions",
+    "present": "Présent",
+    "open": "Ouvrir →",
+    "formLabels": {
+      "noun": "Nom",
+      "verb": "Verbe",
+      "adjective": "Adjectif",
+      "adverb": "Adverbe",
+      "number": "Nombre",
+      "pronoun": "Pronom",
+      "preposition": "Préposition",
+      "conjunction": "Conjonction",
+      "interjection": "Interjection",
+      "phrase": "Expression",
+      "idiom": "Idiotisme",
+      "article": "Article"
+    },
+    "grammarLabels": {
+      "article": "Article",
+      "gender": "Genre",
+      "plural": "Pluriel",
+      "countability": "Comptabilité",
+      "group": "Groupe",
+      "preposition": "Préposition",
+      "case": "Cas",
+      "pattern": "Construction"
+    },
+    "toolTypes": {
+      "conjugation": "Conjugaison",
+      "gender": "Genre",
+      "gender-case": "Genre & cas",
+      "case": "Cas",
+      "nouns": "Noms",
+      "prepositions": "Prépositions",
+      "syntax": "Syntaxe",
+      "speaking": "Expression orale"
+    },
+    "statusLabels": {
+      "stable": "Stable",
+      "beta": "Bêta",
+      "stub": "En développement"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Chercher un mot",
+        "short_name": "Recherche",
+        "url": "./index.html"
+      },
+      {
+        "name": "Conjugaison",
+        "short_name": "Verbes",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "Espace d’exercices",
+        "short_name": "Exercices",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Outils de référence linguistique dans 14 langues. 100% côté client & privé.",
+    "footerSub": "Outils de référence linguistique ouverts.",
+    "themeToggle": "Changer de thème"
+  }
+}

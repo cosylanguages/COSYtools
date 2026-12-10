@@ -32,12 +32,19 @@ const argValue = (name) => {
 const COSYDATA = path.resolve(ROOT, process.env.COSYDATA_PATH || argValue('cosydata') || '../COSYdata');
 const LANG = argValue('lang') || 'de';
 
-const STATUS_LABELS = { stable: 'Stabil', beta: 'Beta', stub: 'In Entwicklung' };
-const TYPE_LABELS = { conjugation: 'Konjugation', gender: 'Genus', 'gender-case': 'Genus & Fälle', case: 'Fälle', nouns: 'Nomen', prepositions: 'Präpositionen', syntax: 'Syntax', speaking: 'Sprechen' };
 const PRONOUNS = new Set(['ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man', 'er/sie/es']);
 
 function readJson(file) {
     return JSON.parse(fs.readFileSync(file, 'utf8'));
+}
+
+function readUi(lang) {
+    const all = readJson(path.join(ROOT, 'shared/data/language-app-ui.json'));
+    return all[lang] || all.en;
+}
+
+function format(template, values) {
+    return String(template || '').replace(/\{(\w+)\}/g, (match, key) => (values[key] === undefined ? match : values[key]));
 }
 
 function readLanguages() {
@@ -125,7 +132,11 @@ function addForm(forms, value) {
     }
 }
 
-function buildCard(entry, toolData, toolsByType) {
+function visibleValues(values) {
+    return (Array.isArray(values) ? values : []).filter((value) => typeof value === 'string' && !/^COSYtools:/i.test(value));
+}
+
+function buildCard(entry, toolData, toolsByType, ui) {
     const wordKey = entry.word.toLowerCase();
     const prepKey = wordKey.replace(/\s*\(sich\)$/i, '').replace(/^sich\s+/i, '').trim();
     const conjugation = entry.form === 'verb' ? toolData.conjugation.get(wordKey) : null;
@@ -142,7 +153,8 @@ function buildCard(entry, toolData, toolsByType) {
     for (const value of entry.related_forms || []) addForm(forms, value);
 
     if (conjugation) {
-        const present = conjugation.tenses && conjugation.tenses['präsens'];
+        const presentKey = Object.keys(conjugation.tenses || {}).find((key) => /^(präsens|present|indicatif_present|indicatif_présent)$/i.test(key));
+        const present = presentKey ? conjugation.tenses[presentKey] : null;
         for (const tense of Object.values(conjugation.tenses || {})) {
             for (const form of tense || []) addForm(forms, form);
         }
@@ -151,7 +163,7 @@ function buildCard(entry, toolData, toolsByType) {
         grammar.present = Array.isArray(present) ? present : [];
         grammar.note = conjugation.definition || '';
         const tool = toolsByType.conjugation;
-        if (tool) tools.push({ label: 'Konjugation öffnen', practiceLabel: 'Konjugation üben', href: `${tool.href}/?verb=${encodeURIComponent(entry.word)}` });
+        if (tool) tools.push({ label: ui.openConjugation, practiceLabel: ui.practiceConjugation, href: `${tool.href}/?verb=${encodeURIComponent(entry.word)}` });
     }
 
     if (gender) {
@@ -159,7 +171,7 @@ function buildCard(entry, toolData, toolsByType) {
         grammar.gender = gender.gender || entry.gender;
         grammar.plural = gender.plural || entry.plural_form;
         const tool = toolsByType.gender;
-        if (tool) tools.push({ label: 'Genus öffnen', practiceLabel: 'Genus üben', href: `${tool.href}/?noun=${encodeURIComponent(entry.word)}` });
+        if (tool) tools.push({ label: ui.openGender, practiceLabel: ui.practiceGender, href: `${tool.href}/?noun=${encodeURIComponent(entry.word)}` });
     } else if (entry.form === 'noun') {
         grammar.article = entry.article;
         grammar.gender = entry.gender;
@@ -173,7 +185,7 @@ function buildCard(entry, toolData, toolsByType) {
         grammar.pattern = preposition.pattern;
         grammar.note = preposition.grammar_rule || preposition.definition || grammar.note;
         const tool = toolsByType.prepositions;
-        if (tool) tools.push({ label: 'Präpositionen öffnen', practiceLabel: 'Präpositionen üben', href: `${tool.href}/?q=${encodeURIComponent(entry.word)}` });
+        if (tool) tools.push({ label: ui.openPrepositions, practiceLabel: ui.practicePrepositions, href: `${tool.href}/?q=${encodeURIComponent(entry.word)}` });
     }
 
     const grammarKeys = Object.keys(grammar).filter((key) => key !== 'conjugation' && key !== 'present');
@@ -187,9 +199,9 @@ function buildCard(entry, toolData, toolsByType) {
         transcription: entry.transcription || '',
         definitions: entry.definitions || [],
         examples: entry.examples || [],
-        synonyms: entry.synonyms || [],
-        antonyms: entry.antonyms || [],
-        related_forms: entry.related_forms || [],
+        synonyms: visibleValues(entry.synonyms),
+        antonyms: visibleValues(entry.antonyms),
+        related_forms: visibleValues(entry.related_forms),
         theme: entry.theme || '',
         sub_theme: entry.sub_theme || '',
         grammar: hasGrammar ? grammar : null,
@@ -206,62 +218,87 @@ function escapeHtml(value) {
         .replace(/"/g, '&quot;');
 }
 
-function renderToolCards(lang, catalog) {
+function renderToolCards(lang, catalog, ui) {
     return catalog
         .filter((tool) => tool.language === lang)
         .map((tool) => {
             const href = path.relative(`tools/${lang}`, path.dirname(tool.entry_url)).replaceAll(path.sep, '/');
-            const type = TYPE_LABELS[tool.type] || tool.type;
+            const type = (ui.toolTypes && ui.toolTypes[tool.type]) || tool.type;
+            const status = (ui.statusLabels && ui.statusLabels[tool.status]) || tool.status;
             return `                <a class="la-tool" href="${escapeHtml(href)}/">
                     <span class="la-tool-kicker">${escapeHtml(type)}</span>
                     <h3>${escapeHtml(tool.title)}</h3>
                     <p>${escapeHtml(tool.description)}</p>
-                    <span class="la-tool-cta">${escapeHtml(STATUS_LABELS[tool.status] || tool.status)} · Öffnen →</span>
+                    <span class="la-tool-cta">${escapeHtml(status)} · ${escapeHtml(ui.open)}</span>
                 </a>`;
         })
         .join('\n');
 }
 
-function renderStrip(lang) {
-    const labels = { de: 'Design wechseln' };
+function renderStrip(lang, ui) {
     return fs
         .readFileSync(path.join(ROOT, 'shared/templates/strip.html'), 'utf8')
         .replace('{{LANG}}', lang)
-        .replace('{{THEME_TOGGLE_LABEL}}', labels[lang] || 'Switch theme')
+        .replace('{{THEME_TOGGLE_LABEL}}', ui.themeToggle)
         .trim();
 }
 
-function renderFooter(lang) {
-    const text = {
-        de: {
-            footer: 'Sprachnachschlagewerke für 14 Sprachen. 100% clientseitig & privat.',
-            sub: 'Offene Sprachnachschlagewerke.',
-        },
-    };
-    const values = text[lang] || { footer: 'Language reference tools across 14 languages. 100% client-side &amp; private.', sub: 'Open language reference tools.' };
+function renderFooter(lang, ui) {
     return fs
         .readFileSync(path.join(ROOT, 'shared/templates/footer.html'), 'utf8')
-        .replace('{{FOOTER_TEXT}}', values.footer)
-        .replace('{{FOOTER_SUBTEXT}}', values.sub)
+        .replace('{{FOOTER_TEXT}}', ui.footer)
+        .replace('{{FOOTER_SUBTEXT}}', ui.footerSub)
         .trim();
 }
 
-function renderPage(langInfo, catalog, count, generated, sourceCommit) {
+function renderPage(langInfo, catalog, count, generated, sourceCommit, ui) {
     const template = fs.readFileSync(path.join(ROOT, 'shared/templates/language-app.html.tpl'), 'utf8');
     const locale = { de: 'de_DE', fr: 'fr_FR', it: 'it_IT', es: 'es_ES', pt: 'pt_PT', ru: 'ru_RU', el: 'el_GR', ka: 'ka_GE', hy: 'hy_AM', ba: 'ba_RU', br: 'br_FR', cv: 'cv_RU', tt: 'tt_RU', en: 'en_GB' }[langInfo.code] || `${langInfo.code}_${langInfo.code.toUpperCase()}`;
+    const numberLocale = locale.replace('_', '-');
+    const quickChips = (ui.quickWords || []).map((word) => `                <button type="button" class="la-chip" data-la-query="${escapeHtml(word)}">${escapeHtml(word)}</button>`).join('\n');
+    const practiceTool = catalog.filter((tool) => tool.language === langInfo.code).find((tool) => tool.type === 'conjugation');
+    const practiceHref = practiceTool ? `${path.relative(`tools/${langInfo.code}`, path.dirname(practiceTool.entry_url)).replaceAll(path.sep, '/')}/` : '../../practice/index.html';
+    const meta = format(ui.meta, {
+        count: count.toLocaleString(numberLocale),
+        date: generated,
+        commit: sourceCommit,
+    });
     return template
         .replaceAll('{{LANG}}', langInfo.code)
-        .replaceAll('{{NATIVE}}', langInfo.native)
-        .replaceAll('{{NAME}}', langInfo.name)
-        .replaceAll('{{TITLE}}', `COSY ${langInfo.native} — Wörterbuch & Grammatik`)
-        .replaceAll('{{DESCRIPTION}}', `${langInfo.native}: Wortsuche, Bedeutung, Beispiele und Grammatik. Installierbar und offline nutzbar.`)
+        .replaceAll('{{NATIVE}}', escapeHtml(langInfo.native))
+        .replaceAll('{{TITLE}}', escapeHtml(`COSY ${langInfo.native} — ${ui.tagline}`))
+        .replaceAll('{{DESCRIPTION}}', escapeHtml(`${langInfo.native}: ${ui.tagline}.`))
         .replaceAll('{{OG_LOCALE}}', locale)
-        .replace('{{STRIP}}', renderStrip(langInfo.code))
-        .replace('{{FOOTER}}', renderFooter(langInfo.code))
-        .replace('{{TOOLS}}', renderToolCards(langInfo.code, catalog))
-        .replaceAll('{{COUNT}}', count.toLocaleString('de-DE'))
-        .replaceAll('{{GENERATED}}', generated)
-        .replaceAll('{{SOURCE_COMMIT}}', sourceCommit);
+        .replaceAll('{{UI_TAGLINE}}', escapeHtml(ui.tagline))
+        .replaceAll('{{UI_INSTALL}}', escapeHtml(ui.install))
+        .replaceAll('{{UI_ALL_TOOLS_SHORT}}', escapeHtml(ui.allToolsShort))
+        .replaceAll('{{UI_KICKER}}', escapeHtml(ui.kicker))
+        .replaceAll('{{UI_HERO_TITLE}}', ui.heroTitle)
+        .replaceAll('{{UI_HERO_LEDE}}', escapeHtml(ui.heroLede))
+        .replaceAll('{{UI_SEARCH_LABEL}}', escapeHtml(ui.searchLabel))
+        .replaceAll('{{UI_SEARCH_PLACEHOLDER}}', escapeHtml(ui.searchPlaceholder))
+        .replaceAll('{{UI_LOADING}}', escapeHtml(ui.loading))
+        .replaceAll('{{UI_QUICK}}', escapeHtml(ui.quick))
+        .replaceAll('{{UI_QUICK_CHIPS}}', quickChips)
+        .replaceAll('{{UI_RECENT}}', escapeHtml(ui.recent))
+        .replaceAll('{{UI_MEANING}}', escapeHtml(ui.meaning))
+        .replaceAll('{{UI_EXAMPLES}}', escapeHtml(ui.examples))
+        .replaceAll('{{UI_GRAMMAR}}', escapeHtml(ui.grammar))
+        .replaceAll('{{UI_RELATED}}', escapeHtml(ui.related))
+        .replaceAll('{{UI_TOOLS_KICKER}}', escapeHtml(ui.toolsKicker))
+        .replaceAll('{{UI_TOOLS_TITLE}}', escapeHtml(ui.toolsTitle))
+        .replaceAll('{{UI_ALL_TOOLS}}', escapeHtml(ui.allTools))
+        .replaceAll('{{UI_PRACTICE_KICKER}}', escapeHtml(ui.practiceKicker))
+        .replaceAll('{{UI_PRACTICE_TITLE}}', escapeHtml(ui.practiceTitle))
+        .replaceAll('{{UI_PRACTICE_BODY}}', escapeHtml(ui.practiceBody))
+        .replaceAll('{{UI_PRACTICE_CTA}}', escapeHtml(ui.practiceCta))
+        .replaceAll('{{UI_PRACTICE_ALL}}', escapeHtml(ui.practiceAll))
+        .replaceAll('{{PRACTICE_TOOL_HREF}}', escapeHtml(practiceHref))
+        .replaceAll('{{UI_META}}', escapeHtml(meta))
+        .replaceAll('{{UI_JSON}}', JSON.stringify(ui).replace(/</g, '\\u003c'))
+        .replace('{{STRIP}}', renderStrip(langInfo.code, ui))
+        .replace('{{FOOTER}}', renderFooter(langInfo.code, ui))
+        .replace('{{TOOLS}}', renderToolCards(langInfo.code, catalog, ui));
 }
 
 function main() {
@@ -270,6 +307,7 @@ function main() {
     if (!langInfo) throw new Error(`Language ${LANG} is not registered in shared/js/languages.js`);
 
     const catalog = readJson(path.join(ROOT, 'catalog.json'));
+    const ui = readUi(LANG);
     const entries = readEntries(LANG);
     if (!entries.length) throw new Error(`No COSYdata entries found for ${LANG} at ${COSYDATA}`);
 
@@ -282,7 +320,7 @@ function main() {
         if (['prepositions', 'syntax'].includes(tool.type)) toolsByType.prepositions = { ...tool, href };
     }
 
-    const cards = entries.map((entry) => buildCard(entry, toolData, toolsByType));
+    const cards = entries.map((entry) => buildCard(entry, toolData, toolsByType, ui));
     const seen = new Set();
     for (const card of cards) {
         if (seen.has(card.id)) throw new Error(`Duplicate card id ${card.id}`);
@@ -342,7 +380,7 @@ function main() {
         id: './',
         name: `COSY ${langInfo.native}`,
         short_name: `COSY ${LANG.toUpperCase()}`,
-        description: `${langInfo.native}: Wortsuche, Bedeutung, Beispiele und Grammatik.`,
+        description: `${langInfo.native}: ${ui.tagline}.`,
         start_url: './index.html',
         scope: './',
         display: 'standalone',
@@ -354,15 +392,11 @@ function main() {
             { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
             { src: 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
-        shortcuts: [
-            { name: 'Wort suchen', short_name: 'Suche', url: './index.html' },
-            { name: 'Konjugation', short_name: 'Verben', url: './konjugation/' },
-            { name: 'Übungsbereich', short_name: 'Üben', url: '../../practice/index.html' },
-        ],
+        shortcuts: ui.manifestShortcuts,
         categories: ['education', 'reference'],
     };
     outputs.set(path.join(ROOT, 'tools', LANG, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
-    outputs.set(path.join(ROOT, 'tools', LANG, 'index.html'), renderPage(langInfo, catalog, cards.length, generated, sourceCommit));
+    outputs.set(path.join(ROOT, 'tools', LANG, 'index.html'), renderPage(langInfo, catalog, cards.length, generated, sourceCommit, ui));
 
     if (process.argv.includes('--check')) {
         const stale = [];

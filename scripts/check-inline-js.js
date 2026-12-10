@@ -27,11 +27,13 @@ console.log(`Checking inline JavaScript in ${htmlFiles.length} HTML files...`);
 
 htmlFiles.forEach(file => {
     const content = fs.readFileSync(file, 'utf8');
-    const scriptRegex = /<script\b(?![^>]*\bsrc\s*=)[^>]*>([\s\S]*?)<\/script>/gi;
+    const scriptRegex = /<script\b(?![^>]*\bsrc\s*=)([^>]*)>([\s\S]*?)<\/script>/gi;
     let match;
     let blockIndex = 0;
     while ((match = scriptRegex.exec(content)) !== null) {
-        const code = match[1];
+        const attrs = match[1];
+        const code = match[2];
+        if (/\btype\s*=\s*["'](?:application\/json|application\/ld\+json|text\/template)["']/i.test(attrs)) continue;
         if (!code.trim()) continue;
 
         totalBlocks++;

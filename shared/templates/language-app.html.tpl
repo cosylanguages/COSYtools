@@ -39,40 +39,37 @@
                 <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
                 <span class="la-brand-text">
                     <strong>COSY {{NATIVE}}</strong>
-                    <small>{{NATIVE}} · Wörterbuch &amp; Grammatik</small>
+                    <small>{{NATIVE}} · {{UI_TAGLINE}}</small>
                 </span>
             </a>
             <nav class="la-header-actions" aria-label="App-Aktionen">
-                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>App installieren</button>
-                <a class="la-btn la-btn-ghost" href="../../index.html?lang={{LANG}}">Alle Tools</a>
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>{{UI_INSTALL}}</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang={{LANG}}">{{UI_ALL_TOOLS_SHORT}}</a>
             </nav>
         </div>
     </header>
 
     <main class="la-main">
         <section class="la-hero" aria-labelledby="la-hero-title">
-            <p class="la-kicker">Wörterbuch · Grammatik · Übung</p>
-            <h1 id="la-hero-title">Ein Wort eintippen.<br>Die ganze Karte sehen.</h1>
-            <p class="la-lede">Suche ein Wort, eine Form oder einen Anfang. Die Karte verbindet Bedeutung, Beispiele und die passenden Grammatikwerkzeuge.</p>
+            <p class="la-kicker">{{UI_KICKER}}</p>
+            <h1 id="la-hero-title">{{UI_HERO_TITLE}}</h1>
+            <p class="la-lede">{{UI_HERO_LEDE}}</p>
 
             <div class="la-search-wrap">
-                <label class="la-sr-only" for="la-search">Wort suchen</label>
-                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Haus, Häuser, ging …" aria-describedby="la-status" autofocus>
-                <p id="la-status" class="la-status" role="status" aria-live="polite">Wörterbuch wird geladen …</p>
+                <label class="la-sr-only" for="la-search">{{UI_SEARCH_LABEL}}</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="{{UI_SEARCH_PLACEHOLDER}}" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">{{UI_LOADING}}</p>
             </div>
 
             <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
 
             <div class="la-shortcuts" aria-label="Schnellzugriff">
-                <span class="la-shortcut-label">Schnell:</span>
-                <button type="button" class="la-chip" data-la-query="Haus">Haus</button>
-                <button type="button" class="la-chip" data-la-query="gehen">gehen</button>
-                <button type="button" class="la-chip" data-la-query="sein">sein</button>
-                <button type="button" class="la-chip" data-la-query="Häuser">Häuser</button>
+                <span class="la-shortcut-label">{{UI_QUICK}}</span>
+{{UI_QUICK_CHIPS}}
             </div>
 
             <div class="la-recent" id="la-recent-wrap" hidden>
-                <p class="la-shortcut-label">Zuletzt angesehen</p>
+                <p class="la-shortcut-label">{{UI_RECENT}}</p>
                 <ul class="la-results" id="la-recent"></ul>
             </div>
         </section>
@@ -89,19 +86,19 @@
             <p class="la-transcription" id="la-transcription"></p>
             <div class="la-card-body">
                 <section class="la-card-section" aria-labelledby="la-definitions-title">
-                    <h3 id="la-definitions-title">Bedeutung</h3>
+                    <h3 id="la-definitions-title">{{UI_MEANING}}</h3>
                     <div id="la-definitions"></div>
                 </section>
                 <section class="la-card-section" aria-labelledby="la-examples-title">
-                    <h3 id="la-examples-title">Beispiele</h3>
+                    <h3 id="la-examples-title">{{UI_EXAMPLES}}</h3>
                     <div id="la-examples"></div>
                 </section>
                 <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
-                    <h3 id="la-grammar-title">Grammatik</h3>
+                    <h3 id="la-grammar-title">{{UI_GRAMMAR}}</h3>
                     <div id="la-grammar"></div>
                 </section>
                 <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
-                    <h3 id="la-related-title">Verwandt</h3>
+                    <h3 id="la-related-title">{{UI_RELATED}}</h3>
                     <div id="la-related"></div>
                 </section>
             </div>
@@ -111,10 +108,10 @@
         <section class="la-section" aria-labelledby="la-tools-title">
             <div class="la-section-head">
                 <div>
-                    <p class="la-kicker">Werkzeuge</p>
-                    <h2 id="la-tools-title">Grammatik für Deutsch</h2>
+                    <p class="la-kicker">{{UI_TOOLS_KICKER}}</p>
+                    <h2 id="la-tools-title">{{UI_TOOLS_TITLE}}</h2>
                 </div>
-                <a class="la-text-link" href="../../index.html?lang={{LANG}}">Alle Werkzeuge ansehen →</a>
+                <a class="la-text-link" href="../../index.html?lang={{LANG}}">{{UI_ALL_TOOLS}}</a>
             </div>
             <div class="la-tool-grid">
 {{TOOLS}}
@@ -124,24 +121,25 @@
         <section class="la-section" aria-labelledby="la-practice-title">
             <div class="la-practice-card">
                 <div>
-                    <p class="la-kicker">Übung</p>
-                    <h2 id="la-practice-title">Fünf Minuten Deutsch</h2>
-                    <p>Öffne eine Karte und übe die Formen, die du gerade siehst. Die vollständigen Übungen bleiben in den Werkzeugen.</p>
+                    <p class="la-kicker">{{UI_PRACTICE_KICKER}}</p>
+                    <h2 id="la-practice-title">{{UI_PRACTICE_TITLE}}</h2>
+                    <p>{{UI_PRACTICE_BODY}}</p>
                 </div>
                 <div class="la-practice-actions">
-                    <a class="la-btn la-btn-primary" href="konjugation/">Konjugation üben</a>
-                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">Übungsbereich</a>
+                    <a class="la-btn la-btn-primary" href="{{PRACTICE_TOOL_HREF}}">{{UI_PRACTICE_CTA}}</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">{{UI_PRACTICE_ALL}}</a>
                 </div>
             </div>
         </section>
 
         <section class="la-section la-meta" aria-label="Datenstand">
-            <p>{{COUNT}} Einträge · Stand {{GENERATED}} · Quelle: COSYdata {{SOURCE_COMMIT}}</p>
+            <p>{{UI_META}}</p>
         </section>
     </main>
 
     {{FOOTER}}
 
+    <script type="application/json" id="la-ui">{{UI_JSON}}</script>
     <script src="../../shared/js/shell.js" defer></script>
     <script src="../../shared/js/language-app.js" defer></script>
 </body>

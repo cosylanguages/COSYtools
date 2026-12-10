@@ -47,10 +47,11 @@ is not mounted on the COSYtools hub.
 ### Per-language apps
 
 `tools/<lang>/index.html` is a generated, installable app page for one language. It is
-not a tool and must not be added to `catalog.json`. The pilot is German.
+not a tool and must not be added to `catalog.json`. German and French are built.
 
-- Build: `npm run build:language-app` (currently `--lang de`; the script accepts
-  `--lang <code> --cosydata <path>` for the other thirteen languages).
+- Build: `npm run build:language-app` builds both current apps; `:de` and `:fr`
+  build one. The script accepts `--lang <code> --cosydata <path>` for the remaining
+  languages.
 - Icons: `npm run build:language-app-icons` writes `tools/<lang>/icons/` from a
   local Chromium screenshot; the manifest and page use those per-language icons.
 - Freshness: `npm run check:language-app` rebuilds in memory and fails when the
@@ -58,19 +59,24 @@ not a tool and must not be added to `catalog.json`. The pilot is German.
   COSYdata checkout, so it is a local gate rather than part of `npm test`.
 - Source: COSYdata `vocabulary/<lang>/**/*.json` for definitions and examples, plus the
   language's COSYtools datasets for conjugation, gender and prepositions.
+- UI strings: `shared/data/language-app-ui.json`, keyed by language. Add the language
+  there before generating its page; unknown languages fall back to English.
 - Output: `tools/<lang>/index.html`, `tools/<lang>/manifest.json`,
   `tools/<lang>/data/app/word-index.json`, `tools/<lang>/data/app/cards/index.json` and
   one `data/app/cards/<letter>.json` per initial.
 - Do not edit the generated page or `data/app/` by hand. Edit
   `shared/templates/language-app.html.tpl`, `shared/css/language-app.css` or
   `shared/js/language-app.js`, then rebuild.
-- The root service worker precaches every existing language app shell, manifest and
-  word index. Card shards are cached at runtime. Bump `VERSION` in `sw.js` when the app
-  shell or data contract changes.
+- The root service worker precaches every existing language app shell, manifest,
+  icons and word index. Card shards are cached at runtime. Bump `VERSION` in `sw.js`
+  when the app shell or data contract changes. The French word index is 7.8 MB, so
+  adding many more languages needs a per-language data strategy rather than one
+  growing precache.
 - `npm run test:language-app` runs static data checks and a JSDOM search → card →
-  tool-link test. It is part of `npm test`.
+  tool-link test for German and French. It is part of `npm test`.
 - The app card must stay monolingual: theme keys and other canonical identifiers are
-  not shown as learner-facing labels.
+  not shown as learner-facing labels. `related_forms` values beginning `COSYtools:`
+  are internal references and are filtered before rendering.
 
 ### Verb families / prefixed derivatives
 

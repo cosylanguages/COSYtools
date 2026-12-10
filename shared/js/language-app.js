@@ -23,6 +23,17 @@
     const installButton = $('#la-install');
     const saveButton = $('#la-save');
 
+    const uiNode = document.getElementById('la-ui');
+    let ui = {};
+    try {
+        ui = JSON.parse(uiNode ? uiNode.textContent : '{}');
+    } catch (error) {
+        ui = {};
+    }
+
+    const format = (template, values) => String(template || '').replace(/\{(\w+)\}/g, (match, key) => (values[key] === undefined ? match : values[key]));
+    const statusText = (key, values) => format((ui.status && ui.status[key]) || key, values || {});
+
     if (!searchInput || !resultsList || !card) return;
 
     const base = new URL('./', window.location.href);
@@ -42,20 +53,7 @@
         deferredPrompt: null,
     };
 
-    const FORM_LABELS = {
-        noun: 'Nomen',
-        verb: 'Verb',
-        adjective: 'Adjektiv',
-        adverb: 'Adverb',
-        number: 'Zahlwort',
-        pronoun: 'Pronomen',
-        preposition: 'Präposition',
-        conjunction: 'Konjunktion',
-        interjection: 'Interjektion',
-        phrase: 'Wendung',
-        idiom: 'Redewendung',
-        article: 'Artikel',
-    };
+    const FORM_LABELS = ui.formLabels || {};
 
     const LEVEL_LABELS = {
         A1: 'A1',
@@ -146,11 +144,11 @@
         });
 
         if (!entries.length && query) {
-            setStatus(`Kein Eintrag für „${query}“ gefunden.`);
+            setStatus(statusText('noResults', { query }));
         } else if (entries.length) {
-            setStatus(`${entries.length} Treffer. Mit Pfeiltasten wählen, mit Enter öffnen.`);
+            setStatus(statusText('hits', { count: entries.length }));
         } else {
-            setStatus(`${state.entries.length.toLocaleString('de-DE')} Einträge bereit.`);
+            setStatus(statusText('ready', { count: state.entries.length.toLocaleString(lang) }));
         }
     }
 
@@ -197,7 +195,7 @@
 
         matches.sort((left, right) =>
             left.rank - right.rank ||
-            left.entry.word.localeCompare(right.entry.word, 'de') ||
+            left.entry.word.localeCompare(right.entry.word, lang) ||
             left.entry.id.localeCompare(right.entry.id)
         );
 
@@ -268,19 +266,20 @@
         }
         section.hidden = false;
 
+        const labels = ui.grammarLabels || {};
         const list = element('dl', 'la-grammar-list');
-        grammarRow(list, 'Artikel', grammar.article);
-        grammarRow(list, 'Genus', grammar.gender);
-        grammarRow(list, 'Plural', grammar.plural);
-        grammarRow(list, 'Zählbarkeit', grammar.countability);
-        grammarRow(list, 'Gruppe', grammar.group);
-        grammarRow(list, 'Präposition', grammar.preposition);
-        grammarRow(list, 'Kasus', grammar.case);
-        grammarRow(list, 'Muster', grammar.pattern);
+        grammarRow(list, labels.article || 'Article', grammar.article);
+        grammarRow(list, labels.gender || 'Gender', grammar.gender);
+        grammarRow(list, labels.plural || 'Plural', grammar.plural);
+        grammarRow(list, labels.countability || 'Countability', grammar.countability);
+        grammarRow(list, labels.group || 'Group', grammar.group);
+        grammarRow(list, labels.preposition || 'Preposition', grammar.preposition);
+        grammarRow(list, labels.case || 'Case', grammar.case);
+        grammarRow(list, labels.pattern || 'Pattern', grammar.pattern);
         if (list.children.length) container.appendChild(list);
 
         if (grammar.present && grammar.present.length) {
-            container.appendChild(element('p', 'la-shortcut-label', 'Präsens'));
+            container.appendChild(element('p', 'la-shortcut-label', ui.present || 'Present'));
             container.appendChild(formPills(grammar.present));
         }
         if (grammar.note) container.appendChild(element('p', 'la-example', grammar.note));
@@ -292,9 +291,9 @@
         if (!container || !section) return;
         container.replaceChildren();
         const groups = [
-            ['Synonyme', cardData.synonyms],
-            ['Antonyme', cardData.antonyms],
-            ['Verwandte Formen', cardData.related_forms],
+            [ui.synonyms || 'Synonyms', cardData.synonyms],
+            [ui.antonyms || 'Antonyms', cardData.antonyms],
+            [ui.relatedForms || 'Related forms', cardData.related_forms],
         ].filter(([, values]) => Array.isArray(values) && values.length);
 
         if (!groups.length) {
@@ -331,7 +330,7 @@
             container.appendChild(link);
         });
 
-        const practice = element('a', 'la-btn la-btn-primary', (cardData.tools && cardData.tools[0] && cardData.tools[0].practiceLabel) || 'Diese Karte üben');
+        const practice = element('a', 'la-btn la-btn-primary', (cardData.tools && cardData.tools[0] && cardData.tools[0].practiceLabel) || ui.practiceCard || 'Practise this card');
         practice.href = (cardData.tools && cardData.tools[0] && cardData.tools[0].href) || '../../practice/index.html';
         container.appendChild(practice);
     }
@@ -366,7 +365,7 @@
             (cardData.examples || []).forEach((example) => {
                 examples.appendChild(element('p', 'la-example', example));
             });
-            if (!examples.children.length) examples.appendChild(element('p', 'la-example', 'Noch kein Beispiel hinterlegt.'));
+            if (!examples.children.length) examples.appendChild(element('p', 'la-example', ui.noExample || 'No example yet.'));
         }
 
         renderGrammar(cardData.grammar);
@@ -377,7 +376,7 @@
             const saved = readList(storage.saved).includes(cardData.id);
             saveButton.setAttribute('aria-pressed', saved ? 'true' : 'false');
             saveButton.textContent = saved ? '★' : '☆';
-            saveButton.setAttribute('aria-label', saved ? 'Wort nicht mehr merken' : 'Wort merken');
+            saveButton.setAttribute('aria-label', saved ? (ui.unsave || 'Remove saved word') : (ui.save || 'Save word'));
         }
 
         card.hidden = false;
@@ -388,7 +387,7 @@
     async function openWord(id, options = {}) {
         const entry = state.byId.get(id);
         if (!entry) return;
-        setStatus('Karte wird geladen …');
+        setStatus(statusText('loadingCard'));
         try {
             const shard = await loadCard(entry);
             const cardData = shard.get(id);
@@ -400,9 +399,9 @@
                 url.searchParams.set('word', cardData.word);
                 window.history.replaceState(null, '', url);
             }
-            setStatus(`${state.entries.length.toLocaleString('de-DE')} Einträge bereit.`);
+            setStatus(statusText('ready', { count: state.entries.length.toLocaleString(lang) }));
         } catch (error) {
-            setStatus('Die Karte konnte nicht geladen werden. Bitte erneut versuchen.');
+            setStatus(statusText('loadError'));
         }
     }
 
@@ -487,7 +486,7 @@
             const isSaved = saved.includes(state.current.id);
             saveButton.setAttribute('aria-pressed', isSaved ? 'true' : 'false');
             saveButton.textContent = isSaved ? '★' : '☆';
-            saveButton.setAttribute('aria-label', isSaved ? 'Wort nicht mehr merken' : 'Wort merken');
+            saveButton.setAttribute('aria-label', isSaved ? (ui.unsave || 'Remove saved word') : (ui.save || 'Save word'));
         });
     }
 
@@ -537,7 +536,7 @@
         bindChips();
         bindSave();
         bindInstall();
-        setStatus('Wörterbuch wird geladen …');
+        setStatus(ui.loading || 'Loading the dictionary …');
 
         try {
             const response = await fetch(indexUrl);
@@ -545,10 +544,10 @@
             const index = await response.json();
             state.entries = index.entries || [];
             state.byId = new Map(state.entries.map((entry) => [entry.id, entry]));
-            setStatus(`${state.entries.length.toLocaleString('de-DE')} Einträge bereit.`);
+            setStatus(statusText('ready', { count: state.entries.length.toLocaleString(lang) }));
             if (!openFromUrl()) renderRecent();
         } catch (error) {
-            setStatus('Das Wörterbuch konnte nicht geladen werden. Bitte die Seite neu laden.');
+            setStatus(statusText('loadError'));
         }
     }
 
