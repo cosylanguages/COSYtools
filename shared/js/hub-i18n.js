@@ -26,7 +26,7 @@
             filter_more_languages: "Other languages",
             filter_more_options: "More filters",
             filter_in_development: "in development",
-            choose_language_hint: "Choose one of five languages to see its tools.",
+            choose_language_hint: "Choose a language to see its tools.",
             filter_type_label: "Task Category:",
             filter_all_types: "All types",
             type_conjugation: "Verb conjugation",

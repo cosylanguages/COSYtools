@@ -1,6 +1,13 @@
 (function() {
     'use strict';
 
+    const SHELL_SCRIPT = document.currentScript || Array.from(document.scripts).find(function(script) {
+        return script.src && script.src.includes('shell.js');
+    });
+    const SITE_ROOT = SHELL_SCRIPT
+        ? new URL('../../', SHELL_SCRIPT.src)
+        : new URL('./', window.location.href);
+
     // --------------------------------------------------------------------------
     // Theme Management
     // --------------------------------------------------------------------------
@@ -47,10 +54,10 @@
         const lang = (document.documentElement.lang || 'en').toLowerCase();
         const backText = BACK_LINK_TRANSLATIONS[lang] || '← COSYtools';
 
-        // Calculate relative path to root index.html based on pathname depth
-        const depth = window.location.pathname.split('/').filter(Boolean).length - 1;
-        const relativeRoot = depth > 0 ? '../'.repeat(depth) + 'index.html' : 'index.html';
-        const relativeLogo = depth > 0 ? '../'.repeat(depth) + 'shared/assets/logo.png' : 'shared/assets/logo.png';
+        // Resolve from shell.js itself so a GitHub Pages project prefix such as
+        // /COSYtools/ does not shift the relative path.
+        const relativeRoot = new URL('index.html', SITE_ROOT).href;
+        const relativeLogo = new URL('shared/assets/logo.png', SITE_ROOT).href;
 
         header.innerHTML = `
             <div class="logo-badge" style="display:flex; align-items:center; gap:0.75rem;">

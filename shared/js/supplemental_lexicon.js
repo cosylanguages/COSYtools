@@ -24,7 +24,9 @@
             const pathParts = window.location.pathname.replace(/^\//, '').split('/');
             const toolsIdx = pathParts.indexOf('tools');
             if (toolsIdx !== -1) {
-                const depth = pathParts.length - 1;
+                // Count only the segments below tools/, so a GitHub Pages project
+                // prefix such as /COSYtools/ is not walked past.
+                const depth = pathParts.length - toolsIdx - 1;
                 return '../'.repeat(depth);
             }
             return '';

@@ -6,6 +6,7 @@ const puppeteer = require('puppeteer');
 
 const PORT = 8085;
 const ROOT_DIR = path.resolve(__dirname, '..');
+const SITE_PREFIX = '/COSYtools';
 
 const ACCEPTED_QUERY_PARAMS = ['verb', 'infinitive', 'noun', 'word', 'q', 'search', 'lang'];
 
@@ -53,6 +54,12 @@ const MIME_TYPES = {
 function createServer() {
     return http.createServer((req, res) => {
         let reqPath = decodeURIComponent(req.url.split('?')[0]);
+        if (reqPath === SITE_PREFIX) {
+            res.writeHead(302, { Location: `${SITE_PREFIX}/` });
+            res.end();
+            return;
+        }
+        if (reqPath.startsWith(`${SITE_PREFIX}/`)) reqPath = reqPath.slice(SITE_PREFIX.length);
         if (reqPath.endsWith('/')) reqPath += 'index.html';
         const filePath = path.join(ROOT_DIR, reqPath);
 
@@ -169,8 +176,8 @@ async function runSmokeTests() {
             const sampleQuery = getToolPageQuery(pageRelPath);
             const paramKey = getQueryParamForTool(pageRelPath);
             const pageUrl = pageRelPath === 'index.html'
-                ? `http://localhost:${PORT}/index.html`
-                : `http://localhost:${PORT}/${pageRelPath}?${paramKey}=${encodeURIComponent(sampleQuery)}`;
+                ? `http://localhost:${PORT}${SITE_PREFIX}/index.html`
+                : `http://localhost:${PORT}${SITE_PREFIX}/${pageRelPath}?${paramKey}=${encodeURIComponent(sampleQuery)}`;
 
             let pageFunctionalPassed = false;
 
