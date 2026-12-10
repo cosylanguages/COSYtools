@@ -150,10 +150,10 @@ function buildCard(entry, toolData, toolsByType, ui) {
     addForm(forms, entry.plural_form);
     addForm(forms, entry.comparative);
     addForm(forms, entry.superlative);
-    for (const value of entry.related_forms || []) addForm(forms, value);
+    for (const value of visibleValues(entry.related_forms)) addForm(forms, value);
 
     if (conjugation) {
-        const presentKey = Object.keys(conjugation.tenses || {}).find((key) => /^(präsens|present|indicatif_present|indicatif_présent)$/i.test(key));
+        const presentKey = Object.keys(conjugation.tenses || {}).find((key) => /^(präsens|present|presente|pres|indicatif_present|indicatif_présent)$/i.test(key));
         const present = presentKey ? conjugation.tenses[presentKey] : null;
         for (const tense of Object.values(conjugation.tenses || {})) {
             for (const form of tense || []) addForm(forms, form);

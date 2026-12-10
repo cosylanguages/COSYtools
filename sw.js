@@ -13,7 +13,7 @@
  * Bump VERSION when a strategy or cache layout changes. Editing this file (including the precache
  * list) makes browsers install the new worker; old caches are removed on activation.
  */
-const VERSION = 'v21';
+const VERSION = 'v23';
 const PRECACHE = `cosytools-precache-${VERSION}`;
 const RUNTIME = `cosytools-runtime-${VERSION}`;
 const MAX_RUNTIME_ENTRIES = 300;
@@ -29,16 +29,22 @@ const PRECACHE_URLS = [
   './catalog.json',
   './manifest.json',
   './shared/js/daily-manifest.json',
-  './tools/de/data/app/word-index.json',
   './tools/de/icons/apple-touch-icon.png',
   './tools/de/icons/icon-192.png',
   './tools/de/index.html',
   './tools/de/manifest.json',
-  './tools/fr/data/app/word-index.json',
+  './tools/es/icons/apple-touch-icon.png',
+  './tools/es/icons/icon-192.png',
+  './tools/es/index.html',
+  './tools/es/manifest.json',
   './tools/fr/icons/apple-touch-icon.png',
   './tools/fr/icons/icon-192.png',
   './tools/fr/index.html',
   './tools/fr/manifest.json',
+  './tools/it/icons/apple-touch-icon.png',
+  './tools/it/icons/icon-192.png',
+  './tools/it/index.html',
+  './tools/it/manifest.json',
   './shared/css/base.css',
   './shared/css/components.css',
   './shared/css/cosy-icons.css',

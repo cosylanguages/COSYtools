@@ -340,5 +340,233 @@
     "footer": "Outils de référence linguistique dans 14 langues. 100% côté client & privé.",
     "footerSub": "Outils de référence linguistique ouverts.",
     "themeToggle": "Changer de thème"
+  },
+  "es": {
+    "tagline": "Diccionario y gramática",
+    "kicker": "Diccionario · Gramática · Práctica",
+    "heroTitle": "Escribe una palabra.<br>Mira la ficha completa.",
+    "heroLede": "Busca una palabra, una forma o un comienzo. La ficha reúne el significado, ejemplos y las herramientas de gramática adecuadas.",
+    "searchLabel": "Buscar una palabra",
+    "searchPlaceholder": "casa, casas, hablaba …",
+    "loading": "Cargando el diccionario …",
+    "quick": "Rápido:",
+    "quickWords": [
+      "casa",
+      "hablar",
+      "ser",
+      "casas"
+    ],
+    "recent": "Vistos recientemente",
+    "meaning": "Significado",
+    "examples": "Ejemplos",
+    "grammar": "Gramática",
+    "related": "Relacionado",
+    "synonyms": "Sinónimos",
+    "antonyms": "Antónimos",
+    "relatedForms": "Formas relacionadas",
+    "noExample": "Todavía no hay ejemplo.",
+    "toolsKicker": "Herramientas",
+    "toolsTitle": "Gramática del español",
+    "allTools": "Ver todas las herramientas →",
+    "practiceKicker": "Práctica",
+    "practiceTitle": "Cinco minutos de español",
+    "practiceBody": "Abre una ficha y trabaja las formas que ves. Los ejercicios completos están en las herramientas.",
+    "practiceCta": "Practicar la conjugación",
+    "practiceAll": "Zona de ejercicios",
+    "install": "Instalar la aplicación",
+    "allToolsShort": "Todas las herramientas",
+    "meta": "{count} entradas · Actualizado {date} · Fuente: COSYdata {commit}",
+    "status": {
+      "ready": "{count} entradas listas.",
+      "noResults": "No se encontró ninguna entrada para «{query}».",
+      "hits": "{count} resultados. Usa las flechas para elegir y Enter para abrir.",
+      "loadingCard": "Cargando la ficha …",
+      "loadError": "No se pudo cargar la ficha. Inténtalo de nuevo.",
+      "offline": "Sin conexión: las fichas guardadas siguen disponibles."
+    },
+    "save": "Guardar palabra",
+    "unsave": "Quitar palabra guardada",
+    "practiceCard": "Practicar esta ficha",
+    "openConjugation": "Abrir la conjugación",
+    "practiceConjugation": "Practicar la conjugación",
+    "openGender": "Abrir el género",
+    "practiceGender": "Practicar el género",
+    "openPrepositions": "Abrir las preposiciones",
+    "practicePrepositions": "Practicar las preposiciones",
+    "present": "Presente",
+    "open": "Abrir →",
+    "formLabels": {
+      "noun": "Nombre",
+      "verb": "Verbo",
+      "adjective": "Adjetivo",
+      "adverb": "Adverbio",
+      "number": "Número",
+      "pronoun": "Pronombre",
+      "preposition": "Preposición",
+      "conjunction": "Conjunción",
+      "interjection": "Interjección",
+      "phrase": "Expresión",
+      "idiom": "Modismo",
+      "article": "Artículo"
+    },
+    "grammarLabels": {
+      "article": "Artículo",
+      "gender": "Género",
+      "plural": "Plural",
+      "countability": "Contabilidad",
+      "group": "Grupo",
+      "preposition": "Preposición",
+      "case": "Caso",
+      "pattern": "Patrón"
+    },
+    "toolTypes": {
+      "conjugation": "Conjugación",
+      "gender": "Género",
+      "gender-case": "Género y casos",
+      "case": "Casos",
+      "nouns": "Nombres",
+      "prepositions": "Preposiciones",
+      "syntax": "Sintaxis",
+      "speaking": "Expresión oral"
+    },
+    "statusLabels": {
+      "stable": "Estable",
+      "beta": "Beta",
+      "stub": "En desarrollo"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Buscar una palabra",
+        "short_name": "Buscar",
+        "url": "./index.html"
+      },
+      {
+        "name": "Conjugación",
+        "short_name": "Verbos",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "Zona de ejercicios",
+        "short_name": "Ejercicios",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Herramientas de consulta lingüística en 14 idiomas. 100% en el cliente y privado.",
+    "footerSub": "Herramientas de consulta lingüística abiertas.",
+    "themeToggle": "Cambiar tema"
+  },
+  "it": {
+    "tagline": "Dizionario e grammatica",
+    "kicker": "Dizionario · Grammatica · Pratica",
+    "heroTitle": "Digita una parola.<br>Guarda la scheda completa.",
+    "heroLede": "Cerca una parola, una forma o un inizio. La scheda riunisce significato, esempi e gli strumenti di grammatica adatti.",
+    "searchLabel": "Cerca una parola",
+    "searchPlaceholder": "casa, case, parlava …",
+    "loading": "Caricamento del dizionario …",
+    "quick": "Rapido:",
+    "quickWords": [
+      "casa",
+      "parlare",
+      "essere",
+      "case"
+    ],
+    "recent": "Visti di recente",
+    "meaning": "Significato",
+    "examples": "Esempi",
+    "grammar": "Grammatica",
+    "related": "Correlati",
+    "synonyms": "Sinonimi",
+    "antonyms": "Contrari",
+    "relatedForms": "Forme correlate",
+    "noExample": "Nessun esempio disponibile.",
+    "toolsKicker": "Strumenti",
+    "toolsTitle": "Grammatica dell’italiano",
+    "allTools": "Vedi tutti gli strumenti →",
+    "practiceKicker": "Pratica",
+    "practiceTitle": "Cinque minuti di italiano",
+    "practiceBody": "Apri una scheda e lavora sulle forme che vedi. Gli esercizi completi restano negli strumenti.",
+    "practiceCta": "Esercita la coniugazione",
+    "practiceAll": "Area esercizi",
+    "install": "Installa l’app",
+    "allToolsShort": "Tutti gli strumenti",
+    "meta": "{count} voci · Aggiornato {date} · Fonte: COSYdata {commit}",
+    "status": {
+      "ready": "{count} voci pronte.",
+      "noResults": "Nessuna voce trovata per «{query}».",
+      "hits": "{count} risultati. Usa le frecce per scegliere, Invio per aprire.",
+      "loadingCard": "Caricamento della scheda …",
+      "loadError": "Impossibile caricare la scheda. Riprova.",
+      "offline": "Offline: le schede salvate restano disponibili."
+    },
+    "save": "Salva parola",
+    "unsave": "Rimuovi parola salvata",
+    "practiceCard": "Esercita questa scheda",
+    "openConjugation": "Apri la coniugazione",
+    "practiceConjugation": "Esercita la coniugazione",
+    "openGender": "Apri il genere",
+    "practiceGender": "Esercita il genere",
+    "openPrepositions": "Apri le preposizioni",
+    "practicePrepositions": "Esercita le preposizioni",
+    "present": "Presente",
+    "open": "Apri →",
+    "formLabels": {
+      "noun": "Nome",
+      "verb": "Verbo",
+      "adjective": "Aggettivo",
+      "adverb": "Avverbio",
+      "number": "Numero",
+      "pronoun": "Pronome",
+      "preposition": "Preposizione",
+      "conjunction": "Congiunzione",
+      "interjection": "Interiezione",
+      "phrase": "Espressione",
+      "idiom": "Modo di dire",
+      "article": "Articolo"
+    },
+    "grammarLabels": {
+      "article": "Articolo",
+      "gender": "Genere",
+      "plural": "Plurale",
+      "countability": "Numerabilità",
+      "group": "Gruppo",
+      "preposition": "Preposizione",
+      "case": "Caso",
+      "pattern": "Schema"
+    },
+    "toolTypes": {
+      "conjugation": "Coniugazione",
+      "gender": "Genere",
+      "gender-case": "Genere e casi",
+      "case": "Casi",
+      "nouns": "Nomi",
+      "prepositions": "Preposizioni",
+      "syntax": "Sintassi",
+      "speaking": "Espressione orale"
+    },
+    "statusLabels": {
+      "stable": "Stabile",
+      "beta": "Beta",
+      "stub": "In sviluppo"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Cerca una parola",
+        "short_name": "Cerca",
+        "url": "./index.html"
+      },
+      {
+        "name": "Coniugazione",
+        "short_name": "Verbi",
+        "url": "./coniugatore/"
+      },
+      {
+        "name": "Area esercizi",
+        "short_name": "Esercizi",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Strumenti di consultazione linguistica in 14 lingue. 100% lato client e privato.",
+    "footerSub": "Strumenti di consultazione linguistica aperti.",
+    "themeToggle": "Cambia tema"
   }
 }

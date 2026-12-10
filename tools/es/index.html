@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSY Español — Diccionario y gramática</title>
+    <meta name="description" content="Español: Diccionario y gramática.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/es/index.html">
+    <meta property="og:title" content="COSY Español — Diccionario y gramática">
+    <meta property="og:description" content="Español: Diccionario y gramática.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/es/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="COSY Español — Diccionario y gramática">
+    <meta name="twitter:description" content="Español: Diccionario y gramática.">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+
+    <script src="../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link rel="stylesheet" href="../../shared/css/components.css">
+    <link rel="stylesheet" href="../../shared/css/language-app.css">
+    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
+    <script src="../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional" data-language-app="es">
+    <!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="es"></div>
+<!-- /Shared Ecosystem Strip -->
+
+    <header class="la-header">
+        <div class="la-header-inner">
+            <a class="la-brand" href="./">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
+                <span class="la-brand-text">
+                    <strong>COSY Español</strong>
+                    <small>Español · Diccionario y gramática</small>
+                </span>
+            </a>
+            <nav class="la-header-actions" aria-label="App-Aktionen">
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>Instalar la aplicación</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang=es">Todas las herramientas</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="la-main">
+        <section class="la-hero" aria-labelledby="la-hero-title">
+            <p class="la-kicker">Diccionario · Gramática · Práctica</p>
+            <h1 id="la-hero-title">Escribe una palabra.<br>Mira la ficha completa.</h1>
+            <p class="la-lede">Busca una palabra, una forma o un comienzo. La ficha reúne el significado, ejemplos y las herramientas de gramática adecuadas.</p>
+
+            <div class="la-search-wrap">
+                <label class="la-sr-only" for="la-search">Buscar una palabra</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="casa, casas, hablaba …" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">Cargando el diccionario …</p>
+            </div>
+
+            <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
+
+            <div class="la-shortcuts" aria-label="Schnellzugriff">
+                <span class="la-shortcut-label">Rápido:</span>
+                <button type="button" class="la-chip" data-la-query="casa">casa</button>
+                <button type="button" class="la-chip" data-la-query="hablar">hablar</button>
+                <button type="button" class="la-chip" data-la-query="ser">ser</button>
+                <button type="button" class="la-chip" data-la-query="casas">casas</button>
+            </div>
+
+            <div class="la-recent" id="la-recent-wrap" hidden>
+                <p class="la-shortcut-label">Vistos recientemente</p>
+                <ul class="la-results" id="la-recent"></ul>
+            </div>
+        </section>
+
+        <section id="la-card" class="la-card" hidden tabindex="-1" aria-labelledby="la-card-word">
+            <div class="la-card-head">
+                <div>
+                    <p class="la-card-kicker" id="la-card-kicker"></p>
+                    <h2 class="la-card-word" id="la-card-word"></h2>
+                    <p class="la-card-meta" id="la-card-meta"></p>
+                </div>
+                <button type="button" class="la-save" id="la-save" aria-pressed="false" aria-label="Wort merken">☆</button>
+            </div>
+            <p class="la-transcription" id="la-transcription"></p>
+            <div class="la-card-body">
+                <section class="la-card-section" aria-labelledby="la-definitions-title">
+                    <h3 id="la-definitions-title">Significado</h3>
+                    <div id="la-definitions"></div>
+                </section>
+                <section class="la-card-section" aria-labelledby="la-examples-title">
+                    <h3 id="la-examples-title">Ejemplos</h3>
+                    <div id="la-examples"></div>
+                </section>
+                <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
+                    <h3 id="la-grammar-title">Gramática</h3>
+                    <div id="la-grammar"></div>
+                </section>
+                <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
+                    <h3 id="la-related-title">Relacionado</h3>
+                    <div id="la-related"></div>
+                </section>
+            </div>
+            <div class="la-card-actions" id="la-card-actions"></div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-tools-title">
+            <div class="la-section-head">
+                <div>
+                    <p class="la-kicker">Herramientas</p>
+                    <h2 id="la-tools-title">Gramática del español</h2>
+                </div>
+                <a class="la-text-link" href="../../index.html?lang=es">Ver todas las herramientas →</a>
+            </div>
+            <div class="la-tool-grid">
+                <a class="la-tool" href="conjugeur/">
+                    <span class="la-tool-kicker">Conjugación</span>
+                    <h3>Conjugación de Verbos Españoles</h3>
+                    <p>Tablas de conjugación de verbos en español para todos los tiempos.</p>
+                    <span class="la-tool-cta">Beta · Abrir →</span>
+                </a>
+                <a class="la-tool" href="genre/">
+                    <span class="la-tool-kicker">Género</span>
+                    <h3>Género de Sustantivos en Español</h3>
+                    <p>Reglas de género masculino y femenino para sustantivos en español.</p>
+                    <span class="la-tool-cta">Beta · Abrir →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-practice-title">
+            <div class="la-practice-card">
+                <div>
+                    <p class="la-kicker">Práctica</p>
+                    <h2 id="la-practice-title">Cinco minutos de español</h2>
+                    <p>Abre una ficha y trabaja las formas que ves. Los ejercicios completos están en las herramientas.</p>
+                </div>
+                <div class="la-practice-actions">
+                    <a class="la-btn la-btn-primary" href="conjugeur/">Practicar la conjugación</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">Zona de ejercicios</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="la-section la-meta" aria-label="Datenstand">
+            <p>2314 entradas · Actualizado 2026-12-09 · Fuente: COSYdata 63844f66</p>
+        </section>
+    </main>
+
+    <!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Herramientas de consulta lingüística en 14 idiomas. 100% en el cliente y privado.</p>
+    <p><small>© COSYlanguages. Herramientas de consulta lingüística abiertas.</small></p>
+  </div>
+</footer>
+
+    <script type="application/json" id="la-ui">{"tagline":"Diccionario y gramática","kicker":"Diccionario · Gramática · Práctica","heroTitle":"Escribe una palabra.\u003cbr>Mira la ficha completa.","heroLede":"Busca una palabra, una forma o un comienzo. La ficha reúne el significado, ejemplos y las herramientas de gramática adecuadas.","searchLabel":"Buscar una palabra","searchPlaceholder":"casa, casas, hablaba …","loading":"Cargando el diccionario …","quick":"Rápido:","quickWords":["casa","hablar","ser","casas"],"recent":"Vistos recientemente","meaning":"Significado","examples":"Ejemplos","grammar":"Gramática","related":"Relacionado","synonyms":"Sinónimos","antonyms":"Antónimos","relatedForms":"Formas relacionadas","noExample":"Todavía no hay ejemplo.","toolsKicker":"Herramientas","toolsTitle":"Gramática del español","allTools":"Ver todas las herramientas →","practiceKicker":"Práctica","practiceTitle":"Cinco minutos de español","practiceBody":"Abre una ficha y trabaja las formas que ves. Los ejercicios completos están en las herramientas.","practiceCta":"Practicar la conjugación","practiceAll":"Zona de ejercicios","install":"Instalar la aplicación","allToolsShort":"Todas las herramientas","meta":"{count} entradas · Actualizado {date} · Fuente: COSYdata {commit}","status":{"ready":"{count} entradas listas.","noResults":"No se encontró ninguna entrada para «{query}».","hits":"{count} resultados. Usa las flechas para elegir y Enter para abrir.","loadingCard":"Cargando la ficha …","loadError":"No se pudo cargar la ficha. Inténtalo de nuevo.","offline":"Sin conexión: las fichas guardadas siguen disponibles."},"save":"Guardar palabra","unsave":"Quitar palabra guardada","practiceCard":"Practicar esta ficha","openConjugation":"Abrir la conjugación","practiceConjugation":"Practicar la conjugación","openGender":"Abrir el género","practiceGender":"Practicar el género","openPrepositions":"Abrir las preposiciones","practicePrepositions":"Practicar las preposiciones","present":"Presente","open":"Abrir →","formLabels":{"noun":"Nombre","verb":"Verbo","adjective":"Adjetivo","adverb":"Adverbio","number":"Número","pronoun":"Pronombre","preposition":"Preposición","conjunction":"Conjunción","interjection":"Interjección","phrase":"Expresión","idiom":"Modismo","article":"Artículo"},"grammarLabels":{"article":"Artículo","gender":"Género","plural":"Plural","countability":"Contabilidad","group":"Grupo","preposition":"Preposición","case":"Caso","pattern":"Patrón"},"toolTypes":{"conjugation":"Conjugación","gender":"Género","gender-case":"Género y casos","case":"Casos","nouns":"Nombres","prepositions":"Preposiciones","syntax":"Sintaxis","speaking":"Expresión oral"},"statusLabels":{"stable":"Estable","beta":"Beta","stub":"En desarrollo"},"manifestShortcuts":[{"name":"Buscar una palabra","short_name":"Buscar","url":"./index.html"},{"name":"Conjugación","short_name":"Verbos","url":"./conjugeur/"},{"name":"Zona de ejercicios","short_name":"Ejercicios","url":"../../practice/index.html"}],"footer":"Herramientas de consulta lingüística en 14 idiomas. 100% en el cliente y privado.","footerSub":"Herramientas de consulta lingüística abiertas.","themeToggle":"Cambiar tema"}</script>
+    <script src="../../shared/js/shell.js" defer></script>
+    <script src="../../shared/js/language-app.js" defer></script>
+</body>
+</html>
