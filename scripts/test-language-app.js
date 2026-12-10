@@ -75,7 +75,7 @@ ok('manifest icons and shortcuts resolve');
 
 const html = fs.readFileSync(path.join(APP, 'index.html'), 'utf8');
 assert.match(html, /<link rel="manifest" href="manifest\.json">/);
-assert.match(html, /<link rel="apple-touch-icon" href="\.\.\/\.\.\/shared\/images\/pwa\/apple-touch-icon\.png">/);
+assert.match(html, /<link rel="apple-touch-icon" href="icons\/apple-touch-icon\.png">/);
 assert.match(html, /shared\/js\/sw-register\.js/);
 assert.match(html, /data-language-app="de"/);
 ok('language page is installable and registers the service worker');

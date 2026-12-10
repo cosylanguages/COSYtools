@@ -30,6 +30,9 @@ function languageAppFiles() {
     if (!fs.existsSync(path.join(langRoot, 'index.html'))) continue;
     urls.push(`./tools/${entry.name}/index.html`);
     if (fs.existsSync(path.join(langRoot, 'manifest.json'))) urls.push(`./tools/${entry.name}/manifest.json`);
+    for (const icon of ['icons/icon-192.png', 'icons/apple-touch-icon.png']) {
+      if (fs.existsSync(path.join(langRoot, icon))) urls.push(`./tools/${entry.name}/${icon}`);
+    }
     const index = path.join(langRoot, 'data', 'app', 'word-index.json');
     if (fs.existsSync(index)) urls.push(`./tools/${entry.name}/data/app/word-index.json`);
   }

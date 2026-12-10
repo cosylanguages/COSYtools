@@ -291,9 +291,6 @@ function main() {
 
     const appDataDir = path.join(ROOT, 'tools', LANG, 'data', 'app');
     const cardsDir = path.join(appDataDir, 'cards');
-    fs.rmSync(appDataDir, { recursive: true, force: true });
-    fs.mkdirSync(cardsDir, { recursive: true });
-
     const indexEntries = [];
     const shards = new Map();
     for (const card of cards.sort((left, right) => normalize(left.word).localeCompare(normalize(right.word)) || left.id.localeCompare(right.id))) {
@@ -315,7 +312,9 @@ function main() {
         });
     }
 
-    const generated = new Date().toISOString().slice(0, 10);
+    // The newest entry date is deterministic; using today's date would make --check
+    // fail every day even when COSYdata has not changed.
+    const generated = entries.map((entry) => entry.updated).filter(Boolean).sort().pop() || new Date().toISOString().slice(0, 10);
     let sourceCommit = 'lokal';
     try {
         sourceCommit = execFileSync('git', ['-C', COSYDATA, 'rev-parse', '--short', 'HEAD'], { encoding: 'utf8' }).trim();
@@ -323,16 +322,17 @@ function main() {
         /* a source checkout is optional when regenerating from an export */
     }
 
-    fs.writeFileSync(
+    const outputs = new Map();
+    outputs.set(
         path.join(appDataDir, 'word-index.json'),
         `${JSON.stringify({ schema: 1, language: LANG, generated, source: { cosydata: sourceCommit, entries: entries.length }, entries: indexEntries }, null, 2)}\n`
     );
-    fs.writeFileSync(
+    outputs.set(
         path.join(cardsDir, 'index.json'),
         `${JSON.stringify({ language: LANG, generated, count: cards.length, letters: [...shards.keys()].sort() }, null, 2)}\n`
     );
     for (const [letter, shard] of [...shards.entries()].sort(([left], [right]) => left.localeCompare(right))) {
-        fs.writeFileSync(
+        outputs.set(
             path.join(cardsDir, `${letter}.json`),
             `${JSON.stringify({ language: LANG, letter, cards: shard }, null, 2)}\n`
         );
@@ -342,7 +342,7 @@ function main() {
         id: './',
         name: `COSY ${langInfo.native}`,
         short_name: `COSY ${LANG.toUpperCase()}`,
-        description: `${langInfo.name}: Wortsuche, Bedeutung, Beispiele und Grammatik.`,
+        description: `${langInfo.native}: Wortsuche, Bedeutung, Beispiele und Grammatik.`,
         start_url: './index.html',
         scope: './',
         display: 'standalone',
@@ -350,9 +350,9 @@ function main() {
         theme_color: '#0ABBB5',
         lang: LANG,
         icons: [
-            { src: '../../shared/images/pwa/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-            { src: '../../shared/images/pwa/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-            { src: '../../shared/images/pwa/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+            { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+            { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+            { src: 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
         shortcuts: [
             { name: 'Wort suchen', short_name: 'Suche', url: './index.html' },
@@ -361,9 +361,40 @@ function main() {
         ],
         categories: ['education', 'reference'],
     };
-    fs.writeFileSync(path.join(ROOT, 'tools', LANG, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
+    outputs.set(path.join(ROOT, 'tools', LANG, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
+    outputs.set(path.join(ROOT, 'tools', LANG, 'index.html'), renderPage(langInfo, catalog, cards.length, generated, sourceCommit));
 
-    fs.writeFileSync(path.join(ROOT, 'tools', LANG, 'index.html'), renderPage(langInfo, catalog, cards.length, generated, sourceCommit));
+    if (process.argv.includes('--check')) {
+        const stale = [];
+        for (const [file, content] of outputs) {
+            if (!fs.existsSync(file)) stale.push(`missing ${path.relative(ROOT, file)}`);
+            else if (fs.readFileSync(file, 'utf8') !== content) stale.push(`stale ${path.relative(ROOT, file)}`);
+        }
+        if (fs.existsSync(appDataDir)) {
+            const expected = new Set([...outputs.keys()].map((file) => path.relative(appDataDir, file)));
+            const walk = (directory) => {
+                for (const item of fs.readdirSync(directory, { withFileTypes: true })) {
+                    const full = path.join(directory, item.name);
+                    if (item.isDirectory()) walk(full);
+                    else if (!expected.has(path.relative(appDataDir, full))) stale.push(`unexpected ${path.relative(ROOT, full)}`);
+                }
+            };
+            walk(appDataDir);
+        }
+        if (stale.length) {
+            console.error(`${LANG}: generated language app is out of date:`);
+            for (const line of stale) console.error(`  ${line}`);
+            process.exit(1);
+        }
+        console.log(`${LANG}: generated language app is up to date.`);
+        return;
+    }
+
+    fs.rmSync(appDataDir, { recursive: true, force: true });
+    for (const [file, content] of outputs) {
+        fs.mkdirSync(path.dirname(file), { recursive: true });
+        fs.writeFileSync(file, content);
+    }
 
     console.log(`${LANG}: ${cards.length} cards, ${indexEntries.length} search entries, ${shards.size} card shards.`);
     console.log(`Wrote tools/${LANG}/index.html, manifest.json and data/app/.`);

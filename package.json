@@ -20,6 +20,8 @@
     "generate:hub": "node scripts/generate_hub.js",
     "check:hub": "node scripts/generate_hub.js --check",
     "build:language-app": "node scripts/build_language_app.js --lang de --cosydata ../COSYdata",
+    "build:language-app-icons": "node scripts/build_language_app_icons.js --lang de",
+    "check:language-app": "node scripts/build_language_app.js --lang de --cosydata ../COSYdata --check",
     "test:language-app": "node scripts/test-language-app.js",
     "sync:shared-data": "node scripts/sync_shared_datasets.js --sync",
     "check:shared-data": "node scripts/sync_shared_datasets.js --check",

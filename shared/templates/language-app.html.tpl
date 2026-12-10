@@ -14,9 +14,9 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="{{TITLE}}">
     <meta name="twitter:description" content="{{DESCRIPTION}}">
-    <link rel="icon" href="../../shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
     <link rel="manifest" href="manifest.json">
-    <link rel="apple-touch-icon" href="../../shared/images/pwa/apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
     <meta name="theme-color" content="#0ABBB5">
 
     <script src="../../shared/js/cosy-theme.js"></script>
@@ -36,7 +36,7 @@
     <header class="la-header">
         <div class="la-header-inner">
             <a class="la-brand" href="./">
-                <img class="la-brand-mark" src="../../shared/images/cosylanguages-192.png" alt="" width="38" height="38">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
                 <span class="la-brand-text">
                     <strong>COSY {{NATIVE}}</strong>
                     <small>{{NATIVE}} · Wörterbuch &amp; Grammatik</small>

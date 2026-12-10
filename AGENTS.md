@@ -51,6 +51,11 @@ not a tool and must not be added to `catalog.json`. The pilot is German.
 
 - Build: `npm run build:language-app` (currently `--lang de`; the script accepts
   `--lang <code> --cosydata <path>` for the other thirteen languages).
+- Icons: `npm run build:language-app-icons` writes `tools/<lang>/icons/` from a
+  local Chromium screenshot; the manifest and page use those per-language icons.
+- Freshness: `npm run check:language-app` rebuilds in memory and fails when the
+  committed page, manifest or `data/app/` files differ. It needs the sibling
+  COSYdata checkout, so it is a local gate rather than part of `npm test`.
 - Source: COSYdata `vocabulary/<lang>/**/*.json` for definitions and examples, plus the
   language's COSYtools datasets for conjugation, gender and prepositions.
 - Output: `tools/<lang>/index.html`, `tools/<lang>/manifest.json`,
