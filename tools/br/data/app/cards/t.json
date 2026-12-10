@@ -46,11 +46,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "an",
-        "gender": "masculine",
-        "plural": "tadoù",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "tadoù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=tad"
+        }
+      ]
     },
     {
       "id": "br:talvoudus-1:adjective",
@@ -160,11 +165,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "an",
-        "gender": "masculine",
-        "plural": "teoù",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "theoù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=te"
+        }
+      ]
     },
     {
       "id": "br:tenvalijenn:noun",
@@ -365,8 +375,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù boutin",
+        "present": [
+          "troan",
+          "troez",
+          "tro",
+          "troomp",
+          "troit",
+          "troont"
+        ],
+        "note": "Cheñch tu."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=trei%C3%B1"
+        }
+      ]
     },
     {
       "id": "br:tremen-1:verb",
@@ -385,8 +413,26 @@
       "related_forms": [],
       "theme": "education",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù boutin",
+        "present": [
+          "tremenan",
+          "tremenez",
+          "tremen",
+          "tremenomp",
+          "tremenit",
+          "tremenont"
+        ],
+        "note": "Mont e-biou un dra bennak."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=tremen"
+        }
+      ]
     },
     {
       "id": "br:tren:noun",
@@ -712,11 +758,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "an",
-        "gender": "masculine",
-        "plural": "treid",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "treid"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=troad"
+        }
+      ]
     },
     {
       "id": "br:troc-han-1:verb",

@@ -53,7 +53,12 @@
             function render(v) {
                 const item = db[v];
                 if (!item) return;
-                display.innerHTML = `<h2>${v} <span class="tag">${item.level || 'A1'}</span></h2><p><strong>Definition:</strong> ${item.definition || ''}</p><p><strong>Example:</strong> ${item.examples ? item.examples[0] : ''}</p>`;
+                display.innerHTML = `<h2>${v} <span class="tag">${item.level || 'A1'}</span></h2>
+                    <p><strong>Rizh:</strong> ${item.gender || '-'}</p>
+                    <p><strong>Artikl:</strong> ${item.article || '-'}</p>
+                    <p><strong>Liester:</strong> ${item.plural || '-'}</p>
+                    <p><strong>Definition:</strong> ${item.definition || ''}</p>
+                    <p><strong>Example:</strong> ${item.examples ? item.examples[0] : ''}</p>`;
             }
             const firstKey = Object.keys(db)[0];
             if (firstKey) render(firstKey);

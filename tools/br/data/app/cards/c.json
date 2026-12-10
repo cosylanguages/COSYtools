@@ -21,11 +21,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "feminine",
-        "plural": "c'hoarezed",
-        "countability": "countable"
+        "gender": "Benel",
+        "plural": "c'hoarezed"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=c'hoar"
+        }
+      ]
     },
     {
       "id": "br:c-hoari-1:verb",
@@ -44,8 +49,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù boutin",
+        "present": [
+          "c'hoarian",
+          "c'hoariez",
+          "c'hoari",
+          "c'hoariomp",
+          "c'hoariit",
+          "c'hoariont"
+        ],
+        "note": "Ober un oberenn evit plijadur."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=c'hoari"
+        }
+      ]
     },
     {
       "id": "br:chwech:number",
@@ -326,8 +349,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù boutin",
+        "present": [
+          "choman",
+          "chomez",
+          "chom",
+          "chomomp",
+          "chomit",
+          "chomont"
+        ],
+        "note": "Bezañ en ul lec'h bennak."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=chom"
+        }
+      ]
     },
     {
       "id": "br:chom-hep-plijout-1:phrase",

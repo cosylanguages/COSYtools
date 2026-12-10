@@ -66,11 +66,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "masculine",
-        "plural": "baraoù",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "baraioù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=bara"
+        }
+      ]
     },
     {
       "id": "br:beaj-1:noun",
@@ -114,8 +119,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù boutin",
+        "present": [
+          "beajan",
+          "beajez",
+          "beaj",
+          "beajomp",
+          "beajit",
+          "beajont"
+        ],
+        "note": "Mont eus ul lec'h d'un lec'h all pell."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=beaji%C3%B1"
+        }
+      ]
     },
     {
       "id": "br:beajin-bemdez-1:verb",
@@ -690,11 +713,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "masculine",
-        "plural": "breudeur",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "breudeur"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=breur"
+        }
+      ]
     },
     {
       "id": "br:brezhon-1:adjective",
@@ -797,11 +825,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "masculine",
-        "plural": "bugale",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "bugale"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=bugel"
+        }
+      ]
     },
     {
       "id": "br:buoc-h-1:noun",
@@ -822,11 +855,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "feminine",
-        "plural": "buoc'hed",
-        "countability": "countable"
+        "gender": "Benel",
+        "plural": "buoc’hed"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=buoc'h"
+        }
+      ]
     }
   ]
 }

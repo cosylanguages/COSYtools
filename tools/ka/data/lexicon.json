@@ -2,12 +2,707 @@
   "language": "ka",
   "units": [
     {
+      "lemma": "ადამიანი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ერთი პირი.",
+        "cases": {
+          "nom_sing": "ადამიანი",
+          "nom_plur": "ადამიანები",
+          "erg_sing": "ადამიანმა",
+          "erg_plur": "ადამიანებმა",
+          "dat_sing": "ადამიანს",
+          "dat_plur": "ადამიანებს",
+          "gen_sing": "ადამიანის",
+          "gen_plur": "ადამიანების",
+          "inst_sing": "ადამიანით",
+          "inst_plur": "ადამიანებით",
+          "adv_sing": "ადამიანად",
+          "adv_plur": "ადამიანებად",
+          "voc_sing": "ადამიანო",
+          "voc_plur": "ადამიანებო"
+        },
+        "examples": [
+          "კეთილი ადამიანი."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ბავშვი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ახალგაზრდა ადამიანი.",
+        "cases": {
+          "nom_sing": "ბავშვი",
+          "nom_plur": "ბავშვები",
+          "erg_sing": "ბავშვმა",
+          "erg_plur": "ბავშვებმა",
+          "dat_sing": "ბავშვს",
+          "dat_plur": "ბავშვებს",
+          "gen_sing": "ბავშვის",
+          "gen_plur": "ბავშვების",
+          "inst_sing": "ბავშვით",
+          "inst_plur": "ბავშვებით",
+          "adv_sing": "ბავშვად",
+          "adv_plur": "ბავშვებად",
+          "voc_sing": "ბავშვო",
+          "voc_plur": "ბავშვებო"
+        },
+        "examples": [
+          "ბავშვი თამაშობს ბურთით."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ბიბლიოთეკა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A2",
+        "definition": "ადგილი, სადაც წიგნები ინახება და მკითხველებს გასცემენ.",
+        "cases": {
+          "nom_sing": "ბიბლიოთეკა",
+          "nom_plur": "ბიბლიოთეკები",
+          "erg_sing": "ბიბლიოთეკამ",
+          "erg_plur": "ბიბლიოთეკებმა",
+          "dat_sing": "ბიბლიოთეკას",
+          "dat_plur": "ბიბლიოთეკებს",
+          "gen_sing": "ბიბლიოთეკის",
+          "gen_plur": "ბიბლიოთეკების",
+          "inst_sing": "ბიბლიოთეკით",
+          "inst_plur": "ბიბლიოთეკებით",
+          "adv_sing": "ბიბლიოთეკად",
+          "adv_plur": "ბიბლიოთეკებად",
+          "voc_sing": "ბიბლიოთეკავ",
+          "voc_plur": "ბიბლიოთეკებო"
+        },
+        "examples": [
+          "ბიბლიოთეკა სამი სართულისაა."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "გზა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ადგილი, რომლითაც ადამიანები და მანქანები გადაადგილდებიან.",
+        "cases": {
+          "nom_sing": "გზა",
+          "nom_plur": "გზები",
+          "erg_sing": "გზამ",
+          "erg_plur": "გზებმა",
+          "dat_sing": "გზას",
+          "dat_plur": "გზებს",
+          "gen_sing": "გზის",
+          "gen_plur": "გზების",
+          "inst_sing": "გზით",
+          "inst_plur": "გზებით",
+          "adv_sing": "გზად",
+          "adv_plur": "გზებად",
+          "voc_sing": "გზავ",
+          "voc_plur": "გზებო"
+        },
+        "examples": [
+          "გზა ქალაქის ცენტრისკენ მიდის."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "დედა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ქალი მშობელი.",
+        "cases": {
+          "nom_sing": "დედა",
+          "nom_plur": "დედები",
+          "erg_sing": "დედამ",
+          "erg_plur": "დედებმა",
+          "dat_sing": "დედას",
+          "dat_plur": "დედებს",
+          "gen_sing": "დედის",
+          "gen_plur": "დედების",
+          "inst_sing": "დედით",
+          "inst_plur": "დედებით",
+          "adv_sing": "დედად",
+          "adv_plur": "დედებად",
+          "voc_sing": "დედავ",
+          "voc_plur": "დედებო"
+        },
+        "examples": [
+          "დედა გემრიელ ვახშამს ამზადებს."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "დრო",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "წუთები, საათები და დღეები.",
+        "cases": {
+          "nom_sing": "დრო",
+          "nom_plur": "დროები",
+          "erg_sing": "დრომ",
+          "erg_plur": "დროებმა",
+          "dat_sing": "დროს",
+          "dat_plur": "დროებს",
+          "gen_sing": "დროს",
+          "gen_plur": "დროების",
+          "inst_sing": "დროთ",
+          "inst_plur": "დროებით",
+          "adv_sing": "დროდ",
+          "adv_plur": "დროებად",
+          "voc_sing": "დროვ",
+          "voc_plur": "დროებო"
+        },
+        "examples": [
+          "დრო სწრაფად გადის."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "დღე",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "24 საათიანი პერიოდი.",
+        "cases": {
+          "nom_sing": "დღე",
+          "nom_plur": "დღეები",
+          "erg_sing": "დღემ",
+          "erg_plur": "დღეებმა",
+          "dat_sing": "დღეს",
+          "dat_plur": "დღეებს",
+          "gen_sing": "დღის",
+          "gen_plur": "დღეების",
+          "inst_sing": "დღით",
+          "inst_plur": "დღეებით",
+          "adv_sing": "დღედ",
+          "adv_plur": "დღეებად",
+          "voc_sing": "დღევ",
+          "voc_plur": "დღეებო"
+        },
+        "examples": [
+          "დღეს არის ძალიან ლამაზი დღე."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ენა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "რითაც ხალხი ლაპარაკობს.",
+        "cases": {
+          "nom_sing": "ენა",
+          "nom_plur": "ენები",
+          "erg_sing": "ენამ",
+          "erg_plur": "ენებმა",
+          "dat_sing": "ენას",
+          "dat_plur": "ენებს",
+          "gen_sing": "ენის",
+          "gen_plur": "ენების",
+          "inst_sing": "ენით",
+          "inst_plur": "ენებით",
+          "adv_sing": "ენად",
+          "adv_plur": "ენებად",
+          "voc_sing": "ენავ",
+          "voc_plur": "ენებო"
+        },
+        "examples": [
+          "ქართული ენა ლამაზია."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ვაშლი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "მრგვალი ხილი, წითელი ან მწვანე.",
+        "cases": {
+          "nom_sing": "ვაშლი",
+          "nom_plur": "ვაშლები",
+          "erg_sing": "ვაშლმა",
+          "erg_plur": "ვაშლებმა",
+          "dat_sing": "ვაშლს",
+          "dat_plur": "ვაშლებს",
+          "gen_sing": "ვაშლის",
+          "gen_plur": "ვაშლების",
+          "inst_sing": "ვაშლით",
+          "inst_plur": "ვაშლებით",
+          "adv_sing": "ვაშლად",
+          "adv_plur": "ვაშლებად",
+          "voc_sing": "ვაშლო",
+          "voc_plur": "ვაშლებო"
+        },
+        "examples": [
+          "ვაშლი წითელია."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ზღვა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "დიდი მარილიანი წყალსატევი.",
+        "cases": {
+          "nom_sing": "ზღვა",
+          "nom_plur": "ზღვები",
+          "erg_sing": "ზღვამ",
+          "erg_plur": "ზღვებმა",
+          "dat_sing": "ზღვას",
+          "dat_plur": "ზღვებს",
+          "gen_sing": "ზღვის",
+          "gen_plur": "ზღვების",
+          "inst_sing": "ზღვით",
+          "inst_plur": "ზღვებით",
+          "adv_sing": "ზღვად",
+          "adv_plur": "ზღვებად",
+          "voc_sing": "ზღვავ",
+          "voc_plur": "ზღვებო"
+        },
+        "examples": [
+          "ზღვა ძალიან ლამაზია."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "თავი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "სხეულის ზედა ნაწილი.",
+        "cases": {
+          "nom_sing": "თავი",
+          "nom_plur": "თავები",
+          "erg_sing": "თავმა",
+          "erg_plur": "თავებმა",
+          "dat_sing": "თავს",
+          "dat_plur": "თავებს",
+          "gen_sing": "თავის",
+          "gen_plur": "თავების",
+          "inst_sing": "თავით",
+          "inst_plur": "თავებით",
+          "adv_sing": "თავად",
+          "adv_plur": "თავებად",
+          "voc_sing": "თავო",
+          "voc_plur": "თავებო"
+        },
+        "examples": [
+          "თავი მტკივა."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "თევზი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "წყალში მცხოვრები ცხოველი.",
+        "cases": {
+          "nom_sing": "თევზი",
+          "nom_plur": "თევზები",
+          "erg_sing": "თევზმა",
+          "erg_plur": "თევზებმა",
+          "dat_sing": "თევზს",
+          "dat_plur": "თევზებს",
+          "gen_sing": "თევზის",
+          "gen_plur": "თევზების",
+          "inst_sing": "თევზით",
+          "inst_plur": "თევზებით",
+          "adv_sing": "თევზად",
+          "adv_plur": "თევზებად",
+          "voc_sing": "თევზო",
+          "voc_plur": "თევზებო"
+        },
+        "examples": [
+          "თევზი წყალში ცურავს."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "თვალი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "სხეულის ნაწილი ხედვისთვის.",
+        "cases": {
+          "nom_sing": "თვალი",
+          "nom_plur": "თვალები",
+          "erg_sing": "თვალმა",
+          "erg_plur": "თვალებმა",
+          "dat_sing": "თვალს",
+          "dat_plur": "თვალებს",
+          "gen_sing": "თვალის",
+          "gen_plur": "თვალების",
+          "inst_sing": "თვალით",
+          "inst_plur": "თვალებით",
+          "adv_sing": "თვალად",
+          "adv_plur": "თვალებად",
+          "voc_sing": "თვალო",
+          "voc_plur": "თვალებო"
+        },
+        "examples": [
+          "მწვანე თვალები აქვს."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "თვითმფრინავი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "სატრანსპორტო საშუალება, რომელიც ჰაერში დაფრინავს.",
+        "cases": {
+          "nom_sing": "თვითმფრინავი",
+          "nom_plur": "თვითმფრინავები",
+          "erg_sing": "თვითმფრინავმა",
+          "erg_plur": "თვითმფრინავებმა",
+          "dat_sing": "თვითმფრინავს",
+          "dat_plur": "თვითმფრინავებს",
+          "gen_sing": "თვითმფრინავის",
+          "gen_plur": "თვითმფრინავების",
+          "inst_sing": "თვითმფრინავით",
+          "inst_plur": "თვითმფრინავებით",
+          "adv_sing": "თვითმფრინავად",
+          "adv_plur": "თვითმფრინავებად",
+          "voc_sing": "თვითმფრინავო",
+          "voc_plur": "თვითმფრინავებო"
+        },
+        "examples": [
+          "თვითმფრინავი ცაში მიფრინავს."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "კატა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "პატარა ცხოველი, რომელიც სახლში ცხოვრობს.",
+        "cases": {
+          "nom_sing": "კატა",
+          "nom_plur": "კატები",
+          "erg_sing": "კატამ",
+          "erg_plur": "კატებმა",
+          "dat_sing": "კატას",
+          "dat_plur": "კატებს",
+          "gen_sing": "კატის",
+          "gen_plur": "კატების",
+          "inst_sing": "კატით",
+          "inst_plur": "კატებით",
+          "adv_sing": "კატად",
+          "adv_plur": "კატებად",
+          "voc_sing": "კატავ",
+          "voc_plur": "კატებო"
+        },
+        "examples": [
+          "კატა სძინავს დივანზე."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "მამა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "კაცი მშობელი.",
+        "cases": {
+          "nom_sing": "მამა",
+          "nom_plur": "მამები",
+          "erg_sing": "მამამ",
+          "erg_plur": "მამებმა",
+          "dat_sing": "მამას",
+          "dat_plur": "მამებს",
+          "gen_sing": "მამის",
+          "gen_plur": "მამების",
+          "inst_sing": "მამით",
+          "inst_plur": "მამებით",
+          "adv_sing": "მამად",
+          "adv_plur": "მამებად",
+          "voc_sing": "მამავ",
+          "voc_plur": "მამებო"
+        },
+        "examples": [
+          "მამა სამსახურში მიდის."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "მანქანა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ოთხბორბლიანი სატრანსპორტო საშუალება.",
+        "cases": {
+          "nom_sing": "მანქანა",
+          "nom_plur": "მანქანები",
+          "erg_sing": "მანქანამ",
+          "erg_plur": "მანქანებმა",
+          "dat_sing": "მანქანას",
+          "dat_plur": "მანქანებს",
+          "gen_sing": "მანქანის",
+          "gen_plur": "მანქანების",
+          "inst_sing": "მანქანით",
+          "inst_plur": "მანქანებით",
+          "adv_sing": "მანქანად",
+          "adv_plur": "მანქანებად",
+          "voc_sing": "მანქანავ",
+          "voc_plur": "მანქანებო"
+        },
+        "examples": [
+          "წითელ მანქანას ვმართავ."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "მატარებელი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "მანქანა რელსებზე.",
+        "cases": {
+          "nom_sing": "მატარებელი",
+          "nom_plur": "მატარებლები",
+          "erg_sing": "მატარებელმა",
+          "erg_plur": "მატარებლებმა",
+          "dat_sing": "მატარებელს",
+          "dat_plur": "მატარებლებს",
+          "gen_sing": "მატარებლის",
+          "gen_plur": "მატარებლების",
+          "inst_sing": "მატარებლით",
+          "inst_plur": "მატარებლებით",
+          "adv_sing": "მატარებლად",
+          "adv_plur": "მატარებლებად",
+          "voc_sing": "მატარებელო",
+          "voc_plur": "მატარებლებო"
+        },
+        "examples": [
+          "მატარებელი მოდის სადგურში."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "მაღაზია",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ადგილი, სადაც ყიდულობთ ნივთებს.",
+        "cases": {
+          "nom_sing": "მაღაზია",
+          "nom_plur": "მაღაზიები",
+          "erg_sing": "მაღაზიამ",
+          "erg_plur": "მაღაზიებმა",
+          "dat_sing": "მაღაზიას",
+          "dat_plur": "მაღაზიებს",
+          "gen_sing": "მაღაზიის",
+          "gen_plur": "მაღაზიების",
+          "inst_sing": "მაღაზიით",
+          "inst_plur": "მაღაზიებით",
+          "adv_sing": "მაღაზიად",
+          "adv_plur": "მაღაზიებად",
+          "voc_sing": "მაღაზიავ",
+          "voc_plur": "მაღაზიებო"
+        },
+        "examples": [
+          "მე ვყიდულობ ხილს მაღაზიაში."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "მეგობარი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ადამიანი, რომელიც გიყვართ და კარგად იცნობთ.",
+        "cases": {
+          "nom_sing": "მეგობარი",
+          "nom_plur": "მეგობრები",
+          "erg_sing": "მეგობარმა",
+          "erg_plur": "მეგობრებმა",
+          "dat_sing": "მეგობარს",
+          "dat_plur": "მეგობრებს",
+          "gen_sing": "მეგობრის",
+          "gen_plur": "მეგობრების",
+          "inst_sing": "მეგობრით",
+          "inst_plur": "მეგობრებით",
+          "adv_sing": "მეგობრად",
+          "adv_plur": "მეგობრებად",
+          "voc_sing": "მეგობარო",
+          "voc_plur": "მეგობრებო"
+        },
+        "examples": [
+          "ის ჩემი საუკეთესო მეგობარია."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "მთა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "დედამიწის მაღალი ადგილი.",
+        "cases": {
+          "nom_sing": "მთა",
+          "nom_plur": "მთები",
+          "erg_sing": "მთამ",
+          "erg_plur": "მთებმა",
+          "dat_sing": "მთას",
+          "dat_plur": "მთებს",
+          "gen_sing": "მთის",
+          "gen_plur": "მთების",
+          "inst_sing": "მთით",
+          "inst_plur": "მთებით",
+          "adv_sing": "მთად",
+          "adv_plur": "მთებად",
+          "voc_sing": "მთავ",
+          "voc_plur": "მთებო"
+        },
+        "examples": [
+          "მთა თოვლითაა დაფარული."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ოჯახი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "მონათესავე ადამიანთა ჯგუფი.",
+        "cases": {
+          "nom_sing": "ოჯახი",
+          "nom_plur": "ოჯახები",
+          "erg_sing": "ოჯახმა",
+          "erg_plur": "ოჯახებმა",
+          "dat_sing": "ოჯახს",
+          "dat_plur": "ოჯახებს",
+          "gen_sing": "ოჯახის",
+          "gen_plur": "ოჯახების",
+          "inst_sing": "ოჯახით",
+          "inst_plur": "ოჯახებით",
+          "adv_sing": "ოჯახად",
+          "adv_plur": "ოჯახებად",
+          "voc_sing": "ოჯახო",
+          "voc_plur": "ოჯახებო"
+        },
+        "examples": [
+          "ჩემი ოჯახი ცხოვრობს დიდ ქალაქში."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "პური",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ფქვილისგან გამომცხვარი ძირითადი საკვები.",
+        "cases": {
+          "nom_sing": "პური",
+          "nom_plur": "პურები",
+          "erg_sing": "პურმა",
+          "erg_plur": "პურებმა",
+          "dat_sing": "პურს",
+          "dat_plur": "პურებს",
+          "gen_sing": "პურის",
+          "gen_plur": "პურების",
+          "inst_sing": "პურით",
+          "inst_plur": "პურებით",
+          "adv_sing": "პურად",
+          "adv_plur": "პურებად",
+          "voc_sing": "პურო",
+          "voc_plur": "პურებო"
+        },
+        "examples": [
+          "ყოველ დილით პურს ვყიდულობ."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "სამუშაო",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ადამიანის შრომა ან მისი ადგილი.",
+        "cases": {
+          "nom_sing": "სამუშაო",
+          "nom_plur": "სამუშაოები",
+          "erg_sing": "სამუშაომ",
+          "erg_plur": "სამუშაოებმა",
+          "dat_sing": "სამუშაოს",
+          "dat_plur": "სამუშაოებს",
+          "gen_sing": "სამუშაოს",
+          "gen_plur": "სამუშაოების",
+          "inst_sing": "სამუშაოთ",
+          "inst_plur": "სამუშაოებით",
+          "adv_sing": "სამუშაოდ",
+          "adv_plur": "სამუშაოებად",
+          "voc_sing": "სამუშაოვ",
+          "voc_plur": "სამუშაოებო"
+        },
+        "examples": [
+          "მე სამუშაოზე მივდივარ."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
       "lemma": "სახლი",
       "kind": "nouns",
       "source": "tools/ka/cases/data/nouns.json",
       "data": {
         "level": "A1",
-        "needs_review": true,
         "definition": "შენობა საცხოვრებლად.",
         "cases": {
           "nom_sing": "სახლი",
@@ -31,12 +726,156 @@
       }
     },
     {
+      "lemma": "სიტყვა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ენის უმცირესი დამოუკიდებელი ერთეული.",
+        "cases": {
+          "nom_sing": "სიტყვა",
+          "nom_plur": "სიტყვები",
+          "erg_sing": "სიტყვამ",
+          "erg_plur": "სიტყვებმა",
+          "dat_sing": "სიტყვას",
+          "dat_plur": "სიტყვებს",
+          "gen_sing": "სიტყვის",
+          "gen_plur": "სიტყვების",
+          "inst_sing": "სიტყვით",
+          "inst_plur": "სიტყვებით",
+          "adv_sing": "სიტყვად",
+          "adv_plur": "სიტყვებად",
+          "voc_sing": "სიტყვავ",
+          "voc_plur": "სიტყვებო"
+        },
+        "examples": [
+          "ეს სიტყვა ქართულად ლამაზად ჟღერს."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "სკოლა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ადგილი, სადაც ბავშვები სწავლობენ.",
+        "cases": {
+          "nom_sing": "სკოლა",
+          "nom_plur": "სკოლები",
+          "erg_sing": "სკოლამ",
+          "erg_plur": "სკოლებმა",
+          "dat_sing": "სკოლას",
+          "dat_plur": "სკოლებს",
+          "gen_sing": "სკოლის",
+          "gen_plur": "სკოლების",
+          "inst_sing": "სკოლით",
+          "inst_plur": "სკოლებით",
+          "adv_sing": "სკოლად",
+          "adv_plur": "სკოლებად",
+          "voc_sing": "სკოლავ",
+          "voc_plur": "სკოლებო"
+        },
+        "examples": [
+          "სკოლა რვა საათზე იხსნება."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "სოფელი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "პატარა დასახლება, რომელიც ქალაქის გარეთაა.",
+        "cases": {
+          "nom_sing": "სოფელი",
+          "nom_plur": "სოფლები",
+          "erg_sing": "სოფელმა",
+          "erg_plur": "სოფლებმა",
+          "dat_sing": "სოფელს",
+          "dat_plur": "სოფლებს",
+          "gen_sing": "სოფლის",
+          "gen_plur": "სოფლების",
+          "inst_sing": "სოფლით",
+          "inst_plur": "სოფლებით",
+          "adv_sing": "სოფლად",
+          "adv_plur": "სოფლებად",
+          "voc_sing": "სოფელო",
+          "voc_plur": "სოფლებო"
+        },
+        "examples": [
+          "სოფელი მთის ძირას მდებარეობს."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ტანსაცმელი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "სხეულზე ჩასაცმელი ნივთი.",
+        "cases": {
+          "nom_sing": "ტანსაცმელი",
+          "nom_plur": "ტანსაცმელები",
+          "erg_sing": "ტანსაცმელმა",
+          "erg_plur": "ტანსაცმელებმა",
+          "dat_sing": "ტანსაცმელს",
+          "dat_plur": "ტანსაცმელებს",
+          "gen_sing": "ტანსაცმლის",
+          "gen_plur": "ტანსაცმელების",
+          "inst_sing": "ტანსაცმელით",
+          "inst_plur": "ტანსაცმელებით",
+          "adv_sing": "ტანსაცმელად",
+          "adv_plur": "ტანსაცმელებად",
+          "voc_sing": "ტანსაცმელო",
+          "voc_plur": "ტანსაცმელებო"
+        },
+        "examples": [
+          "თბილი ტანსაცმელი აცვია."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ტყე",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "დიდი ტერიტორია, რომელიც ხეებითაა დაფარული.",
+        "cases": {
+          "nom_sing": "ტყე",
+          "nom_plur": "ტყეები",
+          "erg_sing": "ტყემ",
+          "erg_plur": "ტყეებმა",
+          "dat_sing": "ტყეს",
+          "dat_plur": "ტყეებს",
+          "gen_sing": "ტყის",
+          "gen_plur": "ტყეების",
+          "inst_sing": "ტყით",
+          "inst_plur": "ტყეებით",
+          "adv_sing": "ტყედ",
+          "adv_plur": "ტყეებად",
+          "voc_sing": "ტყევ",
+          "voc_plur": "ტყეებო"
+        },
+        "examples": [
+          "ტყე სოფლის გვერდითაა."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
       "lemma": "ქალაქი",
       "kind": "nouns",
       "source": "tools/ka/cases/data/nouns.json",
       "data": {
         "level": "A1",
-        "needs_review": true,
         "definition": "დიდი დასახლებული პუნქტი.",
         "cases": {
           "nom_sing": "ქალაქი",
@@ -60,12 +899,185 @@
       }
     },
     {
+      "lemma": "ქუჩა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "გზა ქალაქში სახლებს შორის.",
+        "cases": {
+          "nom_sing": "ქუჩა",
+          "nom_plur": "ქუჩები",
+          "erg_sing": "ქუჩამ",
+          "erg_plur": "ქუჩებმა",
+          "dat_sing": "ქუჩას",
+          "dat_plur": "ქუჩებს",
+          "gen_sing": "ქუჩის",
+          "gen_plur": "ქუჩების",
+          "inst_sing": "ქუჩით",
+          "inst_plur": "ქუჩებით",
+          "adv_sing": "ქუჩად",
+          "adv_plur": "ქუჩებად",
+          "voc_sing": "ქუჩავ",
+          "voc_plur": "ქუჩებო"
+        },
+        "examples": [
+          "ქუჩა გრძელია."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ღამე",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "სიბნელის პერიოდი.",
+        "cases": {
+          "nom_sing": "ღამე",
+          "nom_plur": "ღამეები",
+          "erg_sing": "ღამემ",
+          "erg_plur": "ღამეებმა",
+          "dat_sing": "ღამეს",
+          "dat_plur": "ღამეებს",
+          "gen_sing": "ღამის",
+          "gen_plur": "ღამეების",
+          "inst_sing": "ღამით",
+          "inst_plur": "ღამეებით",
+          "adv_sing": "ღამედ",
+          "adv_plur": "ღამეებად",
+          "voc_sing": "ღამევ",
+          "voc_plur": "ღამეებო"
+        },
+        "examples": [
+          "ღამე არის ძალიან მშვიდი."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "შემოდგომა",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "წელიწადის დრო ზაფხულსა და ზამთარს შორის",
+        "cases": {
+          "nom_sing": "შემოდგომა",
+          "nom_plur": "შემოდგომები",
+          "erg_sing": "შემოდგომამ",
+          "erg_plur": "შემოდგომებმა",
+          "dat_sing": "შემოდგომას",
+          "dat_plur": "შემოდგომებს",
+          "gen_sing": "შემოდგომის",
+          "gen_plur": "შემოდგომების",
+          "inst_sing": "შემოდგომით",
+          "inst_plur": "შემოდგომებით",
+          "adv_sing": "შემოდგომად",
+          "adv_plur": "შემოდგომებად",
+          "voc_sing": "შემოდგომავ",
+          "voc_plur": "შემოდგომებო"
+        },
+        "examples": [
+          "შემოდგომაზე წვიმა ხშირად მოდის."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ცხენი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ძლიერი, სწრაფი ცხოველი.",
+        "cases": {
+          "nom_sing": "ცხენი",
+          "nom_plur": "ცხენები",
+          "erg_sing": "ცხენმა",
+          "erg_plur": "ცხენებმა",
+          "dat_sing": "ცხენს",
+          "dat_plur": "ცხენებს",
+          "gen_sing": "ცხენის",
+          "gen_plur": "ცხენების",
+          "inst_sing": "ცხენით",
+          "inst_plur": "ცხენებით",
+          "adv_sing": "ცხენად",
+          "adv_plur": "ცხენებად",
+          "voc_sing": "ცხენო",
+          "voc_plur": "ცხენებო"
+        },
+        "examples": [
+          "ცხენი ველზე დარბის."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ძაღლი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ადამიანის საუკეთესო მეგობარი.",
+        "cases": {
+          "nom_sing": "ძაღლი",
+          "nom_plur": "ძაღლები",
+          "erg_sing": "ძაღლმა",
+          "erg_plur": "ძაღლებმა",
+          "dat_sing": "ძაღლს",
+          "dat_plur": "ძაღლებს",
+          "gen_sing": "ძაღლის",
+          "gen_plur": "ძაღლების",
+          "inst_sing": "ძაღლით",
+          "inst_plur": "ძაღლებით",
+          "adv_sing": "ძაღლად",
+          "adv_plur": "ძაღლებად",
+          "voc_sing": "ძაღლო",
+          "voc_plur": "ძაღლებო"
+        },
+        "examples": [
+          "ძაღლი დარბის ბაღში."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "წელი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "სხეულის შუა ნაწილი მკერდსა და თეძოს შორის.",
+        "cases": {
+          "nom_sing": "წელი",
+          "nom_plur": "წლები",
+          "erg_sing": "წელმა",
+          "erg_plur": "წლებმა",
+          "dat_sing": "წელს",
+          "dat_plur": "წლებს",
+          "gen_sing": "წლის",
+          "gen_plur": "წლების",
+          "inst_sing": "წლით",
+          "inst_plur": "წლებით",
+          "adv_sing": "წლად",
+          "adv_plur": "წლებად",
+          "voc_sing": "წელო",
+          "voc_plur": "წლებო"
+        },
+        "examples": [
+          "წელი ქამრით შემოიკრა."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
       "lemma": "წიგნი",
       "kind": "nouns",
       "source": "tools/ka/cases/data/nouns.json",
       "data": {
         "level": "A1",
-        "needs_review": true,
         "definition": "ნაბეჭდი ან ხელნაწერი თხზულება.",
         "cases": {
           "nom_sing": "წიგნი",
@@ -94,7 +1106,6 @@
       "source": "tools/ka/cases/data/nouns.json",
       "data": {
         "level": "A1",
-        "needs_review": true,
         "definition": "გამჭვირვალე სითხე.",
         "cases": {
           "nom_sing": "წყალი",
@@ -115,6 +1126,64 @@
         "examples": [
           "დალიეთ სუფთა წყალი."
         ]
+      }
+    },
+    {
+      "lemma": "ხელი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "სხეულის ნაწილი, რომლითაც საგნებს იჭერთ.",
+        "cases": {
+          "nom_sing": "ხელი",
+          "nom_plur": "ხელები",
+          "erg_sing": "ხელმა",
+          "erg_plur": "ხელებმა",
+          "dat_sing": "ხელს",
+          "dat_plur": "ხელებს",
+          "gen_sing": "ხელის",
+          "gen_plur": "ხელების",
+          "inst_sing": "ხელით",
+          "inst_plur": "ხელებით",
+          "adv_sing": "ხელად",
+          "adv_plur": "ხელებად",
+          "voc_sing": "ხელო",
+          "voc_plur": "ხელებო"
+        },
+        "examples": [
+          "ხელები დაიბანე."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ხორცი",
+      "kind": "nouns",
+      "source": "tools/ka/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ცხოველის სხეულის ნაწილი, რომელსაც საკვებად იყენებენ.",
+        "cases": {
+          "nom_sing": "ხორცი",
+          "nom_plur": "ხორცები",
+          "erg_sing": "ხორცმა",
+          "erg_plur": "ხორცებმა",
+          "dat_sing": "ხორცს",
+          "dat_plur": "ხორცებს",
+          "gen_sing": "ხორცის",
+          "gen_plur": "ხორცების",
+          "inst_sing": "ხორცით",
+          "inst_plur": "ხორცებით",
+          "adv_sing": "ხორცად",
+          "adv_plur": "ხორცებად",
+          "voc_sing": "ხორცო",
+          "voc_plur": "ხორცებო"
+        },
+        "examples": [
+          "მაღაზიაში ახალი ხორცია."
+        ],
+        "source": "Kaikki/Wiktionary"
       }
     },
     {
@@ -151,7 +1220,8 @@
             "გააკეთებთ",
             "გააკეთებენ"
           ]
-        }
+        },
+        "regularity": "regular"
       }
     },
     {
@@ -188,32 +1258,8 @@
             "იტყვით",
             "იტყვიან"
           ]
-        }
-      }
-    },
-    {
-      "lemma": "არმოწონება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "dislike",
-        "infinitive": "არმოწონება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for dislike",
-        "tenses": {
-          "present": [
-            "არმოწონება",
-            "არმოწონება",
-            "არმოწონება",
-            "არმოწონება",
-            "არმოწონება",
-            "არმოწონება"
-          ]
         },
-        "examples": [
-          "Example sentence for არმოწონება."
-        ]
+        "regularity": "regular"
       }
     },
     {
@@ -235,32 +1281,8 @@
             "აქვთ"
           ]
         },
-        "en_lemma": "have"
-      }
-    },
-    {
-      "lemma": "აღება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "take",
-        "infinitive": "აღება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for take",
-        "tenses": {
-          "present": [
-            "აღება",
-            "აღება",
-            "აღება",
-            "აღება",
-            "აღება",
-            "აღება"
-          ]
-        },
-        "examples": [
-          "Example sentence for აღება."
-        ]
+        "en_lemma": "have",
+        "regularity": "regular"
       }
     },
     {
@@ -297,7 +1319,8 @@
             "მისცემთ",
             "მისცემენ"
           ]
-        }
+        },
+        "regularity": "regular"
       }
     },
     {
@@ -318,182 +1341,8 @@
             "ახსოვთ"
           ]
         },
-        "needs_review": true
-      }
-    },
-    {
-      "lemma": "ბეჭდვა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "type",
-        "infinitive": "ბეჭდვა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for type",
-        "tenses": {
-          "present": [
-            "ბეჭდვა",
-            "ბეჭდვა",
-            "ბეჭდვა",
-            "ბეჭდვა",
-            "ბეჭდვა",
-            "ბეჭდვა"
-          ]
-        },
-        "examples": [
-          "Example sentence for ბეჭდვა."
-        ]
-      }
-    },
-    {
-      "lemma": "გაგება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "understand",
-        "infinitive": "გაგება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for understand",
-        "tenses": {
-          "present": [
-            "გაგება",
-            "გაგება",
-            "გაგება",
-            "გაგება",
-            "გაგება",
-            "გაგება"
-          ]
-        },
-        "examples": [
-          "Example sentence for გაგება."
-        ]
-      }
-    },
-    {
-      "lemma": "გაგზავნა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "send",
-        "infinitive": "გაგზავნა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for send",
-        "tenses": {
-          "present": [
-            "გაგზავნა",
-            "გაგზავნა",
-            "გაგზავნა",
-            "გაგზავნა",
-            "გაგზავნა",
-            "გაგზავნა"
-          ]
-        },
-        "examples": [
-          "Example sentence for გაგზავნა."
-        ]
-      }
-    },
-    {
-      "lemma": "გაგონება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "hear",
-        "infinitive": "გაგონება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for hear",
-        "tenses": {
-          "present": [
-            "გაგონება",
-            "გაგონება",
-            "გაგონება",
-            "გაგონება",
-            "გაგონება",
-            "გაგონება"
-          ]
-        },
-        "examples": [
-          "Example sentence for გაგონება."
-        ]
-      }
-    },
-    {
-      "lemma": "გადაწყვეტა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "decide",
-        "infinitive": "გადაწყვეტა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for decide",
-        "tenses": {
-          "present": [
-            "გადაწყვეტა",
-            "გადაწყვეტა",
-            "გადაწყვეტა",
-            "გადაწყვეტა",
-            "გადაწყვეტა",
-            "გადაწყვეტა"
-          ]
-        },
-        "examples": [
-          "Example sentence for გადაწყვეტა."
-        ]
-      }
-    },
-    {
-      "lemma": "გადახდა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "pay",
-        "infinitive": "გადახდა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for pay",
-        "tenses": {
-          "present": [
-            "გადახდა",
-            "გადახდა",
-            "გადახდა",
-            "გადახდა",
-            "გადახდა",
-            "გადახდა"
-          ]
-        },
-        "examples": [
-          "Example sentence for გადახდა."
-        ]
-      }
-    },
-    {
-      "lemma": "გრძნობა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "feel",
-        "infinitive": "გრძნობა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for feel",
-        "tenses": {
-          "present": [
-            "გრძნობა",
-            "გრძნობა",
-            "გრძნობა",
-            "გრძნობა",
-            "გრძნობა",
-            "გრძნობა"
-          ]
-        },
-        "examples": [
-          "Example sentence for გრძნობა."
-        ]
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -514,82 +1363,8 @@
             "გრძნობენ"
           ]
         },
-        "needs_review": true
-      }
-    },
-    {
-      "lemma": "დავიწყება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "forget",
-        "infinitive": "დავიწყება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for forget",
-        "tenses": {
-          "present": [
-            "დავიწყება",
-            "დავიწყება",
-            "დავიწყება",
-            "დავიწყება",
-            "დავიწყება",
-            "დავიწყება"
-          ]
-        },
-        "examples": [
-          "Example sentence for დავიწყება."
-        ]
-      }
-    },
-    {
-      "lemma": "დათანხმება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "agree",
-        "infinitive": "დათანხმება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for agree",
-        "tenses": {
-          "present": [
-            "დათანხმება",
-            "დათანხმება",
-            "დათანხმება",
-            "დათანხმება",
-            "დათანხმება",
-            "დათანხმება"
-          ]
-        },
-        "examples": [
-          "Example sentence for დათანხმება."
-        ]
-      }
-    },
-    {
-      "lemma": "დამზადება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "make",
-        "infinitive": "დამზადება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for make",
-        "tenses": {
-          "present": [
-            "დამზადება",
-            "დამზადება",
-            "დამზადება",
-            "დამზადება",
-            "დამზადება",
-            "დამზადება"
-          ]
-        },
-        "examples": [
-          "Example sentence for დამზადება."
-        ]
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -610,7 +1385,8 @@
             "ეთანხმებიან"
           ]
         },
-        "needs_review": true
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -647,7 +1423,8 @@
             "ჰკითხავთ",
             "ჰკითხავენ"
           ]
-        }
+        },
+        "regularity": "regular"
       }
     },
     {
@@ -684,7 +1461,8 @@
             "დაელოდებით",
             "დაელოდებიან"
           ]
-        }
+        },
+        "regularity": "regular"
       }
     },
     {
@@ -721,7 +1499,8 @@
             "გაიგებთ",
             "გაიგებენ"
           ]
-        }
+        },
+        "regularity": "regular"
       }
     },
     {
@@ -742,82 +1521,8 @@
             "ეხმარებიან"
           ]
         },
-        "needs_review": true
-      }
-    },
-    {
-      "lemma": "თამაში",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "play",
-        "infinitive": "თამაში",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for play",
-        "tenses": {
-          "present": [
-            "თამაში",
-            "თამაში",
-            "თამაში",
-            "თამაში",
-            "თამაში",
-            "თამაში"
-          ]
-        },
-        "examples": [
-          "Example sentence for თამაში."
-        ]
-      }
-    },
-    {
-      "lemma": "თვალყურის დევნება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "watch",
-        "infinitive": "თვალყურის დევნება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for watch",
-        "tenses": {
-          "present": [
-            "თვალყურის დევნება",
-            "თვალყურის დევნება",
-            "თვალყურის დევნება",
-            "თვალყურის დევნება",
-            "თვალყურის დევნება",
-            "თვალყურის დევნება"
-          ]
-        },
-        "examples": [
-          "Example sentence for თვალყურის დევნება."
-        ]
-      }
-    },
-    {
-      "lemma": "თქმა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "say",
-        "infinitive": "თქმა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for say",
-        "tenses": {
-          "present": [
-            "თქმა",
-            "თქმა",
-            "თქმა",
-            "თქმა",
-            "თქმა",
-            "თქმა"
-          ]
-        },
-        "examples": [
-          "Example sentence for თქმა."
-        ]
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -838,7 +1543,8 @@
             "ივიწყებენ"
           ]
         },
-        "needs_review": true
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -875,7 +1581,8 @@
             "აიღებთ",
             "აიღებენ"
           ]
-        }
+        },
+        "regularity": "regular"
       }
     },
     {
@@ -912,32 +1619,8 @@
             "გეცოდინებათ",
             "ეცოდინებათ"
           ]
-        }
-      }
-    },
-    {
-      "lemma": "იძულებული ყოფნა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "have to",
-        "infinitive": "იძულებული ყოფნა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for have to",
-        "tenses": {
-          "present": [
-            "იძულებული ყოფნა",
-            "იძულებული ყოფნა",
-            "იძულებული ყოფნა",
-            "იძულებული ყოფნა",
-            "იძულებული ყოფნა",
-            "იძულებული ყოფნა"
-          ]
         },
-        "examples": [
-          "Example sentence for იძულებული ყოფნა."
-        ]
+        "regularity": "regular"
       }
     },
     {
@@ -958,82 +1641,8 @@
             "იხდიან"
           ]
         },
-        "needs_review": true
-      }
-    },
-    {
-      "lemma": "კეთება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "do",
-        "infinitive": "კეთება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for do",
-        "tenses": {
-          "present": [
-            "კეთება",
-            "კეთება",
-            "კეთება",
-            "კეთება",
-            "კეთება",
-            "კეთება"
-          ]
-        },
-        "examples": [
-          "Example sentence for კეთება."
-        ]
-      }
-    },
-    {
-      "lemma": "კითხვა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "ask",
-        "infinitive": "კითხვა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for ask",
-        "tenses": {
-          "present": [
-            "კითხვა",
-            "კითხვა",
-            "კითხვა",
-            "კითხვა",
-            "კითხვა",
-            "კითხვა"
-          ]
-        },
-        "examples": [
-          "Example sentence for კითხვა."
-        ]
-      }
-    },
-    {
-      "lemma": "კითხვა (read)",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "read",
-        "infinitive": "კითხვა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for ask",
-        "tenses": {
-          "present": [
-            "კითხვა",
-            "კითხვა",
-            "კითხვა",
-            "კითხვა",
-            "კითხვა",
-            "კითხვა"
-          ]
-        },
-        "examples": [
-          "Example sentence for კითხვა."
-        ]
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -1074,32 +1683,8 @@
         },
         "examples": [
           "ის კითხულობს წიგნს."
-        ]
-      }
-    },
-    {
-      "lemma": "ლაპარაკი",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "speak",
-        "infinitive": "ლაპარაკი",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for speak",
-        "tenses": {
-          "present": [
-            "ლაპარაკი",
-            "ლაპარაკი",
-            "ლაპარაკი",
-            "ლაპარაკი",
-            "ლაპარაკი",
-            "ლაპარაკი"
-          ]
-        },
-        "examples": [
-          "Example sentence for ლაპარაკი."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1138,7 +1723,8 @@
         },
         "examples": [
           "ჩვენ ვლაპარაკობთ ქართულად."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1175,57 +1761,8 @@
             "წახვალთ",
             "წავლენ"
           ]
-        }
-      }
-    },
-    {
-      "lemma": "მიღება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "get",
-        "infinitive": "მიღება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for get",
-        "tenses": {
-          "present": [
-            "მიღება",
-            "მიღება",
-            "მიღება",
-            "მიღება",
-            "მიღება",
-            "მიღება"
-          ]
         },
-        "examples": [
-          "Example sentence for მიღება."
-        ]
-      }
-    },
-    {
-      "lemma": "მიცემა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "give",
-        "infinitive": "მიცემა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for give",
-        "tenses": {
-          "present": [
-            "მიცემა",
-            "მიცემა",
-            "მიცემა",
-            "მიცემა",
-            "მიცემა",
-            "მიცემა"
-          ]
-        },
-        "examples": [
-          "Example sentence for მიცემა."
-        ]
+        "regularity": "regular"
       }
     },
     {
@@ -1246,82 +1783,8 @@
             "მოდიან"
           ]
         },
-        "needs_review": true
-      }
-    },
-    {
-      "lemma": "მოყოლა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "tell",
-        "infinitive": "მოყოლა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for tell",
-        "tenses": {
-          "present": [
-            "მოყოლა",
-            "მოყოლა",
-            "მოყოლა",
-            "მოყოლა",
-            "მოყოლა",
-            "მოყოლა"
-          ]
-        },
-        "examples": [
-          "Example sentence for მოყოლა."
-        ]
-      }
-    },
-    {
-      "lemma": "მოწონება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "like",
-        "infinitive": "მოწონება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for like",
-        "tenses": {
-          "present": [
-            "მოწონება",
-            "მოწონება",
-            "მოწონება",
-            "მოწონება",
-            "მოწონება",
-            "მოწონება"
-          ]
-        },
-        "examples": [
-          "Example sentence for მოწონება."
-        ]
-      }
-    },
-    {
-      "lemma": "მუშაობა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "work",
-        "infinitive": "მუშაობა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for work",
-        "tenses": {
-          "present": [
-            "მუშაობა",
-            "მუშაობა",
-            "მუშაობა",
-            "მუშაობა",
-            "მუშაობა",
-            "მუშაობა"
-          ]
-        },
-        "examples": [
-          "Example sentence for მუშაობა."
-        ]
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -1343,82 +1806,8 @@
             "მუშაობენ"
           ]
         },
-        "en_lemma": "work"
-      }
-    },
-    {
-      "lemma": "ნახვა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "see",
-        "infinitive": "ნახვა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for see",
-        "tenses": {
-          "present": [
-            "ნახვა",
-            "ნახვა",
-            "ნახვა",
-            "ნახვა",
-            "ნახვა",
-            "ნახვა"
-          ]
-        },
-        "examples": [
-          "Example sentence for ნახვა."
-        ]
-      }
-    },
-    {
-      "lemma": "ნდომა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "want",
-        "infinitive": "ნდომა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for want",
-        "tenses": {
-          "present": [
-            "ნდომა",
-            "ნდომა",
-            "ნდომა",
-            "ნდომა",
-            "ნდომა",
-            "ნდომა"
-          ]
-        },
-        "examples": [
-          "Example sentence for ნდომა."
-        ]
-      }
-    },
-    {
-      "lemma": "პასუხი",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "answer",
-        "infinitive": "პასუხი",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for answer",
-        "tenses": {
-          "present": [
-            "პასუხი",
-            "პასუხი",
-            "პასუხი",
-            "პასუხი",
-            "პასუხი",
-            "პასუხი"
-          ]
-        },
-        "examples": [
-          "Example sentence for პასუხი."
-        ]
+        "en_lemma": "work",
+        "regularity": "regular"
       }
     },
     {
@@ -1455,107 +1844,8 @@
             "უპასუხებთ",
             "უპასუხებენ"
           ]
-        }
-      }
-    },
-    {
-      "lemma": "საუბარი",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "talk",
-        "infinitive": "საუბარი",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for talk",
-        "tenses": {
-          "present": [
-            "საუბარი",
-            "საუბარი",
-            "საუბარი",
-            "საუბარი",
-            "საუბარი",
-            "საუბარი"
-          ]
         },
-        "examples": [
-          "Example sentence for საუბარი."
-        ]
-      }
-    },
-    {
-      "lemma": "საჭიროება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "need",
-        "infinitive": "საჭიროება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for need",
-        "tenses": {
-          "present": [
-            "საჭიროება",
-            "საჭიროება",
-            "საჭიროება",
-            "საჭიროება",
-            "საჭიროება",
-            "საჭიროება"
-          ]
-        },
-        "examples": [
-          "Example sentence for საჭიროება."
-        ]
-      }
-    },
-    {
-      "lemma": "სვლა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "go",
-        "infinitive": "სვლა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for go",
-        "tenses": {
-          "present": [
-            "სვლა",
-            "სვლა",
-            "სვლა",
-            "სვლა",
-            "სვლა",
-            "სვლა"
-          ]
-        },
-        "examples": [
-          "Example sentence for სვლა."
-        ]
-      }
-    },
-    {
-      "lemma": "სიძულვილი",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "hate",
-        "infinitive": "სიძულვილი",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for hate",
-        "tenses": {
-          "present": [
-            "სიძულვილი",
-            "სიძულვილი",
-            "სიძულვილი",
-            "სიძულვილი",
-            "სიძულვილი",
-            "სიძულვილი"
-          ]
-        },
-        "examples": [
-          "Example sentence for სიძულვილი."
-        ]
+        "regularity": "regular"
       }
     },
     {
@@ -1576,57 +1866,8 @@
             "სვამენ"
           ]
         },
-        "en_lemma": "drink"
-      }
-    },
-    {
-      "lemma": "სმენა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "listen",
-        "infinitive": "სმენა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for listen",
-        "tenses": {
-          "present": [
-            "სმენა",
-            "სმენა",
-            "სმენა",
-            "სმენა",
-            "სმენა",
-            "სმენა"
-          ]
-        },
-        "examples": [
-          "Example sentence for სმენა."
-        ]
-      }
-    },
-    {
-      "lemma": "სწავლა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "study",
-        "infinitive": "სწავლა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for study",
-        "tenses": {
-          "present": [
-            "სწავლა",
-            "სწავლა",
-            "სწავლა",
-            "სწავლა",
-            "სწავლა",
-            "სწავლა"
-          ]
-        },
-        "examples": [
-          "Example sentence for სწავლა."
-        ]
+        "en_lemma": "drink",
+        "regularity": "regular"
       }
     },
     {
@@ -1648,7 +1889,8 @@
             "სწავლობენ"
           ]
         },
-        "en_lemma": "study"
+        "en_lemma": "study",
+        "regularity": "regular"
       }
     },
     {
@@ -1669,32 +1911,8 @@
             "ტოვებენ"
           ]
         },
-        "needs_review": true
-      }
-    },
-    {
-      "lemma": "უარყოფა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "disagree",
-        "infinitive": "უარყოფა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for disagree",
-        "tenses": {
-          "present": [
-            "უარყოფა",
-            "უარყოფა",
-            "უარყოფა",
-            "უარყოფა",
-            "უარყოფა",
-            "უარყოფა"
-          ]
-        },
-        "examples": [
-          "Example sentence for უარყოფა."
-        ]
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -1732,7 +1950,8 @@
             "ენდომებათ"
           ]
         },
-        "en_lemma": "must"
+        "en_lemma": "must",
+        "regularity": "regular"
       }
     },
     {
@@ -1753,7 +1972,8 @@
             "ურეკავენ"
           ]
         },
-        "needs_review": true
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -1790,7 +2010,8 @@
             "მოუსმენთ",
             "მოუსმენენ"
           ]
-        }
+        },
+        "regularity": "regular"
       }
     },
     {
@@ -1827,7 +2048,8 @@
             "გეყვარებათ",
             "ეყვარებათ"
           ]
-        }
+        },
+        "regularity": "regular"
       }
     },
     {
@@ -1864,32 +2086,8 @@
             "უყურებთ",
             "უყურებენ"
           ]
-        }
-      }
-    },
-    {
-      "lemma": "ფიქრი",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "think",
-        "infinitive": "ფიქრი",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for think",
-        "tenses": {
-          "present": [
-            "ფიქრი",
-            "ფიქრი",
-            "ფიქრი",
-            "ფიქრი",
-            "ფიქრი",
-            "ფიქრი"
-          ]
         },
-        "examples": [
-          "Example sentence for ფიქრი."
-        ]
+        "regularity": "regular"
       }
     },
     {
@@ -1926,7 +2124,8 @@
             "იფიქრებთ",
             "იფიქრებენ"
           ]
-        }
+        },
+        "regularity": "regular"
       }
     },
     {
@@ -1947,82 +2146,8 @@
             "ფლანგავენ"
           ]
         },
-        "needs_review": true
-      }
-    },
-    {
-      "lemma": "ფლანგვა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "waste",
-        "infinitive": "ფლანგვა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for waste",
-        "tenses": {
-          "present": [
-            "ფლანგვა",
-            "ფლანგვა",
-            "ფლანგვა",
-            "ფლანგვა",
-            "ფლანგვა",
-            "ფლანგვა"
-          ]
-        },
-        "examples": [
-          "Example sentence for ფლანგვა."
-        ]
-      }
-    },
-    {
-      "lemma": "ყვარება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "love",
-        "infinitive": "ყვარება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for love",
-        "tenses": {
-          "present": [
-            "ყვარება",
-            "ყვარება",
-            "ყვარება",
-            "ყვარება",
-            "ყვარება",
-            "ყვარება"
-          ]
-        },
-        "examples": [
-          "Example sentence for ყვარება."
-        ]
-      }
-    },
-    {
-      "lemma": "ყიდვა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "buy",
-        "infinitive": "ყიდვა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for buy",
-        "tenses": {
-          "present": [
-            "ყიდვა",
-            "ყიდვა",
-            "ყიდვა",
-            "ყიდვა",
-            "ყიდვა",
-            "ყიდვა"
-          ]
-        },
-        "examples": [
-          "Example sentence for ყიდვა."
-        ]
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -2043,32 +2168,8 @@
             "ყიდულობენ"
           ]
         },
-        "needs_review": true
-      }
-    },
-    {
-      "lemma": "ყოლა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "have",
-        "infinitive": "ყოლა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for have",
-        "tenses": {
-          "present": [
-            "ყოლა",
-            "ყოლა",
-            "ყოლა",
-            "ყოლა",
-            "ყოლა",
-            "ყოლა"
-          ]
-        },
-        "examples": [
-          "Example sentence for ყოლა."
-        ]
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -2089,32 +2190,8 @@
             "არიან"
           ]
         },
-        "en_lemma": "be"
-      }
-    },
-    {
-      "lemma": "ყურება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "look",
-        "infinitive": "ყურება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for look",
-        "tenses": {
-          "present": [
-            "ყურება",
-            "ყურება",
-            "ყურება",
-            "ყურება",
-            "ყურება",
-            "ყურება"
-          ]
-        },
-        "examples": [
-          "Example sentence for ყურება."
-        ]
+        "en_lemma": "be",
+        "regularity": "regular"
       }
     },
     {
@@ -2151,132 +2228,8 @@
             "შეგეძლებათ",
             "შეეძლებათ"
           ]
-        }
-      }
-    },
-    {
-      "lemma": "შეძლება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "can",
-        "infinitive": "შეძლება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for can",
-        "tenses": {
-          "present": [
-            "შეძლება",
-            "შეძლება",
-            "შეძლება",
-            "შეძლება",
-            "შეძლება",
-            "შეძლება"
-          ]
         },
-        "examples": [
-          "Example sentence for შეძლება."
-        ]
-      }
-    },
-    {
-      "lemma": "შეხვედრა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "meet",
-        "infinitive": "შეხვედრა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for meet",
-        "tenses": {
-          "present": [
-            "შეხვედრა",
-            "შეხვედრა",
-            "შეხვედრა",
-            "შეხვედრა",
-            "შეხვედრა",
-            "შეხვედრა"
-          ]
-        },
-        "examples": [
-          "Example sentence for შეხვედრა."
-        ]
-      }
-    },
-    {
-      "lemma": "ცდა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "wait",
-        "infinitive": "ცდა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for wait",
-        "tenses": {
-          "present": [
-            "ცდა",
-            "ცდა",
-            "ცდა",
-            "ცდა",
-            "ცდა",
-            "ცდა"
-          ]
-        },
-        "examples": [
-          "Example sentence for ცდა."
-        ]
-      }
-    },
-    {
-      "lemma": "ცოდნა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "know",
-        "infinitive": "ცოდნა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for know",
-        "tenses": {
-          "present": [
-            "ცოდნა",
-            "ცოდნა",
-            "ცოდნა",
-            "ცოდნა",
-            "ცოდნა",
-            "ცოდნა"
-          ]
-        },
-        "examples": [
-          "Example sentence for ცოდნა."
-        ]
-      }
-    },
-    {
-      "lemma": "ცხოვრება",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "live",
-        "infinitive": "ცხოვრება",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for live",
-        "tenses": {
-          "present": [
-            "ცხოვრება",
-            "ცხოვრება",
-            "ცხოვრება",
-            "ცხოვრება",
-            "ცხოვრება",
-            "ცხოვრება"
-          ]
-        },
-        "examples": [
-          "Example sentence for ცხოვრება."
-        ]
+        "regularity": "regular"
       }
     },
     {
@@ -2313,32 +2266,8 @@
             "იცხოვრებთ",
             "იცხოვრებენ"
           ]
-        }
-      }
-    },
-    {
-      "lemma": "წერა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "write",
-        "infinitive": "წერა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for write",
-        "tenses": {
-          "present": [
-            "წერა",
-            "წერა",
-            "წერა",
-            "წერა",
-            "წერა",
-            "წერა"
-          ]
         },
-        "examples": [
-          "Example sentence for წერა."
-        ]
+        "regularity": "regular"
       }
     },
     {
@@ -2377,7 +2306,8 @@
         },
         "examples": [
           "მე ვწერ წერილს ჩემს მეგობარს."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -2398,7 +2328,8 @@
             "ჭამენ"
           ]
         },
-        "en_lemma": "eat"
+        "en_lemma": "eat",
+        "regularity": "regular"
       }
     },
     {
@@ -2419,57 +2350,8 @@
             "ხარჯავენ"
           ]
         },
-        "needs_review": true
-      }
-    },
-    {
-      "lemma": "ხარჯვა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "spend",
-        "infinitive": "ხარჯვა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for spend",
-        "tenses": {
-          "present": [
-            "ხარჯვა",
-            "ხარჯვა",
-            "ხარჯვა",
-            "ხარჯვა",
-            "ხარჯვა",
-            "ხარჯვა"
-          ]
-        },
-        "examples": [
-          "Example sentence for ხარჯვა."
-        ]
-      }
-    },
-    {
-      "lemma": "ხსოვნა",
-      "kind": "verbs",
-      "source": "tools/ka/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "remember",
-        "infinitive": "ხსოვნა",
-        "group": "Standard",
-        "level": "A1",
-        "definition": "Verb form for remember",
-        "tenses": {
-          "present": [
-            "ხსოვნა",
-            "ხსოვნა",
-            "ხსოვნა",
-            "ხსოვნა",
-            "ხსოვნა",
-            "ხსოვნა"
-          ]
-        },
-        "examples": [
-          "Example sentence for ხსოვნა."
-        ]
+        "needs_review": true,
+        "regularity": "regular"
       }
     }
   ]

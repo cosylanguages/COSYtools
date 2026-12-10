@@ -155,7 +155,7 @@
         },
         {
           "verb": "se passer",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Arriver, avoir lieu.",
           "aspect": null,
           "pair": null,
@@ -192,7 +192,7 @@
         },
         {
           "verb": "se passer",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Arriver, avoir lieu.",
           "aspect": null,
           "pair": null,
@@ -229,7 +229,7 @@
         },
         {
           "verb": "se passer",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Arriver, avoir lieu.",
           "aspect": null,
           "pair": null,
@@ -266,7 +266,7 @@
         },
         {
           "verb": "se passer",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Arriver, avoir lieu.",
           "aspect": null,
           "pair": null,
@@ -284,6 +284,14 @@
           "aspect": null,
           "pair": null,
           "level": "A1"
+        },
+        {
+          "verb": "remonter",
+          "prefix": "re-",
+          "gloss": "Se déplacer de nouveau vers le haut ; revenir à la surface.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
         },
         {
           "verb": "surmonter",
@@ -307,12 +315,91 @@
           "level": "A1"
         },
         {
+          "verb": "remonter",
+          "prefix": "re-",
+          "gloss": "Se déplacer de nouveau vers le haut ; revenir à la surface.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
           "verb": "surmonter",
           "prefix": "sur-",
           "gloss": "Triompher d'une difficulté ou d'un obstacle.",
           "aspect": null,
           "pair": null,
           "level": "B1"
+        }
+      ]
+    },
+    "remonter": {
+      "base": "monter",
+      "members": [
+        {
+          "verb": "monter",
+          "prefix": null,
+          "gloss": "S'élever vers un lieu plus haut.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "remonter",
+          "prefix": "re-",
+          "gloss": "Se déplacer de nouveau vers le haut ; revenir à la surface.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "surmonter",
+          "prefix": "sur-",
+          "gloss": "Triompher d'une difficulté ou d'un obstacle.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "entrer": {
+      "base": "entrer",
+      "members": [
+        {
+          "verb": "entrer",
+          "prefix": null,
+          "gloss": "Pénétrer dans un espace.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rentrer",
+          "prefix": "r-",
+          "gloss": "Entrer de nouveau ; revenir à l'intérieur.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        }
+      ]
+    },
+    "rentrer": {
+      "base": "entrer",
+      "members": [
+        {
+          "verb": "entrer",
+          "prefix": null,
+          "gloss": "Pénétrer dans un espace.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rentrer",
+          "prefix": "r-",
+          "gloss": "Entrer de nouveau ; revenir à l'intérieur.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
         }
       ]
     },
@@ -369,7 +456,7 @@
         },
         {
           "verb": "se reposer",
-          "prefix": "re-",
+          "prefix": "se re-",
           "gloss": "Prendre du repos pour récupérer sa fatigue.",
           "aspect": null,
           "pair": null,
@@ -430,7 +517,7 @@
         },
         {
           "verb": "se reposer",
-          "prefix": "re-",
+          "prefix": "se re-",
           "gloss": "Prendre du repos pour récupérer sa fatigue.",
           "aspect": null,
           "pair": null,
@@ -491,7 +578,7 @@
         },
         {
           "verb": "se reposer",
-          "prefix": "re-",
+          "prefix": "se re-",
           "gloss": "Prendre du repos pour récupérer sa fatigue.",
           "aspect": null,
           "pair": null,
@@ -552,7 +639,7 @@
         },
         {
           "verb": "se reposer",
-          "prefix": "re-",
+          "prefix": "se re-",
           "gloss": "Prendre du repos pour récupérer sa fatigue.",
           "aspect": null,
           "pair": null,
@@ -613,7 +700,7 @@
         },
         {
           "verb": "se reposer",
-          "prefix": "re-",
+          "prefix": "se re-",
           "gloss": "Prendre du repos pour récupérer sa fatigue.",
           "aspect": null,
           "pair": null,
@@ -674,7 +761,7 @@
         },
         {
           "verb": "se reposer",
-          "prefix": "re-",
+          "prefix": "se re-",
           "gloss": "Prendre du repos pour récupérer sa fatigue.",
           "aspect": null,
           "pair": null,
@@ -735,7 +822,7 @@
         },
         {
           "verb": "se reposer",
-          "prefix": "re-",
+          "prefix": "se re-",
           "gloss": "Prendre du repos pour récupérer sa fatigue.",
           "aspect": null,
           "pair": null,
@@ -764,7 +851,7 @@
         },
         {
           "verb": "s'étirer",
-          "prefix": "é-",
+          "prefix": "s'é-",
           "gloss": "Allonger son corps ou ses membres pour se détendre.",
           "aspect": null,
           "pair": null,
@@ -793,7 +880,7 @@
         },
         {
           "verb": "s'étirer",
-          "prefix": "é-",
+          "prefix": "s'é-",
           "gloss": "Allonger son corps ou ses membres pour se détendre.",
           "aspect": null,
           "pair": null,
@@ -822,11 +909,236 @@
         },
         {
           "verb": "s'étirer",
-          "prefix": "é-",
+          "prefix": "s'é-",
           "gloss": "Allonger son corps ou ses membres pour se détendre.",
           "aspect": null,
           "pair": null,
           "level": "B1"
+        }
+      ]
+    },
+    "peler": {
+      "base": "peler",
+      "members": [
+        {
+          "verb": "peler",
+          "prefix": null,
+          "gloss": "Retirer la peau d'un fruit ou d'un légume.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "appeler",
+          "prefix": "ap-",
+          "gloss": "Désigner par un nom.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "épeler",
+          "prefix": "é-",
+          "gloss": "Dire ou écrire les lettres d'un mot dans le bon ordre.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rappeler",
+          "prefix": "rap-",
+          "gloss": "Faire revenir dans la mémoire de quelqu'un.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "s'appeler",
+          "prefix": "s'ap-",
+          "gloss": "Avoir pour nom.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        }
+      ]
+    },
+    "appeler": {
+      "base": "peler",
+      "members": [
+        {
+          "verb": "peler",
+          "prefix": null,
+          "gloss": "Retirer la peau d'un fruit ou d'un légume.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "appeler",
+          "prefix": "ap-",
+          "gloss": "Désigner par un nom.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "épeler",
+          "prefix": "é-",
+          "gloss": "Dire ou écrire les lettres d'un mot dans le bon ordre.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rappeler",
+          "prefix": "rap-",
+          "gloss": "Faire revenir dans la mémoire de quelqu'un.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "s'appeler",
+          "prefix": "s'ap-",
+          "gloss": "Avoir pour nom.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        }
+      ]
+    },
+    "épeler": {
+      "base": "peler",
+      "members": [
+        {
+          "verb": "peler",
+          "prefix": null,
+          "gloss": "Retirer la peau d'un fruit ou d'un légume.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "appeler",
+          "prefix": "ap-",
+          "gloss": "Désigner par un nom.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "épeler",
+          "prefix": "é-",
+          "gloss": "Dire ou écrire les lettres d'un mot dans le bon ordre.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rappeler",
+          "prefix": "rap-",
+          "gloss": "Faire revenir dans la mémoire de quelqu'un.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "s'appeler",
+          "prefix": "s'ap-",
+          "gloss": "Avoir pour nom.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        }
+      ]
+    },
+    "s'appeler": {
+      "base": "peler",
+      "members": [
+        {
+          "verb": "peler",
+          "prefix": null,
+          "gloss": "Retirer la peau d'un fruit ou d'un légume.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "appeler",
+          "prefix": "ap-",
+          "gloss": "Désigner par un nom.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "épeler",
+          "prefix": "é-",
+          "gloss": "Dire ou écrire les lettres d'un mot dans le bon ordre.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rappeler",
+          "prefix": "rap-",
+          "gloss": "Faire revenir dans la mémoire de quelqu'un.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "s'appeler",
+          "prefix": "s'ap-",
+          "gloss": "Avoir pour nom.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        }
+      ]
+    },
+    "rappeler": {
+      "base": "peler",
+      "members": [
+        {
+          "verb": "peler",
+          "prefix": null,
+          "gloss": "Retirer la peau d'un fruit ou d'un légume.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "appeler",
+          "prefix": "ap-",
+          "gloss": "Désigner par un nom.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "épeler",
+          "prefix": "é-",
+          "gloss": "Dire ou écrire les lettres d'un mot dans le bon ordre.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rappeler",
+          "prefix": "rap-",
+          "gloss": "Faire revenir dans la mémoire de quelqu'un.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "s'appeler",
+          "prefix": "s'ap-",
+          "gloss": "Avoir pour nom.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
         }
       ]
     },
@@ -930,7 +1242,7 @@
         },
         {
           "verb": "s'envoler",
-          "prefix": "en-",
+          "prefix": "s'en-",
           "gloss": "Partir dans les airs.",
           "aspect": null,
           "pair": null,
@@ -951,7 +1263,7 @@
         },
         {
           "verb": "s'envoler",
-          "prefix": "en-",
+          "prefix": "s'en-",
           "gloss": "Partir dans les airs.",
           "aspect": null,
           "pair": null,
@@ -1382,7 +1694,7 @@
         },
         {
           "verb": "se promener",
-          "prefix": "pro-",
+          "prefix": "se pro-",
           "gloss": "Faire une promenade pour le plaisir.",
           "aspect": null,
           "pair": null,
@@ -1411,7 +1723,7 @@
         },
         {
           "verb": "se promener",
-          "prefix": "pro-",
+          "prefix": "se pro-",
           "gloss": "Faire une promenade pour le plaisir.",
           "aspect": null,
           "pair": null,
@@ -1440,7 +1752,7 @@
         },
         {
           "verb": "se promener",
-          "prefix": "pro-",
+          "prefix": "se pro-",
           "gloss": "Faire une promenade pour le plaisir.",
           "aspect": null,
           "pair": null,
@@ -1631,6 +1943,22 @@
           "level": "A1"
         },
         {
+          "verb": "élever",
+          "prefix": "é-",
+          "gloss": "Faire monter ; éduquer un enfant.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "enlever",
+          "prefix": "en-",
+          "gloss": "Retirer une chose de sa place.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
           "verb": "relever",
           "prefix": "re-",
           "gloss": "Remettre debout ou noter quelque chose.",
@@ -1640,11 +1968,19 @@
         },
         {
           "verb": "se lever",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Se mettre sur ses pieds.",
           "aspect": null,
           "pair": null,
           "level": "A1"
+        },
+        {
+          "verb": "soulever",
+          "prefix": "sou-",
+          "gloss": "Lever quelque chose vers le haut.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
         }
       ]
     },
@@ -1660,6 +1996,22 @@
           "level": "A1"
         },
         {
+          "verb": "élever",
+          "prefix": "é-",
+          "gloss": "Faire monter ; éduquer un enfant.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "enlever",
+          "prefix": "en-",
+          "gloss": "Retirer une chose de sa place.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
           "verb": "relever",
           "prefix": "re-",
           "gloss": "Remettre debout ou noter quelque chose.",
@@ -1669,11 +2021,19 @@
         },
         {
           "verb": "se lever",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Se mettre sur ses pieds.",
           "aspect": null,
           "pair": null,
           "level": "A1"
+        },
+        {
+          "verb": "soulever",
+          "prefix": "sou-",
+          "gloss": "Lever quelque chose vers le haut.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
         }
       ]
     },
@@ -1689,6 +2049,22 @@
           "level": "A1"
         },
         {
+          "verb": "élever",
+          "prefix": "é-",
+          "gloss": "Faire monter ; éduquer un enfant.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "enlever",
+          "prefix": "en-",
+          "gloss": "Retirer une chose de sa place.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
           "verb": "relever",
           "prefix": "re-",
           "gloss": "Remettre debout ou noter quelque chose.",
@@ -1698,11 +2074,178 @@
         },
         {
           "verb": "se lever",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Se mettre sur ses pieds.",
           "aspect": null,
           "pair": null,
           "level": "A1"
+        },
+        {
+          "verb": "soulever",
+          "prefix": "sou-",
+          "gloss": "Lever quelque chose vers le haut.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        }
+      ]
+    },
+    "élever": {
+      "base": "lever",
+      "members": [
+        {
+          "verb": "lever",
+          "prefix": null,
+          "gloss": "Déplacer vers le haut.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "élever",
+          "prefix": "é-",
+          "gloss": "Faire monter ; éduquer un enfant.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "enlever",
+          "prefix": "en-",
+          "gloss": "Retirer une chose de sa place.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "relever",
+          "prefix": "re-",
+          "gloss": "Remettre debout ou noter quelque chose.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "se lever",
+          "prefix": "se ",
+          "gloss": "Se mettre sur ses pieds.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "soulever",
+          "prefix": "sou-",
+          "gloss": "Lever quelque chose vers le haut.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        }
+      ]
+    },
+    "enlever": {
+      "base": "lever",
+      "members": [
+        {
+          "verb": "lever",
+          "prefix": null,
+          "gloss": "Déplacer vers le haut.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "élever",
+          "prefix": "é-",
+          "gloss": "Faire monter ; éduquer un enfant.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "enlever",
+          "prefix": "en-",
+          "gloss": "Retirer une chose de sa place.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "relever",
+          "prefix": "re-",
+          "gloss": "Remettre debout ou noter quelque chose.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "se lever",
+          "prefix": "se ",
+          "gloss": "Se mettre sur ses pieds.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "soulever",
+          "prefix": "sou-",
+          "gloss": "Lever quelque chose vers le haut.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        }
+      ]
+    },
+    "soulever": {
+      "base": "lever",
+      "members": [
+        {
+          "verb": "lever",
+          "prefix": null,
+          "gloss": "Déplacer vers le haut.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "élever",
+          "prefix": "é-",
+          "gloss": "Faire monter ; éduquer un enfant.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "enlever",
+          "prefix": "en-",
+          "gloss": "Retirer une chose de sa place.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "relever",
+          "prefix": "re-",
+          "gloss": "Remettre debout ou noter quelque chose.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "se lever",
+          "prefix": "se ",
+          "gloss": "Se mettre sur ses pieds.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "soulever",
+          "prefix": "sou-",
+          "gloss": "Lever quelque chose vers le haut.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
         }
       ]
     },
@@ -1932,7 +2475,7 @@
         },
         {
           "verb": "se dépêcher",
-          "prefix": "dé-",
+          "prefix": "se dé-",
           "gloss": "Faire vite pour ne pas être en retard.",
           "aspect": null,
           "pair": null,
@@ -1953,7 +2496,7 @@
         },
         {
           "verb": "se dépêcher",
-          "prefix": "dé-",
+          "prefix": "se dé-",
           "gloss": "Faire vite pour ne pas être en retard.",
           "aspect": null,
           "pair": null,
@@ -2063,6 +2606,22 @@
           "aspect": null,
           "pair": null,
           "level": "C2"
+        },
+        {
+          "verb": "excéder",
+          "prefix": "ex-",
+          "gloss": "Dépasser une limite ; agacer fortement.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "précéder",
+          "prefix": "pré-",
+          "gloss": "Venir avant quelque chose ou quelqu'un.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
         }
       ]
     },
@@ -2084,6 +2643,96 @@
           "aspect": null,
           "pair": null,
           "level": "C2"
+        },
+        {
+          "verb": "excéder",
+          "prefix": "ex-",
+          "gloss": "Dépasser une limite ; agacer fortement.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "précéder",
+          "prefix": "pré-",
+          "gloss": "Venir avant quelque chose ou quelqu'un.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "précéder": {
+      "base": "céder",
+      "members": [
+        {
+          "verb": "céder",
+          "prefix": null,
+          "gloss": "Donner sa place à quelqu’un.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "concéder",
+          "prefix": "con-",
+          "gloss": "Accorder ou admettre.",
+          "aspect": null,
+          "pair": null,
+          "level": "C2"
+        },
+        {
+          "verb": "excéder",
+          "prefix": "ex-",
+          "gloss": "Dépasser une limite ; agacer fortement.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "précéder",
+          "prefix": "pré-",
+          "gloss": "Venir avant quelque chose ou quelqu'un.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "excéder": {
+      "base": "céder",
+      "members": [
+        {
+          "verb": "céder",
+          "prefix": null,
+          "gloss": "Donner sa place à quelqu’un.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "concéder",
+          "prefix": "con-",
+          "gloss": "Accorder ou admettre.",
+          "aspect": null,
+          "pair": null,
+          "level": "C2"
+        },
+        {
+          "verb": "excéder",
+          "prefix": "ex-",
+          "gloss": "Dépasser une limite ; agacer fortement.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "précéder",
+          "prefix": "pré-",
+          "gloss": "Venir avant quelque chose ou quelqu'un.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
         }
       ]
     },
@@ -2268,7 +2917,7 @@
         },
         {
           "verb": "se rétablir",
-          "prefix": "r-",
+          "prefix": "se r-",
           "gloss": "Aller mieux après une maladie.",
           "aspect": null,
           "pair": null,
@@ -2289,7 +2938,7 @@
         },
         {
           "verb": "se rétablir",
-          "prefix": "r-",
+          "prefix": "se r-",
           "gloss": "Aller mieux après une maladie.",
           "aspect": null,
           "pair": null,
@@ -3306,7 +3955,7 @@
         },
         {
           "verb": "se souvenir",
-          "prefix": "sou-",
+          "prefix": "se sou-",
           "gloss": "Garder ou rappeler le souvenir de quelque chose ou quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -3375,7 +4024,7 @@
         },
         {
           "verb": "se souvenir",
-          "prefix": "sou-",
+          "prefix": "se sou-",
           "gloss": "Garder ou rappeler le souvenir de quelque chose ou quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -3444,7 +4093,7 @@
         },
         {
           "verb": "se souvenir",
-          "prefix": "sou-",
+          "prefix": "se sou-",
           "gloss": "Garder ou rappeler le souvenir de quelque chose ou quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -3513,7 +4162,7 @@
         },
         {
           "verb": "se souvenir",
-          "prefix": "sou-",
+          "prefix": "se sou-",
           "gloss": "Garder ou rappeler le souvenir de quelque chose ou quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -3582,7 +4231,7 @@
         },
         {
           "verb": "se souvenir",
-          "prefix": "sou-",
+          "prefix": "se sou-",
           "gloss": "Garder ou rappeler le souvenir de quelque chose ou quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -3651,7 +4300,7 @@
         },
         {
           "verb": "se souvenir",
-          "prefix": "sou-",
+          "prefix": "se sou-",
           "gloss": "Garder ou rappeler le souvenir de quelque chose ou quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -3720,7 +4369,7 @@
         },
         {
           "verb": "se souvenir",
-          "prefix": "sou-",
+          "prefix": "se sou-",
           "gloss": "Garder ou rappeler le souvenir de quelque chose ou quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -3789,7 +4438,7 @@
         },
         {
           "verb": "se souvenir",
-          "prefix": "sou-",
+          "prefix": "se sou-",
           "gloss": "Garder ou rappeler le souvenir de quelque chose ou quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -4151,6 +4800,48 @@
         }
       ]
     },
+    "descendre": {
+      "base": "descendre",
+      "members": [
+        {
+          "verb": "descendre",
+          "prefix": null,
+          "gloss": "Aller de haut en bas.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "redescendre",
+          "prefix": "re-",
+          "gloss": "Descendre de nouveau.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        }
+      ]
+    },
+    "redescendre": {
+      "base": "descendre",
+      "members": [
+        {
+          "verb": "descendre",
+          "prefix": null,
+          "gloss": "Aller de haut en bas.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "redescendre",
+          "prefix": "re-",
+          "gloss": "Descendre de nouveau.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        }
+      ]
+    },
     "lire": {
       "base": "lire",
       "members": [
@@ -4264,7 +4955,7 @@
         },
         {
           "verb": "se tenir",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Rester dans une position ou se comporter.",
           "aspect": null,
           "pair": null,
@@ -4309,7 +5000,7 @@
         },
         {
           "verb": "se tenir",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Rester dans une position ou se comporter.",
           "aspect": null,
           "pair": null,
@@ -4354,7 +5045,7 @@
         },
         {
           "verb": "se tenir",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Rester dans une position ou se comporter.",
           "aspect": null,
           "pair": null,
@@ -4399,7 +5090,7 @@
         },
         {
           "verb": "se tenir",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Rester dans une position ou se comporter.",
           "aspect": null,
           "pair": null,
@@ -4444,7 +5135,7 @@
         },
         {
           "verb": "se tenir",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Rester dans une position ou se comporter.",
           "aspect": null,
           "pair": null,
@@ -4541,6 +5232,48 @@
           "aspect": null,
           "pair": null,
           "level": "B2"
+        }
+      ]
+    },
+    "tordre": {
+      "base": "tordre",
+      "members": [
+        {
+          "verb": "tordre",
+          "prefix": null,
+          "gloss": "Tourner une chose sur elle-même.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "retordre",
+          "prefix": "re-",
+          "gloss": "Tordre de nouveau, ou tordre plusieurs fois.",
+          "aspect": null,
+          "pair": null,
+          "level": "C1"
+        }
+      ]
+    },
+    "retordre": {
+      "base": "tordre",
+      "members": [
+        {
+          "verb": "tordre",
+          "prefix": null,
+          "gloss": "Tourner une chose sur elle-même.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "retordre",
+          "prefix": "re-",
+          "gloss": "Tordre de nouveau, ou tordre plusieurs fois.",
+          "aspect": null,
+          "pair": null,
+          "level": "C1"
         }
       ]
     },
@@ -4657,7 +5390,7 @@
         },
         {
           "verb": "se battre",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Faire mal à quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -4665,7 +5398,7 @@
         },
         {
           "verb": "se débattre",
-          "prefix": "dé-",
+          "prefix": "se dé-",
           "gloss": "Se défendre en résistant.",
           "aspect": null,
           "pair": null,
@@ -4702,7 +5435,7 @@
         },
         {
           "verb": "se battre",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Faire mal à quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -4710,7 +5443,7 @@
         },
         {
           "verb": "se débattre",
-          "prefix": "dé-",
+          "prefix": "se dé-",
           "gloss": "Se défendre en résistant.",
           "aspect": null,
           "pair": null,
@@ -4747,7 +5480,7 @@
         },
         {
           "verb": "se battre",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Faire mal à quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -4755,7 +5488,7 @@
         },
         {
           "verb": "se débattre",
-          "prefix": "dé-",
+          "prefix": "se dé-",
           "gloss": "Se défendre en résistant.",
           "aspect": null,
           "pair": null,
@@ -4792,7 +5525,7 @@
         },
         {
           "verb": "se battre",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Faire mal à quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -4800,7 +5533,7 @@
         },
         {
           "verb": "se débattre",
-          "prefix": "dé-",
+          "prefix": "se dé-",
           "gloss": "Se défendre en résistant.",
           "aspect": null,
           "pair": null,
@@ -4837,7 +5570,7 @@
         },
         {
           "verb": "se battre",
-          "prefix": null,
+          "prefix": "se ",
           "gloss": "Faire mal à quelqu'un.",
           "aspect": null,
           "pair": null,
@@ -4845,7 +5578,7 @@
         },
         {
           "verb": "se débattre",
-          "prefix": "dé-",
+          "prefix": "se dé-",
           "gloss": "Se défendre en résistant.",
           "aspect": null,
           "pair": null,
@@ -4976,6 +5709,48 @@
           "aspect": null,
           "pair": null,
           "level": "B2"
+        }
+      ]
+    },
+    "rompre": {
+      "base": "rompre",
+      "members": [
+        {
+          "verb": "rompre",
+          "prefix": null,
+          "gloss": "Mettre fin à une relation ou à un engagement.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "interrompre",
+          "prefix": "inter-",
+          "gloss": "Arrêter momentanément une action.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        }
+      ]
+    },
+    "interrompre": {
+      "base": "rompre",
+      "members": [
+        {
+          "verb": "rompre",
+          "prefix": null,
+          "gloss": "Mettre fin à une relation ou à un engagement.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "interrompre",
+          "prefix": "inter-",
+          "gloss": "Arrêter momentanément une action.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
         }
       ]
     }
@@ -15799,6 +16574,48 @@
         }
       ]
     },
+    "get": {
+      "base": "get",
+      "members": [
+        {
+          "verb": "get",
+          "prefix": null,
+          "gloss": "To receive, obtain, or become.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "beget",
+          "prefix": "be-",
+          "gloss": "To cause something to happen or exist; to father a child.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "beget": {
+      "base": "get",
+      "members": [
+        {
+          "verb": "get",
+          "prefix": null,
+          "gloss": "To receive, obtain, or become.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "beget",
+          "prefix": "be-",
+          "gloss": "To cause something to happen or exist; to father a child.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
     "grow": {
       "base": "grow",
       "members": [
@@ -16115,48 +16932,6 @@
         }
       ]
     },
-    "bear": {
-      "base": "bear",
-      "members": [
-        {
-          "verb": "bear",
-          "prefix": null,
-          "gloss": "To carry, endure, or give birth to.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        },
-        {
-          "verb": "overbear",
-          "prefix": "over-",
-          "gloss": "To overpower or dominate.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2+"
-        }
-      ]
-    },
-    "overbear": {
-      "base": "bear",
-      "members": [
-        {
-          "verb": "bear",
-          "prefix": null,
-          "gloss": "To carry, endure, or give birth to.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        },
-        {
-          "verb": "overbear",
-          "prefix": "over-",
-          "gloss": "To overpower or dominate.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2+"
-        }
-      ]
-    },
     "strew": {
       "base": "strew",
       "members": [
@@ -16196,6 +16971,90 @@
           "aspect": null,
           "pair": null,
           "level": "B2"
+        }
+      ]
+    },
+    "eat": {
+      "base": "eat",
+      "members": [
+        {
+          "verb": "eat",
+          "prefix": null,
+          "gloss": "To consume food through the mouth.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "overeat",
+          "prefix": "over-",
+          "gloss": "To eat excessively.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "overeat": {
+      "base": "eat",
+      "members": [
+        {
+          "verb": "eat",
+          "prefix": null,
+          "gloss": "To consume food through the mouth.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "overeat",
+          "prefix": "over-",
+          "gloss": "To eat excessively.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "see": {
+      "base": "see",
+      "members": [
+        {
+          "verb": "see",
+          "prefix": null,
+          "gloss": "To perceive with the eyes.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "foresee",
+          "prefix": "fore-",
+          "gloss": "To predict or know something before it happens.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "foresee": {
+      "base": "see",
+      "members": [
+        {
+          "verb": "see",
+          "prefix": null,
+          "gloss": "To perceive with the eyes.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "foresee",
+          "prefix": "fore-",
+          "gloss": "To predict or know something before it happens.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
         }
       ]
     },
@@ -17105,6 +17964,303 @@
         }
       ]
     },
+    "wind": {
+      "base": "wind",
+      "members": [
+        {
+          "verb": "wind",
+          "prefix": null,
+          "gloss": "To turn or twist something around an object.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "rewind",
+          "prefix": "re-",
+          "gloss": "To wind back to beginning.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "unwind",
+          "prefix": "un-",
+          "gloss": "To relax or uncoil string.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "unwind": {
+      "base": "wind",
+      "members": [
+        {
+          "verb": "wind",
+          "prefix": null,
+          "gloss": "To turn or twist something around an object.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "rewind",
+          "prefix": "re-",
+          "gloss": "To wind back to beginning.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "unwind",
+          "prefix": "un-",
+          "gloss": "To relax or uncoil string.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "rewind": {
+      "base": "wind",
+      "members": [
+        {
+          "verb": "wind",
+          "prefix": null,
+          "gloss": "To turn or twist something around an object.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "rewind",
+          "prefix": "re-",
+          "gloss": "To wind back to beginning.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "unwind",
+          "prefix": "un-",
+          "gloss": "To relax or uncoil string.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "hold": {
+      "base": "hold",
+      "members": [
+        {
+          "verb": "hold",
+          "prefix": null,
+          "gloss": "To grasp or support with hands.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "withhold",
+          "prefix": "with-",
+          "gloss": "To refuse to give or hold back.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "withhold": {
+      "base": "hold",
+      "members": [
+        {
+          "verb": "hold",
+          "prefix": null,
+          "gloss": "To grasp or support with hands.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "withhold",
+          "prefix": "with-",
+          "gloss": "To refuse to give or hold back.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "bind": {
+      "base": "bind",
+      "members": [
+        {
+          "verb": "bind",
+          "prefix": null,
+          "gloss": "To tie or fasten tightly.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "rebind",
+          "prefix": "re-",
+          "gloss": "To bind something again, especially a book.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "rebind": {
+      "base": "bind",
+      "members": [
+        {
+          "verb": "bind",
+          "prefix": null,
+          "gloss": "To tie or fasten tightly.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "rebind",
+          "prefix": "re-",
+          "gloss": "To bind something again, especially a book.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "hang": {
+      "base": "hang",
+      "members": [
+        {
+          "verb": "hang",
+          "prefix": null,
+          "gloss": "To suspend from above.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overhang",
+          "prefix": "over-",
+          "gloss": "To project or hang over.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "overhang": {
+      "base": "hang",
+      "members": [
+        {
+          "verb": "hang",
+          "prefix": null,
+          "gloss": "To suspend from above.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overhang",
+          "prefix": "over-",
+          "gloss": "To project or hang over.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "lead": {
+      "base": "lead",
+      "members": [
+        {
+          "verb": "lead",
+          "prefix": null,
+          "gloss": "To guide or conduct along a way.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "mislead",
+          "prefix": "mis-",
+          "gloss": "To lead astray or deceive.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "mislead": {
+      "base": "lead",
+      "members": [
+        {
+          "verb": "lead",
+          "prefix": null,
+          "gloss": "To guide or conduct along a way.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "mislead",
+          "prefix": "mis-",
+          "gloss": "To lead astray or deceive.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "shoot": {
+      "base": "shoot",
+      "members": [
+        {
+          "verb": "shoot",
+          "prefix": null,
+          "gloss": "To fire a weapon or film a scene.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overshoot",
+          "prefix": "over-",
+          "gloss": "To shoot or pass beyond target.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "overshoot": {
+      "base": "shoot",
+      "members": [
+        {
+          "verb": "shoot",
+          "prefix": null,
+          "gloss": "To fire a weapon or film a scene.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overshoot",
+          "prefix": "over-",
+          "gloss": "To shoot or pass beyond target.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
     "do": {
       "base": "do",
       "members": [
@@ -17330,45 +18486,45 @@
         }
       ]
     },
-    "eat": {
-      "base": "eat",
+    "bear": {
+      "base": "bear",
       "members": [
         {
-          "verb": "eat",
+          "verb": "bear",
           "prefix": null,
-          "gloss": "To consume food through the mouth.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "overeat",
-          "prefix": "over-",
-          "gloss": "To eat excessively.",
+          "gloss": "To carry, endure, or give birth to.",
           "aspect": null,
           "pair": null,
           "level": "B1"
+        },
+        {
+          "verb": "overbear",
+          "prefix": "over-",
+          "gloss": "To overpower or dominate.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2+"
         }
       ]
     },
-    "overeat": {
-      "base": "eat",
+    "overbear": {
+      "base": "bear",
       "members": [
         {
-          "verb": "eat",
+          "verb": "bear",
           "prefix": null,
-          "gloss": "To consume food through the mouth.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "overeat",
-          "prefix": "over-",
-          "gloss": "To eat excessively.",
+          "gloss": "To carry, endure, or give birth to.",
           "aspect": null,
           "pair": null,
           "level": "B1"
+        },
+        {
+          "verb": "overbear",
+          "prefix": "over-",
+          "gloss": "To overpower or dominate.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2+"
         }
       ]
     },
@@ -17459,48 +18615,6 @@
         }
       ]
     },
-    "hold": {
-      "base": "hold",
-      "members": [
-        {
-          "verb": "hold",
-          "prefix": null,
-          "gloss": "To grasp or support with hands.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "withhold",
-          "prefix": "with-",
-          "gloss": "To refuse to give or hold back.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        }
-      ]
-    },
-    "withhold": {
-      "base": "hold",
-      "members": [
-        {
-          "verb": "hold",
-          "prefix": null,
-          "gloss": "To grasp or support with hands.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "withhold",
-          "prefix": "with-",
-          "gloss": "To refuse to give or hold back.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        }
-      ]
-    },
     "run": {
       "base": "run",
       "members": [
@@ -17582,174 +18696,6 @@
           "verb": "overrun",
           "prefix": "over-",
           "gloss": "To swarm over or exceed limit.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "bind": {
-      "base": "bind",
-      "members": [
-        {
-          "verb": "bind",
-          "prefix": null,
-          "gloss": "To tie or fasten tightly.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "rebind",
-          "prefix": "re-",
-          "gloss": "To bind again or bounce back.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "rebind": {
-      "base": "bind",
-      "members": [
-        {
-          "verb": "bind",
-          "prefix": null,
-          "gloss": "To tie or fasten tightly.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "rebind",
-          "prefix": "re-",
-          "gloss": "To bind again or bounce back.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "hang": {
-      "base": "hang",
-      "members": [
-        {
-          "verb": "hang",
-          "prefix": null,
-          "gloss": "To suspend from above.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "overhang",
-          "prefix": "over-",
-          "gloss": "To project or hang over.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "overhang": {
-      "base": "hang",
-      "members": [
-        {
-          "verb": "hang",
-          "prefix": null,
-          "gloss": "To suspend from above.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "overhang",
-          "prefix": "over-",
-          "gloss": "To project or hang over.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "lead": {
-      "base": "lead",
-      "members": [
-        {
-          "verb": "lead",
-          "prefix": null,
-          "gloss": "To guide or conduct along a way.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "mislead",
-          "prefix": "mis-",
-          "gloss": "To lead astray or deceive.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "mislead": {
-      "base": "lead",
-      "members": [
-        {
-          "verb": "lead",
-          "prefix": null,
-          "gloss": "To guide or conduct along a way.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "mislead",
-          "prefix": "mis-",
-          "gloss": "To lead astray or deceive.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "shoot": {
-      "base": "shoot",
-      "members": [
-        {
-          "verb": "shoot",
-          "prefix": null,
-          "gloss": "To fire a weapon or film a scene.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "overshoot",
-          "prefix": "over-",
-          "gloss": "To shoot or pass beyond target.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "overshoot": {
-      "base": "shoot",
-      "members": [
-        {
-          "verb": "shoot",
-          "prefix": null,
-          "gloss": "To fire a weapon or film a scene.",
-          "aspect": null,
-          "pair": null,
-          "level": "A2"
-        },
-        {
-          "verb": "overshoot",
-          "prefix": "over-",
-          "gloss": "To shoot or pass beyond target.",
           "aspect": null,
           "pair": null,
           "level": "B2"

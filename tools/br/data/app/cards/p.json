@@ -434,11 +434,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "masculine",
-        "plural": "pennoù",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "pennoù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=penn"
+        }
+      ]
     },
     {
       "id": "br:perfezh-1:adjective",
@@ -479,11 +484,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "masculine",
-        "plural": "pesked",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "pesked"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=pesk"
+        }
+      ]
     },
     {
       "id": "br:pevar:number",
@@ -767,26 +777,8 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": {
-        "conjugation": true,
-        "group": "Standard",
-        "present": [
-          "plijout",
-          "plijout",
-          "plijout",
-          "plijout",
-          "plijout",
-          "plijout"
-        ],
-        "note": "Verb form for like"
-      },
-      "tools": [
-        {
-          "label": "Digeriñ an displegadur",
-          "practiceLabel": "Pleustriñ an displegadur",
-          "href": "conjugeur/?verb=plijout"
-        }
-      ]
+      "grammar": null,
+      "tools": []
     },
     {
       "id": "br:poazhan-1:verb",

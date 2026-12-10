@@ -99,7 +99,9 @@ function familyOf(entries, lang) {
     const payload = members
       .map(verb => {
         const nv = norm.get(verb);
-        const prefix = verb === base || !nv.endsWith(nb) ? null : nv.slice(0, -nb.length);
+        const rawPrefix = verb === base || !nv.endsWith(nb) ? '' : nv.slice(0, -nb.length);
+        const reflexive = /^se\s+/i.test(verb) ? 'se ' : /^s['’]/i.test(verb) ? "s'" : '';
+        const prefix = rawPrefix ? `${reflexive}${rawPrefix}-` : (reflexive || null);
         const entry = entries[verb] || {};
         const group = String(entry.group || '');
         const rawAspect = String(entry.aspect || group);
@@ -108,7 +110,7 @@ function familyOf(entries, lang) {
           : (/НСВ|несоверш|imperfective|impf/i.test(rawAspect) ? 'imperfective' : null);
         return {
           verb,
-          prefix: prefix ? `${prefix}-` : null,
+          prefix: prefix || null,
           gloss: String(entry.definition || entry.en_lemma || '').trim(),
           aspect,
           pair: entry.pair || null,

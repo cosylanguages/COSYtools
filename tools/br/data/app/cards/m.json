@@ -68,11 +68,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "feminine",
-        "plural": "mammoù",
-        "countability": "countable"
+        "gender": "Benel",
+        "plural": "mammoù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=mamm"
+        }
+      ]
     },
     {
       "id": "br:mankout-1:verb",
@@ -158,11 +163,16 @@
       "sub_theme": "common_things",
       "grammar": {
         "article": "ar",
-        "gender": "feminine",
-        "plural": "maouezoù",
-        "countability": "countable"
+        "gender": "Benel",
+        "plural": "maouezed"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=maouez"
+        }
+      ]
     },
     {
       "id": "br:marc-h-1:noun",
@@ -183,11 +193,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "masculine",
-        "plural": "mirc'hed",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "merc'h"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=marc'h"
+        }
+      ]
     },
     {
       "id": "br:marc-had-mat-1:adjective",
@@ -448,11 +463,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "feminine",
-        "plural": "merennoù",
-        "countability": "countable"
+        "gender": "Benel",
+        "plural": "merennoù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=merenn"
+        }
+      ]
     },
     {
       "id": "br:mervel-1:verb",
@@ -473,8 +493,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù amreizh",
+        "present": [
+          "marvan",
+          "marvez",
+          "marv",
+          "marvomp",
+          "marvit",
+          "marvont"
+        ],
+        "note": "Paouez da vevañ."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=mervel"
+        }
+      ]
     },
     {
       "id": "br:met-1:conjunction",
@@ -604,11 +642,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "masculine",
-        "plural": "mignoned",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "mignoned"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=mignon"
+        }
+      ]
     },
     {
       "id": "br:mignonel-1:adjective",
@@ -669,11 +712,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "masculine",
-        "plural": "mintinioù",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "mintinioù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=mintin"
+        }
+      ]
     },
     {
       "id": "br:mirout-1:verb",
@@ -772,11 +820,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "masculine",
-        "plural": "moroù",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "morioù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=mor"
+        }
+      ]
     },
     {
       "id": "br:mousc-hoarzhin-1:verb",

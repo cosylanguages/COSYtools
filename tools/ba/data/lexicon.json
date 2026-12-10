@@ -2,6 +2,303 @@
   "language": "ba",
   "units": [
     {
+      "lemma": "аҡса",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Түләү өсөн ҡулланылған металл һәм ҡағыҙ тәңкәләр.",
+        "cases": {
+          "nom_sing": "аҡса",
+          "nom_plur": "аҡсалар",
+          "gen_sing": "аҡсаның",
+          "gen_plur": "аҡсаларҙың",
+          "dat_sing": "аҡсаға",
+          "dat_plur": "аҡсаларға",
+          "acc_sing": "аҡсаны",
+          "acc_plur": "аҡсаларҙы",
+          "abl_sing": "аҡсанан",
+          "abl_plur": "аҡсаларҙан",
+          "loc_sing": "аҡсала",
+          "loc_plur": "аҡсаларҙа"
+        },
+        "examples": [
+          "Аҙыҡ һатып алыр өсөн аҡса кәрәк."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "алма",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Түңәрәк емеш, ҡыҙыл йәки йәшел.",
+        "cases": {
+          "nom_sing": "алма",
+          "nom_plur": "алмалар",
+          "gen_sing": "алманың",
+          "gen_plur": "алмаларҙың",
+          "dat_sing": "алмаға",
+          "dat_plur": "алмаларға",
+          "acc_sing": "алманы",
+          "acc_plur": "алмаларҙы",
+          "abl_sing": "алманан",
+          "abl_plur": "алмаларҙан",
+          "loc_sing": "алмала",
+          "loc_plur": "алмаларҙа"
+        },
+        "examples": [
+          "Алма ҡыҙыл."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ат",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Көслө, тиҙ саба торған хайуан.",
+        "cases": {
+          "nom_sing": "ат",
+          "nom_plur": "аттар",
+          "gen_sing": "аттың",
+          "gen_plur": "аттарҙың",
+          "dat_sing": "атҡа",
+          "dat_plur": "аттарға",
+          "acc_sing": "атты",
+          "acc_plur": "аттарҙы",
+          "abl_sing": "аттан",
+          "abl_plur": "аттарҙан",
+          "loc_sing": "атта",
+          "loc_plur": "аттарҙа"
+        },
+        "examples": [
+          "Ат яланда саба."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "атай",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Балалы ир-ат; ғаилә башлығы.",
+        "cases": {
+          "nom_sing": "атай",
+          "nom_plur": "атайҙар",
+          "gen_sing": "атайҙың",
+          "gen_plur": "атайҙарҙың",
+          "dat_sing": "атайға",
+          "dat_plur": "атайҙарға",
+          "acc_sing": "атайҙы",
+          "acc_plur": "атайҙарҙы",
+          "abl_sing": "атайҙан",
+          "abl_plur": "атайҙарҙан",
+          "loc_sing": "атайҙа",
+          "loc_plur": "атайҙарҙа"
+        },
+        "examples": [
+          "Атай иртән гәзит уҡый."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ауыл",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A2",
+        "definition": "Ҡаланан ҙур булмаған тораҡ пункты.",
+        "cases": {
+          "nom_sing": "ауыл",
+          "nom_plur": "ауылдар",
+          "gen_sing": "ауылдың",
+          "gen_plur": "ауылдарҙың",
+          "dat_sing": "ауылға",
+          "dat_plur": "ауылдарға",
+          "acc_sing": "ауылды",
+          "acc_plur": "ауылдарҙы",
+          "abl_sing": "ауылдан",
+          "abl_plur": "ауылдарҙан",
+          "loc_sing": "ауылда",
+          "loc_plur": "ауылдарҙа"
+        },
+        "examples": [
+          "Минең өләсәйем ауылда йәшәй."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "әсәй",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Балаларға ғүмер биргән ҡатын-ҡыҙ.",
+        "cases": {
+          "nom_sing": "әсәй",
+          "nom_plur": "әсәйҙәр",
+          "gen_sing": "әсәйҙең",
+          "gen_plur": "әсәйҙәрҙең",
+          "dat_sing": "әсәйгә",
+          "dat_plur": "әсәйҙәргә",
+          "acc_sing": "әсәйҙе",
+          "acc_plur": "әсәйҙәрҙе",
+          "abl_sing": "әсәйҙән",
+          "abl_plur": "әсәйҙәрҙән",
+          "loc_sing": "әсәйҙә",
+          "loc_plur": "әсәйҙәрҙә"
+        },
+        "examples": [
+          "Минең әсәйем тәмле аш бешерә."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "бала",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Йәш кеше.",
+        "cases": {
+          "nom_sing": "бала",
+          "nom_plur": "балалар",
+          "gen_sing": "баланың",
+          "gen_plur": "балаларҙың",
+          "dat_sing": "балаға",
+          "dat_plur": "балаларға",
+          "acc_sing": "баланы",
+          "acc_plur": "балаларҙы",
+          "abl_sing": "баланан",
+          "abl_plur": "балаларҙан",
+          "loc_sing": "балала",
+          "loc_plur": "балаларҙа"
+        },
+        "examples": [
+          "Бала ишек алдында уйнай."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "балыҡ",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Һыуҙа йәшәй торған хайуан.",
+        "cases": {
+          "nom_sing": "балыҡ",
+          "nom_plur": "балыҡтар",
+          "gen_sing": "балыҡтың",
+          "gen_plur": "балыҡтарҙың",
+          "dat_sing": "балыҡҡа",
+          "dat_plur": "балыҡтарға",
+          "acc_sing": "балыҡты",
+          "acc_plur": "балыҡтарҙы",
+          "abl_sing": "балыҡтан",
+          "abl_plur": "балыҡтарҙан",
+          "loc_sing": "балыҡта",
+          "loc_plur": "балыҡтарҙа"
+        },
+        "examples": [
+          "Балыҡ һыу аҫтында йөҙә."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "баш",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Кешенең йәки хайуандың өҫкө өлөшө.",
+        "cases": {
+          "nom_sing": "баш",
+          "nom_plur": "баштар",
+          "gen_sing": "баштың",
+          "gen_plur": "баштарҙың",
+          "dat_sing": "башҡа",
+          "dat_plur": "баштарға",
+          "acc_sing": "башты",
+          "acc_plur": "баштарҙы",
+          "abl_sing": "баштан",
+          "abl_plur": "баштарҙан",
+          "loc_sing": "башта",
+          "loc_plur": "баштарҙа"
+        },
+        "examples": [
+          "Башым ауырта."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "бесәй",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Кескәй өй хайуаны.",
+        "cases": {
+          "nom_sing": "бесәй",
+          "nom_plur": "бесәйҙәр",
+          "gen_sing": "бесәйҙең",
+          "gen_plur": "бесәйҙәрҙең",
+          "dat_sing": "бесәйгә",
+          "dat_plur": "бесәйҙәргә",
+          "acc_sing": "бесәйҙе",
+          "acc_plur": "бесәйҙәрҙе",
+          "abl_sing": "бесәйҙән",
+          "abl_plur": "бесәйҙәрҙән",
+          "loc_sing": "бесәйҙә",
+          "loc_plur": "бесәйҙәрҙә"
+        },
+        "examples": [
+          "Бесәй урындыҡта йоҡлай."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ваҡыт",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A2",
+        "definition": "Барлыҡтың дауамлылығын белдергән төшөнсә.",
+        "cases": {
+          "nom_sing": "ваҡыт",
+          "nom_plur": "ваҡыттар",
+          "gen_sing": "ваҡыттың",
+          "gen_plur": "ваҡыттарҙың",
+          "dat_sing": "ваҡытҡа",
+          "dat_plur": "ваҡыттарға",
+          "acc_sing": "ваҡытты",
+          "acc_plur": "ваҡыттарҙы",
+          "abl_sing": "ваҡыттан",
+          "abl_plur": "ваҡыттарҙан",
+          "loc_sing": "ваҡытта",
+          "loc_plur": "ваҡыттарҙа"
+        },
+        "examples": [
+          "Ваҡыт тиҙ үтә."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
       "lemma": "ғаилә",
       "kind": "nouns",
       "source": "tools/ba/cases/data/nouns.json",
@@ -28,6 +325,87 @@
       }
     },
     {
+      "lemma": "диңгеҙ",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Ҙур һыу ятҡылығы.",
+        "cases": {
+          "nom_sing": "диңгеҙ",
+          "nom_plur": "диңгеҙҙәр",
+          "gen_sing": "диңгеҙҙең",
+          "gen_plur": "диңгеҙҙәрҙең",
+          "dat_sing": "диңгеҙгә",
+          "dat_plur": "диңгеҙҙәргә",
+          "acc_sing": "диңгеҙҙе",
+          "acc_plur": "диңгеҙҙәрҙе",
+          "abl_sing": "диңгеҙҙән",
+          "abl_plur": "диңгеҙҙәрҙән",
+          "loc_sing": "диңгеҙҙә",
+          "loc_plur": "диңгеҙҙәрҙә"
+        },
+        "examples": [
+          "Диңгеҙгә сәйәхәт итеү."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "дуҫ",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Һеҙ яратҡан кеше.",
+        "cases": {
+          "nom_sing": "дуҫ",
+          "nom_plur": "дуҫтар",
+          "gen_sing": "дуҫтың",
+          "gen_plur": "дуҫтарҙың",
+          "dat_sing": "дуҫҡа",
+          "dat_plur": "дуҫтарға",
+          "acc_sing": "дуҫты",
+          "acc_plur": "дуҫтарҙы",
+          "abl_sing": "дуҫтан",
+          "abl_plur": "дуҫтарҙан",
+          "loc_sing": "дуҫта",
+          "loc_plur": "дуҫтарҙа"
+        },
+        "examples": [
+          "Ул минең иң яҡшы дуҫым."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "йәй",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "йылдың иң йылы миҙгеле",
+        "cases": {
+          "nom_sing": "йәй",
+          "nom_plur": "йәйҙәр",
+          "gen_sing": "йәйҙең",
+          "gen_plur": "йәйҙәрҙең",
+          "dat_sing": "йәйгә",
+          "dat_plur": "йәйҙәргә",
+          "acc_sing": "йәйҙе",
+          "acc_plur": "йәйҙәрҙе",
+          "abl_sing": "йәйҙән",
+          "abl_plur": "йәйҙәрҙән",
+          "loc_sing": "йәйҙә",
+          "loc_plur": "йәйҙәрҙә"
+        },
+        "examples": [
+          "Йәй көнө балалар йылғала йөҙә."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
       "lemma": "йорт",
       "kind": "nouns",
       "source": "tools/ba/cases/data/nouns.json",
@@ -50,8 +428,88 @@
         },
         "examples": [
           "Был беҙҙең йорт."
+        ]
+      }
+    },
+    {
+      "lemma": "йыл",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Ун ике айҙан торған ваҡыт берәмеге.",
+        "cases": {
+          "nom_sing": "йыл",
+          "nom_plur": "йылдар",
+          "gen_sing": "йылдың",
+          "gen_plur": "йылдарҙың",
+          "dat_sing": "йылға",
+          "dat_plur": "йылдарға",
+          "acc_sing": "йылды",
+          "acc_plur": "йылдарҙы",
+          "abl_sing": "йылдан",
+          "abl_plur": "йылдарҙан",
+          "loc_sing": "йылда",
+          "loc_plur": "йылдарҙа"
+        },
+        "examples": [
+          "Был йыл йылы булды."
         ],
-        "needs_review": true
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "йыр",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A2",
+        "definition": "Көй менән әйтелгән һүҙҙәр.",
+        "cases": {
+          "nom_sing": "йыр",
+          "nom_plur": "йырҙар",
+          "gen_sing": "йырҙың",
+          "gen_plur": "йырҙарҙың",
+          "dat_sing": "йырға",
+          "dat_plur": "йырҙарға",
+          "acc_sing": "йырҙы",
+          "acc_plur": "йырҙарҙы",
+          "abl_sing": "йырҙан",
+          "abl_plur": "йырҙарҙан",
+          "loc_sing": "йырҙа",
+          "loc_plur": "йырҙарҙа"
+        },
+        "examples": [
+          "Халыҡ йыры яңғыраны."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "кейем",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A2",
+        "definition": "Кешенең тәнен ҡаплап торған әйберҙәр.",
+        "cases": {
+          "nom_sing": "кейем",
+          "nom_plur": "кейемдәр",
+          "gen_sing": "кейемдең",
+          "gen_plur": "кейемдәрҙең",
+          "dat_sing": "кейемгә",
+          "dat_plur": "кейемдәргә",
+          "acc_sing": "кейемде",
+          "acc_plur": "кейемдәрҙе",
+          "abl_sing": "кейемдән",
+          "abl_plur": "кейемдәрҙән",
+          "loc_sing": "кейемдә",
+          "loc_plur": "кейемдәрҙә"
+        },
+        "examples": [
+          "Был кейем миңә оҡшай."
+        ],
+        "source": "Kaikki/Wiktionary"
       }
     },
     {
@@ -81,6 +539,465 @@
       }
     },
     {
+      "lemma": "китапхана",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A2",
+        "definition": "Китаптар һаҡлана торған урын.",
+        "cases": {
+          "nom_sing": "китапхана",
+          "nom_plur": "китапханалар",
+          "gen_sing": "китапхананың",
+          "gen_plur": "китапханаларҙың",
+          "dat_sing": "китапханаға",
+          "dat_plur": "китапханаларға",
+          "acc_sing": "китапхананы",
+          "acc_plur": "китапханаларҙы",
+          "abl_sing": "китапхананан",
+          "abl_plur": "китапханаларҙан",
+          "loc_sing": "китапханала",
+          "loc_plur": "китапханаларҙа"
+        },
+        "examples": [
+          "Китапхананан китап алдым."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "көҙ",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "йәй менән ҡыш араһындағы йыл миҙгеле",
+        "cases": {
+          "nom_sing": "көҙ",
+          "nom_plur": "көҙҙәр",
+          "gen_sing": "көҙҙөң",
+          "gen_plur": "көҙҙәрҙең",
+          "dat_sing": "көҙгә",
+          "dat_plur": "көҙҙәргә",
+          "acc_sing": "көҙҙө",
+          "acc_plur": "көҙҙәрҙе",
+          "abl_sing": "көҙҙән",
+          "abl_plur": "көҙҙәрҙән",
+          "loc_sing": "көҙҙә",
+          "loc_plur": "көҙҙәрҙә"
+        },
+        "examples": [
+          "Көҙ көнө ямғыр йыш яуа."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "көн",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "24 сәғәтлек ваҡыт.",
+        "cases": {
+          "nom_sing": "көн",
+          "nom_plur": "көндәр",
+          "gen_sing": "көндөң",
+          "gen_plur": "көндәрҙең",
+          "dat_sing": "көнгә",
+          "dat_plur": "көндәргә",
+          "acc_sing": "көндө",
+          "acc_plur": "көндәрҙе",
+          "abl_sing": "көндән",
+          "abl_plur": "көндәрҙән",
+          "loc_sing": "көндә",
+          "loc_plur": "көндәрҙә"
+        },
+        "examples": [
+          "Бөгөн матур һәм йылы көн."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "күҙ",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Кәүҙәнең күреү өсөн өлөшө.",
+        "cases": {
+          "nom_sing": "күҙ",
+          "nom_plur": "күҙҙәр",
+          "gen_sing": "күҙҙең",
+          "gen_plur": "күҙҙәрҙең",
+          "dat_sing": "күҙгә",
+          "dat_plur": "күҙҙәргә",
+          "acc_sing": "күҙҙе",
+          "acc_plur": "күҙҙәрҙе",
+          "abl_sing": "күҙҙән",
+          "abl_plur": "күҙҙәрҙән",
+          "loc_sing": "күҙҙә",
+          "loc_plur": "күҙҙәрҙә"
+        },
+        "examples": [
+          "Уның күҙҙәре йәшел."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ҡош",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Ҡанатлы, һауала оса торған хайуан.",
+        "cases": {
+          "nom_sing": "ҡош",
+          "nom_plur": "ҡоштар",
+          "gen_sing": "ҡоштоң",
+          "gen_plur": "ҡоштарҙың",
+          "dat_sing": "ҡошҡа",
+          "dat_plur": "ҡоштарға",
+          "acc_sing": "ҡошто",
+          "acc_plur": "ҡоштарҙы",
+          "abl_sing": "ҡоштан",
+          "abl_plur": "ҡоштарҙан",
+          "loc_sing": "ҡошта",
+          "loc_plur": "ҡоштарҙа"
+        },
+        "examples": [
+          "Ҡош ағаста йырлай."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ҡул",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Ҡулдың бармаҡтары булған өлөшө.",
+        "cases": {
+          "nom_sing": "ҡул",
+          "nom_plur": "ҡулдар",
+          "gen_sing": "ҡулдың",
+          "gen_plur": "ҡулдарҙың",
+          "dat_sing": "ҡулға",
+          "dat_plur": "ҡулдарға",
+          "acc_sing": "ҡулды",
+          "acc_plur": "ҡулдарҙы",
+          "abl_sing": "ҡулдан",
+          "abl_plur": "ҡулдарҙан",
+          "loc_sing": "ҡулда",
+          "loc_plur": "ҡулдарҙа"
+        },
+        "examples": [
+          "Ҡулдарыңды йыу."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "ҡыш",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "йылдың иң һыуыҡ миҙгеле",
+        "cases": {
+          "nom_sing": "ҡыш",
+          "nom_plur": "ҡыштар",
+          "gen_sing": "ҡыштың",
+          "gen_plur": "ҡыштарҙың",
+          "dat_sing": "ҡышҡа",
+          "dat_plur": "ҡыштарға",
+          "acc_sing": "ҡышты",
+          "acc_plur": "ҡыштарҙы",
+          "abl_sing": "ҡыштан",
+          "abl_plur": "ҡыштарҙан",
+          "loc_sing": "ҡышта",
+          "loc_plur": "ҡыштарҙа"
+        },
+        "examples": [
+          "Ҡыш көнө ап-аҡ ҡар яуа."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "машина",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Юлда йөрөү өсөн дүрт тәгәрмәсле транспорт сараһы.",
+        "cases": {
+          "nom_sing": "машина",
+          "nom_plur": "машиналар",
+          "gen_sing": "машинаның",
+          "gen_plur": "машиналарҙың",
+          "dat_sing": "машинаға",
+          "dat_plur": "машиналарға",
+          "acc_sing": "машинаны",
+          "acc_plur": "машиналарҙы",
+          "abl_sing": "машинанан",
+          "abl_plur": "машиналарҙан",
+          "loc_sing": "машинала",
+          "loc_plur": "машиналарҙа"
+        },
+        "examples": [
+          "Мин ҡыҙыл машина йөрөтәм."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "мәктәп",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Балалар уҡыған урын.",
+        "cases": {
+          "nom_sing": "мәктәп",
+          "nom_plur": "мәктәптәр",
+          "gen_sing": "мәктәптең",
+          "gen_plur": "мәктәптәрҙең",
+          "dat_sing": "мәктәпкә",
+          "dat_plur": "мәктәптәргә",
+          "acc_sing": "мәктәпте",
+          "acc_plur": "мәктәптәрҙе",
+          "abl_sing": "мәктәптән",
+          "abl_plur": "мәктәптәрҙән",
+          "loc_sing": "мәктәптә",
+          "loc_plur": "мәктәптәрҙә"
+        },
+        "examples": [
+          "Мәктәп һигеҙҙә асыла."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "поезд",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Рельстарҙағы машина.",
+        "cases": {
+          "nom_sing": "поезд",
+          "nom_plur": "поезддар",
+          "gen_sing": "поезддың",
+          "gen_plur": "поезддарҙың",
+          "dat_sing": "поездға",
+          "dat_plur": "поезддарға",
+          "acc_sing": "поездды",
+          "acc_plur": "поезддарҙы",
+          "abl_sing": "поезддан",
+          "abl_plur": "поезддарҙан",
+          "loc_sing": "поездда",
+          "loc_plur": "поезддарҙа"
+        },
+        "examples": [
+          "Поезд вокзалға килеп етте."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "тау",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Ерҙең бейек ҡалҡыуы.",
+        "cases": {
+          "nom_sing": "тау",
+          "nom_plur": "тауҙар",
+          "gen_sing": "тауҙың",
+          "gen_plur": "тауҙарҙың",
+          "dat_sing": "тауға",
+          "dat_plur": "тауҙарға",
+          "acc_sing": "тауҙы",
+          "acc_plur": "тауҙарҙы",
+          "abl_sing": "тауҙан",
+          "abl_plur": "тауҙарҙан",
+          "loc_sing": "тауҙа",
+          "loc_plur": "тауҙарҙа"
+        },
+        "examples": [
+          "Тау башында ҡар ята."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "тел",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Ауыҙҙағы тәм тойоу һәм һөйләү органы.",
+        "cases": {
+          "nom_sing": "тел",
+          "nom_plur": "телдәр",
+          "gen_sing": "телдең",
+          "gen_plur": "телдәрҙең",
+          "dat_sing": "телгә",
+          "dat_plur": "телдәргә",
+          "acc_sing": "телде",
+          "acc_plur": "телдәрҙе",
+          "abl_sing": "телдән",
+          "abl_plur": "телдәрҙән",
+          "loc_sing": "телдә",
+          "loc_plur": "телдәрҙә"
+        },
+        "examples": [
+          "Ул телен күрһәтте."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "төн",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Ҡараңғылыҡ ваҡыты.",
+        "cases": {
+          "nom_sing": "төн",
+          "nom_plur": "төндәр",
+          "gen_sing": "төндөң",
+          "gen_plur": "төндәрҙең",
+          "dat_sing": "төнгә",
+          "dat_plur": "төндәргә",
+          "acc_sing": "төндө",
+          "acc_plur": "төндәрҙе",
+          "abl_sing": "төндән",
+          "abl_plur": "төндәрҙән",
+          "loc_sing": "төндә",
+          "loc_plur": "төндәрҙә"
+        },
+        "examples": [
+          "Төн бик тыныс үтте."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "урам",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A2",
+        "definition": "Йорттар араһындағы юл.",
+        "cases": {
+          "nom_sing": "урам",
+          "nom_plur": "урамдар",
+          "gen_sing": "урамдың",
+          "gen_plur": "урамдарҙың",
+          "dat_sing": "урамға",
+          "dat_plur": "урамдарға",
+          "acc_sing": "урамды",
+          "acc_plur": "урамдарҙы",
+          "abl_sing": "урамдан",
+          "abl_plur": "урамдарҙан",
+          "loc_sing": "урамда",
+          "loc_plur": "урамдарҙа"
+        },
+        "examples": [
+          "Урам буйлап барҙым."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "урман",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Күп ағас үҫкән урын.",
+        "cases": {
+          "nom_sing": "урман",
+          "nom_plur": "урмандар",
+          "gen_sing": "урмандың",
+          "gen_plur": "урмандарҙың",
+          "dat_sing": "урманға",
+          "dat_plur": "урмандарға",
+          "acc_sing": "урманды",
+          "acc_plur": "урмандарҙы",
+          "abl_sing": "урмандан",
+          "abl_plur": "урмандарҙан",
+          "loc_sing": "урманда",
+          "loc_plur": "урмандарҙа"
+        },
+        "examples": [
+          "Урманда йәнлектәр йәшәй."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "хат",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Кешегә ебәрелә торған яҙма.",
+        "cases": {
+          "nom_sing": "хат",
+          "nom_plur": "хаттар",
+          "gen_sing": "хаттың",
+          "gen_plur": "хаттарҙың",
+          "dat_sing": "хатҡа",
+          "dat_plur": "хаттарға",
+          "acc_sing": "хатты",
+          "acc_plur": "хаттарҙы",
+          "abl_sing": "хаттан",
+          "abl_plur": "хаттарҙан",
+          "loc_sing": "хатта",
+          "loc_plur": "хаттарҙа"
+        },
+        "examples": [
+          "Мин дуҫыма хат яҙҙым."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
+      "lemma": "һүҙ",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Телмәрҙең мәғәнәле берәмеге.",
+        "cases": {
+          "nom_sing": "һүҙ",
+          "nom_plur": "һүҙҙәр",
+          "gen_sing": "һүҙҙең",
+          "gen_plur": "һүҙҙәрҙең",
+          "dat_sing": "һүҙгә",
+          "dat_plur": "һүҙҙәргә",
+          "acc_sing": "һүҙҙе",
+          "acc_plur": "һүҙҙәрҙе",
+          "abl_sing": "һүҙҙән",
+          "abl_plur": "һүҙҙәрҙән",
+          "loc_sing": "һүҙҙә",
+          "loc_plur": "һүҙҙәрҙә"
+        },
+        "examples": [
+          "Был һүҙ миңә таныш."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
       "lemma": "һыу",
       "kind": "nouns",
       "source": "tools/ba/cases/data/nouns.json",
@@ -107,6 +1024,33 @@
       }
     },
     {
+      "lemma": "эт",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "Кешенең иң яҡшы дуҫы.",
+        "cases": {
+          "nom_sing": "эт",
+          "nom_plur": "эттәр",
+          "gen_sing": "эттең",
+          "gen_plur": "эттәрҙең",
+          "dat_sing": "эткә",
+          "dat_plur": "эттәргә",
+          "acc_sing": "этте",
+          "acc_plur": "эттәрҙе",
+          "abl_sing": "эттән",
+          "abl_plur": "эттәрҙән",
+          "loc_sing": "эттә",
+          "loc_plur": "эттәрҙә"
+        },
+        "examples": [
+          "Эт баҡсала йүгерә."
+        ],
+        "source": "Kaikki/Wiktionary"
+      }
+    },
+    {
       "lemma": "эш",
       "kind": "nouns",
       "source": "tools/ba/cases/data/nouns.json",
@@ -129,8 +1073,34 @@
         },
         "examples": [
           "Был уңышлы эш."
+        ]
+      }
+    },
+    {
+      "lemma": "яҙ",
+      "kind": "nouns",
+      "source": "tools/ba/cases/data/nouns.json",
+      "data": {
+        "level": "A1",
+        "definition": "ҡыш менән йәй араһындағы йыл миҙгеле",
+        "cases": {
+          "nom_sing": "яҙ",
+          "nom_plur": "яҙҙар",
+          "gen_sing": "яҙҙың",
+          "gen_plur": "яҙҙарҙың",
+          "dat_sing": "яҙға",
+          "dat_plur": "яҙҙарға",
+          "acc_sing": "яҙҙы",
+          "acc_plur": "яҙҙарҙы",
+          "abl_sing": "яҙҙан",
+          "abl_plur": "яҙҙарҙан",
+          "loc_sing": "яҙҙа",
+          "loc_plur": "яҙҙарҙа"
+        },
+        "examples": [
+          "Яҙ көнө тәбиғәт уяна."
         ],
-        "needs_review": true
+        "source": "Kaikki/Wiktionary"
       }
     },
     {
@@ -155,32 +1125,8 @@
         },
         "examples": [
           "Мин хат алам."
-        ]
-      }
-    },
-    {
-      "lemma": "алыу (get)",
-      "kind": "verbs",
-      "source": "tools/ba/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "get",
-        "infinitive": "алырға",
-        "group": "I төркөм",
-        "level": "A1",
-        "definition": "Эйә булыу, ҡулға алыу.",
-        "tenses": {
-          "present": [
-            "алам",
-            "алаһың",
-            "ала",
-            "алабыҙ",
-            "алаһығыҙ",
-            "алалар"
-          ]
-        },
-        "examples": [
-          "Мин хат алам."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -205,7 +1151,8 @@
         },
         "examples": [
           "Мин һине аңлайым."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -230,7 +1177,8 @@
         },
         "examples": [
           "Мин иртәнге ашты ашайым."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -255,7 +1203,8 @@
         },
         "examples": [
           "Мин дөрөҫөн әйтәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -280,7 +1229,8 @@
         },
         "examples": [
           "Мин ваҡытты әрәм итәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -305,7 +1255,8 @@
         },
         "examples": [
           "Мин өйгә барамын."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -330,7 +1281,8 @@
         },
         "examples": [
           "Мин быны беләм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -355,7 +1307,8 @@
         },
         "examples": [
           "Мин аңа китап бирәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -380,7 +1333,8 @@
         },
         "examples": [
           "Мин быны булдырам."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -405,7 +1359,8 @@
         },
         "examples": [
           "Мин уҡытыусы буламын."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -430,7 +1385,8 @@
         },
         "examples": [
           "Мин ялғанды жекрәнәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -455,7 +1411,8 @@
         },
         "examples": [
           "Мин хат жибәрәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -480,7 +1437,8 @@
         },
         "examples": [
           "Мин ĕçемде итәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -505,7 +1463,8 @@
         },
         "examples": [
           "Мин тауыш ишетәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -530,7 +1489,8 @@
         },
         "examples": [
           "Мин текст йыям."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -555,7 +1515,8 @@
         },
         "examples": [
           "Миңә быны кәрәк була."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -578,7 +1539,8 @@
             "киләләр"
           ]
         },
-        "needs_review": true
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -603,7 +1565,8 @@
         },
         "examples": [
           "Мин һинең менән килешәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -628,7 +1591,8 @@
         },
         "examples": [
           "Мин бының менән килешмәйем."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -651,7 +1615,8 @@
             "китәләр"
           ]
         },
-        "needs_review": true
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -676,7 +1641,8 @@
         },
         "examples": [
           "Мин һине көтәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -701,7 +1667,8 @@
         },
         "examples": [
           "Мин телевизор ҡарайым."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -726,7 +1693,8 @@
         },
         "examples": [
           "Мин һине күрәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -751,7 +1719,8 @@
         },
         "examples": [
           "Мин китергә ҡарар итәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -776,7 +1745,8 @@
         },
         "examples": [
           "Мин тәрәзәгә ҡарайым."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -801,7 +1771,8 @@
         },
         "examples": [
           "Мин барырға мәжбүрмен."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -826,7 +1797,8 @@
         },
         "examples": [
           "Беҙ футбол ойнайбыҙ."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -851,7 +1823,8 @@
         },
         "examples": [
           "Беҙ дуҫтар менән осрашабыҙ."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -876,7 +1849,8 @@
         },
         "examples": [
           "Мин бу китапты ошатам."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -901,7 +1875,8 @@
         },
         "examples": [
           "Мин аҡса сарф итәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -926,7 +1901,8 @@
         },
         "examples": [
           "Мин һыу эсергә теләйем."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -951,7 +1927,8 @@
         },
         "examples": [
           "Мин эшләргә тиешмен."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -976,7 +1953,8 @@
         },
         "examples": [
           "Мин аҡса түләйем."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1001,7 +1979,8 @@
         },
         "examples": [
           "Мин музыка тыңлайым."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1026,7 +2005,8 @@
         },
         "examples": [
           "Мин аның тураһында уйлайым."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1051,32 +2031,8 @@
         },
         "examples": [
           "Мин китап уҡыйым."
-        ]
-      }
-    },
-    {
-      "lemma": "уҡыу (read)",
-      "kind": "verbs",
-      "source": "tools/ba/conjugeur/data/verbs.json",
-      "data": {
-        "en_lemma": "read",
-        "infinitive": "уҡырға",
-        "group": "I төркөм",
-        "level": "A1",
-        "definition": "Текстың мәғәнәһен аңлау.",
-        "tenses": {
-          "present": [
-            "уҡыйым",
-            "уҡыйһың",
-            "уҡый",
-            "уҡыйбыҙ",
-            "уҡыйһығыҙ",
-            "уҡыйҙар"
-          ]
-        },
-        "examples": [
-          "Мин китап уҡыйым."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1101,7 +2057,8 @@
         },
         "examples": [
           "Мин исемде унытам."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1126,7 +2083,8 @@
         },
         "examples": [
           "Мин быны хәтерләйем."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1151,7 +2109,8 @@
         },
         "examples": [
           "Мин шатлыҡ хис итәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1176,7 +2135,8 @@
         },
         "examples": [
           "Мин китап һатып алам."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1201,7 +2161,8 @@
         },
         "examples": [
           "Мин уҡытыусыҙан һорайым."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1226,7 +2187,8 @@
         },
         "examples": [
           "Мин аңа барыһын да һөйләп бирәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1251,7 +2213,8 @@
         },
         "examples": [
           "Мин башҡортса һөйләшәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1276,7 +2239,8 @@
         },
         "examples": [
           "Был дуҫ менән һөйләшәбеҙ."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1299,7 +2263,8 @@
             "шылтыраталар"
           ]
         },
-        "needs_review": true
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -1324,7 +2289,8 @@
         },
         "examples": [
           "Мин китапҡа эйә буламын."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1349,7 +2315,8 @@
         },
         "examples": [
           "Мин сәй эсәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1374,7 +2341,8 @@
         },
         "examples": [
           "Мин заводта эшләйем."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1399,7 +2367,8 @@
         },
         "examples": [
           "Мин хат яҙам."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1424,7 +2393,8 @@
         },
         "examples": [
           "Мин һуыҡты яратмайым."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1449,7 +2419,8 @@
         },
         "examples": [
           "Мин һине яратам."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1472,7 +2443,8 @@
             "ярҙам итәләр"
           ]
         },
-        "needs_review": true
+        "needs_review": true,
+        "regularity": "regular"
       }
     },
     {
@@ -1497,7 +2469,8 @@
         },
         "examples": [
           "Мин һорауға яуап бирәм."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1522,7 +2495,8 @@
         },
         "examples": [
           "Мин өҫтәл яһайым."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1547,7 +2521,8 @@
         },
         "examples": [
           "Мин Өфөдә яшайым."
-        ]
+        ],
+        "regularity": "regular"
       }
     }
   ]

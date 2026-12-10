@@ -469,26 +469,8 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": {
-        "conjugation": true,
-        "group": "Standard",
-        "present": [
-          "sellet",
-          "sellet",
-          "sellet",
-          "sellet",
-          "sellet",
-          "sellet"
-        ],
-        "note": "Verb form for look"
-      },
-      "tools": [
-        {
-          "label": "Digeriñ an displegadur",
-          "practiceLabel": "Pleustriñ an displegadur",
-          "href": "conjugeur/?verb=sellet"
-        }
-      ]
+      "grammar": null,
+      "tools": []
     },
     {
       "id": "br:sellout-1:verb",
@@ -595,14 +577,14 @@
         "conjugation": true,
         "group": "Standard",
         "present": [
-          "sevel",
-          "sevel",
-          "sevel",
-          "sevel",
-          "sevel",
-          "sevel"
+          "savan",
+          "savez",
+          "sav",
+          "savomp",
+          "savit",
+          "savont"
         ],
-        "note": "Verb form for make"
+        "note": "Chom en e sav."
       },
       "tools": [
         {
@@ -715,12 +697,17 @@
       "theme": "education",
       "sub_theme": "general",
       "grammar": {
-        "article": "an",
-        "gender": "feminine",
-        "plural": "skolioù",
-        "countability": "countable"
+        "article": "ar",
+        "gender": "Benel",
+        "plural": "skolioù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=skol"
+        }
+      ]
     },
     {
       "id": "br:skouarn:noun",
@@ -998,11 +985,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "feminine",
-        "plural": "stêroù",
-        "countability": "countable"
+        "gender": "Benel",
+        "plural": "stêrioù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=st%C3%AAr"
+        }
+      ]
     },
     {
       "id": "br:stilo:noun",

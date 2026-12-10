@@ -488,11 +488,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "an",
-        "gender": "masculine",
-        "plural": "deizioù",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "deizioù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=deiz"
+        }
+      ]
     },
     {
       "id": "br:dek:number",
@@ -612,12 +617,17 @@
       "theme": "general",
       "sub_theme": "common_things",
       "grammar": {
-        "article": "ar",
-        "gender": "masculine",
-        "plural": "denoù",
-        "countability": "countable"
+        "article": "an",
+        "gender": "Gourel",
+        "plural": "tud"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=den"
+        }
+      ]
     },
     {
       "id": "br:derc-hel-1:verb",
@@ -656,8 +666,26 @@
       "related_forms": [],
       "theme": "education",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù boutin",
+        "present": [
+          "deskan",
+          "deskez",
+          "desk",
+          "deskomp",
+          "deskit",
+          "deskont"
+        ],
+        "note": "Kaout anaoudegezh eus un dra bennak nevez."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=deski%C3%B1"
+        }
+      ]
     },
     {
       "id": "br:diaes-1:adjective",
@@ -698,8 +726,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù boutin",
+        "present": [
+          "dibaban",
+          "dibabez",
+          "dibab",
+          "dibabomp",
+          "dibabit",
+          "dibabont"
+        ],
+        "note": "Choaz un dra bennak e-touez traoù all."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=dibab"
+        }
+      ]
     },
     {
       "id": "br:didrous-1:adjective",
@@ -761,8 +807,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù boutin",
+        "present": [
+          "digoran",
+          "digorez",
+          "digor",
+          "digoromp",
+          "digorit",
+          "digoront"
+        ],
+        "note": "Lakaat un dra bennak serr da vezañ digor."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=digeri%C3%B1"
+        }
+      ]
     },
     {
       "id": "br:digor-1:adjective",
@@ -1192,8 +1256,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù amreizh",
+        "present": [
+          "deuan",
+          "deuez",
+          "deu",
+          "deuomp",
+          "deuit",
+          "deuont"
+        ],
+        "note": "Mont d'ul lec'h ma oad ket."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=dont"
+        }
+      ]
     },
     {
       "id": "br:dont-da-vezan-1:verb",
@@ -1234,11 +1316,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "an",
-        "gender": "masculine",
-        "plural": "daouarn",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "dornioù"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=dorn"
+        }
+      ]
     },
     {
       "id": "br:dougen-1:verb",

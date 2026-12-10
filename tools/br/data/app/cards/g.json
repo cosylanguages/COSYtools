@@ -752,11 +752,16 @@
       "sub_theme": "general",
       "grammar": {
         "article": "ar",
-        "gender": "masculine",
-        "plural": "gwazed",
-        "countability": "countable"
+        "gender": "Gourel",
+        "plural": "gwizien"
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Digeriñ ar reizh",
+          "practiceLabel": "Pleustriñ ar reizh",
+          "href": "genre/?noun=gwaz"
+        }
+      ]
     },
     {
       "id": "br:gweladennin-1:verb",
@@ -962,8 +967,26 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "conjugation": true,
+        "group": "Verboù boutin",
+        "present": [
+          "gwerzhan",
+          "gwerzhez",
+          "gwerzh",
+          "gwerzhomp",
+          "gwerzhit",
+          "gwerzhont"
+        ],
+        "note": "Radañ un dra bennak evit arc'hant."
+      },
+      "tools": [
+        {
+          "label": "Digeriñ an displegadur",
+          "practiceLabel": "Pleustriñ an displegadur",
+          "href": "conjugeur/?verb=gwerzha%C3%B1"
+        }
+      ]
     },
     {
       "id": "br:gwezenn-1:noun",
