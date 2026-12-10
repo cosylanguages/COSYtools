@@ -277,8 +277,25 @@ class RussianDeclensionEngine {
                     <span class="decl-type">${this.esc(item.type)}</span>
                 </div>
                 <p class="decl-meaning">${this.esc(item.meaning || '')}</p>
+                ${this.grammarNote(item)}
                 ${this.formsTable(item)}
             </article>`;
+    }
+
+    grammarNote(item) {
+        const rules = {
+            'твёрдая основа': 'Твёрдая основа: окончания -ый/-ий, -ая, -ое; в родительном падеже -ого.',
+            'мягкая основа': 'Мягкая основа: окончания -ий/-яя/-ее; в родительном падеже -его.',
+            'ударение на окончании': 'Ударение на окончании: окончания -ой/-ая/-ое; в родительном падеже -ого.',
+            'притяжательное': 'Притяжательное прилагательное склоняется как прилагательное: -ин/-а/-о.',
+            'Притяжательное местоимение': 'Притяжательное местоимение изменяется по родам, числам и падежам.',
+            'Возвратно-притяжательное местоимение': 'Возвратно-притяжательное местоимение изменяется по родам, числам и падежам.',
+            'Указательное местоимение': 'Указательное местоимение изменяется по родам, числам и падежам.',
+            'Вопросительное местоимение': 'Вопросительное местоимение изменяется по родам, числам и падежам.',
+            'Отрицательное местоимение': 'Отрицательное местоимение изменяется по родам, числам и падежам.'
+        };
+        const text = item.grammar_rule || rules[item.type] || '';
+        return text ? `<p class="decl-rule-note">💡 ${this.esc(text)}</p>` : '';
     }
 
     formsTable(item) {
@@ -311,6 +328,7 @@ class RussianDeclensionEngine {
                         <div class="decl-card-title"><h2>${this.esc(item.lemma)}</h2><button type="button" class="speak-btn" data-speak="${this.esc(item.lemma)}" aria-label="Прослушать ${this.esc(item.lemma)}">🔊</button></div>
                         <span class="decl-type">${this.esc(item.type)}</span>
                     </div>
+                    ${this.grammarNote(item)}
                     ${this.formsTable(item)}
                 </article>`).join('');
         }

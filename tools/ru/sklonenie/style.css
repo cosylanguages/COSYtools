@@ -10,6 +10,15 @@
 .decl-card-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.4rem; }
 .decl-card h2 { margin: 0; color: var(--ref-primary-dark); font-family: var(--ref-font-serif); font-size: 1.45rem; }
 .decl-type { background: var(--sage-mist); color: var(--ref-primary-dark); border-radius: 999px; padding: 0.2rem 0.65rem; font-size: 0.8rem; font-weight: 800; white-space: nowrap; }
+.decl-rule-note {
+    margin: 0.4rem 0 0.8rem;
+    padding: 0.6rem 0.75rem;
+    border-left: 3px solid var(--accent, #0ABBB5);
+    background: var(--surface-2, #f4f7f7);
+    border-radius: 0.35rem;
+    font-size: 0.92rem;
+}
+
 .decl-meaning { margin: 0 0 0.75rem; color: var(--ref-text-muted); }
 .decl-table-wrap { overflow-x: auto; border: 1px solid var(--ref-border); border-radius: 10px; }
 .decl-table { width: 100%; min-width: 620px; border-collapse: collapse; text-align: left; }
