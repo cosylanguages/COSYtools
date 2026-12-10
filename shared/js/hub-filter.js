@@ -80,6 +80,11 @@
     if (devBox) devBox.checked = state.dev;
     setPressed('data-filter-lang', state.lang);
     setPressed('data-filter-type', state.type);
+    const languageSelect = $('#hub-lang-filter');
+    if (languageSelect && state.lang && languageSelect.value !== state.lang) {
+      languageSelect.value = state.lang;
+      if (window.COSYLanguageMenu) window.COSYLanguageMenu.refresh(languageSelect);
+    }
 
     let visibleTools = 0;
     $$('.engine-card').forEach(card => {
@@ -182,6 +187,8 @@
     apply();
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
-  else init();
+  // The language menu renders its pills on DOMContentLoaded, and readUrl() looks
+  // for them. Defer scripts run at readyState "interactive", so always wait.
+  if (document.readyState === 'complete') init();
+  else document.addEventListener('DOMContentLoaded', init);
 })();
