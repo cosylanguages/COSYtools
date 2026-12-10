@@ -957,8 +957,18 @@
       "related_forms": [],
       "theme": "descriptors",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "para",
+        "pattern": "listo + para + [algo/infinitivo]",
+        "note": "«para» + cosa o infinitivo: listo para empezar."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=listo"
+        }
+      ]
     },
     {
       "id": "es:literatura:noun",
@@ -1150,13 +1160,20 @@
           "llegáis",
           "llegan"
         ],
-        "note": "Alcanzar el fin o término de un desplazamiento."
+        "note": "«a» + lugar: llegar a Madrid. Contracción: al aeropuerto.",
+        "preposition": "a",
+        "pattern": "llegar + a + [lugar]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=llegar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=llegar"
         }
       ]
     },
@@ -1199,8 +1216,18 @@
       "related_forms": [],
       "theme": "descriptors",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "lleno + de + [algo]",
+        "note": "«de» + contenido: lleno de agua."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=lleno"
+        }
+      ]
     },
     {
       "id": "es:llevar:verb",

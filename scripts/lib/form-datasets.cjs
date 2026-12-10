@@ -13,6 +13,10 @@ const DATASETS = [
     { lang: 'it', prefix: 'cosy-it-reggenza', file: 'tools/it/reggenza/data/nouns.json', type: 'nouns', mode: 'full' },
     { lang: 'it', prefix: 'cosy-it-reggenza', file: 'tools/it/reggenza/data/adjectives.json', type: 'adjectives', mode: 'full' },
 
+    { lang: 'es', prefix: 'cosy-es-regimen', file: 'tools/es/regimen/data/verbs.json', type: 'verbs', mode: 'full' },
+    { lang: 'es', prefix: 'cosy-es-regimen', file: 'tools/es/regimen/data/nouns.json', type: 'nouns', mode: 'full' },
+    { lang: 'es', prefix: 'cosy-es-regimen', file: 'tools/es/regimen/data/adjectives.json', type: 'adjectives', mode: 'full' },
+
     { lang: 'de', prefix: 'cosy-de-praepositionen', file: 'tools/de/praepositionen/data/verbs.json', type: 'verbs', mode: 'full' },
     { lang: 'de', prefix: 'cosy-de-praepositionen', file: 'tools/de/praepositionen/data/nouns.json', type: 'nouns', mode: 'full' },
     { lang: 'de', prefix: 'cosy-de-praepositionen', file: 'tools/de/praepositionen/data/adjectives.json', type: 'adjectives', mode: 'full' },

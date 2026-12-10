@@ -132,6 +132,7 @@ const PRECACHE_URLS = [
   './shared/data/form-entry-ids-de.js',
   './shared/data/form-entry-ids-el.js',
   './shared/data/form-entry-ids-en.js',
+  './shared/data/form-entry-ids-es.js',
   './shared/data/form-entry-ids-fr.js',
   './shared/data/form-entry-ids-it.js',
   './shared/data/form-entry-ids-ru.js',

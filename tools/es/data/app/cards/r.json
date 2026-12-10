@@ -295,9 +295,18 @@
         "article": "la",
         "gender": "feminine",
         "plural": "razones",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "para",
+        "pattern": "razón + para + [algo/infinitivo]",
+        "note": "«para» + cosa o infinitivo: razón para preocuparse."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=raz%C3%B3n"
+        }
+      ]
     },
     {
       "id": "es:realidad-virtual:noun",
@@ -822,8 +831,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "recuperarse + de + [enfermedad/situación]",
+        "note": "Pronominal con «de»: recuperarse de la gripe. Contracción: del resfriado."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=recuperarse"
+        }
+      ]
     },
     {
       "id": "es:red:noun",
@@ -1387,9 +1406,18 @@
         "article": "la",
         "gender": "feminine",
         "plural": "relaciones",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "con",
+        "pattern": "relación + con + [persona/cosa]",
+        "note": "«con» + persona o cosa: relación con los vecinos."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=relaci%C3%B3n"
+        }
+      ]
     },
     {
       "id": "es:relajado:adjective",
@@ -2028,13 +2056,20 @@
           "respondéis",
           "responden"
         ],
-        "note": "Contestar a lo que se pregunta."
+        "note": "«a» + objeto: responder al correo, responder a la pregunta. Contracción: al.",
+        "preposition": "a",
+        "pattern": "responder + a + [algo/alguien]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=responder"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=responder"
         }
       ]
     },
@@ -2104,8 +2139,18 @@
       "related_forms": [],
       "theme": "descriptors",
       "sub_theme": "personality_traits",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "responsable + de + [algo/alguien]",
+        "note": "«de» + cosa o persona: responsable de los resultados."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=responsable"
+        }
+      ]
     },
     {
       "id": "es:respuesta:noun",
@@ -2128,9 +2173,18 @@
         "article": "la",
         "gender": "feminine",
         "plural": "respuestas",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "a",
+        "pattern": "respuesta + a + [pregunta/mensaje]",
+        "note": "«a» + pregunta o mensaje: respuesta a tu pregunta."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=respuesta"
+        }
+      ]
     },
     {
       "id": "es:restaurante:noun",

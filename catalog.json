@@ -158,12 +158,12 @@
       "tools/de/praepositionen/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 130,
+      "total": 137,
       "by_file": {
         "tools/de/praepositionen/data/adjectives.json": 20,
         "tools/de/praepositionen/data/nouns.json": 12,
         "tools/de/praepositionen/data/two_way_prepositions.json": 9,
-        "tools/de/praepositionen/data/verbs.json": 89
+        "tools/de/praepositionen/data/verbs.json": 96
       }
     }
   },
@@ -277,11 +277,11 @@
       "tools/en/verb-prep/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 553,
+      "total": 1007,
       "by_file": {
         "tools/en/verb-prep/data/adjectives.json": 161,
-        "tools/en/verb-prep/data/nouns.json": 144,
-        "tools/en/verb-prep/data/verbs.json": 248
+        "tools/en/verb-prep/data/nouns.json": 148,
+        "tools/en/verb-prep/data/verbs.json": 698
       }
     }
   },
@@ -318,6 +318,29 @@
       "total": 62,
       "by_file": {
         "tools/es/genre/data/nouns.json": 62
+      }
+    }
+  },
+  {
+    "id": "es-regimen",
+    "language": "es",
+    "type": "prepositions",
+    "status": "stable",
+    "title": "Régimen Preposicional del Español",
+    "description": "Preposiciones que rigen los verbos, nombres y adjetivos del español, con reglas, ejemplos y práctica.",
+    "keywords": "spanish es espanol regimen prepositions verb prepositions",
+    "entry_url": "tools/es/regimen/index.html",
+    "data_file_paths": [
+      "tools/es/regimen/data/verbs.json",
+      "tools/es/regimen/data/nouns.json",
+      "tools/es/regimen/data/adjectives.json"
+    ],
+    "entry_counts": {
+      "total": 109,
+      "by_file": {
+        "tools/es/regimen/data/verbs.json": 69,
+        "tools/es/regimen/data/nouns.json": 18,
+        "tools/es/regimen/data/adjectives.json": 22
       }
     }
   },
@@ -374,11 +397,11 @@
       "tools/fr/regime/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 290,
+      "total": 299,
       "by_file": {
         "tools/fr/regime/data/adjectives.json": 16,
         "tools/fr/regime/data/nouns.json": 18,
-        "tools/fr/regime/data/verbs.json": 256
+        "tools/fr/regime/data/verbs.json": 265
       }
     }
   },
@@ -471,11 +494,11 @@
       "tools/it/reggenza/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 515,
+      "total": 519,
       "by_file": {
         "tools/it/reggenza/data/adjectives.json": 160,
         "tools/it/reggenza/data/nouns.json": 145,
-        "tools/it/reggenza/data/verbs.json": 210
+        "tools/it/reggenza/data/verbs.json": 214
       }
     }
   },

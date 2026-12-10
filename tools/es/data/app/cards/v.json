@@ -736,13 +736,20 @@
           "venís",
           "vienen"
         ],
-        "note": "Moverse hacia el lugar donde está el que habla."
+        "note": "«de» + lugar: venir de la oficina. Contracción: del gimnasio.",
+        "preposition": "de",
+        "pattern": "venir + de + [lugar]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=venir"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=venir"
         }
       ]
     },
@@ -1152,13 +1159,20 @@
           "viajáis",
           "viajan"
         ],
-        "note": "Trasladarse de un lugar a otro lejano."
+        "note": "«a» destino, «en» medio, «por» recorrido: viajar a Perú, en tren, por Europa.",
+        "preposition": "a, en, por",
+        "pattern": "viajar + a / en / por + [lugar o medio]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=viajar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=viajar"
         }
       ]
     },
@@ -1203,9 +1217,18 @@
         "article": "el",
         "gender": "masculine",
         "plural": "viajes",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "a",
+        "pattern": "viaje + a + [lugar]",
+        "note": "«a» + destino: viaje a Perú. Contracción: al Perú."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=viaje"
+        }
+      ]
     },
     {
       "id": "es:viaje-de-estudios:noun",
@@ -1814,13 +1837,20 @@
           "vivís",
           "viven"
         ],
-        "note": "Tener vida o habitar en un lugar."
+        "note": "«en» + lugar: vivir en Madrid. Contracción: en el centro.",
+        "preposition": "en",
+        "pattern": "vivir + en + [lugar]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=vivir"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=vivir"
         }
       ]
     },
@@ -1971,13 +2001,20 @@
           "volvéis",
           "vuelven"
         ],
-        "note": "Regresar al lugar de donde se salió."
+        "note": "«a» + lugar o infinitivo: volver a casa, volver a llamar. Contracción: al hotel.",
+        "preposition": "a",
+        "pattern": "volver + a + [lugar / infinitivo]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=volver"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=volver"
         }
       ]
     },

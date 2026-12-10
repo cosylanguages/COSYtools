@@ -457,13 +457,20 @@
           "salís",
           "salen"
         ],
-        "note": "Pasar de dentro a fuera de un lugar."
+        "note": "«de» + lugar: salir de casa. Contracción: del trabajo.",
+        "preposition": "de",
+        "pattern": "salir + de + [lugar]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=salir"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=salir"
         }
       ]
     },
@@ -1618,8 +1625,18 @@
       "related_forms": [],
       "theme": "personality",
       "sub_theme": "personality_traits",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "a",
+        "pattern": "sensible + a + [algo]",
+        "note": "«a» + estímulo: sensible a las críticas."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=sensible"
+        }
+      ]
     },
     {
       "id": "es:sensor:noun",
@@ -1743,8 +1760,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "separar + de + [algo/alguien]",
+        "note": "«de» + cosa o persona: separar la basura del resto."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=separar"
+        }
+      ]
     },
     {
       "id": "es:septiembre:noun",
@@ -2080,8 +2107,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "daily_routines",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "para, de",
+        "pattern": "servir + para / de",
+        "note": "«para» utilidad + infinitivo o nombre, «de» función: sirve para cortar, sirve de ejemplo."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=servir"
+        }
+      ]
     },
     {
       "id": "es:sesenta:number",
@@ -3395,9 +3432,18 @@
         "article": "la",
         "gender": "feminine",
         "plural": "soluciones",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "a",
+        "pattern": "solución + a + [problema]",
+        "note": "«a» + problema. Contracción: al problema."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=soluci%C3%B3n"
+        }
+      ]
     },
     {
       "id": "es:sombrero:noun",

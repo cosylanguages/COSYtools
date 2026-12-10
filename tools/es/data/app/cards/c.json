@@ -844,8 +844,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "por",
+        "pattern": "cambiar + por + [algo]",
+        "note": "«por» + cosa recibida: cambiar el libro por otro."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=cambiar"
+        }
+      ]
     },
     {
       "id": "es:cambio:noun",
@@ -1403,8 +1413,18 @@
       "related_forms": [],
       "theme": "descriptors",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "cansado + de + [algo/infinitivo]",
+        "note": "«de» + cosa o infinitivo: cansado de esperar."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=cansado"
+        }
+      ]
     },
     {
       "id": "es:cansancio:noun",
@@ -1535,8 +1555,18 @@
       "related_forms": [],
       "theme": "descriptors",
       "sub_theme": "personality_traits",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "capaz + de + [infinitivo/algo]",
+        "note": "«de» + infinitivo o cosa: capaz de hacerlo."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=capaz"
+        }
+      ]
     },
     {
       "id": "es:captacion:noun",
@@ -2110,9 +2140,18 @@
         "article": "el",
         "gender": "masculine",
         "plural": "casados",
-        "countability": "countable"
+        "countability": "countable",
+        "preposition": "con",
+        "pattern": "casado + con + [persona]",
+        "note": "«con» + persona: casado con Ana."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=casado"
+        }
+      ]
     },
     {
       "id": "es:casamiento:noun",
@@ -2341,8 +2380,18 @@
       "related_forms": [],
       "theme": "emotions",
       "sub_theme": "negative_feelings",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "celoso + de + [persona]",
+        "note": "«de» + persona: celoso de su hermano."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=celoso"
+        }
+      ]
     },
     {
       "id": "es:celular:noun",
@@ -4050,8 +4099,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "social_interaction",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "con",
+        "pattern": "colaborar + con + [persona/organización]",
+        "note": "«con» + persona u organización: colaborar con una ONG."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=colaborar"
+        }
+      ]
     },
     {
       "id": "es:colchon:noun",
@@ -5113,9 +5172,18 @@
       "grammar": {
         "article": "la",
         "gender": "feminine",
-        "countability": "uncountable"
+        "countability": "uncountable",
+        "preposition": "en",
+        "pattern": "confianza + en + [algo/alguien]",
+        "note": "«en» + objeto de la confianza: confianza en el equipo."
       },
-      "tools": []
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=confianza"
+        }
+      ]
     },
     {
       "id": "es:confianza-terapeutica:noun",
@@ -5619,13 +5687,20 @@
           "contáis",
           "cuentan"
         ],
-        "note": "Narrar un suceso o enumerar objetos."
+        "note": "«con» + cosa o persona: contar con tu ayuda.",
+        "preposition": "con",
+        "pattern": "contar + con + [algo/alguien]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=contar"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=contar"
         }
       ]
     },
@@ -5646,8 +5721,18 @@
       "related_forms": [],
       "theme": "personality",
       "sub_theme": "personality_traits",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "con",
+        "pattern": "contento + con + [algo/alguien]",
+        "note": "«con» + causa: contento con el resultado."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=contento"
+        }
+      ]
     },
     {
       "id": "es:contestar:verb",
@@ -5864,8 +5949,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "social_interaction",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "a",
+        "pattern": "contribuir + a + [algo/infinitivo]",
+        "note": "«a» + cosa o infinitivo: contribuir al éxito. Contracción: al."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=contribuir"
+        }
+      ]
     },
     {
       "id": "es:control:noun",
@@ -5934,8 +6029,18 @@
       "related_forms": [],
       "theme": "communication",
       "sub_theme": "general",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "de",
+        "pattern": "convencer + de + [algo / de que + subjuntivo]",
+        "note": "«de» + cosa, o «de que» + subjuntivo: convencer de que venga."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=convencer"
+        }
+      ]
     },
     {
       "id": "es:convenio-colectivo:noun",
@@ -6749,13 +6854,20 @@
           "creéis",
           "creen"
         ],
-        "note": "Tener por cierto algo sin certeza absoluta."
+        "note": "«en» + persona, idea o cosa: creer en ti.",
+        "preposition": "en",
+        "pattern": "creer + en + [algo/alguien]"
       },
       "tools": [
         {
           "label": "Abrir la conjugación",
           "practiceLabel": "Practicar la conjugación",
           "href": "conjugeur/?verb=creer"
+        },
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=creer"
         }
       ]
     },
@@ -7601,8 +7713,18 @@
       "related_forms": [],
       "theme": "actions",
       "sub_theme": "social_interaction",
-      "grammar": null,
-      "tools": []
+      "grammar": {
+        "preposition": "a, de",
+        "pattern": "cuidar + a / de",
+        "note": "«a» + persona, «de» + cosa o persona: cuidar a mi abuela, cuidar de las plantas."
+      },
+      "tools": [
+        {
+          "label": "Abrir las preposiciones",
+          "practiceLabel": "Practicar las preposiciones",
+          "href": "regimen/?q=cuidar"
+        }
+      ]
     },
     {
       "id": "es:cultura:noun",
