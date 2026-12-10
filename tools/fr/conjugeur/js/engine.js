@@ -6,6 +6,7 @@
 class ConjugationEngine {
     constructor() {
         this.verbDb = {};
+        this.phraseMap = {};
         this.formToInfinitiveMap = {};
         this.isGameActive = false;
         this.groupFilter = 'all';
@@ -21,11 +22,20 @@ class ConjugationEngine {
         this.init();
     }
 
+    hasConjugableTense(entry) {
+        return Object.values(entry?.tenses || {}).some((forms) => Array.isArray(forms) && forms.length > 0);
+    }
+
     async init() {
         try {
-            const response = await fetch('data/verbs.json');
-            this.verbDb = await response.json();
+            const [verbsResponse, phrasesResponse] = await Promise.all([
+                fetch('data/verbs.json'),
+                fetch('data/phrase-map.json').catch(() => null)
+            ]);
+            this.verbDb = await verbsResponse.json();
+            this.phraseMap = phrasesResponse?.ok ? ((await phrasesResponse.json()).entries || {}) : {};
             this.buildLemmatizationIndex();
+            this.indexPhrases();
             this.bindEvents();
             this.handleInitialQueryParams();
         } catch (err) {
@@ -62,6 +72,14 @@ class ConjugationEngine {
                     });
                 }
             }
+        }
+    }
+
+    indexPhrases() {
+        for (const [id, entry] of Object.entries(this.phraseMap)) {
+            if (!entry?.base || !this.verbDb[entry.base]) continue;
+            this.formToInfinitiveMap[id.toLowerCase()] = entry.base;
+            if (entry.word) this.formToInfinitiveMap[entry.word.toLowerCase()] = entry.base;
         }
     }
 
@@ -480,7 +498,7 @@ class ConjugationEngine {
         const mcGroup = document.getElementById('game-mc-options');
         if (gameAnsInput && gameAnsInput.parentElement) gameAnsInput.parentElement.style.display = 'flex';
         if (mcGroup) mcGroup.style.display = 'none';
-        const verbs = Object.keys(this.verbDb);
+        const verbs = Object.keys(this.verbDb).filter((verb) => this.hasConjugableTense(this.verbDb[verb]));
         if (verbs.length === 0) return;
 
         const randomVerb = verbs[Math.floor(Math.random() * verbs.length)];
@@ -498,12 +516,9 @@ class ConjugationEngine {
         };
         const pronouns = ['je', 'tu', 'il/elle', 'nous', 'vous', 'ils/elles'];
 
-        const randomTense = tenseKeys[Math.floor(Math.random() * tenseKeys.length)];
-        const tenseForms = verbData.tenses?.[randomTense];
-        if (!tenseForms || tenseForms.length === 0) {
-            this.nextGameQuestion();
-            return;
-        }
+        const availableTenses = tenseKeys.filter((key) => Array.isArray(verbData.tenses?.[key]) && verbData.tenses[key].length > 0);
+        const randomTense = availableTenses[Math.floor(Math.random() * availableTenses.length)];
+        const tenseForms = verbData.tenses[randomTense];
 
         const isSingleForm = tenseForms.length === 1;
         const randomIdx = isSingleForm ? 0 : Math.floor(Math.random() * Math.min(tenseForms.length, 6));
@@ -543,7 +558,7 @@ class ConjugationEngine {
         if (gameAnsInput && gameAnsInput.parentElement) gameAnsInput.parentElement.style.display = 'flex';
         if (mcGroup) mcGroup.style.display = 'none';
 
-        const verbs = Object.keys(this.verbDb).filter(verb => this.verbDb[verb].irregular === true);
+        const verbs = Object.keys(this.verbDb).filter((verb) => this.verbDb[verb].irregular === true && this.hasConjugableTense(this.verbDb[verb]));
         if (verbs.length === 0) return;
 
         const randomVerb = verbs[Math.floor(Math.random() * verbs.length)];
@@ -558,6 +573,7 @@ class ConjugationEngine {
             subjonctif_present: 'Subjonctif présent'
         };
         const availableTenses = tenseKeys.filter(key => Array.isArray(verbData.tenses?.[key]) && verbData.tenses[key].length > 0);
+        if (!availableTenses.length) return;
         const randomTense = availableTenses[Math.floor(Math.random() * availableTenses.length)];
         const tenseForms = verbData.tenses[randomTense];
         const isSingleForm = tenseForms.length === 1;
