@@ -91,7 +91,7 @@ const click = (doc, sel) => doc.querySelector(sel).click();
   click(d, '[data-filter-type="case"]');
   check('case filter shows only case tools', visibleIds(d).length === 5 && visibleIds(d).every(id => catalog.find(t => t.id === id).type === 'case'));
   click(d, '[data-filter-type="gender-case"]');
-  check('combined filter shows only tools covering both', visibleIds(d).length === 2 && visibleIds(d).every(id => catalog.find(t => t.id === id).type === 'gender-case'));
+  check('combined filter shows only tools covering both', visibleIds(d).length === 3 && visibleIds(d).every(id => catalog.find(t => t.id === id).type === 'gender-case'));
   check('empty sections are hidden', [...d.querySelectorAll('.hub-section')].filter(s => !s.hidden).length === 1);
   click(d, '[data-filter-lang="en"]');
   check('empty state appears when nothing matches (en + gender-case)', d.getElementById('no-results-box').style.display === 'block');

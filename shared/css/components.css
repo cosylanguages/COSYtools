@@ -26,6 +26,13 @@
                            : Contextual layout and state utility modifiers
    ───────────────────────────────────────────────────────────────────────────── */
 
+/* Visibility utility used by tool markup (the base stylesheet is not loaded everywhere). */
+.hidden { display: none; }
+
+.tool-filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin: 0 0 1rem; }
+.tool-filter-row label { font-weight: 600; color: var(--ink-soft, #5b5448); }
+.tool-filter-row select { padding: 0.4rem 0.6rem; border: 1px solid var(--border-color, #e5ded2); border-radius: 8px; background: var(--cream-card, #fffdf8); color: var(--ink, #2f2a22); font: inherit; }
+
 :root {
     /* Button System Variables */
     --btn-font-sans: var(--font-sans, 'COSY Sans', sans-serif);

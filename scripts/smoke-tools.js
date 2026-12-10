@@ -87,6 +87,13 @@ function getToolPageQuery(pageRelPath) {
         return content[0]?.word || content[0]?.lemma || content[0]?.title || content[0]?.id || 'test';
     } else if (typeof content === 'object' && content !== null) {
         const keys = Object.keys(content);
+        for (const key of keys) {
+            if (Array.isArray(content[key]) && content[key][0]) {
+                const first = content[key][0];
+                const value = first.word || first.lemma || first.title || first.id;
+                if (value) return value;
+            }
+        }
         return keys.length > 0 ? keys[0] : 'test';
     }
     return 'test';

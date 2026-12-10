@@ -99,7 +99,79 @@
             'INFM': 'informell',
             'POS': 'positiv',
             'NEG': 'negativ'
+        },
+        br: {
+            '1_SG': '1añ gour unander (me)',
+            '2_SG': '2l gour unander (te)',
+            '3_SG': '3e gour unander (eñ/hi)',
+            '1_PL': '1añ gour liester (ni)',
+            '2_PL': '2l gour liester (c\'hwi)',
+            '3_PL': '3e gour liester (i)',
+            'present': 'Amzer-vremañ',
+            'past': 'Amzer-dremenet',
+            'future': 'Amzer-da-zont'
+        },
+        ba: {
+            '1_SG': '1-се зат, берлек (мин)',
+            '2_SG': '2-се зат, берлек (һин)',
+            '3_SG': '3-сө зат, берлек (ул)',
+            '1_PL': '1-се зат, күплек (беҙ)',
+            '2_PL': '2-се зат, күплек (һеҙ)',
+            '3_PL': '3-сө зат, күплек (улар)',
+            'present': 'Хәҙерге заман'
+        },
+        cv: {
+            '1_SG': '1-мӗш сăпай, пӗрреллӗ (эпӗ)',
+            '2_SG': '2-мӗш сăпай, пӗрреллӗ (эсӗ)',
+            '3_SG': '3-мӗш сăпай, пӗрреллӗ (вăл)',
+            '1_PL': '1-мӗш сăпай, нумайллă (эпир)',
+            '2_PL': '2-мӗш сăпай, нумайллă (эсир)',
+            '3_PL': '3-мӗш сăпай, нумайллă (вӗсем)',
+            'present': 'Хальхи вăхăт'
+        },
+        hy: {
+            '1_SG': '1-ին դեմ, եզակի (ես)',
+            '2_SG': '2-րդ դեմ, եզակի (դու)',
+            '3_SG': '3-րդ դեմ, եզակի (նա)',
+            '1_PL': '1-ին դեմ, հոգնակի (մենք)',
+            '2_PL': '2-րդ դեմ, հոգնակի (դուք)',
+            '3_PL': '3-րդ դեմ, հոգնակի (նրանք)',
+            'present': 'Ներկա',
+            'past': 'Անցյալ',
+            'future': 'Ապառնի'
+        },
+        ka: {
+            '1_SG': '1-ლი პირი, მხ. რ. (მე)',
+            '2_SG': '2-ე პირი, მხ. რ. (შენ)',
+            '3_SG': '3-ე პირი, მხ. რ. (ის)',
+            '1_PL': '1-ლი პირი, მრ. რ. (ჩვენ)',
+            '2_PL': '2-ე პირი, მრ. რ. (თქვენ)',
+            '3_PL': '3-ე პირი, მრ. რ. (ისინი)',
+            'present': 'აწმყო',
+            'past': 'წარსული',
+            'future': 'მომავალი'
+        },
+        tt: {
+            '1_SG': '1-нче зат, берлек (мин)',
+            '2_SG': '2-нче зат, берлек (син)',
+            '3_SG': '3-нче зат, берлек (ул)',
+            '1_PL': '1-нче зат, күплек (без)',
+            '2_PL': '2-нче зат, күплек (сез)',
+            '3_PL': '3-нче зат, күплек (алар)',
+            'present': 'Хәзерге заман'
         }
+    };
+
+    const HEADERS = {
+        es: { person: 'Persona', form: 'Forma' },
+        pt: { person: 'Pessoa', form: 'Forma' },
+        de: { person: 'Person', form: 'Form' },
+        br: { person: 'Gour', form: 'Stumm' },
+        ba: { person: 'Зат', form: 'Форма' },
+        cv: { person: 'Сăпай', form: 'Форма' },
+        hy: { person: 'Դեմք', form: 'Ձև' },
+        ka: { person: 'პირი', form: 'ფორმა' },
+        tt: { person: 'Зат', form: 'Форма' }
     };
 
     function getLabel(lang, key, fallback) {
@@ -172,7 +244,8 @@
             if (hasPersonNumberForms) {
                 html += `<div class="conjugation-section" style="margin-bottom: 1.5rem;">`;
                 html += `<h3 class="section-title" style="margin-bottom: 0.5rem; border-bottom: 1px solid var(--border-color, #e2e8f0); padding-bottom: 0.25rem;">${sectionTitle}</h3>`;
-                html += `<table class="conjugation-table" style="width:100%; border-collapse: collapse;"><thead><tr style="text-align:left; background: var(--bg-soft, #f8fafc);"><th style="padding: 0.5rem;">${lang === 'es' ? 'Persona' : (lang === 'pt' ? 'Pessoa' : (lang === 'de' ? 'Person' : 'Person'))}</th><th style="padding: 0.5rem;">${lang === 'es' ? 'Forma' : (lang === 'pt' ? 'Forma' : (lang === 'de' ? 'Form' : 'Form'))}</th></tr></thead><tbody>`;
+                const headers = HEADERS[lang] || { person: 'Person', form: 'Form' };
+                html += `<table class="conjugation-table" style="width:100%; border-collapse: collapse;"><thead><tr style="text-align:left; background: var(--bg-soft, #f8fafc);"><th style="padding: 0.5rem;">${headers.person}</th><th style="padding: 0.5rem;">${headers.form}</th></tr></thead><tbody>`;
 
                 personNumbers.forEach(pn => {
                     const matchingForms = forms.filter(f => f.pers === pn.pers && f.num === pn.num);
@@ -238,7 +311,8 @@
 
         let html = '<div class="conjugation-tables-container" style="margin-top: 1.5rem;">';
         sections.forEach(([key, forms]) => {
-            const title = (key.charAt(0).toUpperCase() + key.slice(1)).replace(/_/g, ' ');
+            const fallbackTitle = (key.charAt(0).toUpperCase() + key.slice(1)).replace(/_/g, ' ');
+            const title = getLabel(lang, key, fallbackTitle);
             html += '<div class="conjugation-section" style="margin-bottom: 1.5rem;">';
             html += `<h3 class="section-title" style="margin-bottom: 0.5rem; border-bottom: 1px solid var(--border-color, #e2e8f0); padding-bottom: 0.25rem;">${esc(title)}</h3>`;
             if (forms.length === 6) {

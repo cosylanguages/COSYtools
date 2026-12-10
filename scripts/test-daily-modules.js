@@ -112,7 +112,7 @@ async function runTests() {
     const ruTenses = feed.extractKeyTenses(ruVerbs['говорить'], 'ru');
     ok(ruTenses.present && ruTenses.present[0] === 'я говорю́', 'Russian present is extracted');
     ok(ruTenses.past && ruTenses.past[0] === 'он говори́л', 'Russian past is extracted');
-    ok(ruTenses.future && ruTenses.future[0] === 'я буду говорить', 'Russian future is extracted');
+    ok(ruTenses.future && ruTenses.future[0] === 'я бу́ду говори́ть', 'Russian future is extracted');
 
     // 4. Preposition governance matching
     const enPrep = JSON.parse(fs.readFileSync(path.join(root, 'tools/en/verb-prep/data/verbs.json'), 'utf8'));

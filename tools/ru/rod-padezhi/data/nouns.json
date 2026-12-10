@@ -21,7 +21,12 @@
       "pre_plur": "дома́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:dom:noun"
   },
   "город": {
     "gender": "Мужской",
@@ -45,7 +50,12 @@
       "pre_plur": "города́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:gorod:noun"
   },
   "стол": {
     "gender": "Мужской",
@@ -69,7 +79,12 @@
       "pre_plur": "стола́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:stol:noun"
   },
   "стул": {
     "gender": "Мужской",
@@ -92,8 +107,13 @@
       "ins_plur": "сту́льями",
       "pre_plur": "сту́льях"
     },
-    "irregular": false,
-    "regularity": "regular"
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "особое мн. ч.",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:stul:noun"
   },
   "друг": {
     "gender": "Мужской",
@@ -110,14 +130,19 @@
       "ins_sing": "дру́гом",
       "pre_sing": "дру́ге",
       "nom_plur": "друзья́",
-      "gen_plur": "друзей",
+      "gen_plur": "друзе́й",
       "dat_plur": "друзья́м",
-      "acc_plur": "друзей",
+      "acc_plur": "друзе́й",
       "ins_plur": "друзья́ми",
       "pre_plur": "друзья́х"
     },
-    "irregular": false,
-    "regularity": "regular"
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "особое мн. ч.",
+    "regular": false,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:drug:noun"
   },
   "враг": {
     "gender": "Мужской",
@@ -141,7 +166,12 @@
       "pre_plur": "врага́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:vrag:noun"
   },
   "брат": {
     "gender": "Мужской",
@@ -158,14 +188,19 @@
       "ins_sing": "бра́том",
       "pre_sing": "бра́те",
       "nom_plur": "бра́тья",
-      "gen_plur": "братьев",
+      "gen_plur": "бра́тьев",
       "dat_plur": "бра́тьям",
-      "acc_plur": "братьев",
+      "acc_plur": "бра́тьев",
       "ins_plur": "бра́тьями",
       "pre_plur": "бра́тьях"
     },
-    "irregular": false,
-    "regularity": "regular"
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "особое мн. ч.",
+    "regular": false,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:brat:noun"
   },
   "студент": {
     "gender": "Мужской",
@@ -189,7 +224,12 @@
       "pre_plur": "студе́нтах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:student:noun"
   },
   "учитель": {
     "gender": "Мужской",
@@ -206,14 +246,19 @@
       "ins_sing": "учи́телем",
       "pre_sing": "учи́теле",
       "nom_plur": "учителя́",
-      "gen_plur": "учителей",
+      "gen_plur": "учителе́й",
       "dat_plur": "учителя́м",
-      "acc_plur": "учителей",
+      "acc_plur": "учителе́й",
       "ins_plur": "учителя́ми",
       "pre_plur": "учителя́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:uchitel:noun"
   },
   "человек": {
     "gender": "Мужской",
@@ -231,14 +276,19 @@
       "pre_sing": "челове́ке",
       "nom_plur": "лю́ди",
       "gen_plur": "люде́й",
-      "dat_plur": "людя́м",
+      "dat_plur": "лю́дям",
       "acc_plur": "люде́й",
       "ins_plur": "людьми́",
-      "pre_plur": "людя́х"
+      "pre_plur": "лю́дях"
     },
-    "grammar_rule": "💡 REMEMBER: Во множественном числе используется супплетивная форма 'люди' (людей, людям).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Во множественном числе используется супплетивная форма 'люди' (людей, людям).",
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "супплетив",
+    "regular": false,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:chelovek:noun"
   },
   "день": {
     "gender": "Мужской",
@@ -262,7 +312,12 @@
       "pre_plur": "днях"
     },
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:den:noun"
   },
   "год": {
     "gender": "Мужской",
@@ -277,7 +332,7 @@
       "dat_sing": "го́ду",
       "acc_sing": "год",
       "ins_sing": "го́дом",
-      "pre_sing": "го́ду",
+      "pre_sing": "го́де",
       "nom_plur": "го́ды",
       "gen_plur": "ле́т",
       "dat_plur": "года́м",
@@ -286,7 +341,12 @@
       "pre_plur": "года́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:god:noun"
   },
   "магазин": {
     "gender": "Мужской",
@@ -310,7 +370,12 @@
       "pre_plur": "магази́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:magazin:noun"
   },
   "автобус": {
     "gender": "Мужской",
@@ -334,7 +399,12 @@
       "pre_plur": "авто́бусах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:avtobus:noun"
   },
   "поезд": {
     "gender": "Мужской",
@@ -358,7 +428,12 @@
       "pre_plur": "поезда́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:poezd:noun"
   },
   "самолёт": {
     "gender": "Мужской",
@@ -382,7 +457,12 @@
       "pre_plur": "самолётах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:samolyot:noun"
   },
   "хлеб": {
     "gender": "Мужской",
@@ -406,7 +486,12 @@
       "pre_plur": "хлеба́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:khleb:noun"
   },
   "чай": {
     "gender": "Мужской",
@@ -430,7 +515,12 @@
       "pre_plur": "чая́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:chai:noun"
   },
   "кофе": {
     "gender": "Мужской",
@@ -453,9 +543,14 @@
       "ins_plur": "ко́фе",
       "pre_plur": "ко́фе"
     },
-    "grammar_rule": "💡 REMEMBER: Мужской род! ('горячий кофе'), хотя оканчивается на -е. Не склоняется.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Мужской род! ('горячий кофе'), хотя оканчивается на -е. Не склоняется.",
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "несклоняемое",
+    "group": "Несклоняемое",
+    "pattern": "несклоняемое",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:kofe:noun"
   },
   "парк": {
     "gender": "Мужской",
@@ -479,7 +574,12 @@
       "pre_plur": "па́рках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:park:noun"
   },
   "лес": {
     "gender": "Мужской",
@@ -494,7 +594,7 @@
       "dat_sing": "ле́су",
       "acc_sing": "лес",
       "ins_sing": "ле́сом",
-      "pre_sing": "лесу́",
+      "pre_sing": "ле́се",
       "nom_plur": "леса́",
       "gen_plur": "лесо́в",
       "dat_plur": "леса́м",
@@ -503,7 +603,12 @@
       "pre_plur": "леса́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:les:noun"
   },
   "язык": {
     "gender": "Мужской",
@@ -527,7 +632,12 @@
       "pre_plur": "языка́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:yazyk:noun"
   },
   "текст": {
     "gender": "Мужской",
@@ -551,7 +661,12 @@
       "pre_plur": "те́кстах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:tekst:noun"
   },
   "вопрос": {
     "gender": "Мужской",
@@ -575,7 +690,12 @@
       "pre_plur": "вопро́сах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:vopros:noun"
   },
   "ответ": {
     "gender": "Мужской",
@@ -599,7 +719,12 @@
       "pre_plur": "отве́тах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:otvet:noun"
   },
   "ключ": {
     "gender": "Мужской",
@@ -613,7 +738,7 @@
       "gen_sing": "ключа́",
       "dat_sing": "ключу́",
       "acc_sing": "ключ",
-      "ins_sing": "ключом",
+      "ins_sing": "ключо́м",
       "pre_sing": "ключе́",
       "nom_plur": "ключи́",
       "gen_plur": "ключе́й",
@@ -623,7 +748,12 @@
       "pre_plur": "ключа́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:klyuch:noun"
   },
   "замок": {
     "gender": "Мужской",
@@ -646,8 +776,13 @@
       "ins_plur": "замка́ми",
       "pre_plur": "замка́х"
     },
-    "irregular": false,
-    "regularity": "regular"
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zamok:noun"
   },
   "нож": {
     "gender": "Мужской",
@@ -671,7 +806,12 @@
       "pre_plur": "ножа́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:nozh:noun"
   },
   "компьютер": {
     "gender": "Мужской",
@@ -695,7 +835,12 @@
       "pre_plur": "компью́терах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:kompyuter:noun"
   },
   "телефон": {
     "gender": "Мужской",
@@ -719,7 +864,12 @@
       "pre_plur": "телефо́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:telefon:noun"
   },
   "сын": {
     "gender": "Мужской",
@@ -742,8 +892,13 @@
       "ins_plur": "сыновья́ми",
       "pre_plur": "сыновья́х"
     },
-    "irregular": false,
-    "regularity": "regular"
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "особое мн. ч.",
+    "regular": false,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:syn:noun"
   },
   "отец": {
     "gender": "Мужской",
@@ -767,7 +922,12 @@
       "pre_plur": "отца́х"
     },
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:otets:noun"
   },
   "муж": {
     "gender": "Мужской",
@@ -790,8 +950,13 @@
       "ins_plur": "мужья́ми",
       "pre_plur": "мужья́х"
     },
-    "irregular": false,
-    "regularity": "regular"
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "особое мн. ч.",
+    "regular": false,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:muzh:noun"
   },
   "мальчик": {
     "gender": "Мужской",
@@ -815,7 +980,12 @@
       "pre_plur": "ма́льчиках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:malchik:noun"
   },
   "завод": {
     "gender": "Мужской",
@@ -831,15 +1001,20 @@
       "acc_sing": "заво́д",
       "ins_sing": "заво́дом",
       "pre_sing": "заво́де",
-      "nom_plur": "заводы́",
+      "nom_plur": "заво́ды",
       "gen_plur": "заво́дов",
       "dat_plur": "заво́дам",
-      "acc_plur": "заводы́",
+      "acc_plur": "заво́ды",
       "ins_plur": "заво́дами",
       "pre_plur": "заво́дах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zavod:noun"
   },
   "театр": {
     "gender": "Мужской",
@@ -863,7 +1038,12 @@
       "pre_plur": "теа́трах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:teatr:noun"
   },
   "музей": {
     "gender": "Мужской",
@@ -887,7 +1067,12 @@
       "pre_plur": "музе́ях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:muzei:noun"
   },
   "ресторан": {
     "gender": "Мужской",
@@ -911,7 +1096,12 @@
       "pre_plur": "рестора́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:restoran:noun"
   },
   "отель": {
     "gender": "Мужской",
@@ -935,7 +1125,12 @@
       "pre_plur": "оте́лях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:otel:noun"
   },
   "вокзал": {
     "gender": "Мужской",
@@ -959,7 +1154,12 @@
       "pre_plur": "вокза́лах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:vokzal:noun"
   },
   "аэропорт": {
     "gender": "Мужской",
@@ -983,7 +1183,12 @@
       "pre_plur": "аэропо́ртах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:aeroport:noun"
   },
   "книга": {
     "gender": "Женский",
@@ -1007,7 +1212,12 @@
       "pre_plur": "кни́гах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:kniga:noun"
   },
   "комната": {
     "gender": "Женский",
@@ -1031,7 +1241,12 @@
       "pre_plur": "ко́мнатах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:komnata:noun"
   },
   "газета": {
     "gender": "Женский",
@@ -1055,7 +1270,12 @@
       "pre_plur": "газе́тах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:gazeta:noun"
   },
   "машина": {
     "gender": "Женский",
@@ -1079,7 +1299,12 @@
       "pre_plur": "маши́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:mashina:noun"
   },
   "школа": {
     "gender": "Женский",
@@ -1103,31 +1328,12 @@
       "pre_plur": "шко́лах"
     },
     "irregular": false,
-    "regularity": "regular"
-  },
-  "работы": {
-    "gender": "Женский",
-    "level": "A1",
-    "definition": "Трудовая деятельность.",
-    "antonyms": [
-      "отдых"
-    ],
-    "cases": {
-      "nom_sing": "рабо́та",
-      "gen_sing": "рабо́ты",
-      "dat_sing": "рабо́те",
-      "acc_sing": "рабо́ту",
-      "ins_sing": "рабо́той",
-      "pre_sing": "рабо́те",
-      "nom_plur": "рабо́ты",
-      "gen_plur": "рабо́т",
-      "dat_plur": "рабо́там",
-      "acc_plur": "рабо́ты",
-      "ins_plur": "рабо́тами",
-      "pre_plur": "рабо́тах"
-    },
-    "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:shkola:noun"
   },
   "вода": {
     "gender": "Женский",
@@ -1151,7 +1357,12 @@
       "pre_plur": "во́дах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:voda:noun"
   },
   "земля": {
     "gender": "Женский",
@@ -1175,7 +1386,12 @@
       "pre_plur": "зе́млях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zemlya:noun"
   },
   "семья": {
     "gender": "Женский",
@@ -1199,7 +1415,12 @@
       "pre_plur": "се́мьях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:semya:noun"
   },
   "сестра": {
     "gender": "Женский",
@@ -1223,7 +1444,12 @@
       "pre_plur": "сёстрах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:sestra:noun"
   },
   "дочь": {
     "gender": "Женский",
@@ -1240,15 +1466,20 @@
       "ins_sing": "до́черью",
       "pre_sing": "до́чери",
       "nom_plur": "до́чери",
-      "gen_plur": "дочерей",
+      "gen_plur": "дочере́й",
       "dat_plur": "дочеря́м",
-      "acc_plur": "дочерей",
+      "acc_plur": "дочере́й",
       "ins_plur": "дочерьми́",
       "pre_plur": "дочеря́х"
     },
-    "grammar_rule": "💡 REMEMBER: Существительное III склонения с наращением -ер- во всех падежах кроме Им./Вин. (дочери, дочерью, дочери).",
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное 3-го склонения с наращением -ер- во всех падежах кроме Им./Вин. (дочери, дочерью, дочери).",
+    "irregular": true,
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "наращение -ер-",
+    "regular": false,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:doch:noun"
   },
   "мать": {
     "gender": "Женский",
@@ -1271,9 +1502,14 @@
       "ins_plur": "матеря́ми",
       "pre_plur": "матеря́х"
     },
-    "grammar_rule": "💡 REMEMBER: Существительное III склонения с наращением -ер- во всех падежах кроме Им./Вин. (матери, матерью, матери).",
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное 3-го склонения с наращением -ер- во всех падежах кроме Им./Вин. (матери, матерью, матери).",
+    "irregular": true,
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "наращение -ер-",
+    "regular": false,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:mat:noun"
   },
   "жена": {
     "gender": "Женский",
@@ -1287,7 +1523,7 @@
       "gen_sing": "жены́",
       "dat_sing": "жене́",
       "acc_sing": "жену́",
-      "ins_sing": "женой",
+      "ins_sing": "жено́й",
       "pre_sing": "жене́",
       "nom_plur": "жёны",
       "gen_plur": "жён",
@@ -1297,7 +1533,12 @@
       "pre_plur": "жёнах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:zhena:noun"
   },
   "девочка": {
     "gender": "Женский",
@@ -1321,7 +1562,12 @@
       "pre_plur": "де́вочках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:devochka:noun"
   },
   "ручка": {
     "gender": "Женский",
@@ -1345,7 +1591,12 @@
       "pre_plur": "ру́чках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ruchka:noun"
   },
   "сумка": {
     "gender": "Женский",
@@ -1369,7 +1620,12 @@
       "pre_plur": "су́мках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:sumka:noun"
   },
   "площадь": {
     "gender": "Женский",
@@ -1393,7 +1649,12 @@
       "pre_plur": "площадя́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ploshchad:noun"
   },
   "ночь": {
     "gender": "Женский",
@@ -1417,7 +1678,12 @@
       "pre_plur": "ноча́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:noch:noun"
   },
   "дверь": {
     "gender": "Женский",
@@ -1441,7 +1707,12 @@
       "pre_plur": "дверя́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:dver:noun"
   },
   "тетрадь": {
     "gender": "Женский",
@@ -1465,7 +1736,12 @@
       "pre_plur": "тетра́дях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:tetrad:noun"
   },
   "рыба": {
     "gender": "Женский",
@@ -1489,7 +1765,12 @@
       "pre_plur": "ры́бах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:ryba-anim:noun"
   },
   "собака": {
     "gender": "Женский",
@@ -1513,7 +1794,12 @@
       "pre_plur": "соба́ках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:sobaka:noun"
   },
   "кошка": {
     "gender": "Женский",
@@ -1537,7 +1823,12 @@
       "pre_plur": "ко́шках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:koshka:noun"
   },
   "птица": {
     "gender": "Женский",
@@ -1561,7 +1852,12 @@
       "pre_plur": "пти́цах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:ptitsa:noun"
   },
   "улица": {
     "gender": "Женский",
@@ -1585,7 +1881,12 @@
       "pre_plur": "у́лицах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ulitsa:noun"
   },
   "река": {
     "gender": "Женский",
@@ -1609,7 +1910,12 @@
       "pre_plur": "ре́ках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:reka:noun"
   },
   "гора": {
     "gender": "Женский",
@@ -1633,7 +1939,12 @@
       "pre_plur": "го́рах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:gora:noun"
   },
   "страна": {
     "gender": "Женский",
@@ -1657,7 +1968,12 @@
       "pre_plur": "стра́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:strana:noun"
   },
   "карта": {
     "gender": "Женский",
@@ -1681,7 +1997,12 @@
       "pre_plur": "ка́ртах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:karta:noun"
   },
   "музыка": {
     "gender": "Женский",
@@ -1697,15 +2018,22 @@
       "acc_sing": "му́зыку",
       "ins_sing": "му́зыкой",
       "pre_sing": "му́зыке",
-      "nom_plur": "му́зыки",
-      "gen_plur": "му́зык",
-      "dat_plur": "му́зыкам",
-      "acc_plur": "му́зыки",
-      "ins_plur": "му́зыками",
-      "pre_plur": "му́зыках"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:muzyka:noun"
   },
   "песня": {
     "gender": "Женский",
@@ -1722,14 +2050,19 @@
       "ins_sing": "пе́сней",
       "pre_sing": "пе́сне",
       "nom_plur": "пе́сни",
-      "gen_plur": "песен",
+      "gen_plur": "пе́сен",
       "dat_plur": "пе́сням",
       "acc_plur": "пе́сни",
       "ins_plur": "пе́снями",
       "pre_plur": "пе́снях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:pesnya:noun"
   },
   "картина": {
     "gender": "Женский",
@@ -1753,7 +2086,12 @@
       "pre_plur": "карти́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:kartina:noun"
   },
   "погода": {
     "gender": "Женский",
@@ -1769,15 +2107,22 @@
       "acc_sing": "пого́ду",
       "ins_sing": "пого́дой",
       "pre_sing": "пого́де",
-      "nom_plur": "пого́ды",
-      "gen_plur": "пого́д",
-      "dat_plur": "пого́дам",
-      "acc_plur": "пого́ды",
-      "ins_plur": "пого́дами",
-      "pre_plur": "пого́дах"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:pogoda:noun"
   },
   "зима": {
     "gender": "Женский",
@@ -1800,9 +2145,14 @@
       "ins_plur": "зи́мами",
       "pre_plur": "зи́мах"
     },
-    "grammar_rule": "💡 REMEMBER: Существительные, обозначающие времена года, имеют разный род: весна (ж.р.), лето (ср.р.), осень (ж.р.), зима (ж.р.).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительные, обозначающие времена года, имеют разный род: весна (ж.р.), лето (ср.р.), осень (ж.р.), зима (ж.р.).",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zima:noun"
   },
   "весна": {
     "gender": "Женский",
@@ -1825,9 +2175,14 @@
       "ins_plur": "вёснами",
       "pre_plur": "вёснах"
     },
-    "grammar_rule": "💡 REMEMBER: Существительные, обозначающие времена года, имеют разный род: весна (ж.р.), лето (ср.р.), осень (ж.р.), зима (ж.р.).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительные, обозначающие времена года, имеют разный род: весна (ж.р.), лето (ср.р.), осень (ж.р.), зима (ж.р.).",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:vesna:noun"
   },
   "осень": {
     "gender": "Женский",
@@ -1850,9 +2205,14 @@
       "ins_plur": "о́сенями",
       "pre_plur": "о́сенях"
     },
-    "grammar_rule": "💡 REMEMBER: Существительные, обозначающие времена года, имеют разный род: весна (ж.р.), лето (ср.р.), осень (ж.р.), зима (ж.р.).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительные, обозначающие времена года, имеют разный род: весна (ж.р.), лето (ср.р.), осень (ж.р.), зима (ж.р.).",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:osen:noun"
   },
   "окно": {
     "gender": "Средний",
@@ -1869,14 +2229,19 @@
       "ins_sing": "окно́м",
       "pre_sing": "окне́",
       "nom_plur": "о́кна",
-      "gen_plur": "окон",
+      "gen_plur": "о́кон",
       "dat_plur": "о́кнам",
       "acc_plur": "о́кна",
       "ins_plur": "о́кнами",
       "pre_plur": "о́кнах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:okno:noun"
   },
   "письмо": {
     "gender": "Средний",
@@ -1893,14 +2258,19 @@
       "ins_sing": "письмо́м",
       "pre_sing": "письме́",
       "nom_plur": "пи́сьма",
-      "gen_plur": "писем",
+      "gen_plur": "пи́сем",
       "dat_plur": "пи́сьмам",
       "acc_plur": "пи́сьма",
       "ins_plur": "пи́сьмами",
       "pre_plur": "пи́сьмах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:pismo:noun"
   },
   "слово": {
     "gender": "Средний",
@@ -1924,7 +2294,12 @@
       "pre_plur": "слова́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:slovo:noun"
   },
   "дело": {
     "gender": "Средний",
@@ -1948,7 +2323,12 @@
       "pre_plur": "дела́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:delo:noun"
   },
   "море": {
     "gender": "Средний",
@@ -1965,14 +2345,19 @@
       "ins_sing": "мо́рем",
       "pre_sing": "мо́ре",
       "nom_plur": "моря́",
-      "gen_plur": "морей",
+      "gen_plur": "море́й",
       "dat_plur": "моря́м",
       "acc_plur": "моря́",
       "ins_plur": "моря́ми",
       "pre_plur": "моря́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:more:noun"
   },
   "поле": {
     "gender": "Средний",
@@ -1989,14 +2374,19 @@
       "ins_sing": "по́лем",
       "pre_sing": "по́ле",
       "nom_plur": "поля́",
-      "gen_plur": "полей",
+      "gen_plur": "поле́й",
       "dat_plur": "поля́м",
       "acc_plur": "поля́",
       "ins_plur": "поля́ми",
       "pre_plur": "поля́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:pole:noun"
   },
   "утро": {
     "gender": "Средний",
@@ -2020,7 +2410,12 @@
       "pre_plur": "утра́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:utro:noun"
   },
   "время": {
     "gender": "Средний",
@@ -2043,9 +2438,14 @@
       "ins_plur": "времена́ми",
       "pre_plur": "времена́х"
     },
-    "grammar_rule": "💡 REMEMBER: Разносклоняемое существительное на -мя! В косвенных падежах суффикс -ен- (времени, временем, времена).",
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Разносклоняемое существительное на -мя! В косвенных падежах суффикс -ен- (времени, временем, времена).",
+    "irregular": true,
+    "declension": "разносклоняемое",
+    "group": "Разносклоняемое",
+    "pattern": "разносклоняемое",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:vremya:noun"
   },
   "имя": {
     "gender": "Средний",
@@ -2068,9 +2468,14 @@
       "ins_plur": "имена́ми",
       "pre_plur": "имена́х"
     },
-    "grammar_rule": "💡 REMEMBER: Разносклоняемое существительное на -мя! В косвенных падежах появляется суффикс -ен- (имени, именем, имена).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Разносклоняемое существительное на -мя! В косвенных падежах появляется суффикс -ен- (имени, именем, имена).",
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "разносклоняемое",
+    "group": "Разносклоняемое",
+    "pattern": "разносклоняемое",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:imya:noun"
   },
   "здание": {
     "gender": "Средний",
@@ -2094,7 +2499,12 @@
       "pre_plur": "зда́ниях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zdanie:noun"
   },
   "платье": {
     "gender": "Средний",
@@ -2118,7 +2528,12 @@
       "pre_plur": "пла́тьях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:platye:noun"
   },
   "яблоко": {
     "gender": "Средний",
@@ -2142,7 +2557,12 @@
       "pre_plur": "я́блоках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:yabloko:noun"
   },
   "лицо": {
     "gender": "Средний",
@@ -2166,7 +2586,12 @@
       "pre_plur": "ли́цах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:litso:noun"
   },
   "сердце": {
     "gender": "Средний",
@@ -2190,7 +2615,12 @@
       "pre_plur": "сердца́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:serdtse:noun"
   },
   "солнце": {
     "gender": "Средний",
@@ -2214,7 +2644,12 @@
       "pre_plur": "со́лнцах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:solntse:noun"
   },
   "лето": {
     "gender": "Средний",
@@ -2230,16 +2665,21 @@
       "acc_sing": "ле́то",
       "ins_sing": "ле́том",
       "pre_sing": "ле́те",
-      "nom_plur": "ле́та",
+      "nom_plur": "лета́",
       "gen_plur": "лет",
-      "dat_plur": "ле́там",
-      "acc_plur": "ле́та",
-      "ins_plur": "ле́тами",
-      "pre_plur": "ле́тах"
+      "dat_plur": "лета́м",
+      "acc_plur": "лета́",
+      "ins_plur": "лета́ми",
+      "pre_plur": "лета́х"
     },
-    "grammar_rule": "💡 REMEMBER: Существительные, обозначающие времена года, имеют разный род: весна (ж.р.), лето (ср.р.), осень (ж.р.), зима (ж.р.).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительные, обозначающие времена года, имеют разный род: весна (ж.р.), лето (ср.р.), осень (ж.р.), зима (ж.р.).",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:leto:noun"
   },
   "небо": {
     "gender": "Средний",
@@ -2263,7 +2703,12 @@
       "pre_plur": "небеса́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:nebo:noun"
   },
   "озеро": {
     "gender": "Средний",
@@ -2287,7 +2732,12 @@
       "pre_plur": "озёрах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ozero:noun"
   },
   "молоко": {
     "gender": "Средний",
@@ -2303,15 +2753,22 @@
       "acc_sing": "молоко́",
       "ins_sing": "молоко́м",
       "pre_sing": "молоке́",
-      "nom_plur": "молока́",
-      "gen_plur": "моло́к",
-      "dat_plur": "молока́м",
-      "acc_plur": "молока́",
-      "ins_plur": "молока́ми",
-      "pre_plur": "молока́х"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Вещественное существительное — только единственное число.",
+    "cosydata_id": "ru:moloko:noun"
   },
   "масло": {
     "gender": "Средний",
@@ -2329,13 +2786,18 @@
       "pre_sing": "ма́сле",
       "nom_plur": "ма́сла",
       "gen_plur": "ма́сел",
-      "dat_plur": "ма́слам",
+      "dat_plur": "масла́м",
       "acc_plur": "ма́сла",
-      "ins_plur": "ма́слами",
-      "pre_plur": "ма́слах"
+      "ins_plur": "масла́ми",
+      "pre_plur": "масла́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:maslo:noun"
   },
   "мясо": {
     "gender": "Средний",
@@ -2351,15 +2813,22 @@
       "acc_sing": "мя́со",
       "ins_sing": "мя́сом",
       "pre_sing": "мя́се",
-      "nom_plur": "мяса́",
-      "gen_plur": "мяс",
-      "dat_plur": "мяса́м",
-      "acc_plur": "мяса́",
-      "ins_plur": "мяса́ми",
-      "pre_plur": "мяса́х"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Вещественное существительное — только единственное число.",
+    "cosydata_id": "ru:myaso:noun"
   },
   "число": {
     "gender": "Средний",
@@ -2376,14 +2845,19 @@
       "ins_sing": "число́м",
       "pre_sing": "числе́",
       "nom_plur": "чи́сла",
-      "gen_plur": "чисел",
+      "gen_plur": "чи́сел",
       "dat_plur": "чи́слам",
       "acc_plur": "чи́сла",
       "ins_plur": "чи́слами",
       "pre_plur": "чи́слах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:chislo:noun"
   },
   "место": {
     "gender": "Средний",
@@ -2407,7 +2881,12 @@
       "pre_plur": "места́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:mesto:noun"
   },
   "фото": {
     "gender": "Средний",
@@ -2431,7 +2910,12 @@
       "pre_plur": "фо́то"
     },
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "несклоняемое",
+    "group": "Несклоняемое",
+    "pattern": "несклоняемое",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:foto:noun"
   },
   "метро": {
     "gender": "Средний",
@@ -2454,9 +2938,14 @@
       "ins_plur": "метро́",
       "pre_plur": "метро́"
     },
-    "grammar_rule": "💡 REMEMBER: Несклоняемое существительное среднего рода.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Несклоняемое существительное среднего рода.",
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "несклоняемое",
+    "group": "Несклоняемое",
+    "pattern": "несклоняемое",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:metro:noun"
   },
   "такси": {
     "gender": "Средний",
@@ -2480,7 +2969,12 @@
       "pre_plur": "такси́"
     },
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "несклоняемое",
+    "group": "Несклоняемое",
+    "pattern": "несклоняемое",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:taksi:noun"
   },
   "аптека": {
     "gender": "Женский",
@@ -2504,7 +2998,12 @@
       "pre_plur": "апте́ках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:apteka:noun"
   },
   "армия": {
     "gender": "Женский",
@@ -2528,7 +3027,12 @@
       "pre_plur": "а́рмиях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:armiya:noun"
   },
   "бабушка": {
     "gender": "Женский",
@@ -2552,7 +3056,12 @@
       "pre_plur": "ба́бушках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:babushka:noun"
   },
   "больница": {
     "gender": "Женский",
@@ -2576,7 +3085,12 @@
       "pre_plur": "больни́цах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:bolnitsa:noun"
   },
   "бумага": {
     "gender": "Женский",
@@ -2600,7 +3114,12 @@
       "pre_plur": "бума́гах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:bumaga:noun"
   },
   "вилка": {
     "gender": "Женский",
@@ -2624,7 +3143,12 @@
       "pre_plur": "ви́лках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:vilka:noun"
   },
   "выставка": {
     "gender": "Женский",
@@ -2648,7 +3172,12 @@
       "pre_plur": "вы́ставках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:vystavka:noun"
   },
   "голова": {
     "gender": "Женский",
@@ -2672,7 +3201,12 @@
       "pre_plur": "голова́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:golova:noun"
   },
   "деревня": {
     "gender": "Женский",
@@ -2689,14 +3223,19 @@
       "ins_sing": "дере́вней",
       "pre_sing": "дере́вне",
       "nom_plur": "дере́вни",
-      "gen_plur": "деревень",
-      "dat_plur": "дере́вням",
+      "gen_plur": "дереве́нь",
+      "dat_plur": "деревня́м",
       "acc_plur": "дере́вни",
-      "ins_plur": "дере́внями",
-      "pre_plur": "дере́внях"
+      "ins_plur": "деревня́ми",
+      "pre_plur": "деревня́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:derevnya:noun"
   },
   "дорога": {
     "gender": "Женский",
@@ -2720,7 +3259,12 @@
       "pre_plur": "доро́гах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:doroga:noun"
   },
   "задача": {
     "gender": "Женский",
@@ -2744,7 +3288,12 @@
       "pre_plur": "зада́чах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zadacha:noun"
   },
   "звезда": {
     "gender": "Женский",
@@ -2768,7 +3317,12 @@
       "pre_plur": "звёздах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zvezda:noun"
   },
   "игра": {
     "gender": "Женский",
@@ -2792,7 +3346,12 @@
       "pre_plur": "и́грах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:igra:noun"
   },
   "кухня": {
     "gender": "Женский",
@@ -2809,20 +3368,27 @@
       "ins_sing": "ку́хней",
       "pre_sing": "ку́хне",
       "nom_plur": "ку́хни",
-      "gen_plur": "кухонь",
+      "gen_plur": "ку́хонь",
       "dat_plur": "ку́хням",
       "acc_plur": "ку́хни",
       "ins_plur": "ку́хнями",
       "pre_plur": "ку́хнях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:kukhnya:noun"
   },
   "ложка": {
     "gender": "Женский",
     "level": "A1",
     "definition": "Столовый прибор для жидкой пищи.",
-    "antonyms": "вилка",
+    "antonyms": [
+      "вилка"
+    ],
     "cases": {
       "nom_sing": "ло́жка",
       "gen_sing": "ло́жки",
@@ -2838,7 +3404,12 @@
       "pre_plur": "ло́жках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:lozhka:noun"
   },
   "луна": {
     "gender": "Женский",
@@ -2862,7 +3433,12 @@
       "pre_plur": "лу́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:luna:noun"
   },
   "минута": {
     "gender": "Женский",
@@ -2886,7 +3462,12 @@
       "pre_plur": "мину́тах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:minuta:noun"
   },
   "одежда": {
     "gender": "Женский",
@@ -2902,15 +3483,22 @@
       "acc_sing": "оде́жду",
       "ins_sing": "оде́ждой",
       "pre_sing": "оде́жде",
-      "nom_plur": "оде́жды",
-      "gen_plur": "оде́жд",
-      "dat_plur": "оде́ждам",
-      "acc_plur": "оде́жды",
-      "ins_plur": "оде́ждами",
-      "pre_plur": "оде́ждах"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Собирательное существительное — только единственное число.",
+    "cosydata_id": "ru:odezhda:noun"
   },
   "ошибка": {
     "gender": "Женский",
@@ -2934,7 +3522,12 @@
       "pre_plur": "оши́бках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:oshibka:noun"
   },
   "почта": {
     "gender": "Женский",
@@ -2958,7 +3551,12 @@
       "pre_plur": "по́чтах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:pochta:noun"
   },
   "правда": {
     "gender": "Женский",
@@ -2982,7 +3580,12 @@
       "pre_plur": "пра́вдах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:pravda:noun"
   },
   "проблема": {
     "gender": "Женский",
@@ -3006,7 +3609,12 @@
       "pre_plur": "пробле́мах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:problema:noun"
   },
   "работа": {
     "gender": "Женский",
@@ -3030,7 +3638,12 @@
       "pre_plur": "рабо́тах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:rabota:noun"
   },
   "тарелка": {
     "gender": "Женский",
@@ -3054,7 +3667,12 @@
       "pre_plur": "таре́лках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:tarelka:noun"
   },
   "фирма": {
     "gender": "Женский",
@@ -3078,7 +3696,12 @@
       "pre_plur": "фи́рмах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:firma:noun"
   },
   "чашка": {
     "gender": "Женский",
@@ -3102,7 +3725,12 @@
       "pre_plur": "ча́шках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:chashka:noun"
   },
   "автомобиль": {
     "gender": "Мужской",
@@ -3112,21 +3740,26 @@
       "пешеход"
     ],
     "cases": {
-      "nom_sing": "автомобиль",
-      "gen_sing": "автомобиля",
-      "dat_sing": "автомобилю",
-      "acc_sing": "автомобиль",
-      "ins_sing": "автомобилем",
-      "pre_sing": "автомобиле",
-      "nom_plur": "автомобили",
-      "gen_plur": "автомобилей",
-      "dat_plur": "автомобилям",
-      "acc_plur": "автомобили",
-      "ins_plur": "автомобилями",
-      "pre_plur": "автомобилях"
+      "nom_sing": "автомоби́ль",
+      "gen_sing": "автомоби́ля",
+      "dat_sing": "автомоби́лю",
+      "acc_sing": "автомоби́ль",
+      "ins_sing": "автомоби́лем",
+      "pre_sing": "автомоби́ле",
+      "nom_plur": "автомоби́ли",
+      "gen_plur": "автомоби́лей",
+      "dat_plur": "автомоби́лям",
+      "acc_plur": "автомоби́ли",
+      "ins_plur": "автомоби́лями",
+      "pre_plur": "автомоби́лях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:avtomobil:noun"
   },
   "билет": {
     "gender": "Мужской",
@@ -3136,21 +3769,26 @@
       "штраф"
     ],
     "cases": {
-      "nom_sing": "билет",
-      "gen_sing": "билета",
-      "dat_sing": "билету",
-      "acc_sing": "билет",
-      "ins_sing": "билетом",
-      "pre_sing": "билете",
-      "nom_plur": "билеты",
-      "gen_plur": "билетов",
-      "dat_plur": "билетам",
-      "acc_plur": "билеты",
-      "ins_plur": "билетами",
-      "pre_plur": "билетах"
+      "nom_sing": "биле́т",
+      "gen_sing": "биле́та",
+      "dat_sing": "биле́ту",
+      "acc_sing": "биле́т",
+      "ins_sing": "биле́том",
+      "pre_sing": "биле́те",
+      "nom_plur": "биле́ты",
+      "gen_plur": "биле́тов",
+      "dat_plur": "биле́там",
+      "acc_plur": "биле́ты",
+      "ins_plur": "биле́тами",
+      "pre_plur": "биле́тах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:bilet:noun"
   },
   "вечер": {
     "gender": "Мужской",
@@ -3160,21 +3798,26 @@
       "утро"
     ],
     "cases": {
-      "nom_sing": "вечер",
-      "gen_sing": "вечера",
-      "dat_sing": "вечеру",
-      "acc_sing": "вечер",
-      "ins_sing": "вечером",
-      "pre_sing": "вечере",
-      "nom_plur": "вечера",
-      "gen_plur": "вечеров",
-      "dat_plur": "вечерам",
-      "acc_plur": "вечера",
-      "ins_plur": "вечерами",
-      "pre_plur": "вечерах"
+      "nom_sing": "ве́чер",
+      "gen_sing": "ве́чера",
+      "dat_sing": "ве́черу",
+      "acc_sing": "ве́чер",
+      "ins_sing": "ве́чером",
+      "pre_sing": "ве́чере",
+      "nom_plur": "вечера́",
+      "gen_plur": "вечеро́в",
+      "dat_plur": "вечера́м",
+      "acc_plur": "вечера́",
+      "ins_plur": "вечера́ми",
+      "pre_plur": "вечера́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:vecher:noun"
   },
   "врач": {
     "gender": "Мужской",
@@ -3185,21 +3828,26 @@
     ],
     "cases": {
       "nom_sing": "врач",
-      "gen_sing": "врача",
-      "dat_sing": "врачу",
-      "acc_sing": "врача",
-      "ins_sing": "врачом",
-      "pre_sing": "враче",
-      "nom_plur": "врачи",
-      "gen_plur": "врачей",
-      "dat_plur": "врачам",
-      "acc_plur": "врачей",
-      "ins_plur": "врачами",
-      "pre_plur": "врачах"
+      "gen_sing": "врача́",
+      "dat_sing": "врачу́",
+      "acc_sing": "врача́",
+      "ins_sing": "врачо́м",
+      "pre_sing": "враче́",
+      "nom_plur": "врачи́",
+      "gen_plur": "враче́й",
+      "dat_plur": "врача́м",
+      "acc_plur": "враче́й",
+      "ins_plur": "врача́ми",
+      "pre_plur": "врача́х"
     },
-    "grammar_rule": "💡 REMEMBER: Грамматически мужской род ('опытный врач'), но используется для обозначения лиц любого пола ('она отличный врач'). Разговорные формы не считаются литературной нормой.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Грамматически мужской род ('опытный врач'), но используется для обозначения лиц любого пола ('она отличный врач'). Разговорные формы не считаются литературной нормой.",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:vrach:noun"
   },
   "завтрак": {
     "gender": "Мужской",
@@ -3209,21 +3857,26 @@
       "ужин"
     ],
     "cases": {
-      "nom_sing": "завтрак",
-      "gen_sing": "завтрака",
-      "dat_sing": "завтраку",
-      "acc_sing": "завтрак",
-      "ins_sing": "завтраком",
-      "pre_sing": "завтраке",
-      "nom_plur": "завтраки",
-      "gen_plur": "завтраков",
-      "dat_plur": "завтракам",
-      "acc_plur": "завтраки",
-      "ins_plur": "завтраками",
-      "pre_plur": "завтраках"
+      "nom_sing": "за́втрак",
+      "gen_sing": "за́втрака",
+      "dat_sing": "за́втраку",
+      "acc_sing": "за́втрак",
+      "ins_sing": "за́втраком",
+      "pre_sing": "за́втраке",
+      "nom_plur": "за́втраки",
+      "gen_plur": "за́втраков",
+      "dat_plur": "за́втракам",
+      "acc_plur": "за́втраки",
+      "ins_plur": "за́втраками",
+      "pre_plur": "за́втраках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zavtrak:noun"
   },
   "карандаш": {
     "gender": "Мужской",
@@ -3233,21 +3886,26 @@
       "ручка"
     ],
     "cases": {
-      "nom_sing": "карандаш",
-      "gen_sing": "карандаша",
-      "dat_sing": "карандашу",
-      "acc_sing": "карандаш",
-      "ins_sing": "карандашом",
-      "pre_sing": "карандаше",
-      "nom_plur": "карандаши",
-      "gen_plur": "карандашей",
-      "dat_plur": "карандашам",
-      "acc_plur": "карандаши",
-      "ins_plur": "карандашами",
-      "pre_plur": "карандашах"
+      "nom_sing": "каранда́ш",
+      "gen_sing": "карандаша́",
+      "dat_sing": "карандашу́",
+      "acc_sing": "каранда́ш",
+      "ins_sing": "карандашо́м",
+      "pre_sing": "карандаше́",
+      "nom_plur": "карандаши́",
+      "gen_plur": "карандаше́й",
+      "dat_plur": "карандаша́м",
+      "acc_plur": "карандаши́",
+      "ins_plur": "карандаша́ми",
+      "pre_plur": "карандаша́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:karandash:noun"
   },
   "квартира": {
     "gender": "Женский",
@@ -3257,21 +3915,26 @@
       "дом"
     ],
     "cases": {
-      "nom_sing": "квартира",
-      "gen_sing": "квартиры",
-      "dat_sing": "квартире",
-      "acc_sing": "квартиру",
-      "ins_sing": "квартирой",
-      "pre_sing": "квартире",
-      "nom_plur": "квартиры",
-      "gen_plur": "квартир",
-      "dat_plur": "квартирам",
-      "acc_plur": "квартиры",
-      "ins_plur": "квартирами",
-      "pre_plur": "квартирах"
+      "nom_sing": "кварти́ра",
+      "gen_sing": "кварти́ры",
+      "dat_sing": "кварти́ре",
+      "acc_sing": "кварти́ру",
+      "ins_sing": "кварти́рой",
+      "pre_sing": "кварти́ре",
+      "nom_plur": "кварти́ры",
+      "gen_plur": "кварти́р",
+      "dat_plur": "кварти́рам",
+      "acc_plur": "кварти́ры",
+      "ins_plur": "кварти́рами",
+      "pre_plur": "кварти́рах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:kvartira:noun"
   },
   "обед": {
     "gender": "Мужской",
@@ -3281,21 +3944,26 @@
       "завтрак"
     ],
     "cases": {
-      "nom_sing": "обед",
-      "gen_sing": "обеда",
-      "dat_sing": "обеду",
-      "acc_sing": "обед",
-      "ins_sing": "обедом",
-      "pre_sing": "обеде",
-      "nom_plur": "обеды",
-      "gen_plur": "обедов",
-      "dat_plur": "обедам",
-      "acc_plur": "обеды",
-      "ins_plur": "обедами",
-      "pre_plur": "обедах"
+      "nom_sing": "обе́д",
+      "gen_sing": "обе́да",
+      "dat_sing": "обе́ду",
+      "acc_sing": "обе́д",
+      "ins_sing": "обе́дом",
+      "pre_sing": "обе́де",
+      "nom_plur": "обе́ды",
+      "gen_plur": "обе́дов",
+      "dat_plur": "обе́дам",
+      "acc_plur": "обе́ды",
+      "ins_plur": "обе́дами",
+      "pre_plur": "обе́дах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:obed:noun"
   },
   "сахар": {
     "gender": "Мужской",
@@ -3305,21 +3973,26 @@
       "соль"
     ],
     "cases": {
-      "nom_sing": "сахар",
-      "gen_sing": "сахара",
-      "dat_sing": "сахару",
-      "acc_sing": "сахар",
-      "ins_sing": "сахаром",
-      "pre_sing": "сахаре",
-      "nom_plur": "сахара",
-      "gen_plur": "сахаров",
-      "dat_plur": "сахарам",
-      "acc_plur": "сахара",
-      "ins_plur": "сахарами",
-      "pre_plur": "сахарах"
+      "nom_sing": "са́хар",
+      "gen_sing": "са́хара",
+      "dat_sing": "са́хару",
+      "acc_sing": "са́хар",
+      "ins_sing": "са́харом",
+      "pre_sing": "са́харе",
+      "nom_plur": "сахара́",
+      "gen_plur": "сахаро́в",
+      "dat_plur": "сахара́м",
+      "acc_plur": "сахара́",
+      "ins_plur": "сахара́ми",
+      "pre_plur": "сахара́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:sakhar:noun"
   },
   "соль": {
     "gender": "Женский",
@@ -3330,20 +4003,25 @@
     ],
     "cases": {
       "nom_sing": "соль",
-      "gen_sing": "соли",
-      "dat_sing": "соли",
+      "gen_sing": "со́ли",
+      "dat_sing": "со́ли",
       "acc_sing": "соль",
-      "ins_sing": "солью",
-      "pre_sing": "соли",
-      "nom_plur": "соли",
-      "gen_plur": "солей",
-      "dat_plur": "солям",
-      "acc_plur": "соли",
-      "ins_plur": "солями",
-      "pre_plur": "солях"
+      "ins_sing": "со́лью",
+      "pre_sing": "со́ли",
+      "nom_plur": "со́ли",
+      "gen_plur": "соле́й",
+      "dat_plur": "соля́м",
+      "acc_plur": "со́ли",
+      "ins_plur": "соля́ми",
+      "pre_plur": "соля́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:sol:noun"
   },
   "овощ": {
     "gender": "Мужской",
@@ -3353,21 +4031,26 @@
       "фрукт"
     ],
     "cases": {
-      "nom_sing": "овощ",
-      "gen_sing": "овоща",
-      "dat_sing": "овощу",
-      "acc_sing": "овощ",
-      "ins_sing": "овощем",
-      "pre_sing": "овоще",
-      "nom_plur": "овощи",
-      "gen_plur": "овощей",
-      "dat_plur": "овощам",
-      "acc_plur": "овощи",
-      "ins_plur": "овощами",
-      "pre_plur": "овощах"
+      "nom_sing": "о́вощ",
+      "gen_sing": "о́воща",
+      "dat_sing": "о́вощу",
+      "acc_sing": "о́вощ",
+      "ins_sing": "о́вощем",
+      "pre_sing": "о́воще",
+      "nom_plur": "о́вощи",
+      "gen_plur": "овоще́й",
+      "dat_plur": "овоща́м",
+      "acc_plur": "о́вощи",
+      "ins_plur": "овоща́ми",
+      "pre_plur": "овоща́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ovoshch:noun"
   },
   "фрукт": {
     "gender": "Мужской",
@@ -3378,20 +4061,25 @@
     ],
     "cases": {
       "nom_sing": "фрукт",
-      "gen_sing": "фрукта",
-      "dat_sing": "фрукту",
+      "gen_sing": "фру́кта",
+      "dat_sing": "фру́кту",
       "acc_sing": "фрукт",
-      "ins_sing": "фруктом",
-      "pre_sing": "фрукте",
-      "nom_plur": "фрукты",
-      "gen_plur": "фруктов",
-      "dat_plur": "фруктам",
-      "acc_plur": "фрукты",
-      "ins_plur": "фруктами",
-      "pre_plur": "фруктах"
+      "ins_sing": "фру́ктом",
+      "pre_sing": "фру́кте",
+      "nom_plur": "фру́кты",
+      "gen_plur": "фру́ктов",
+      "dat_plur": "фру́ктам",
+      "acc_plur": "фру́кты",
+      "ins_plur": "фру́ктами",
+      "pre_plur": "фру́ктах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:frukt:noun"
   },
   "шкаф": {
     "gender": "Мужской",
@@ -3402,20 +4090,25 @@
     ],
     "cases": {
       "nom_sing": "шкаф",
-      "gen_sing": "шкафа",
-      "dat_sing": "шкафу",
+      "gen_sing": "шка́фа",
+      "dat_sing": "шка́фу",
       "acc_sing": "шкаф",
-      "ins_sing": "шкафом",
-      "pre_sing": "шкафу",
-      "nom_plur": "шкафы",
-      "gen_plur": "шкафов",
-      "dat_plur": "шкафам",
-      "acc_plur": "шкафы",
-      "ins_plur": "шкафами",
-      "pre_plur": "шкафах"
+      "ins_sing": "шка́фом",
+      "pre_sing": "шка́фе",
+      "nom_plur": "шкафы́",
+      "gen_plur": "шкафо́в",
+      "dat_plur": "шкафа́м",
+      "acc_plur": "шкафы́",
+      "ins_plur": "шкафа́ми",
+      "pre_plur": "шкафа́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:shkaf:noun"
   },
   "пальто": {
     "gender": "Средний",
@@ -3425,22 +4118,27 @@
       "куртка"
     ],
     "cases": {
-      "nom_sing": "пальто",
-      "gen_sing": "пальто",
-      "dat_sing": "пальто",
-      "acc_sing": "пальто",
-      "ins_sing": "пальто",
-      "pre_sing": "пальто",
-      "nom_plur": "пальто",
-      "gen_plur": "пальто",
-      "dat_plur": "пальто",
-      "acc_plur": "пальто",
-      "ins_plur": "пальто",
-      "pre_plur": "пальто"
+      "nom_sing": "пальто́",
+      "gen_sing": "пальто́",
+      "dat_sing": "пальто́",
+      "acc_sing": "пальто́",
+      "ins_sing": "пальто́",
+      "pre_sing": "пальто́",
+      "nom_plur": "пальто́",
+      "gen_plur": "пальто́",
+      "dat_plur": "пальто́",
+      "acc_plur": "пальто́",
+      "ins_plur": "пальто́",
+      "pre_plur": "пальто́"
     },
-    "grammar_rule": "💡 REMEMBER: Несклоняемое существительное среднего рода (не меняет окончания по падежам).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Несклоняемое существительное среднего рода (не меняет окончания по падежам).",
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "несклоняемое",
+    "group": "Несклоняемое",
+    "pattern": "несклоняемое",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:palto:noun"
   },
   "шапка": {
     "gender": "Женский",
@@ -3450,21 +4148,26 @@
       "шляпа"
     ],
     "cases": {
-      "nom_sing": "шапка",
-      "gen_sing": "шапки",
-      "dat_sing": "шапке",
-      "acc_sing": "шапку",
-      "ins_sing": "шапкой",
-      "pre_sing": "шапке",
-      "nom_plur": "шапки",
-      "gen_plur": "шапок",
-      "dat_plur": "шапкам",
-      "acc_plur": "шапки",
-      "ins_plur": "шапками",
-      "pre_plur": "шапках"
+      "nom_sing": "ша́пка",
+      "gen_sing": "ша́пки",
+      "dat_sing": "ша́пке",
+      "acc_sing": "ша́пку",
+      "ins_sing": "ша́пкой",
+      "pre_sing": "ша́пке",
+      "nom_plur": "ша́пки",
+      "gen_plur": "ша́пок",
+      "dat_plur": "ша́пкам",
+      "acc_plur": "ша́пки",
+      "ins_plur": "ша́пками",
+      "pre_plur": "ша́пках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:shapka:noun"
   },
   "обувь": {
     "gender": "Женский",
@@ -3474,21 +4177,28 @@
       "одежда"
     ],
     "cases": {
-      "nom_sing": "обувь",
-      "gen_sing": "обуви",
-      "dat_sing": "обуви",
-      "acc_sing": "обувь",
-      "ins_sing": "обувью",
-      "pre_sing": "обуви",
-      "nom_plur": "обуви",
-      "gen_plur": "обуви",
-      "dat_plur": "обувям",
-      "acc_plur": "обувь",
-      "ins_plur": "обувями",
-      "pre_plur": "обувях"
+      "nom_sing": "о́бувь",
+      "gen_sing": "о́буви",
+      "dat_sing": "о́буви",
+      "acc_sing": "о́бувь",
+      "ins_sing": "о́бувью",
+      "pre_sing": "о́буви",
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Только единственное число (собирательное существительное).",
+    "cosydata_id": "ru:obuv:noun"
   },
   "глаз": {
     "gender": "Мужской",
@@ -3499,20 +4209,25 @@
     ],
     "cases": {
       "nom_sing": "глаз",
-      "gen_sing": "глаза",
-      "dat_sing": "глазу",
+      "gen_sing": "гла́за",
+      "dat_sing": "гла́зу",
       "acc_sing": "глаз",
-      "ins_sing": "глазом",
-      "pre_sing": "глазе",
-      "nom_plur": "глаза",
+      "ins_sing": "гла́зом",
+      "pre_sing": "гла́зе",
+      "nom_plur": "глаза́",
       "gen_plur": "глаз",
-      "dat_plur": "глазам",
-      "acc_plur": "глаза",
-      "ins_plur": "глазами",
-      "pre_plur": "глазах"
+      "dat_plur": "глаза́м",
+      "acc_plur": "глаза́",
+      "ins_plur": "глаза́ми",
+      "pre_plur": "глаза́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:glaz:noun"
   },
   "ухо": {
     "gender": "Средний",
@@ -3522,21 +4237,26 @@
       "глаз"
     ],
     "cases": {
-      "nom_sing": "ухо",
-      "gen_sing": "уха",
-      "dat_sing": "уху",
-      "acc_sing": "ухо",
-      "ins_sing": "ухом",
-      "pre_sing": "ухе",
-      "nom_plur": "уши",
-      "gen_plur": "ушей",
-      "dat_plur": "ушам",
-      "acc_plur": "уши",
-      "ins_plur": "ушами",
-      "pre_plur": "ушах"
+      "nom_sing": "у́хо",
+      "gen_sing": "у́ха",
+      "dat_sing": "у́ху",
+      "acc_sing": "у́хо",
+      "ins_sing": "у́хом",
+      "pre_sing": "у́хе",
+      "nom_plur": "у́ши",
+      "gen_plur": "уше́й",
+      "dat_plur": "уша́м",
+      "acc_plur": "у́ши",
+      "ins_plur": "уша́ми",
+      "pre_plur": "уша́х"
     },
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "супплетив",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ukho:noun"
   },
   "рука": {
     "gender": "Женский",
@@ -3546,21 +4266,26 @@
       "нога"
     ],
     "cases": {
-      "nom_sing": "рука",
-      "gen_sing": "руки",
-      "dat_sing": "руке",
-      "acc_sing": "руку",
-      "ins_sing": "рукой",
-      "pre_sing": "руке",
-      "nom_plur": "руки",
+      "nom_sing": "рука́",
+      "gen_sing": "руки́",
+      "dat_sing": "руке́",
+      "acc_sing": "ру́ку",
+      "ins_sing": "руко́й",
+      "pre_sing": "руке́",
+      "nom_plur": "ру́ки",
       "gen_plur": "рук",
-      "dat_plur": "рукам",
-      "acc_plur": "руки",
-      "ins_plur": "руками",
-      "pre_plur": "руках"
+      "dat_plur": "рука́м",
+      "acc_plur": "ру́ки",
+      "ins_plur": "рука́ми",
+      "pre_plur": "рука́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ruka:noun"
   },
   "нога": {
     "gender": "Женский",
@@ -3570,21 +4295,26 @@
       "рука"
     ],
     "cases": {
-      "nom_sing": "нога",
-      "gen_sing": "ноги",
-      "dat_sing": "ноге",
-      "acc_sing": "ногу",
-      "ins_sing": "ногой",
-      "pre_sing": "ноге",
-      "nom_plur": "ноги",
+      "nom_sing": "нога́",
+      "gen_sing": "ноги́",
+      "dat_sing": "ноге́",
+      "acc_sing": "но́гу",
+      "ins_sing": "ного́й",
+      "pre_sing": "ноге́",
+      "nom_plur": "но́ги",
       "gen_plur": "ног",
-      "dat_plur": "ногам",
-      "acc_plur": "ноги",
-      "ins_plur": "ногами",
-      "pre_plur": "ногах"
+      "dat_plur": "нога́м",
+      "acc_plur": "но́ги",
+      "ins_plur": "нога́ми",
+      "pre_plur": "нога́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:noga:noun"
   },
   "душа": {
     "gender": "Женский",
@@ -3594,21 +4324,26 @@
       "тело"
     ],
     "cases": {
-      "nom_sing": "душа",
-      "gen_sing": "души",
-      "dat_sing": "душе",
-      "acc_sing": "душу",
-      "ins_sing": "душой",
-      "pre_sing": "душе",
-      "nom_plur": "души",
+      "nom_sing": "душа́",
+      "gen_sing": "души́",
+      "dat_sing": "душе́",
+      "acc_sing": "ду́шу",
+      "ins_sing": "душо́й",
+      "pre_sing": "душе́",
+      "nom_plur": "ду́ши",
       "gen_plur": "душ",
-      "dat_plur": "душам",
-      "acc_plur": "души",
-      "ins_plur": "душами",
-      "pre_plur": "душах"
+      "dat_plur": "ду́шам",
+      "acc_plur": "ду́ши",
+      "ins_plur": "ду́шами",
+      "pre_plur": "ду́шах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:dusha:noun"
   },
   "жизнь": {
     "gender": "Женский",
@@ -3619,20 +4354,25 @@
     ],
     "cases": {
       "nom_sing": "жизнь",
-      "gen_sing": "жизни",
-      "dat_sing": "жизни",
+      "gen_sing": "жи́зни",
+      "dat_sing": "жи́зни",
       "acc_sing": "жизнь",
-      "ins_sing": "жизнью",
-      "pre_sing": "жизни",
-      "nom_plur": "жизни",
-      "gen_plur": "жизней",
-      "dat_plur": "жизням",
-      "acc_plur": "жизни",
-      "ins_plur": "жизнями",
-      "pre_plur": "жизнях"
+      "ins_sing": "жи́знью",
+      "pre_sing": "жи́зни",
+      "nom_plur": "жи́зни",
+      "gen_plur": "жи́зней",
+      "dat_plur": "жи́зням",
+      "acc_plur": "жи́зни",
+      "ins_plur": "жи́знями",
+      "pre_plur": "жи́знях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zhizn:noun"
   },
   "мир": {
     "gender": "Мужской",
@@ -3643,20 +4383,28 @@
     ],
     "cases": {
       "nom_sing": "мир",
-      "gen_sing": "мира",
-      "dat_sing": "миру",
+      "gen_sing": "ми́ра",
+      "dat_sing": "ми́ру",
       "acc_sing": "мир",
-      "ins_sing": "миром",
-      "pre_sing": "мире",
-      "nom_plur": "миры",
-      "gen_plur": "миров",
-      "dat_plur": "мирам",
-      "acc_plur": "миры",
-      "ins_plur": "мирами",
-      "pre_plur": "мирах"
+      "ins_sing": "ми́ром",
+      "pre_sing": "ми́ре",
+      "nom_plur": "миры́",
+      "gen_plur": "миро́в",
+      "dat_plur": "мира́м",
+      "acc_plur": "миры́",
+      "ins_plur": "мира́ми",
+      "pre_plur": "мира́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:mir-peace:noun",
+    "cosydata_id_secondary": [
+      "ru:mir-country:noun"
+    ]
   },
   "ученик": {
     "gender": "Мужской",
@@ -3666,21 +4414,26 @@
       "учитель"
     ],
     "cases": {
-      "nom_sing": "ученик",
-      "gen_sing": "ученика",
-      "dat_sing": "ученику",
-      "acc_sing": "ученика",
-      "ins_sing": "учеником",
-      "pre_sing": "ученике",
-      "nom_plur": "ученики",
-      "gen_plur": "учеников",
-      "dat_plur": "ученикам",
-      "acc_plur": "учеников",
-      "ins_plur": "учениками",
-      "pre_plur": "учениках"
+      "nom_sing": "учени́к",
+      "gen_sing": "ученика́",
+      "dat_sing": "ученику́",
+      "acc_sing": "ученика́",
+      "ins_sing": "ученико́м",
+      "pre_sing": "ученике́",
+      "nom_plur": "ученики́",
+      "gen_plur": "ученико́в",
+      "dat_plur": "ученика́м",
+      "acc_plur": "ученико́в",
+      "ins_plur": "ученика́ми",
+      "pre_plur": "ученика́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:uchenik:noun"
   },
   "час": {
     "gender": "Мужской",
@@ -3691,20 +4444,25 @@
     ],
     "cases": {
       "nom_sing": "час",
-      "gen_sing": "часа",
-      "dat_sing": "часу",
+      "gen_sing": "часа́",
+      "dat_sing": "часу́",
       "acc_sing": "час",
-      "ins_sing": "часом",
-      "pre_sing": "часе",
-      "nom_plur": "часы",
-      "gen_plur": "часов",
-      "dat_plur": "часам",
-      "acc_plur": "часы",
-      "ins_plur": "часами",
-      "pre_plur": "часах"
+      "ins_sing": "ча́сом",
+      "pre_sing": "ча́се",
+      "nom_plur": "часы́",
+      "gen_plur": "часо́в",
+      "dat_plur": "часа́м",
+      "acc_plur": "часы́",
+      "ins_plur": "часа́ми",
+      "pre_plur": "часа́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:chas:noun"
   },
   "адрес": {
     "gender": "Мужской",
@@ -3714,21 +4472,26 @@
       "маршрут"
     ],
     "cases": {
-      "nom_sing": "адрес",
-      "gen_sing": "адреса",
-      "dat_sing": "адресу",
-      "acc_sing": "адрес",
-      "ins_sing": "адресом",
-      "pre_sing": "адресе",
-      "nom_plur": "адреса",
-      "gen_plur": "адресов",
-      "dat_plur": "адресам",
-      "acc_plur": "адреса",
-      "ins_plur": "адресами",
-      "pre_plur": "адресах"
+      "nom_sing": "а́дрес",
+      "gen_sing": "а́дреса",
+      "dat_sing": "а́дресу",
+      "acc_sing": "а́дрес",
+      "ins_sing": "а́дресом",
+      "pre_sing": "а́дресе",
+      "nom_plur": "адреса́",
+      "gen_plur": "адресо́в",
+      "dat_plur": "адреса́м",
+      "acc_plur": "адреса́",
+      "ins_plur": "адреса́ми",
+      "pre_plur": "адреса́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:adres:noun"
   },
   "актер": {
     "gender": "Мужской",
@@ -3738,21 +4501,26 @@
       "зритель"
     ],
     "cases": {
-      "nom_sing": "актер",
-      "gen_sing": "актера",
-      "dat_sing": "актеру",
-      "acc_sing": "актера",
-      "ins_sing": "актером",
-      "pre_sing": "актере",
-      "nom_plur": "актеры",
-      "gen_plur": "актеров",
-      "dat_plur": "актерам",
-      "acc_plur": "актеров",
-      "ins_plur": "актерами",
-      "pre_plur": "актерах"
+      "nom_sing": "актёр",
+      "gen_sing": "актёра",
+      "dat_sing": "актёру",
+      "acc_sing": "актёра",
+      "ins_sing": "актёром",
+      "pre_sing": "актёре",
+      "nom_plur": "актёры",
+      "gen_plur": "актёров",
+      "dat_plur": "актёрам",
+      "acc_plur": "актёров",
+      "ins_plur": "актёрами",
+      "pre_plur": "актёрах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:aktyor:noun"
   },
   "дедушка": {
     "gender": "Мужской",
@@ -3762,21 +4530,26 @@
       "бабушка"
     ],
     "cases": {
-      "nom_sing": "дедушка",
-      "gen_sing": "дедушки",
-      "dat_sing": "дедушке",
-      "acc_sing": "дедушку",
-      "ins_sing": "дедушкой",
-      "pre_sing": "дедушке",
-      "nom_plur": "дедушки",
-      "gen_plur": "дедушек",
-      "dat_plur": "дедушкам",
-      "acc_plur": "дедушек",
-      "ins_plur": "дедушками",
-      "pre_plur": "дедушках"
+      "nom_sing": "де́душка",
+      "gen_sing": "де́душки",
+      "dat_sing": "де́душке",
+      "acc_sing": "де́душку",
+      "ins_sing": "де́душкой",
+      "pre_sing": "де́душке",
+      "nom_plur": "де́душки",
+      "gen_plur": "де́душек",
+      "dat_plur": "де́душкам",
+      "acc_plur": "де́душек",
+      "ins_plur": "де́душками",
+      "pre_plur": "де́душках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:dedushka:noun"
   },
   "дядя": {
     "gender": "Мужской",
@@ -3786,21 +4559,26 @@
       "тетя"
     ],
     "cases": {
-      "nom_sing": "дядя",
-      "gen_sing": "дяди",
-      "dat_sing": "дяде",
-      "acc_sing": "дядю",
-      "ins_sing": "дядей",
-      "pre_sing": "дяде",
-      "nom_plur": "дяди",
-      "gen_plur": "дядей",
-      "dat_plur": "дядям",
-      "acc_plur": "дядей",
-      "ins_plur": "дядями",
-      "pre_plur": "дядях"
+      "nom_sing": "дя́дя",
+      "gen_sing": "дя́ди",
+      "dat_sing": "дя́де",
+      "acc_sing": "дя́дю",
+      "ins_sing": "дя́дей",
+      "pre_sing": "дя́де",
+      "nom_plur": "дя́ди",
+      "gen_plur": "дя́дей",
+      "dat_plur": "дя́дям",
+      "acc_plur": "дя́дей",
+      "ins_plur": "дя́дями",
+      "pre_plur": "дя́дях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:dyadya:noun"
   },
   "тетя": {
     "gender": "Женский",
@@ -3810,21 +4588,26 @@
       "дядя"
     ],
     "cases": {
-      "nom_sing": "тетя",
-      "gen_sing": "тети",
-      "dat_sing": "тете",
-      "acc_sing": "тетю",
-      "ins_sing": "тетей",
-      "pre_sing": "тете",
-      "nom_plur": "тети",
-      "gen_plur": "тетей",
-      "dat_plur": "тетям",
-      "acc_plur": "тетей",
-      "ins_plur": "тетями",
-      "pre_plur": "тетях"
+      "nom_sing": "тётя",
+      "gen_sing": "тёти",
+      "dat_sing": "тёте",
+      "acc_sing": "тётю",
+      "ins_sing": "тётей",
+      "pre_sing": "тёте",
+      "nom_plur": "тёти",
+      "gen_plur": "тётей",
+      "dat_plur": "тётям",
+      "acc_plur": "тётей",
+      "ins_plur": "тётями",
+      "pre_plur": "тётях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:tyotya:noun"
   },
   "мужик": {
     "gender": "Мужской",
@@ -3834,21 +4617,26 @@
       "женщина"
     ],
     "cases": {
-      "nom_sing": "мужик",
-      "gen_sing": "мужика",
-      "dat_sing": "мужику",
-      "acc_sing": "мужика",
-      "ins_sing": "мужиком",
-      "pre_sing": "мужике",
-      "nom_plur": "мужики",
-      "gen_plur": "мужиков",
-      "dat_plur": "мужикам",
-      "acc_plur": "мужиков",
-      "ins_plur": "мужиками",
-      "pre_plur": "мужиках"
+      "nom_sing": "мужи́к",
+      "gen_sing": "мужика́",
+      "dat_sing": "мужику́",
+      "acc_sing": "мужика́",
+      "ins_sing": "мужико́м",
+      "pre_sing": "мужике́",
+      "nom_plur": "мужики́",
+      "gen_plur": "мужико́в",
+      "dat_plur": "мужика́м",
+      "acc_plur": "мужико́в",
+      "ins_plur": "мужика́ми",
+      "pre_plur": "мужика́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:muzhik:noun"
   },
   "деньги": {
     "gender": "Не имеет",
@@ -3858,21 +4646,28 @@
       "долг"
     ],
     "cases": {
-      "nom_sing": "деньги",
-      "gen_sing": "денег",
-      "dat_sing": "деньгам",
-      "acc_sing": "деньги",
-      "ins_sing": "деньгами",
-      "pre_sing": "деньгах",
-      "nom_plur": "деньги",
-      "gen_plur": "денег",
-      "dat_plur": "деньгам",
-      "acc_plur": "деньги",
-      "ins_plur": "деньгами",
-      "pre_plur": "деньгах"
+      "nom_sing": "—",
+      "gen_sing": "—",
+      "dat_sing": "—",
+      "acc_sing": "—",
+      "ins_sing": "—",
+      "pre_sing": "—",
+      "nom_plur": "де́ньги",
+      "gen_plur": "де́нег",
+      "dat_plur": "деньга́м",
+      "acc_plur": "де́ньги",
+      "ins_plur": "деньга́ми",
+      "pre_plur": "деньга́х"
     },
-    "irregular": false,
-    "regularity": "regular"
+    "irregular": true,
+    "pluralOnly": true,
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное употребляется только во множественном числе.",
+    "declension": "только мн. ч.",
+    "group": "Только множественное число",
+    "pattern": "только мн. ч.",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:dengi:noun"
   },
   "сад": {
     "gender": "Мужской",
@@ -3883,20 +4678,25 @@
     ],
     "cases": {
       "nom_sing": "сад",
-      "gen_sing": "сада",
-      "dat_sing": "саду",
+      "gen_sing": "са́да",
+      "dat_sing": "са́ду",
       "acc_sing": "сад",
-      "ins_sing": "садом",
-      "pre_sing": "саду",
-      "nom_plur": "сады",
-      "gen_plur": "садов",
-      "dat_plur": "садам",
-      "acc_plur": "сады",
-      "ins_plur": "садами",
-      "pre_plur": "садах"
+      "ins_sing": "са́дом",
+      "pre_sing": "са́де",
+      "nom_plur": "сады́",
+      "gen_plur": "садо́в",
+      "dat_plur": "сада́м",
+      "acc_plur": "сады́",
+      "ins_plur": "сада́ми",
+      "pre_plur": "сада́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:sad:noun"
   },
   "огонь": {
     "gender": "Мужской",
@@ -3906,21 +4706,26 @@
       "вода"
     ],
     "cases": {
-      "nom_sing": "огонь",
-      "gen_sing": "огня",
-      "dat_sing": "огню",
-      "acc_sing": "огонь",
-      "ins_sing": "огнем",
-      "pre_sing": "огне",
-      "nom_plur": "огни",
-      "gen_plur": "огней",
-      "dat_plur": "огням",
-      "acc_plur": "огни",
-      "ins_plur": "огнями",
-      "pre_plur": "огнях"
+      "nom_sing": "ого́нь",
+      "gen_sing": "огня́",
+      "dat_sing": "огню́",
+      "acc_sing": "ого́нь",
+      "ins_sing": "огнём",
+      "pre_sing": "огне́",
+      "nom_plur": "огни́",
+      "gen_plur": "огне́й",
+      "dat_plur": "огня́м",
+      "acc_plur": "огни́",
+      "ins_plur": "огня́ми",
+      "pre_plur": "огня́х"
     },
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ogon:noun"
   },
   "воздух": {
     "gender": "Мужской",
@@ -3930,21 +4735,28 @@
       "земля"
     ],
     "cases": {
-      "nom_sing": "воздух",
-      "gen_sing": "воздуха",
-      "dat_sing": "воздуху",
-      "acc_sing": "воздух",
-      "ins_sing": "воздухом",
-      "pre_sing": "воздухе",
-      "nom_plur": "воздухи",
-      "gen_plur": "воздухов",
-      "dat_plur": "воздухам",
-      "acc_plur": "воздухи",
-      "ins_plur": "воздухами",
-      "pre_plur": "воздухах"
+      "nom_sing": "во́здух",
+      "gen_sing": "во́здуха",
+      "dat_sing": "во́здуху",
+      "acc_sing": "во́здух",
+      "ins_sing": "во́здухом",
+      "pre_sing": "во́здухе",
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Вещественное существительное — только единственное число.",
+    "cosydata_id": "ru:vozdukh:noun"
   },
   "дождь": {
     "gender": "Мужской",
@@ -3955,20 +4767,25 @@
     ],
     "cases": {
       "nom_sing": "дождь",
-      "gen_sing": "дождя",
-      "dat_sing": "дождю",
+      "gen_sing": "дождя́",
+      "dat_sing": "дождю́",
       "acc_sing": "дождь",
-      "ins_sing": "дождем",
-      "pre_sing": "дожде",
-      "nom_plur": "дожди",
-      "gen_plur": "дождей",
-      "dat_plur": "дождям",
-      "acc_plur": "дожди",
-      "ins_plur": "дождями",
-      "pre_plur": "дождях"
+      "ins_sing": "дождём",
+      "pre_sing": "дожде́",
+      "nom_plur": "дожди́",
+      "gen_plur": "дожде́й",
+      "dat_plur": "дождя́м",
+      "acc_plur": "дожди́",
+      "ins_plur": "дождя́ми",
+      "pre_plur": "дождя́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:dozhd:noun"
   },
   "снег": {
     "gender": "Мужской",
@@ -3979,20 +4796,25 @@
     ],
     "cases": {
       "nom_sing": "снег",
-      "gen_sing": "снега",
-      "dat_sing": "снегу",
+      "gen_sing": "снега́",
+      "dat_sing": "сне́гу",
       "acc_sing": "снег",
-      "ins_sing": "снегом",
-      "pre_sing": "снегу",
-      "nom_plur": "снега",
-      "gen_plur": "снегов",
-      "dat_plur": "снегам",
-      "acc_plur": "снега",
-      "ins_plur": "снегами",
-      "pre_plur": "снегах"
+      "ins_sing": "сне́гом",
+      "pre_sing": "сне́ге",
+      "nom_plur": "снега́",
+      "gen_plur": "снего́в",
+      "dat_plur": "снега́м",
+      "acc_plur": "снега́",
+      "ins_plur": "снега́ми",
+      "pre_plur": "снега́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:sneg:noun"
   },
   "ветер": {
     "gender": "Мужской",
@@ -4002,21 +4824,26 @@
       "штиль"
     ],
     "cases": {
-      "nom_sing": "ветер",
-      "gen_sing": "ветра",
-      "dat_sing": "ветру",
-      "acc_sing": "ветер",
-      "ins_sing": "ветром",
-      "pre_sing": "ветре",
-      "nom_plur": "ветры",
-      "gen_plur": "ветров",
-      "dat_plur": "ветрам",
-      "acc_plur": "ветры",
-      "ins_plur": "ветрами",
-      "pre_plur": "ветрах"
+      "nom_sing": "ве́тер",
+      "gen_sing": "ве́тра",
+      "dat_sing": "ве́тру",
+      "acc_sing": "ве́тер",
+      "ins_sing": "ве́тром",
+      "pre_sing": "ве́тре",
+      "nom_plur": "ве́тры",
+      "gen_plur": "ветро́в",
+      "dat_plur": "ветра́м",
+      "acc_plur": "ве́тры",
+      "ins_plur": "ветра́ми",
+      "pre_plur": "ветра́х"
     },
-    "irregular": false,
-    "regularity": "regular"
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:veter:noun"
   },
   "тепло": {
     "gender": "Средний",
@@ -4026,21 +4853,28 @@
       "холод"
     ],
     "cases": {
-      "nom_sing": "тепло",
-      "gen_sing": "тепла",
-      "dat_sing": "теплу",
-      "acc_sing": "тепло",
-      "ins_sing": "теплом",
-      "pre_sing": "тепле",
-      "nom_plur": "тепла",
-      "gen_plur": "тепл",
-      "dat_plur": "теплам",
-      "acc_plur": "тепла",
-      "ins_plur": "теплами",
-      "pre_plur": "теплах"
+      "nom_sing": "тепло́",
+      "gen_sing": "тепла́",
+      "dat_sing": "теплу́",
+      "acc_sing": "тепло́",
+      "ins_sing": "тепло́м",
+      "pre_sing": "тепле́",
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:teplo:noun"
   },
   "холод": {
     "gender": "Мужской",
@@ -4050,21 +4884,26 @@
       "тепло"
     ],
     "cases": {
-      "nom_sing": "холод",
-      "gen_sing": "холода",
-      "dat_sing": "холоду",
-      "acc_sing": "холод",
-      "ins_sing": "холодом",
-      "pre_sing": "холоде",
-      "nom_plur": "холода",
-      "gen_plur": "холодов",
-      "dat_plur": "холодам",
-      "acc_plur": "холода",
-      "ins_plur": "холодами",
-      "pre_plur": "холодах"
+      "nom_sing": "хо́лод",
+      "gen_sing": "хо́лода",
+      "dat_sing": "хо́лоду",
+      "acc_sing": "хо́лод",
+      "ins_sing": "хо́лодом",
+      "pre_sing": "хо́лоде",
+      "nom_plur": "холода́",
+      "gen_plur": "холодо́в",
+      "dat_plur": "холода́м",
+      "acc_plur": "холода́",
+      "ins_plur": "холода́ми",
+      "pre_plur": "холода́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:kholod:noun"
   },
   "свет": {
     "gender": "Мужской",
@@ -4075,20 +4914,27 @@
     ],
     "cases": {
       "nom_sing": "свет",
-      "gen_sing": "света",
-      "dat_sing": "свету",
+      "gen_sing": "све́та",
+      "dat_sing": "све́ту",
       "acc_sing": "свет",
-      "ins_sing": "светом",
-      "pre_sing": "свете",
-      "nom_plur": "света",
-      "gen_plur": "светов",
-      "dat_plur": "светам",
-      "acc_plur": "света",
-      "ins_plur": "светами",
-      "pre_plur": "светах"
+      "ins_sing": "све́том",
+      "pre_sing": "све́те",
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "В значении «освещение» — только единственное число.",
+    "cosydata_id": "ru:svet:noun"
   },
   "тьма": {
     "gender": "Женский",
@@ -4104,15 +4950,22 @@
       "acc_sing": "тьму",
       "ins_sing": "тьмой",
       "pre_sing": "тьме",
-      "nom_plur": "тьмы",
-      "gen_plur": "тем",
-      "dat_plur": "тьмам",
-      "acc_plur": "тьмы",
-      "ins_plur": "тьмами",
-      "pre_plur": "тьмах"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "В значении «отсутствие света» — только единственное число.",
+    "cosydata_id": "ru:tma:noun"
   },
   "путь": {
     "gender": "Мужской",
@@ -4129,15 +4982,20 @@
       "ins_sing": "путём",
       "pre_sing": "пути́",
       "nom_plur": "пути́",
-      "gen_plur": "путей",
+      "gen_plur": "путе́й",
       "dat_plur": "путя́м",
       "acc_plur": "пути́",
       "ins_plur": "путя́ми",
       "pre_plur": "путя́х"
     },
-    "grammar_rule": "💡 REMEMBER: Мужской род, но склоняется как существительное III склонения во всех падежах, кроме творительного (путём).",
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Мужской род, но склоняется как существительное 3-го склонения во всех падежах, кроме творительного (путём).",
+    "irregular": true,
+    "declension": "разносклоняемое",
+    "group": "Разносклоняемое",
+    "pattern": "разносклоняемое",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:put:noun"
   },
   "дитя": {
     "gender": "Средний",
@@ -4154,15 +5012,20 @@
       "ins_sing": "дитя́тей",
       "pre_sing": "дитя́ти",
       "nom_plur": "де́ти",
-      "gen_plur": "детей",
-      "dat_plur": "детя́м",
-      "acc_plur": "детей",
+      "gen_plur": "дете́й",
+      "dat_plur": "де́тям",
+      "acc_plur": "дете́й",
       "ins_plur": "детьми́",
-      "pre_plur": "детя́х"
+      "pre_plur": "де́тях"
     },
-    "grammar_rule": "💡 REMEMBER: Архаичное существительное среднего рода с суффиксом -ят- в косвенных падежах единственного числа (дитяти, дитятей). В разговорной речи заменяется на 'ребёнок'.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Архаичное существительное среднего рода с суффиксом -ят- в косвенных падежах единственного числа (дитяти, дитятей). В разговорной речи заменяется на 'ребёнок'.",
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "разносклоняемое",
+    "group": "Разносклоняемое",
+    "pattern": "разносклоняемое",
+    "regular": false,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:ditya:noun"
   },
   "сани": {
     "gender": "Не имеет",
@@ -4172,12 +5035,12 @@
       "телега"
     ],
     "cases": {
-      "nom_sing": "са́ни",
-      "gen_sing": "сане́й",
-      "dat_sing": "саня́м",
-      "acc_sing": "са́ни",
-      "ins_sing": "саня́ми",
-      "pre_sing": "саня́х",
+      "nom_sing": "—",
+      "gen_sing": "—",
+      "dat_sing": "—",
+      "acc_sing": "—",
+      "ins_sing": "—",
+      "pre_sing": "—",
       "nom_plur": "са́ни",
       "gen_plur": "сане́й",
       "dat_plur": "саня́м",
@@ -4185,9 +5048,15 @@
       "ins_plur": "саня́ми",
       "pre_plur": "саня́х"
     },
-    "grammar_rule": "💡 REMEMBER: Pluralia tantum — употребляется только во множественном числе (род не имеет, родительный падеж — саней).",
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Употребляется только во множественном числе (род не имеет, родительный падеж — саней).",
+    "irregular": true,
+    "pluralOnly": true,
+    "declension": "только мн. ч.",
+    "group": "Только множественное число",
+    "pattern": "только мн. ч.",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:sani:noun"
   },
   "ножницы": {
     "gender": "Не имеет",
@@ -4197,12 +5066,12 @@
       "нож"
     ],
     "cases": {
-      "nom_sing": "но́жницы",
-      "gen_sing": "но́жниц",
-      "dat_sing": "но́жницам",
-      "acc_sing": "но́жницы",
-      "ins_sing": "но́жницами",
-      "pre_sing": "но́жницах",
+      "nom_sing": "—",
+      "gen_sing": "—",
+      "dat_sing": "—",
+      "acc_sing": "—",
+      "ins_sing": "—",
+      "pre_sing": "—",
       "nom_plur": "но́жницы",
       "gen_plur": "но́жниц",
       "dat_plur": "но́жницам",
@@ -4210,255 +5079,15 @@
       "ins_plur": "но́жницами",
       "pre_plur": "но́жницах"
     },
-    "grammar_rule": "💡 REMEMBER: Pluralia tantum — употребляется только во множественном числе (род не имеет, родительный падеж — ножниц).",
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "красный": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Цвет крови и спелой клубники.",
-    "antonyms": [],
-    "cases": {
-      "nom_sing": "кра́сный",
-      "gen_sing": "кра́сного",
-      "dat_sing": "кра́сному",
-      "acc_sing": "кра́сный",
-      "ins_sing": "кра́сным",
-      "pre_sing": "кра́сном",
-      "nom_plur": "кра́сные",
-      "gen_plur": "кра́сных",
-      "dat_plur": "кра́сным",
-      "acc_plur": "кра́сные",
-      "ins_plur": "кра́сными",
-      "pre_plur": "кра́сных"
-    },
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "синий": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Цвет ясного неба и глубокого моря.",
-    "antonyms": [],
-    "cases": {
-      "nom_sing": "си́ний",
-      "gen_sing": "си́него",
-      "dat_sing": "си́нему",
-      "acc_sing": "си́ний",
-      "ins_sing": "си́ним",
-      "pre_sing": "си́нем",
-      "nom_plur": "си́ние",
-      "gen_plur": "си́них",
-      "dat_plur": "си́ним",
-      "acc_plur": "си́ние",
-      "ins_plur": "си́ними",
-      "pre_plur": "си́них"
-    },
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "зелёный": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Цвет свежей травы и листьев деревьев.",
-    "antonyms": [],
-    "cases": {
-      "nom_sing": "зелёный",
-      "gen_sing": "зелёного",
-      "dat_sing": "зелёному",
-      "acc_sing": "зелёный",
-      "ins_sing": "зелёным",
-      "pre_sing": "зелёном",
-      "nom_plur": "зелёные",
-      "gen_plur": "зелёных",
-      "dat_plur": "зелёным",
-      "acc_plur": "зелёные",
-      "ins_plur": "зелёными",
-      "pre_plur": "зелёных"
-    },
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "жёлтый": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Цвет солнца и спелого лимона.",
-    "antonyms": [],
-    "cases": {
-      "nom_sing": "жёлтый",
-      "gen_sing": "жёлтого",
-      "dat_sing": "жёлтому",
-      "acc_sing": "жёлтый",
-      "ins_sing": "жёлтым",
-      "pre_sing": "жёлтом",
-      "nom_plur": "жёлтые",
-      "gen_plur": "жёлтых",
-      "dat_plur": "жёлтым",
-      "acc_plur": "жёлтые",
-      "ins_plur": "жёлтыми",
-      "pre_plur": "жёлтых"
-    },
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "чёрный": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Цвет тёмной ночи без света.",
-    "antonyms": [
-      "белый"
-    ],
-    "cases": {
-      "nom_sing": "чёрный",
-      "gen_sing": "чёрного",
-      "dat_sing": "чёрному",
-      "acc_sing": "чёрный",
-      "ins_sing": "чёрным",
-      "pre_sing": "чёрном",
-      "nom_plur": "чёрные",
-      "gen_plur": "чёрных",
-      "dat_plur": "чёрным",
-      "acc_plur": "чёрные",
-      "ins_plur": "чёрными",
-      "pre_plur": "чёрных"
-    },
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "белый": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Цвет чистого снега и свежего молока.",
-    "antonyms": [
-      "чёрный"
-    ],
-    "cases": {
-      "nom_sing": "бе́лый",
-      "gen_sing": "бе́лого",
-      "dat_sing": "бе́лому",
-      "acc_sing": "бе́лый",
-      "ins_sing": "бе́лым",
-      "pre_sing": "бе́лом",
-      "nom_plur": "бе́лые",
-      "gen_plur": "бе́лых",
-      "dat_plur": "бе́лым",
-      "acc_plur": "бе́лые",
-      "ins_plur": "бе́лыми",
-      "pre_plur": "бе́лых"
-    },
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "оранжевый": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Вторичный цвет между красным и жёлтым.",
-    "antonyms": [],
-    "cases": {
-      "nom_sing": "ора́нжевый",
-      "gen_sing": "ора́нжевого",
-      "dat_sing": "ора́нжевому",
-      "acc_sing": "ора́нжевый",
-      "ins_sing": "ора́нжевым",
-      "pre_sing": "ора́нжевом",
-      "nom_plur": "ора́нжевые",
-      "gen_plur": "ора́нжевых",
-      "dat_plur": "ора́нжевым",
-      "acc_plur": "ора́нжевые",
-      "ins_plur": "ора́нжевыми",
-      "pre_plur": "ора́нжевых"
-    },
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "фиолетовый": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Вторичный цвет между синим и красным.",
-    "antonyms": [],
-    "cases": {
-      "nom_sing": "фиоле́товый",
-      "gen_sing": "фиоле́тового",
-      "dat_sing": "фиоле́товому",
-      "acc_sing": "фиоле́товый",
-      "ins_sing": "фиоле́товым",
-      "pre_sing": "фиоле́товом",
-      "nom_plur": "фиоле́товые",
-      "gen_plur": "фиоле́товых",
-      "dat_plur": "фиоле́товым",
-      "acc_plur": "фиоле́товые",
-      "ins_plur": "фиоле́товыми",
-      "pre_plur": "фиоле́товых"
-    },
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "розовый": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Светлый цвет, получаемый смешиванием красного и белого.",
-    "antonyms": [],
-    "cases": {
-      "nom_sing": "ро́зовый",
-      "gen_sing": "ро́зового",
-      "dat_sing": "ро́зовому",
-      "acc_sing": "ро́зовый",
-      "ins_sing": "ро́зовым",
-      "pre_sing": "ро́зовом",
-      "nom_plur": "ро́зовые",
-      "gen_plur": "ро́зовых",
-      "dat_plur": "ро́зовым",
-      "acc_plur": "ро́зовые",
-      "ins_plur": "ро́зовыми",
-      "pre_plur": "ро́зовых"
-    },
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "коричневый": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Цвет древесины и спелых каштанов.",
-    "antonyms": [],
-    "cases": {
-      "nom_sing": "кори́чневый",
-      "gen_sing": "кори́чневого",
-      "dat_sing": "кори́чневому",
-      "acc_sing": "кори́чневый",
-      "ins_sing": "кори́чневым",
-      "pre_sing": "кори́чневом",
-      "nom_plur": "кори́чневые",
-      "gen_plur": "кори́чневых",
-      "dat_plur": "кори́чневым",
-      "acc_plur": "кори́чневые",
-      "ins_plur": "кори́чневыми",
-      "pre_plur": "кори́чневых"
-    },
-    "irregular": false,
-    "regularity": "regular"
-  },
-  "серый": {
-    "gender": "Мужской",
-    "level": "A1",
-    "definition": "Нейтральный цвет между чёрным и белым.",
-    "antonyms": [],
-    "cases": {
-      "nom_sing": "се́рый",
-      "gen_sing": "се́рого",
-      "dat_sing": "се́рому",
-      "acc_sing": "се́рый",
-      "ins_sing": "се́рым",
-      "pre_sing": "се́ром",
-      "nom_plur": "се́рые",
-      "gen_plur": "се́рых",
-      "dat_plur": "се́рым",
-      "acc_plur": "се́рые",
-      "ins_plur": "се́рыми",
-      "pre_plur": "се́рых"
-    },
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Употребляется только во множественном числе (род не имеет, родительный падеж — ножниц).",
+    "irregular": true,
+    "pluralOnly": true,
+    "declension": "только мн. ч.",
+    "group": "Только множественное число",
+    "pattern": "только мн. ч.",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:nozhnitsy:noun"
   },
   "нос": {
     "gender": "Мужской",
@@ -4482,7 +5111,12 @@
       "pre_plur": "носа́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:nos:noun"
   },
   "рот": {
     "gender": "Мужской",
@@ -4502,12 +5136,17 @@
       "gen_plur": "ртов",
       "dat_plur": "ртам",
       "acc_plur": "рты",
-      "ins_plur": "ртами",
+      "ins_plur": "рта́ми",
       "pre_plur": "ртах"
     },
-    "grammar_rule": "💡 REMEMBER: Существительное с беглой гласной 'о' в косых падежах (рот — рта, рту, ртом, рты).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное с беглой гласной 'о' в косых падежах (рот — рта, рту, ртом, рты).",
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:rot:noun"
   },
   "стакан": {
     "gender": "Мужской",
@@ -4531,7 +5170,12 @@
       "pre_plur": "стака́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:stakan:noun"
   },
   "перец": {
     "gender": "Мужской",
@@ -4554,9 +5198,17 @@
       "ins_plur": "пе́рцами",
       "pre_plur": "пе́рцах"
     },
-    "grammar_rule": "💡 REMEMBER: Существительное с беглой гласной 'е' в косых падежах (перец — перца, перцу, перцем).",
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное с беглой гласной 'е' в косых падежах (перец — перца, перцу, перцем).",
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:perets:noun",
+    "cosydata_id_secondary": [
+      "ru:perets-veg:noun"
+    ]
   },
   "рубашка": {
     "gender": "Женский",
@@ -4580,7 +5232,12 @@
       "pre_plur": "руба́шках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:rubashka:noun"
   },
   "юбка": {
     "gender": "Женский",
@@ -4604,7 +5261,12 @@
       "pre_plur": "ю́бках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:yubka:noun"
   },
   "куртка": {
     "gender": "Женский",
@@ -4628,7 +5290,12 @@
       "pre_plur": "ку́ртках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:kurtka:noun"
   },
   "носок": {
     "gender": "Мужской",
@@ -4651,9 +5318,14 @@
       "ins_plur": "носка́ми",
       "pre_plur": "носка́х"
     },
-    "grammar_rule": "💡 REMEMBER: В родительном падеже множественного числа окончание -ов (носков).",
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: В родительном падеже множественного числа окончание -ов (носков).",
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:nosok:noun"
   },
   "ботинок": {
     "gender": "Мужской",
@@ -4676,9 +5348,14 @@
       "ins_plur": "боти́нками",
       "pre_plur": "боти́нках"
     },
-    "grammar_rule": "💡 REMEMBER: В родительном падеже множественного числа нулевое окончание (ботинок).",
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: В родительном падеже множественного числа нулевое окончание (ботинок).",
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:botinok:noun"
   },
   "перчатка": {
     "gender": "Женский",
@@ -4702,7 +5379,12 @@
       "pre_plur": "перча́тках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:perchatka:noun"
   },
   "лёд": {
     "gender": "Мужской",
@@ -4722,12 +5404,17 @@
       "gen_plur": "льдов",
       "dat_plur": "льдам",
       "acc_plur": "льды",
-      "ins_plur": "льдами",
+      "ins_plur": "льда́ми",
       "pre_plur": "льдах"
     },
-    "grammar_rule": "💡 REMEMBER: Существительное с беглой гласной 'ё' в косых падежах (лёд — льда, льду, льдом).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное с беглой гласной 'ё' в косых падежах (лёд — льда, льду, льдом).",
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:lyod:noun"
   },
   "облако": {
     "gender": "Средний",
@@ -4751,7 +5438,12 @@
       "pre_plur": "облака́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:oblako:noun"
   },
   "рынок": {
     "gender": "Мужской",
@@ -4774,9 +5466,14 @@
       "ins_plur": "ры́нками",
       "pre_plur": "ры́нках"
     },
-    "grammar_rule": "💡 REMEMBER: Существительное с беглой гласной 'о' в косых падежах (рынок — рынка, рынку, рынком).",
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное с беглой гласной 'о' в косых падежах (рынок — рынка, рынку, рынком).",
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:rynok:noun"
   },
   "банк": {
     "gender": "Мужской",
@@ -4800,7 +5497,12 @@
       "pre_plur": "ба́нках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:bank:noun"
   },
   "церковь": {
     "gender": "Женский",
@@ -4816,14 +5518,19 @@
       "pre_sing": "це́ркви",
       "nom_plur": "це́ркви",
       "gen_plur": "церкве́й",
-      "dat_plur": "церква́м",
+      "dat_plur": "церквя́м",
       "acc_plur": "це́ркви",
-      "ins_plur": "церква́ми",
-      "pre_plur": "церква́х"
+      "ins_plur": "церквя́ми",
+      "pre_plur": "церквя́х"
     },
-    "grammar_rule": "💡 REMEMBER: Существительное III склонения на ь (церкви, церковью, церквей).",
-    "irregular": false,
-    "regularity": "regular"
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное 3-го склонения на ь (церкви, церковью, церквей).",
+    "irregular": true,
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "беглая гласная",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:tserkov:noun"
   },
   "мост": {
     "gender": "Мужской",
@@ -4838,7 +5545,7 @@
       "dat_sing": "мосту́",
       "acc_sing": "мост",
       "ins_sing": "мосто́м",
-      "pre_sing": "мосту́",
+      "pre_sing": "мо́сте",
       "nom_plur": "мосты́",
       "gen_plur": "мосто́в",
       "dat_plur": "моста́м",
@@ -4847,7 +5554,12 @@
       "pre_plur": "моста́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:most:noun"
   },
   "адвокат": {
     "gender": "Мужской",
@@ -4870,9 +5582,14 @@
       "ins_plur": "адвока́тами",
       "pre_plur": "адвока́тах"
     },
-    "grammar_rule": "💡 REMEMBER: В официальном/литературном русском языке сохраняет мужской род при обозначении женщин ('она известный адвокат'). Разговорная форма 'адвокатка' не является нормой.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: В официальном/литературном русском языке сохраняет мужской род при обозначении женщин ('она известный адвокат'). Разговорная форма 'адвокатка' не является нормой.",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:advokat:noun"
   },
   "инженер": {
     "gender": "Мужской",
@@ -4895,9 +5612,14 @@
       "ins_plur": "инжене́рами",
       "pre_plur": "инжене́рах"
     },
-    "grammar_rule": "💡 REMEMBER: Сохраняет мужской род в официальной речи даже применительно к женщинам ('главный инженер Анна'). Разговорная форма 'инженерка' не относится к стандарту.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Сохраняет мужской род в официальной речи даже применительно к женщинам ('главный инженер Анна'). Разговорная форма 'инженерка' не относится к стандарту.",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:inzhener:noun"
   },
   "медсестра": {
     "gender": "Женский",
@@ -4920,9 +5642,14 @@
       "ins_plur": "медсёстрами",
       "pre_plur": "медсёстрах"
     },
-    "grammar_rule": "💡 REMEMBER: Основное наименование профессии женского рода. Для мужчин используется форма 'медбрат'.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Основное наименование профессии женского рода. Для мужчин используется форма 'медбрат'.",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:medsestra:noun"
   },
   "полицейский": {
     "gender": "Мужской",
@@ -4945,9 +5672,14 @@
       "ins_plur": "полице́йскими",
       "pre_plur": "полице́йских"
     },
-    "grammar_rule": "💡 REMEMBER: Субстантивированное прилагательное. В официальной речи употребляется в мужском роде и для женщин ('она полицейский').",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Субстантивированное прилагательное. В официальной речи употребляется в мужском роде и для женщин ('она полицейский').",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:politseiski:noun"
   },
   "повар": {
     "gender": "Мужской",
@@ -4970,9 +5702,14 @@
       "ins_plur": "повара́ми",
       "pre_plur": "повара́х"
     },
-    "grammar_rule": "💡 REMEMBER: Грамматически мужской род. Разговорная женская форма 'повариха' имеет сниженный или устаревший оттенок, в литературном языке говорят 'шеф-повар' или 'повар'.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Грамматически мужской род. Разговорная женская форма 'повариха' имеет сниженный или устаревший оттенок, в литературном языке говорят 'шеф-повар' или 'повар'.",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:povar:noun"
   },
   "дружба": {
     "gender": "Женский",
@@ -4988,15 +5725,22 @@
       "acc_sing": "дру́жбу",
       "ins_sing": "дру́жбой",
       "pre_sing": "дру́жбе",
-      "nom_plur": "дру́жбы",
-      "gen_plur": "дружб",
-      "dat_plur": "дру́жбам",
-      "acc_plur": "дру́жбы",
-      "ins_plur": "дру́жбами",
-      "pre_plur": "дру́жбах"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:druzhba:noun"
   },
   "доверие": {
     "gender": "Средний",
@@ -5012,15 +5756,22 @@
       "acc_sing": "дове́рие",
       "ins_sing": "дове́рием",
       "pre_sing": "дове́рии",
-      "nom_plur": "дове́рия",
-      "gen_plur": "дове́рий",
-      "dat_plur": "дове́риям",
-      "acc_plur": "дове́рия",
-      "ins_plur": "дове́риями",
-      "pre_plur": "дове́риях"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:doverie:noun"
   },
   "терпение": {
     "gender": "Средний",
@@ -5036,15 +5787,22 @@
       "acc_sing": "терпе́ние",
       "ins_sing": "терпе́нием",
       "pre_sing": "терпе́нии",
-      "nom_plur": "терпе́ния",
-      "gen_plur": "терпе́ний",
-      "dat_plur": "терпе́ниям",
-      "acc_plur": "терпе́ния",
-      "ins_plur": "терпе́ниями",
-      "pre_plur": "терпе́ниях"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:terpenie:noun"
   },
   "стыд": {
     "gender": "Мужской",
@@ -5060,15 +5818,22 @@
       "acc_sing": "стыд",
       "ins_sing": "стыдо́м",
       "pre_sing": "стыде́",
-      "nom_plur": "стыды́",
-      "gen_plur": "стыдо́в",
-      "dat_plur": "стыда́м",
-      "acc_plur": "стыды́",
-      "ins_plur": "стыда́ми",
-      "pre_plur": "стыда́х"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:styd:noun"
   },
   "гордость": {
     "gender": "Женский",
@@ -5084,16 +5849,22 @@
       "acc_sing": "го́рдость",
       "ins_sing": "го́рдостью",
       "pre_sing": "го́рдости",
-      "nom_plur": "го́рдости",
-      "gen_plur": "го́рдостей",
-      "dat_plur": "го́рдостям",
-      "acc_plur": "го́рдости",
-      "ins_plur": "го́рдостями",
-      "pre_plur": "го́рдостях"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
-    "grammar_rule": "💡 REMEMBER: Существительное III склонения на ь.",
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "cosydata_id": "ru:gordost:noun"
   },
   "любопытство": {
     "gender": "Средний",
@@ -5109,15 +5880,22 @@
       "acc_sing": "любопы́тство",
       "ins_sing": "любопы́тством",
       "pre_sing": "любопы́тстве",
-      "nom_plur": "любопы́тства",
-      "gen_plur": "любопы́тств",
-      "dat_plur": "любопы́тствам",
-      "acc_plur": "любопы́тства",
-      "ins_plur": "любопы́тствами",
-      "pre_plur": "любопы́тствах"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:lyubopytstvo:noun"
   },
   "интернет": {
     "gender": "Мужской",
@@ -5131,15 +5909,22 @@
       "acc_sing": "интерне́т",
       "ins_sing": "интерне́том",
       "pre_sing": "интерне́те",
-      "nom_plur": "интерне́ты",
-      "gen_plur": "интерне́тов",
-      "dat_plur": "интерне́там",
-      "acc_plur": "интерне́ты",
-      "ins_plur": "интерне́тами",
-      "pre_plur": "интерне́тах"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:internet:noun"
   },
   "экран": {
     "gender": "Мужской",
@@ -5163,7 +5948,12 @@
       "pre_plur": "экра́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ekran:noun"
   },
   "клавиатура": {
     "gender": "Женский",
@@ -5187,7 +5977,12 @@
       "pre_plur": "клавиату́рах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:klaviatura:noun"
   },
   "мышь": {
     "gender": "Женский",
@@ -5210,9 +6005,14 @@
       "ins_plur": "мыша́ми",
       "pre_plur": "мыша́х"
     },
-    "grammar_rule": "💡 REMEMBER: Существительное III склонения женского рода на мягкий знак (мыши, мышью, мышей).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное 3-го склонения женского рода на мягкий знак (мыши, мышью, мышей).",
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:mysh:noun"
   },
   "сообщение": {
     "gender": "Средний",
@@ -5236,7 +6036,12 @@
       "pre_plur": "сообще́ниях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:soobshcheniye:noun"
   },
   "январь": {
     "gender": "Мужской",
@@ -5251,14 +6056,19 @@
       "ins_sing": "январём",
       "pre_sing": "январе́",
       "nom_plur": "январи́",
-      "gen_plur": "январей",
+      "gen_plur": "январе́й",
       "dat_plur": "января́м",
       "acc_plur": "январи́",
       "ins_plur": "января́ми",
       "pre_plur": "января́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:yanvar:noun"
   },
   "февраль": {
     "gender": "Мужской",
@@ -5273,14 +6083,19 @@
       "ins_sing": "февралём",
       "pre_sing": "феврале́",
       "nom_plur": "феврали́",
-      "gen_plur": "февралей",
+      "gen_plur": "феврале́й",
       "dat_plur": "февраля́м",
       "acc_plur": "феврали́",
       "ins_plur": "февраля́ми",
       "pre_plur": "февраля́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:fevral:noun"
   },
   "март": {
     "gender": "Мужской",
@@ -5302,7 +6117,12 @@
       "pre_plur": "ма́ртах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:mart:noun"
   },
   "апрель": {
     "gender": "Мужской",
@@ -5324,7 +6144,12 @@
       "pre_plur": "апре́лях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:aprel:noun"
   },
   "май": {
     "gender": "Мужской",
@@ -5338,15 +6163,22 @@
       "acc_sing": "май",
       "ins_sing": "ма́ем",
       "pre_sing": "ма́е",
-      "nom_plur": "ма́и",
-      "gen_plur": "ма́ев",
-      "dat_plur": "ма́ям",
-      "acc_plur": "ма́и",
-      "ins_plur": "ма́ями",
-      "pre_plur": "ма́ях"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Название месяца — только единственное число.",
+    "cosydata_id": "ru:mai:noun"
   },
   "июнь": {
     "gender": "Мужской",
@@ -5368,7 +6200,12 @@
       "pre_plur": "ию́нях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:iyun:noun"
   },
   "июль": {
     "gender": "Мужской",
@@ -5390,7 +6227,12 @@
       "pre_plur": "ию́лях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:iyul:noun"
   },
   "август": {
     "gender": "Мужской",
@@ -5412,7 +6254,12 @@
       "pre_plur": "а́вгустах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:avgust:noun"
   },
   "сентябрь": {
     "gender": "Мужской",
@@ -5434,7 +6281,12 @@
       "pre_plur": "сентября́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:sentyabr:noun"
   },
   "октябрь": {
     "gender": "Мужской",
@@ -5456,7 +6308,12 @@
       "pre_plur": "октября́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:oktyabr:noun"
   },
   "ноябрь": {
     "gender": "Мужской",
@@ -5478,7 +6335,12 @@
       "pre_plur": "ноября́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:noyabr:noun"
   },
   "декабрь": {
     "gender": "Мужской",
@@ -5500,7 +6362,12 @@
       "pre_plur": "декабря́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:dekabr:noun"
   },
   "чемодан": {
     "gender": "Мужской",
@@ -5522,7 +6389,12 @@
       "pre_plur": "чемода́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:chemodan:noun"
   },
   "паспорт": {
     "gender": "Мужской",
@@ -5544,7 +6416,12 @@
       "pre_plur": "паспорта́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:pasport:noun"
   },
   "спорт": {
     "gender": "Мужской",
@@ -5558,15 +6435,22 @@
       "acc_sing": "спорт",
       "ins_sing": "спо́ртом",
       "pre_sing": "спо́рте",
-      "nom_plur": "спо́рты",
-      "gen_plur": "спо́ртов",
-      "dat_plur": "спо́ртам",
-      "acc_plur": "спо́рты",
-      "ins_plur": "спо́ртами",
-      "pre_plur": "спо́ртах"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:sport:noun"
   },
   "команда": {
     "gender": "Женский",
@@ -5588,7 +6472,12 @@
       "pre_plur": "кома́ндах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:komanda:noun"
   },
   "матч": {
     "gender": "Мужской",
@@ -5610,7 +6499,12 @@
       "pre_plur": "ма́тчах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:match:noun"
   },
   "бассейн": {
     "gender": "Мужской",
@@ -5632,7 +6526,12 @@
       "pre_plur": "бассе́йнах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:bassein:noun"
   },
   "цена": {
     "gender": "Женский",
@@ -5644,17 +6543,22 @@
       "gen_sing": "цены́",
       "dat_sing": "цене́",
       "acc_sing": "це́ну",
-      "ins_sing": "ценой",
+      "ins_sing": "цено́й",
       "pre_sing": "цене́",
       "nom_plur": "це́ны",
       "gen_plur": "цен",
-      "dat_plur": "цена́м",
+      "dat_plur": "це́нам",
       "acc_plur": "це́ны",
-      "ins_plur": "цена́ми",
-      "pre_plur": "цена́х"
+      "ins_plur": "це́нами",
+      "pre_plur": "це́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:tsena:noun"
   },
   "реклама": {
     "gender": "Женский",
@@ -5676,7 +6580,12 @@
       "pre_plur": "рекла́мах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:reklama:noun"
   },
   "программа": {
     "gender": "Женский",
@@ -5698,7 +6607,12 @@
       "pre_plur": "програ́ммах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:programma:noun"
   },
   "здоровье": {
     "gender": "Средний",
@@ -5714,15 +6628,22 @@
       "acc_sing": "здоро́вье",
       "ins_sing": "здоро́вьем",
       "pre_sing": "здоро́вье",
-      "nom_plur": "здоро́вья",
-      "gen_plur": "здоро́вий",
-      "dat_plur": "здоро́вьям",
-      "acc_plur": "здоро́вья",
-      "ins_plur": "здоро́вьями",
-      "pre_plur": "здоро́вьях"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Абстрактное существительное — только единственное число.",
+    "cosydata_id": "ru:zdorovye:noun"
   },
   "лекарство": {
     "gender": "Средний",
@@ -5744,7 +6665,12 @@
       "pre_plur": "лека́рствах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:lekarstvo:noun"
   },
   "температура": {
     "gender": "Женский",
@@ -5766,7 +6692,12 @@
       "pre_plur": "температу́рах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:temperatura:noun"
   },
   "простуда": {
     "gender": "Женский",
@@ -5788,7 +6719,12 @@
       "pre_plur": "просту́дах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:prostuda:noun"
   },
   "окружающая среда": {
     "gender": "Женский",
@@ -5810,7 +6746,12 @@
       "pre_plur": "окружа́ющих сре́дах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "составное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:okruzhayushchaya-sreda:noun"
   },
   "загрязнение": {
     "gender": "Средний",
@@ -5834,7 +6775,12 @@
       "pre_plur": "загрязне́ниях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zagryazneniye:noun"
   },
   "общество": {
     "gender": "Средний",
@@ -5856,7 +6802,12 @@
       "pre_plur": "о́бществах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:obshchestvo:noun"
   },
   "правительство": {
     "gender": "Средний",
@@ -5864,21 +6815,26 @@
     "definition": "Высший исполнительный орган государственной власти.",
     "antonyms": [],
     "cases": {
-      "nom_sing": "пра́вительство",
-      "gen_sing": "пра́вительства",
-      "dat_sing": "пра́вительству",
-      "acc_sing": "пра́вительство",
-      "ins_sing": "пра́вительством",
-      "pre_sing": "пра́вительстве",
-      "nom_plur": "пра́вительства",
-      "gen_plur": "пра́вительств",
-      "dat_plur": "пра́вительствам",
-      "acc_plur": "пра́вительства",
-      "ins_plur": "пра́вительствами",
-      "pre_plur": "пра́вительствах"
+      "nom_sing": "прави́тельство",
+      "gen_sing": "прави́тельства",
+      "dat_sing": "прави́тельству",
+      "acc_sing": "прави́тельство",
+      "ins_sing": "прави́тельством",
+      "pre_sing": "прави́тельстве",
+      "nom_plur": "прави́тельства",
+      "gen_plur": "прави́тельств",
+      "dat_plur": "прави́тельствам",
+      "acc_plur": "прави́тельства",
+      "ins_plur": "прави́тельствами",
+      "pre_plur": "прави́тельствах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:pravitelstvo:noun"
   },
   "экономика": {
     "gender": "Женский",
@@ -5900,7 +6856,12 @@
       "pre_plur": "эконо́миках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ekonomika:noun"
   },
   "компания": {
     "gender": "Женский",
@@ -5922,14 +6883,19 @@
       "pre_plur": "компа́ниях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:kompaniya:noun"
   },
   "коллега": {
     "gender": "Мужской / Женский",
     "level": "B1",
     "definition": "Товарищ по работе или профессии.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Существительное общего рода — 'мой коллега' / 'моя коллега'. Согласование определяется контекстом.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное общего рода — 'мой коллега' / 'моя коллега'. Согласование определяется контекстом.",
     "cases": {
       "nom_sing": "колле́га",
       "gen_sing": "колле́ги",
@@ -5945,7 +6911,12 @@
       "pre_plur": "колле́гах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:kollega:noun"
   },
   "встреча": {
     "gender": "Женский",
@@ -5969,7 +6940,12 @@
       "pre_plur": "встре́чах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:vstrecha:noun"
   },
   "карьера": {
     "gender": "Женский",
@@ -5991,7 +6967,12 @@
       "pre_plur": "карье́рах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:karyera:noun"
   },
   "зарплата": {
     "gender": "Женский",
@@ -6013,30 +6994,12 @@
       "pre_plur": "зарпла́тах"
     },
     "irregular": false,
-    "regularity": "regular"
-  },
-  "отношения": {
-    "gender": "Средний (Мн.ч.)",
-    "level": "B1",
-    "definition": "Взаимные связи между людьми, коллективами или государствами.",
-    "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Употребляется преимущественно во множественном числе (pluralia tantum) в значении 'межличностные связи'.",
-    "cases": {
-      "nom_sing": "отноше́ние",
-      "gen_sing": "отноше́ния",
-      "dat_sing": "отноше́нию",
-      "acc_sing": "отноше́ние",
-      "ins_sing": "отноше́нием",
-      "pre_sing": "отноше́нии",
-      "nom_plur": "отноше́ния",
-      "gen_plur": "отноше́ний",
-      "dat_plur": "отноше́ниям",
-      "acc_plur": "отноше́ния",
-      "ins_plur": "отноше́ниями",
-      "pre_plur": "отноше́ниях"
-    },
-    "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:zarplata:noun"
   },
   "недоразумение": {
     "gender": "Средний",
@@ -6060,7 +7023,12 @@
       "pre_plur": "недоразуме́ниях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:nedorazumeniye:noun"
   },
   "разочарование": {
     "gender": "Средний",
@@ -6084,7 +7052,12 @@
       "pre_plur": "разочарова́ниях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:razocharovanie:noun"
   },
   "мнение": {
     "gender": "Средний",
@@ -6106,21 +7079,26 @@
       "pre_plur": "мне́ниях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:mneniye:noun"
   },
   "дебаты": {
-    "gender": "Мужской (Мн.ч.)",
+    "gender": "Не имеет",
     "level": "B1",
     "definition": "Публичный обмен мнениями по спорным вопросам.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Существительное, употребляющееся только во множественном числе (pluralia tantum).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное, употребляющееся только во множественном числе.",
     "cases": {
-      "nom_sing": "деба́ты",
-      "gen_sing": "деба́тов",
-      "dat_sing": "деба́там",
-      "acc_sing": "деба́ты",
-      "ins_sing": "деба́тами",
-      "pre_sing": "деба́тах",
+      "nom_sing": "—",
+      "gen_sing": "—",
+      "dat_sing": "—",
+      "acc_sing": "—",
+      "ins_sing": "—",
+      "pre_sing": "—",
       "nom_plur": "деба́ты",
       "gen_plur": "деба́тов",
       "dat_plur": "деба́там",
@@ -6128,22 +7106,28 @@
       "ins_plur": "деба́тами",
       "pre_plur": "деба́тах"
     },
-    "irregular": false,
-    "regularity": "regular"
+    "irregular": true,
+    "pluralOnly": true,
+    "declension": "только мн. ч.",
+    "group": "Только множественное число",
+    "pattern": "только мн. ч.",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:debaty:noun"
   },
   "СМИ": {
-    "gender": "Средний (Мн.ч.)",
+    "gender": "Не имеет",
     "level": "B1",
     "definition": "Средства массовой информации (печать, радио, ТВ, интернет).",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Аббревиатура (Средства Массовой Информации) — несклоняемое существительное, форма не меняется по падежам.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Аббревиатура употребляется только во множественном числе и не склоняется.",
     "cases": {
-      "nom_sing": "СМИ",
-      "gen_sing": "СМИ",
-      "dat_sing": "СМИ",
-      "acc_sing": "СМИ",
-      "ins_sing": "СМИ",
-      "pre_sing": "СМИ",
+      "nom_sing": "—",
+      "gen_sing": "—",
+      "dat_sing": "—",
+      "acc_sing": "—",
+      "ins_sing": "—",
+      "pre_sing": "—",
       "nom_plur": "СМИ",
       "gen_plur": "СМИ",
       "dat_plur": "СМИ",
@@ -6152,14 +7136,20 @@
       "pre_plur": "СМИ"
     },
     "irregular": true,
-    "regularity": "irregular"
+    "declension": "только мн. ч.",
+    "group": "Только множественное число",
+    "pattern": "только мн. ч.",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "pluralOnly": true,
+    "cosydata_id": "ru:smi:noun"
   },
   "сеть": {
     "gender": "Женский",
     "level": "B1",
     "definition": "Совокупность соединённых между собой линий, узлов или компьютеров.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Существительное женского рода 3-го склонения с мягким знаком на конце.",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Существительное женского рода 3-го склонения с мягким знаком на конце.",
     "cases": {
       "nom_sing": "сеть",
       "gen_sing": "се́ти",
@@ -6168,14 +7158,19 @@
       "ins_sing": "се́тью",
       "pre_sing": "се́ти",
       "nom_plur": "се́ти",
-      "gen_plur": "сетей",
+      "gen_plur": "сете́й",
       "dat_plur": "се́тям",
       "acc_plur": "се́ти",
       "ins_plur": "се́тями",
       "pre_plur": "се́тях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:set:noun"
   },
   "полка": {
     "gender": "Женский",
@@ -6197,7 +7192,12 @@
       "pre_plur": "по́лках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:polka:noun"
   },
   "ящик": {
     "gender": "Мужской",
@@ -6219,7 +7219,12 @@
       "pre_plur": "я́щиках"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:yashchik:noun"
   },
   "лампа": {
     "gender": "Женский",
@@ -6241,7 +7246,12 @@
       "pre_plur": "ла́мпах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:lampa:noun"
   },
   "диван": {
     "gender": "Мужской",
@@ -6263,7 +7273,12 @@
       "pre_plur": "дива́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:divan:noun"
   },
   "рис": {
     "gender": "Мужской",
@@ -6285,21 +7300,26 @@
       "pre_plur": "ри́сах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ris:noun"
   },
   "макароны": {
     "gender": "Не имеет",
     "level": "A1",
     "definition": "Пищевое изделие из высушенного пшеничного теста.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Pluralia tantum — употребляется только во множественном числе (род не имеет, родительный падеж — макарон).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Употребляется только во множественном числе (род не имеет, родительный падеж — макарон).",
     "cases": {
-      "nom_sing": "макаро́ны",
-      "gen_sing": "макаро́н",
-      "dat_sing": "макаро́нам",
-      "acc_sing": "макаро́ны",
-      "ins_sing": "макаро́нами",
-      "pre_sing": "макаро́нах",
+      "nom_sing": "—",
+      "gen_sing": "—",
+      "dat_sing": "—",
+      "acc_sing": "—",
+      "ins_sing": "—",
+      "pre_sing": "—",
       "nom_plur": "макаро́ны",
       "gen_plur": "макаро́н",
       "dat_plur": "макаро́нам",
@@ -6307,8 +7327,14 @@
       "ins_plur": "макаро́нами",
       "pre_plur": "макаро́нах"
     },
-    "irregular": false,
-    "regularity": "regular"
+    "irregular": true,
+    "pluralOnly": true,
+    "declension": "только мн. ч.",
+    "group": "Только множественное число",
+    "pattern": "только мн. ч.",
+    "regular": false,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:makarony:noun"
   },
   "яйцо": {
     "gender": "Средний",
@@ -6330,7 +7356,12 @@
       "pre_plur": "я́йцах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:yaitso:noun"
   },
   "велосипед": {
     "gender": "Мужской",
@@ -6352,7 +7383,12 @@
       "pre_plur": "велосипе́дах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:velosiped:noun"
   },
   "мотоцикл": {
     "gender": "Мужской",
@@ -6374,7 +7410,12 @@
       "pre_plur": "мотоци́клах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:mototsikl:noun"
   },
   "математика": {
     "gender": "Женский",
@@ -6388,15 +7429,22 @@
       "acc_sing": "матема́тику",
       "ins_sing": "матема́тикой",
       "pre_sing": "матема́тике",
-      "nom_plur": "матема́тики",
-      "gen_plur": "матема́тик",
-      "dat_plur": "матема́тикам",
-      "acc_plur": "матема́тики",
-      "ins_plur": "матема́тиками",
-      "pre_plur": "матема́тиках"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Название науки — только единственное число.",
+    "cosydata_id": "ru:matematika:noun"
   },
   "история": {
     "gender": "Женский",
@@ -6418,7 +7466,12 @@
       "pre_plur": "исто́риях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:istoriia:noun"
   },
   "география": {
     "gender": "Женский",
@@ -6432,15 +7485,22 @@
       "acc_sing": "геогра́фию",
       "ins_sing": "геогра́фией",
       "pre_sing": "геогра́фии",
-      "nom_plur": "геогра́фии",
-      "gen_plur": "геогра́фий",
-      "dat_plur": "геогра́фиям",
-      "acc_plur": "геогра́фии",
-      "ins_plur": "геогра́фиями",
-      "pre_plur": "геогра́фиях"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "dat_plur": "—",
+      "acc_plur": "—",
+      "ins_plur": "—",
+      "pre_plur": "—"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "singularOnly": true,
+    "grammar_rule": "Название науки — только единственное число.",
+    "cosydata_id": "ru:geografiya:noun"
   },
   "фамилия": {
     "gender": "Женский",
@@ -6464,7 +7524,12 @@
       "pre_plur": "фами́лиях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:familiya:noun"
   },
   "возраст": {
     "gender": "Мужской",
@@ -6478,15 +7543,20 @@
       "acc_sing": "во́зраст",
       "ins_sing": "во́зрастом",
       "pre_sing": "во́зрасте",
-      "nom_plur": "возраста́",
-      "gen_plur": "возрасто́в",
-      "dat_plur": "возраста́м",
-      "acc_plur": "возраста́",
-      "ins_plur": "возраста́ми",
-      "pre_plur": "возраста́х"
+      "nom_plur": "во́зрасты",
+      "gen_plur": "во́зрастов",
+      "dat_plur": "во́зрастам",
+      "acc_plur": "во́зрасты",
+      "ins_plur": "во́зрастами",
+      "pre_plur": "во́зрастах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:vozrast:noun"
   },
   "номер": {
     "gender": "Мужской",
@@ -6508,14 +7578,19 @@
       "pre_plur": "номера́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:nomer:noun"
   },
   "день рождения": {
     "gender": "Мужской",
     "level": "A1",
     "definition": "Ежегодный праздник в честь дня появления человека на свет.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Составное наименование — склоняется первое слово 'день', 'рождения' остается в родительном падеже (дня рождения, дню рождения).",
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Составное наименование — склоняется первое слово 'день', 'рождения' остается в родительном падеже (дня рождения, дню рождения).",
     "cases": {
       "nom_sing": "день рожде́ния",
       "gen_sing": "дня рожде́ния",
@@ -6527,11 +7602,16 @@
       "gen_plur": "дней рожде́ния",
       "dat_plur": "дням рожде́ния",
       "acc_plur": "дни рожде́ния",
-      "ins_plur": "днями рожде́ния",
+      "ins_plur": "дня́ми рожде́ния",
       "pre_plur": "днях рожде́ния"
     },
-    "irregular": true,
-    "regularity": "irregular"
+    "irregular": false,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "составное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:den-rozhdeniya:noun"
   },
   "остров": {
     "gender": "Мужской",
@@ -6555,7 +7635,12 @@
       "pre_plur": "острова́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:ostrov:noun"
   },
   "пустыня": {
     "gender": "Женский",
@@ -6579,7 +7664,12 @@
       "pre_plur": "пусты́нях"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:pustynya:noun"
   },
   "долина": {
     "gender": "Женский",
@@ -6603,7 +7693,12 @@
       "pre_plur": "доли́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:dolina:noun"
   },
   "холм": {
     "gender": "Мужской",
@@ -6627,7 +7722,12 @@
       "pre_plur": "холма́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:kholm:noun"
   },
   "гроза": {
     "gender": "Женский",
@@ -6639,7 +7739,7 @@
       "gen_sing": "грозы́",
       "dat_sing": "грозе́",
       "acc_sing": "грозу́",
-      "ins_sing": "грозой",
+      "ins_sing": "грозо́й",
       "pre_sing": "грозе́",
       "nom_plur": "гро́зы",
       "gen_plur": "гроз",
@@ -6649,7 +7749,12 @@
       "pre_plur": "гро́зах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:groza:noun"
   },
   "гром": {
     "gender": "Мужской",
@@ -6663,15 +7768,20 @@
       "acc_sing": "гром",
       "ins_sing": "гро́мом",
       "pre_sing": "гро́ме",
-      "nom_plur": "громы́",
+      "nom_plur": "гро́мы",
       "gen_plur": "громо́в",
       "dat_plur": "грома́м",
-      "acc_plur": "громы́",
+      "acc_plur": "гро́мы",
       "ins_plur": "грома́ми",
       "pre_plur": "грома́х"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:grom:noun"
   },
   "туман": {
     "gender": "Мужской",
@@ -6693,6 +7803,261 @@
       "pre_plur": "тума́нах"
     },
     "irregular": false,
-    "regularity": "regular"
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:tuman:noun"
+  },
+  "отношение": {
+    "gender": "Средний",
+    "level": "B1",
+    "definition": "Взаимные связи между людьми, коллективами или государствами.",
+    "antonyms": [],
+    "grammar_rule": "💡 ЗАПОМНИТЕ: Употребляется преимущественно во множественном числе в значении 'межличностные связи'.",
+    "cases": {
+      "nom_sing": "отноше́ние",
+      "gen_sing": "отноше́ния",
+      "dat_sing": "отноше́нию",
+      "acc_sing": "отноше́ние",
+      "ins_sing": "отноше́нием",
+      "pre_sing": "отноше́нии",
+      "nom_plur": "отноше́ния",
+      "gen_plur": "отноше́ний",
+      "dat_plur": "отноше́ниям",
+      "acc_plur": "отноше́ния",
+      "ins_plur": "отноше́ниями",
+      "pre_plur": "отноше́ниях"
+    },
+    "irregular": false,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:otnoshenie:noun"
+  },
+  "медведь": {
+    "gender": "Мужской",
+    "level": "A1",
+    "definition": "Крупное хищное млекопитающее с тёмным мехом.",
+    "antonyms": [],
+    "cases": {
+      "nom_sing": "медве́дь",
+      "gen_sing": "медве́дя",
+      "dat_sing": "медве́дю",
+      "acc_sing": "медве́дя",
+      "ins_sing": "медве́дем",
+      "pre_sing": "медве́де",
+      "nom_plur": "медве́ди",
+      "gen_plur": "медве́дей",
+      "dat_plur": "медведя́м",
+      "acc_plur": "медве́дей",
+      "ins_plur": "медведя́ми",
+      "pre_plur": "медведя́х"
+    },
+    "irregular": false,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:medved:noun"
+  },
+  "фильм": {
+    "gender": "Мужской",
+    "level": "A1",
+    "definition": "Кинокартина с движущимся видеорядом.",
+    "antonyms": [],
+    "cases": {
+      "nom_sing": "фильм",
+      "gen_sing": "фи́льма",
+      "dat_sing": "фи́льму",
+      "acc_sing": "фильм",
+      "ins_sing": "фи́льмом",
+      "pre_sing": "фи́льме",
+      "nom_plur": "фи́льмы",
+      "gen_plur": "фи́льмов",
+      "dat_plur": "фи́льмам",
+      "acc_plur": "фи́льмы",
+      "ins_plur": "фи́льмами",
+      "pre_plur": "фи́льмах"
+    },
+    "irregular": false,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:film:noun"
+  },
+  "любовь": {
+    "gender": "Женский",
+    "level": "A1",
+    "definition": "Глубокое чувство сердечной привязанности.",
+    "antonyms": [
+      "ненависть"
+    ],
+    "cases": {
+      "nom_sing": "любо́вь",
+      "gen_sing": "любви́",
+      "dat_sing": "любви́",
+      "acc_sing": "любо́вь",
+      "ins_sing": "любо́вью",
+      "pre_sing": "любви́",
+      "nom_plur": "любви́",
+      "gen_plur": "любве́й",
+      "dat_plur": "любвя́м",
+      "acc_plur": "любви́",
+      "ins_plur": "любвя́ми",
+      "pre_plur": "любвя́х"
+    },
+    "irregular": false,
+    "declension": "3-е",
+    "group": "3-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Неодушевлённое",
+    "cosydata_id": "ru:lyubov:noun"
+  },
+  "мама": {
+    "gender": "Женский",
+    "level": "A1",
+    "definition": "Разговорное слово для обозначения матери.",
+    "antonyms": [],
+    "cases": {
+      "nom_sing": "ма́ма",
+      "gen_sing": "ма́мы",
+      "dat_sing": "ма́ме",
+      "acc_sing": "ма́му",
+      "ins_sing": "ма́мой",
+      "pre_sing": "ма́ме",
+      "nom_plur": "ма́мы",
+      "gen_plur": "мам",
+      "dat_plur": "ма́мам",
+      "acc_plur": "мам",
+      "ins_plur": "ма́мами",
+      "pre_plur": "ма́мах"
+    },
+    "irregular": false,
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:mama:noun"
+  },
+  "мужчина": {
+    "gender": "Мужской",
+    "level": "A1",
+    "definition": "Взрослый человек мужского пола.",
+    "antonyms": [
+      "женщина"
+    ],
+    "cases": {
+      "nom_sing": "мужчи́на",
+      "gen_sing": "мужчи́ны",
+      "dat_sing": "мужчи́не",
+      "acc_sing": "мужчи́ну",
+      "ins_sing": "мужчи́ной",
+      "pre_sing": "мужчи́не",
+      "nom_plur": "мужчи́ны",
+      "gen_plur": "мужчи́н",
+      "dat_plur": "мужчи́нам",
+      "acc_plur": "мужчи́н",
+      "ins_plur": "мужчи́нами",
+      "pre_plur": "мужчи́нах"
+    },
+    "irregular": false,
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:muzhchina:noun"
+  },
+  "папа": {
+    "gender": "Мужской",
+    "level": "A1",
+    "definition": "Разговорное слово для обозначения отца.",
+    "antonyms": [],
+    "cases": {
+      "nom_sing": "па́па",
+      "gen_sing": "па́пы",
+      "dat_sing": "па́пе",
+      "acc_sing": "па́пу",
+      "ins_sing": "па́пой",
+      "pre_sing": "па́пе",
+      "nom_plur": "па́пы",
+      "gen_plur": "пап",
+      "dat_plur": "па́пам",
+      "acc_plur": "пап",
+      "ins_plur": "па́пами",
+      "pre_plur": "па́пах"
+    },
+    "irregular": false,
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:papa:noun"
+  },
+  "ребёнок": {
+    "gender": "Мужской",
+    "level": "A1",
+    "definition": "Человек в раннем возрасте, дитя.",
+    "antonyms": [],
+    "cases": {
+      "nom_sing": "ребёнок",
+      "gen_sing": "ребёнка",
+      "dat_sing": "ребёнку",
+      "acc_sing": "ребёнка",
+      "ins_sing": "ребёнком",
+      "pre_sing": "ребёнке",
+      "nom_plur": "де́ти",
+      "gen_plur": "дете́й",
+      "dat_plur": "де́тям",
+      "acc_plur": "дете́й",
+      "ins_plur": "детьми́",
+      "pre_plur": "де́тях"
+    },
+    "irregular": true,
+    "declension": "2-е",
+    "group": "2-е склонение",
+    "pattern": "супплетив",
+    "regular": false,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:rebyonok:noun"
+  },
+  "женщина": {
+    "gender": "Женский",
+    "level": "A1",
+    "definition": "Взрослый человек женского пола.",
+    "antonyms": [
+      "мужчина"
+    ],
+    "cases": {
+      "nom_sing": "же́нщина",
+      "gen_sing": "же́нщины",
+      "dat_sing": "же́нщине",
+      "acc_sing": "же́нщину",
+      "ins_sing": "же́нщиной",
+      "pre_sing": "же́нщине",
+      "nom_plur": "же́нщины",
+      "gen_plur": "же́нщин",
+      "dat_plur": "же́нщинам",
+      "acc_plur": "же́нщин",
+      "ins_plur": "же́нщинами",
+      "pre_plur": "же́нщинах"
+    },
+    "irregular": false,
+    "declension": "1-е",
+    "group": "1-е склонение",
+    "pattern": "стандартное",
+    "regular": true,
+    "animacy": "Одушевлённое",
+    "cosydata_id": "ru:zhenshchina:noun"
   }
 }

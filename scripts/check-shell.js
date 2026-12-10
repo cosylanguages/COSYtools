@@ -86,13 +86,10 @@ function renderExpectedStrip(fromFile, lang) {
 
 function renderExpectedFooter(lang) {
   const trans = TRANSLATIONS[lang] || TRANSLATIONS.en;
-  let rendered = footerTemplate;
-  if (lang === 'it') {
-    rendered = rendered
-      .replace('Language reference tools across 14 languages. 100% client-side &amp; private.', trans.footerText)
-      .replace('Open language reference tools.', trans.footerSubtext);
-  }
-  return rendered.trim();
+  return footerTemplate
+    .replace('{{FOOTER_TEXT}}', trans.footerText)
+    .replace('{{FOOTER_SUBTEXT}}', trans.footerSubtext)
+    .trim();
 }
 
 const files = getFiles('.');

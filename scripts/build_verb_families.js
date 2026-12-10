@@ -150,6 +150,12 @@ function familyOf(entries, lang) {
       .map(verb => {
         const nv = norm.get(verb);
         const prefix = verb === base || !nv.endsWith(nb) ? null : nv.slice(0, -nb.length);
+        const entry = entries[verb] || {};
+        const group = String(entry.group || '');
+        const rawAspect = String(entry.aspect || group);
+        const aspect = /Совершенный|perfective|\bperf\b|СВ/i.test(rawAspect) && !/НСВ|несоверш|imperfective|impf/i.test(rawAspect)
+          ? 'perfective'
+          : (/НСВ|несоверш|imperfective|impf/i.test(rawAspect) ? 'imperfective' : null);
         return {
           verb,
           relation: prefix ? 'prefix' : null,

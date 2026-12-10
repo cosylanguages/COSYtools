@@ -27,12 +27,12 @@
           "ils/elles allaient"
         ],
         "pc": [
-          "je suis allé",
-          "tu es allé",
-          "il/elle est allé",
-          "nous sommes allés",
-          "vous êtes allés",
-          "ils/elles sont allés"
+          "je suis allé(e)",
+          "tu es allé(e)",
+          "il/elle est allé(e)",
+          "nous sommes allé(e)s",
+          "vous êtes allé(e)s",
+          "ils/elles sont allé(e)s"
         ],
         "indicatif_futur_simple": [
           "j'irai",
@@ -68,36 +68,44 @@
           "allé"
         ],
         "pqp": [
-          "j'étais allé",
-          "tu étais allé",
-          "il/elle était allé",
-          "nous étions allés",
-          "vous étiez allés",
-          "ils/elles étaient allés"
+          "j'étais allé(e)",
+          "tu étais allé(e)",
+          "il/elle était allé(e)",
+          "nous étions allé(e)s",
+          "vous étiez allé(e)s",
+          "ils/elles étaient allé(e)s"
         ],
         "fut_ant": [
-          "je serai allé",
-          "tu seras allé",
-          "il/elle sera allé",
-          "nous serons allés",
-          "vous serez allés",
-          "ils/elles seront allés"
+          "je serai allé(e)",
+          "tu seras allé(e)",
+          "il/elle sera allé(e)",
+          "nous serons allé(e)s",
+          "vous serez allé(e)s",
+          "ils/elles seront allé(e)s"
         ],
         "cond_pass": [
-          "je serais allé",
-          "tu serais allé",
-          "il/elle serait allé",
-          "nous serions allés",
-          "vous seriez allés",
-          "ils/elles seraient allés"
+          "je serais allé(e)",
+          "tu serais allé(e)",
+          "il/elle serait allé(e)",
+          "nous serions allé(e)s",
+          "vous seriez allé(e)s",
+          "ils/elles seraient allé(e)s"
         ],
         "subj_pass": [
-          "que je sois allé",
-          "que tu sois allé",
-          "qu'il/elle soit allé",
-          "que nous soyons allés",
-          "que vous soyez allés",
-          "qu'ils/elles soient allés"
+          "que je sois allé(e)",
+          "que tu sois allé(e)",
+          "qu'il/elle soit allé(e)",
+          "que nous soyons allé(e)s",
+          "que vous soyez allé(e)s",
+          "qu'ils/elles soient allé(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "j'allai",
+          "tu allas",
+          "il/elle alla",
+          "nous allâmes",
+          "vous allâtes",
+          "ils/elles allèrent"
         ]
       },
       "usage_hint": "aller à (ville/lieu) / en / chez (qqn)",
@@ -203,6 +211,14 @@
           "que nous ayons fait",
           "que vous ayez fait",
           "qu'ils/elles aient fait"
+        ],
+        "indicatif_passe_simple": [
+          "je fis",
+          "tu fis",
+          "il/elle fit",
+          "nous fîmes",
+          "vous fîtes",
+          "ils/elles firent"
         ]
       },
       "usage_hint": "faire + COD / faire de (sport/musique)",
@@ -308,6 +324,14 @@
           "que nous ayons dit",
           "que vous ayez dit",
           "qu'ils/elles aient dit"
+        ],
+        "indicatif_passe_simple": [
+          "je dis",
+          "tu dis",
+          "il/elle dit",
+          "nous dîmes",
+          "vous dîtes",
+          "ils/elles dirent"
         ]
       },
       "usage_hint": "dire (qqch) à (qqn) / de (faire qqch)",
@@ -413,10 +437,18 @@
           "que nous ayons vu",
           "que vous ayez vu",
           "qu'ils/elles aient vu"
+        ],
+        "indicatif_passe_simple": [
+          "je vis",
+          "tu vis",
+          "il/elle vit",
+          "nous vîmes",
+          "vous vîtes",
+          "ils/elles virent"
         ]
       },
       "usage_hint": "+ COD (voir qqn/qqch)",
-      "grammar_rule": "💡 REMEMBER: Futur et conditionnel à double 'r': 'je verrai'. Subjonctif: 'que je voie', 'que nous voyions'.",
+      "grammar_rule": "💡 À RETENIR : Futur et conditionnel à double 'r': 'je verrai'. Subjonctif: 'que je voie', 'que nous voyions'.",
       "irregular": true,
       "id": "fr:voir:verb",
       "group_id": "3",
@@ -515,10 +547,18 @@
           "que nous ayons pu",
           "que vous ayez pu",
           "qu'ils/elles aient pu"
+        ],
+        "indicatif_passe_simple": [
+          "je pus",
+          "tu pus",
+          "il/elle put",
+          "nous pûmes",
+          "vous pûtes",
+          "ils/elles purent"
         ]
       },
       "usage_hint": "+ infinitif direct (pouvoir faire)",
-      "grammar_rule": "💡 REMEMBER: Verbe modal — suivi directement d'un infinitif SANS préposition ('je peux aider'). Auxiliaire avoir.",
+      "grammar_rule": "💡 À RETENIR : Verbe modal — suivi directement d'un infinitif SANS préposition ('je peux aider'). Auxiliaire avoir.",
       "irregular": true,
       "id": "fr:pouvoir:verb",
       "group_id": "3",
@@ -621,10 +661,18 @@
           "que nous ayons voulu",
           "que vous ayez voulu",
           "qu'ils/elles aient voulu"
+        ],
+        "indicatif_passe_simple": [
+          "je voulus",
+          "tu voulus",
+          "il/elle voulut",
+          "nous voulûmes",
+          "vous voulûtes",
+          "ils/elles voulurent"
         ]
       },
       "usage_hint": "+ COD / + infinitif direct",
-      "grammar_rule": "💡 REMEMBER: Exige TOUJOURS le Subjonctif dans les propositions subordonnées quand les sujets sont différents ('je veux que tu viennes').",
+      "grammar_rule": "💡 À RETENIR : Exige TOUJOURS le Subjonctif dans les propositions subordonnées quand les sujets sont différents ('je veux que tu viennes').",
       "irregular": true,
       "id": "fr:vouloir:verb",
       "group_id": "3",
@@ -727,6 +775,14 @@
           "que nous ayons pris",
           "que vous ayez pris",
           "qu'ils/elles aient pris"
+        ],
+        "indicatif_passe_simple": [
+          "je pris",
+          "tu pris",
+          "il/elle prit",
+          "nous prîmes",
+          "vous prîtes",
+          "ils/elles prirent"
         ]
       },
       "usage_hint": "prendre + COD / prendre soin de",
@@ -761,12 +817,12 @@
           "ils/elles venaient"
         ],
         "pc": [
-          "je suis venu",
-          "tu es venu",
-          "il/elle est venu",
-          "nous sommes venus",
-          "vous êtes venus",
-          "ils/elles sont venus"
+          "je suis venu(e)",
+          "tu es venu(e)",
+          "il/elle est venu(e)",
+          "nous sommes venu(e)s",
+          "vous êtes venu(e)s",
+          "ils/elles sont venu(e)s"
         ],
         "indicatif_futur_simple": [
           "je viendrai",
@@ -802,40 +858,48 @@
           "venu"
         ],
         "pqp": [
-          "j'étais venu",
-          "tu étais venu",
-          "il/elle était venu",
-          "nous étions venus",
-          "vous étiez venus",
-          "ils/elles étaient venus"
+          "j'étais venu(e)",
+          "tu étais venu(e)",
+          "il/elle était venu(e)",
+          "nous étions venu(e)s",
+          "vous étiez venu(e)s",
+          "ils/elles étaient venu(e)s"
         ],
         "fut_ant": [
-          "je serai venu",
-          "tu seras venu",
-          "il/elle sera venu",
-          "nous serons venus",
-          "vous serez venus",
-          "ils/elles seront venus"
+          "je serai venu(e)",
+          "tu seras venu(e)",
+          "il/elle sera venu(e)",
+          "nous serons venu(e)s",
+          "vous serez venu(e)s",
+          "ils/elles seront venu(e)s"
         ],
         "cond_pass": [
-          "je serais venu",
-          "tu serais venu",
-          "il/elle serait venu",
-          "nous serions venus",
-          "vous seriez venus",
-          "ils/elles seraient venus"
+          "je serais venu(e)",
+          "tu serais venu(e)",
+          "il/elle serait venu(e)",
+          "nous serions venu(e)s",
+          "vous seriez venu(e)s",
+          "ils/elles seraient venu(e)s"
         ],
         "subj_pass": [
-          "que je sois venu",
-          "que tu sois venu",
-          "qu'il/elle soit venu",
-          "que nous soyons venus",
-          "que vous soyez venus",
-          "qu'ils/elles soient venus"
+          "que je sois venu(e)",
+          "que tu sois venu(e)",
+          "qu'il/elle soit venu(e)",
+          "que nous soyons venu(e)s",
+          "que vous soyez venu(e)s",
+          "qu'ils/elles soient venu(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je vins",
+          "tu vins",
+          "il/elle vint",
+          "nous vînmes",
+          "vous vîntes",
+          "ils/elles vinrent"
         ]
       },
       "usage_hint": "venir de (origine/lieu) / avec (qqn)",
-      "grammar_rule": "💡 REMEMBER: Auxiliaire être au passé composé ('il est venu'). Subjonctif: 'que je vienne', 'que nous venions'.",
+      "grammar_rule": "💡 À RETENIR : Auxiliaire être au passé composé ('il est venu'). Subjonctif: 'que je vienne', 'que nous venions'.",
       "irregular": true,
       "id": "fr:venir:verb",
       "group_id": "3",
@@ -938,6 +1002,14 @@
           "que nous ayons vendu",
           "que vous ayez vendu",
           "qu'ils/elles aient vendu"
+        ],
+        "indicatif_passe_simple": [
+          "je vendis",
+          "tu vendis",
+          "il/elle vendit",
+          "nous vendîmes",
+          "vous vendîtes",
+          "ils/elles vendirent"
         ]
       },
       "usage_hint": "vendre (qqch) à (qqn)",
@@ -1043,6 +1115,14 @@
           "que nous ayons détruit",
           "que vous ayez détruit",
           "qu'ils/elles aient détruit"
+        ],
+        "indicatif_passe_simple": [
+          "je détruisis",
+          "tu détruisis",
+          "il/elle détruisit",
+          "nous détruisîmes",
+          "vous détruisîtes",
+          "ils/elles détruisirent"
         ]
       },
       "usage_hint": "+ COD (détruire un bâtiment)",
@@ -1148,6 +1228,14 @@
           "que nous ayons prévu",
           "que vous ayez prévu",
           "qu'ils/elles aient prévu"
+        ],
+        "indicatif_passe_simple": [
+          "je prévis",
+          "tu prévis",
+          "il/elle prévit",
+          "nous prévîmes",
+          "vous prévîtes",
+          "ils/elles prévirent"
         ]
       },
       "usage_hint": "prévoir + COD (prévoir un événement)",
@@ -1253,6 +1341,14 @@
           "que nous ayons prévenu",
           "que vous ayez prévenu",
           "qu'ils/elles aient prévenu"
+        ],
+        "indicatif_passe_simple": [
+          "je prévins",
+          "tu prévins",
+          "il/elle prévint",
+          "nous prévînmes",
+          "vous prévîntes",
+          "ils/elles prévinrent"
         ]
       },
       "usage_hint": "prévenir (qqn) de (qqch)",
@@ -1358,6 +1454,14 @@
           "que nous ayons admis",
           "que vous ayez admis",
           "qu'ils/elles aient admis"
+        ],
+        "indicatif_passe_simple": [
+          "j'admis",
+          "tu admis",
+          "il/elle admit",
+          "nous admîmes",
+          "vous admîtes",
+          "ils/elles admirent"
         ]
       },
       "usage_hint": "admettre + COD / que...",
@@ -1463,6 +1567,14 @@
           "que nous ayons appris",
           "que vous ayez appris",
           "qu'ils/elles aient appris"
+        ],
+        "indicatif_passe_simple": [
+          "j'appris",
+          "tu appris",
+          "il/elle apprit",
+          "nous apprîmes",
+          "vous apprîtes",
+          "ils/elles apprirent"
         ]
       },
       "usage_hint": "apprendre (qqch) à (qqn) / apprendre à (faire)",
@@ -1568,6 +1680,14 @@
           "que nous ayons bu",
           "que vous ayez bu",
           "qu'ils/elles aient bu"
+        ],
+        "indicatif_passe_simple": [
+          "je bus",
+          "tu bus",
+          "il/elle but",
+          "nous bûmes",
+          "vous bûtes",
+          "ils/elles burent"
         ]
       },
       "usage_hint": "+ COD (boire un verre)",
@@ -1673,6 +1793,14 @@
           "que nous ayons compris",
           "que vous ayez compris",
           "qu'ils/elles aient compris"
+        ],
+        "indicatif_passe_simple": [
+          "je compris",
+          "tu compris",
+          "il/elle comprit",
+          "nous comprîmes",
+          "vous comprîtes",
+          "ils/elles comprirent"
         ]
       },
       "usage_hint": "+ COD (comprendre qqn/qqch)",
@@ -1778,6 +1906,14 @@
           "que nous ayons construit",
           "que vous ayez construit",
           "qu'ils/elles aient construit"
+        ],
+        "indicatif_passe_simple": [
+          "je construisis",
+          "tu construisis",
+          "il/elle construisit",
+          "nous construisîmes",
+          "vous construisîtes",
+          "ils/elles construisirent"
         ]
       },
       "usage_hint": "+ COD (construire un pont)",
@@ -1883,10 +2019,18 @@
           "que nous ayons couru",
           "que vous ayez couru",
           "qu'ils/elles aient couru"
+        ],
+        "indicatif_passe_simple": [
+          "je courus",
+          "tu courus",
+          "il/elle courut",
+          "nous courûmes",
+          "vous courûtes",
+          "ils/elles coururent"
         ]
       },
       "usage_hint": "courir vers / dans / après (qqn)",
-      "grammar_rule": "💡 REMEMBER: Participe passé 'couru'. Futur et conditionnel à double 'r': 'je courrai', 'je courrais'.",
+      "grammar_rule": "💡 À RETENIR : Participe passé 'couru'. Futur et conditionnel à double 'r': 'je courrai', 'je courrais'.",
       "irregular": true,
       "id": "fr:courir:verb",
       "group_id": "3",
@@ -1989,6 +2133,14 @@
           "que nous ayons cru",
           "que vous ayez cru",
           "qu'ils/elles aient cru"
+        ],
+        "indicatif_passe_simple": [
+          "je crus",
+          "tu crus",
+          "il/elle crut",
+          "nous crûmes",
+          "vous crûtes",
+          "ils/elles crurent"
         ]
       },
       "usage_hint": "croire à (qqch) / en (Dieu) / + COD",
@@ -2094,6 +2246,14 @@
           "que nous ayons défendu",
           "que vous ayez défendu",
           "qu'ils/elles aient défendu"
+        ],
+        "indicatif_passe_simple": [
+          "je défendis",
+          "tu défendis",
+          "il/elle défendit",
+          "nous défendîmes",
+          "vous défendîtes",
+          "ils/elles défendirent"
         ]
       },
       "usage_hint": "défendre (qqn) contre (un danger) / de (faire)",
@@ -2199,6 +2359,14 @@
           "que nous ayons découvert",
           "que vous ayez découvert",
           "qu'ils/elles aient découvert"
+        ],
+        "indicatif_passe_simple": [
+          "je découvris",
+          "tu découvris",
+          "il/elle découvrit",
+          "nous découvrîmes",
+          "vous découvrîtes",
+          "ils/elles découvrirent"
         ]
       },
       "usage_hint": "découvrir + COD (découvrir un lieu)",
@@ -2233,12 +2401,12 @@
           "ils/elles descendaient"
         ],
         "pc": [
-          "je suis descendu",
-          "tu es descendu",
-          "il/elle est descendu",
-          "nous sommes descendus",
-          "vous êtes descendus",
-          "ils/elles sont descendus"
+          "je suis descendu(e)",
+          "tu es descendu(e)",
+          "il/elle est descendu(e)",
+          "nous sommes descendu(e)s",
+          "vous êtes descendu(e)s",
+          "ils/elles sont descendu(e)s"
         ],
         "indicatif_futur_simple": [
           "je descendrai",
@@ -2274,36 +2442,44 @@
           "descendu"
         ],
         "pqp": [
-          "j'étais descendu",
-          "tu étais descendu",
-          "il/elle était descendu",
-          "nous étions descendus",
-          "vous étiez descendus",
-          "ils/elles étaient descendus"
+          "j'étais descendu(e)",
+          "tu étais descendu(e)",
+          "il/elle était descendu(e)",
+          "nous étions descendu(e)s",
+          "vous étiez descendu(e)s",
+          "ils/elles étaient descendu(e)s"
         ],
         "fut_ant": [
-          "je serai descendu",
-          "tu seras descendu",
-          "il/elle sera descendu",
-          "nous serons descendus",
-          "vous serez descendus",
-          "ils/elles seront descendus"
+          "je serai descendu(e)",
+          "tu seras descendu(e)",
+          "il/elle sera descendu(e)",
+          "nous serons descendu(e)s",
+          "vous serez descendu(e)s",
+          "ils/elles seront descendu(e)s"
         ],
         "cond_pass": [
-          "je serais descendu",
-          "tu serais descendu",
-          "il/elle serait descendu",
-          "nous serions descendus",
-          "vous seriez descendus",
-          "ils/elles seraient descendus"
+          "je serais descendu(e)",
+          "tu serais descendu(e)",
+          "il/elle serait descendu(e)",
+          "nous serions descendu(e)s",
+          "vous seriez descendu(e)s",
+          "ils/elles seraient descendu(e)s"
         ],
         "subj_pass": [
-          "que je sois descendu",
-          "que tu sois descendu",
-          "qu'il/elle soit descendu",
-          "que nous soyons descendus",
-          "que vous soyez descendus",
-          "qu'ils/elles soient descendus"
+          "que je sois descendu(e)",
+          "que tu sois descendu(e)",
+          "qu'il/elle soit descendu(e)",
+          "que nous soyons descendu(e)s",
+          "que vous soyez descendu(e)s",
+          "qu'ils/elles soient descendu(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je descendis",
+          "tu descendis",
+          "il/elle descendit",
+          "nous descendîmes",
+          "vous descendîtes",
+          "ils/elles descendirent"
         ]
       },
       "usage_hint": "descendre de (véhicule) / dans (rue)",
@@ -2320,7 +2496,8 @@
       },
       "id": "fr:descendre:verb",
       "group_id": "3",
-      "group_label": "3e groupe"
+      "group_label": "3e groupe",
+      "grammar_rule": "💡 À RETENIR : Auxiliaire être à l'emploi intransitif ('je suis descendu') ; avoir à l'emploi transitif."
     },
     "devoir": {
       "group": "3e groupe",
@@ -2419,10 +2596,18 @@
           "que nous ayons dû",
           "que vous ayez dû",
           "qu'ils/elles aient dû"
+        ],
+        "indicatif_passe_simple": [
+          "je dus",
+          "tu dus",
+          "il/elle dut",
+          "nous dûmes",
+          "vous dûtes",
+          "ils/elles durent"
         ]
       },
       "usage_hint": "+ infinitif direct (devoir faire)",
-      "grammar_rule": "💡 REMEMBER: Verbe modal — suivi directement d'un infinitif SANS préposition ('je dois partir'). Participe passé 'dû' prend un accent circonflexe au masculin singulier.",
+      "grammar_rule": "💡 À RETENIR : Verbe modal — suivi directement d'un infinitif SANS préposition ('je dois partir'). Participe passé 'dû' prend un accent circonflexe au masculin singulier.",
       "irregular": true,
       "id": "fr:devoir:verb",
       "group_id": "3",
@@ -2525,6 +2710,14 @@
           "que nous ayons dormi",
           "que vous ayez dormi",
           "qu'ils/elles aient dormi"
+        ],
+        "indicatif_passe_simple": [
+          "je dormis",
+          "tu dormis",
+          "il/elle dormit",
+          "nous dormîmes",
+          "vous dormîtes",
+          "ils/elles dormirent"
         ]
       },
       "usage_hint": "dormir dans (un lit) / pendant",
@@ -2630,6 +2823,14 @@
           "que nous ayons écrit",
           "que vous ayez écrit",
           "qu'ils/elles aient écrit"
+        ],
+        "indicatif_passe_simple": [
+          "j'écrivis",
+          "tu écrivis",
+          "il/elle écrivit",
+          "nous écrivîmes",
+          "vous écrivîtes",
+          "ils/elles écrivirent"
         ]
       },
       "usage_hint": "écrire (qqch) à (qqn)",
@@ -2735,6 +2936,14 @@
           "que nous ayons entendu",
           "que vous ayez entendu",
           "qu'ils/elles aient entendu"
+        ],
+        "indicatif_passe_simple": [
+          "j'entendis",
+          "tu entendis",
+          "il/elle entendit",
+          "nous entendîmes",
+          "vous entendîtes",
+          "ils/elles entendirent"
         ]
       },
       "usage_hint": "+ COD (entendre un bruit)",
@@ -2840,6 +3049,14 @@
           "que nous ayons éteint",
           "que vous ayez éteint",
           "qu'ils/elles aient éteint"
+        ],
+        "indicatif_passe_simple": [
+          "j'éteignis",
+          "tu éteignis",
+          "il/elle éteignit",
+          "nous éteignîmes",
+          "vous éteignîtes",
+          "ils/elles éteignirent"
         ]
       },
       "usage_hint": "+ COD (éteindre le feu/la télé)",
@@ -2891,10 +3108,13 @@
         ],
         "subj_pass": [
           "qu'il ait fallu"
+        ],
+        "indicatif_passe_simple": [
+          "il fallut"
         ]
       },
       "usage_hint": "il faut + infinitif / + nom",
-      "grammar_rule": "💡 REMEMBER: Verbe impersonnel strictement utilisé à la 3e personne du singulier ('il faut'). Exige le subjonctif ('il faut que nous partions').",
+      "grammar_rule": "💡 À RETENIR : Verbe impersonnel strictement utilisé à la 3e personne du singulier ('il faut'). Exige le subjonctif ('il faut que nous partions').",
       "irregular": true,
       "id": "fr:falloir:verb",
       "group_id": "3",
@@ -2997,6 +3217,14 @@
           "que nous ayons lu",
           "que vous ayez lu",
           "qu'ils/elles aient lu"
+        ],
+        "indicatif_passe_simple": [
+          "je lus",
+          "tu lus",
+          "il/elle lut",
+          "nous lûmes",
+          "vous lûtes",
+          "ils/elles lurent"
         ]
       },
       "usage_hint": "lire + COD (lire qqch) / à (qqn)",
@@ -3102,6 +3330,14 @@
           "que nous ayons mis",
           "que vous ayez mis",
           "qu'ils/elles aient mis"
+        ],
+        "indicatif_passe_simple": [
+          "je mis",
+          "tu mis",
+          "il/elle mit",
+          "nous mîmes",
+          "vous mîtes",
+          "ils/elles mirent"
         ]
       },
       "usage_hint": "mettre (qqch) sur / dans",
@@ -3136,12 +3372,12 @@
           "ils/elles mouraient"
         ],
         "pc": [
-          "je suis mort",
-          "tu es mort",
-          "il/elle est mort",
-          "nous sommes morts",
-          "vous êtes morts",
-          "ils/elles sont morts"
+          "je suis mort(e)",
+          "tu es mort(e)",
+          "il/elle est mort(e)",
+          "nous sommes mort(e)s",
+          "vous êtes mort(e)s",
+          "ils/elles sont mort(e)s"
         ],
         "indicatif_futur_simple": [
           "je mourrai",
@@ -3177,40 +3413,48 @@
           "mort"
         ],
         "pqp": [
-          "j'étais mort",
-          "tu étais mort",
-          "il/elle était mort",
-          "nous étions morts",
-          "vous étiez morts",
-          "ils/elles étaient morts"
+          "j'étais mort(e)",
+          "tu étais mort(e)",
+          "il/elle était mort(e)",
+          "nous étions mort(e)s",
+          "vous étiez mort(e)s",
+          "ils/elles étaient mort(e)s"
         ],
         "fut_ant": [
-          "je serai mort",
-          "tu seras mort",
-          "il/elle sera mort",
-          "nous serons morts",
-          "vous serez morts",
-          "ils/elles seront morts"
+          "je serai mort(e)",
+          "tu seras mort(e)",
+          "il/elle sera mort(e)",
+          "nous serons mort(e)s",
+          "vous serez mort(e)s",
+          "ils/elles seront mort(e)s"
         ],
         "cond_pass": [
-          "je serais mort",
-          "tu serais mort",
-          "il/elle serait mort",
-          "nous serions morts",
-          "vous seriez morts",
-          "ils/elles seraient morts"
+          "je serais mort(e)",
+          "tu serais mort(e)",
+          "il/elle serait mort(e)",
+          "nous serions mort(e)s",
+          "vous seriez mort(e)s",
+          "ils/elles seraient mort(e)s"
         ],
         "subj_pass": [
-          "que je sois mort",
-          "que tu sois mort",
-          "qu'il/elle soit mort",
-          "que nous soyons morts",
-          "que vous soyez morts",
-          "qu'ils/elles soient morts"
+          "que je sois mort(e)",
+          "que tu sois mort(e)",
+          "qu'il/elle soit mort(e)",
+          "que nous soyons mort(e)s",
+          "que vous soyez mort(e)s",
+          "qu'ils/elles soient mort(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je mourus",
+          "tu mourus",
+          "il/elle mourut",
+          "nous mourûmes",
+          "vous mourûtes",
+          "ils/elles moururent"
         ]
       },
       "usage_hint": "mourir de (maladie/faim) / pour",
-      "grammar_rule": "💡 REMEMBER: Auxiliaire être au passé composé ('il est mort'). Futur: 'je mourrai'. Subjonctif: 'que je meure'.",
+      "grammar_rule": "💡 À RETENIR : Auxiliaire être au passé composé ('il est mort'). Futur: 'je mourrai'. Subjonctif: 'que je meure'.",
       "irregular": true,
       "id": "fr:mourir:verb",
       "group_id": "3",
@@ -3242,12 +3486,12 @@
           "ils/elles naissaient"
         ],
         "pc": [
-          "je suis né",
-          "tu es né",
-          "il/elle est né",
-          "nous sommes nés",
-          "vous êtes nés",
-          "ils/elles sont nés"
+          "je suis né(e)",
+          "tu es né(e)",
+          "il/elle est né(e)",
+          "nous sommes né(e)s",
+          "vous êtes né(e)s",
+          "ils/elles sont né(e)s"
         ],
         "indicatif_futur_simple": [
           "je naîtrai",
@@ -3283,43 +3527,52 @@
           "né"
         ],
         "pqp": [
-          "j'étais né",
-          "tu étais né",
-          "il/elle était né",
-          "nous étions nés",
-          "vous étiez nés",
-          "ils/elles étaient nés"
+          "j'étais né(e)",
+          "tu étais né(e)",
+          "il/elle était né(e)",
+          "nous étions né(e)s",
+          "vous étiez né(e)s",
+          "ils/elles étaient né(e)s"
         ],
         "fut_ant": [
-          "je serai né",
-          "tu seras né",
-          "il/elle sera né",
-          "nous serons nés",
-          "vous serez nés",
-          "ils/elles seront nés"
+          "je serai né(e)",
+          "tu seras né(e)",
+          "il/elle sera né(e)",
+          "nous serons né(e)s",
+          "vous serez né(e)s",
+          "ils/elles seront né(e)s"
         ],
         "cond_pass": [
-          "je serais né",
-          "tu serais né",
-          "il/elle serait né",
-          "nous serions nés",
-          "vous seriez nés",
-          "ils/elles seraient nés"
+          "je serais né(e)",
+          "tu serais né(e)",
+          "il/elle serait né(e)",
+          "nous serions né(e)s",
+          "vous seriez né(e)s",
+          "ils/elles seraient né(e)s"
         ],
         "subj_pass": [
-          "que je sois né",
-          "que tu sois né",
-          "qu'il/elle soit né",
-          "que nous soyons nés",
-          "que vous soyez nés",
-          "qu'ils/elles soient nés"
+          "que je sois né(e)",
+          "que tu sois né(e)",
+          "qu'il/elle soit né(e)",
+          "que nous soyons né(e)s",
+          "que vous soyez né(e)s",
+          "qu'ils/elles soient né(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je naquis",
+          "tu naquis",
+          "il/elle naquit",
+          "nous naquîmes",
+          "vous naquîtes",
+          "ils/elles naquirent"
         ]
       },
       "usage_hint": "naître à (ville) / en (année/pays)",
       "irregular": true,
       "id": "fr:naitre:verb",
       "group_id": "3",
-      "group_label": "3e groupe"
+      "group_label": "3e groupe",
+      "grammar_rule": "💡 À RETENIR : Auxiliaire être ; le participe passé s'accorde avec le sujet ('né', 'née', 'nés', 'nées')."
     },
     "ouvrir": {
       "group": "3e groupe",
@@ -3418,6 +3671,14 @@
           "que nous ayons ouvert",
           "que vous ayez ouvert",
           "qu'ils/elles aient ouvert"
+        ],
+        "indicatif_passe_simple": [
+          "j'ouvris",
+          "tu ouvris",
+          "il/elle ouvrit",
+          "nous ouvrîmes",
+          "vous ouvrîtes",
+          "ils/elles ouvrirent"
         ]
       },
       "usage_hint": "+ COD (ouvrir une fenêtre)",
@@ -3452,12 +3713,12 @@
           "ils/elles partaient"
         ],
         "pc": [
-          "je suis parti",
-          "tu es parti",
-          "il/elle est parti",
-          "nous sommes partis",
-          "vous êtes partis",
-          "ils/elles sont partis"
+          "je suis parti(e)",
+          "tu es parti(e)",
+          "il/elle est parti(e)",
+          "nous sommes parti(e)s",
+          "vous êtes parti(e)s",
+          "ils/elles sont parti(e)s"
         ],
         "indicatif_futur_simple": [
           "je partirai",
@@ -3493,36 +3754,44 @@
           "parti"
         ],
         "pqp": [
-          "j'étais parti",
-          "tu étais parti",
-          "il/elle était parti",
-          "nous étions partis",
-          "vous étiez partis",
-          "ils/elles étaient partis"
+          "j'étais parti(e)",
+          "tu étais parti(e)",
+          "il/elle était parti(e)",
+          "nous étions parti(e)s",
+          "vous étiez parti(e)s",
+          "ils/elles étaient parti(e)s"
         ],
         "fut_ant": [
-          "je serai parti",
-          "tu seras parti",
-          "il/elle sera parti",
-          "nous serons partis",
-          "vous serez partis",
-          "ils/elles seront partis"
+          "je serai parti(e)",
+          "tu seras parti(e)",
+          "il/elle sera parti(e)",
+          "nous serons parti(e)s",
+          "vous serez parti(e)s",
+          "ils/elles seront parti(e)s"
         ],
         "cond_pass": [
-          "je serais parti",
-          "tu serais parti",
-          "il/elle serait parti",
-          "nous serions partis",
-          "vous seriez partis",
-          "ils/elles seraient partis"
+          "je serais parti(e)",
+          "tu serais parti(e)",
+          "il/elle serait parti(e)",
+          "nous serions parti(e)s",
+          "vous seriez parti(e)s",
+          "ils/elles seraient parti(e)s"
         ],
         "subj_pass": [
-          "que je sois parti",
-          "que tu sois parti",
-          "qu'il/elle soit parti",
-          "que nous soyons partis",
-          "que vous soyez partis",
-          "qu'ils/elles soient partis"
+          "que je sois parti(e)",
+          "que tu sois parti(e)",
+          "qu'il/elle soit parti(e)",
+          "que nous soyons parti(e)s",
+          "que vous soyez parti(e)s",
+          "qu'ils/elles soient parti(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je partis",
+          "tu partis",
+          "il/elle partit",
+          "nous partîmes",
+          "vous partîtes",
+          "ils/elles partirent"
         ]
       },
       "usage_hint": "intransitif: partir de (lieu) / pour (destination)",
@@ -3628,6 +3897,14 @@
           "que nous ayons reçu",
           "que vous ayez reçu",
           "qu'ils/elles aient reçu"
+        ],
+        "indicatif_passe_simple": [
+          "je reçus",
+          "tu reçus",
+          "il/elle reçut",
+          "nous reçûmes",
+          "vous reçûtes",
+          "ils/elles reçurent"
         ]
       },
       "usage_hint": "recevoir (qqch) de (qqn)",
@@ -3733,6 +4010,14 @@
           "que nous ayons rendu",
           "que vous ayez rendu",
           "qu'ils/elles aient rendu"
+        ],
+        "indicatif_passe_simple": [
+          "je rendis",
+          "tu rendis",
+          "il/elle rendit",
+          "nous rendîmes",
+          "vous rendîtes",
+          "ils/elles rendirent"
         ]
       },
       "usage_hint": "rendre (qqch) à (qqn) / rendre + adjectif",
@@ -3838,6 +4123,14 @@
           "que nous ayons répondu",
           "que vous ayez répondu",
           "qu'ils/elles aient répondu"
+        ],
+        "indicatif_passe_simple": [
+          "je répondis",
+          "tu répondis",
+          "il/elle répondit",
+          "nous répondîmes",
+          "vous répondîtes",
+          "ils/elles répondirent"
         ]
       },
       "usage_hint": "répondre à (qqn / qqch)",
@@ -3872,12 +4165,12 @@
           "ils/elles sortaient"
         ],
         "pc": [
-          "je suis sorti",
-          "tu es sorti",
-          "il/elle est sorti",
-          "nous sommes sortis",
-          "vous êtes sortis",
-          "ils/elles sont sortis"
+          "je suis sorti(e)",
+          "tu es sorti(e)",
+          "il/elle est sorti(e)",
+          "nous sommes sorti(e)s",
+          "vous êtes sorti(e)s",
+          "ils/elles sont sorti(e)s"
         ],
         "indicatif_futur_simple": [
           "je sortirai",
@@ -3913,36 +4206,44 @@
           "sorti"
         ],
         "pqp": [
-          "j'étais sorti",
-          "tu étais sorti",
-          "il/elle était sorti",
-          "nous étions sortis",
-          "vous étiez sortis",
-          "ils/elles étaient sortis"
+          "j'étais sorti(e)",
+          "tu étais sorti(e)",
+          "il/elle était sorti(e)",
+          "nous étions sorti(e)s",
+          "vous étiez sorti(e)s",
+          "ils/elles étaient sorti(e)s"
         ],
         "fut_ant": [
-          "je serai sorti",
-          "tu seras sorti",
-          "il/elle sera sorti",
-          "nous serons sortis",
-          "vous serez sortis",
-          "ils/elles seront sortis"
+          "je serai sorti(e)",
+          "tu seras sorti(e)",
+          "il/elle sera sorti(e)",
+          "nous serons sorti(e)s",
+          "vous serez sorti(e)s",
+          "ils/elles seront sorti(e)s"
         ],
         "cond_pass": [
-          "je serais sorti",
-          "tu serais sorti",
-          "il/elle serait sorti",
-          "nous serions sortis",
-          "vous seriez sortis",
-          "ils/elles seraient sortis"
+          "je serais sorti(e)",
+          "tu serais sorti(e)",
+          "il/elle serait sorti(e)",
+          "nous serions sorti(e)s",
+          "vous seriez sorti(e)s",
+          "ils/elles seraient sorti(e)s"
         ],
         "subj_pass": [
-          "que je sois sorti",
-          "que tu sois sorti",
-          "qu'il/elle soit sorti",
-          "que nous soyons sortis",
-          "que vous soyez sortis",
-          "qu'ils/elles soient sortis"
+          "que je sois sorti(e)",
+          "que tu sois sorti(e)",
+          "qu'il/elle soit sorti(e)",
+          "que nous soyons sorti(e)s",
+          "que vous soyez sorti(e)s",
+          "qu'ils/elles soient sorti(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je sortis",
+          "tu sortis",
+          "il/elle sortit",
+          "nous sortîmes",
+          "vous sortîtes",
+          "ils/elles sortirent"
         ]
       },
       "usage_hint": "sortir de (lieu) / avec (qqn) / + COD (sortir le chien)",
@@ -3959,7 +4260,8 @@
       },
       "id": "fr:sortir:verb",
       "group_id": "3",
-      "group_label": "3e groupe"
+      "group_label": "3e groupe",
+      "grammar_rule": "💡 À RETENIR : Auxiliaire être à l'emploi intransitif ('je suis sorti') ; avoir à l'emploi transitif."
     },
     "suivre": {
       "group": "3e groupe",
@@ -4058,6 +4360,14 @@
           "que nous ayons suivi",
           "que vous ayez suivi",
           "qu'ils/elles aient suivi"
+        ],
+        "indicatif_passe_simple": [
+          "je suivis",
+          "tu suivis",
+          "il/elle suivit",
+          "nous suivîmes",
+          "vous suivîtes",
+          "ils/elles suivirent"
         ]
       },
       "usage_hint": "+ COD (suivre qqn/qqch)",
@@ -4163,10 +4473,18 @@
           "que nous ayons tenu",
           "que vous ayez tenu",
           "qu'ils/elles aient tenu"
+        ],
+        "indicatif_passe_simple": [
+          "je tins",
+          "tu tins",
+          "il/elle tint",
+          "nous tînmes",
+          "vous tîntes",
+          "ils/elles tinrent"
         ]
       },
       "usage_hint": "tenir à (qqn/qqch) / + COD",
-      "grammar_rule": "💡 REMEMBER: Mêmes irrégularités que venir ('je tiens', 'nous tenons', 'ils tiennent', 'que je tienne').",
+      "grammar_rule": "💡 À RETENIR : Mêmes irrégularités que venir ('je tiens', 'nous tenons', 'ils tiennent', 'que je tienne').",
       "irregular": true,
       "id": "fr:tenir:verb",
       "group_id": "3",
@@ -4269,6 +4587,14 @@
           "que nous ayons vécu",
           "que vous ayez vécu",
           "qu'ils/elles aient vécu"
+        ],
+        "indicatif_passe_simple": [
+          "je vécus",
+          "tu vécus",
+          "il/elle vécut",
+          "nous vécûmes",
+          "vous vécûtes",
+          "ils/elles vécurent"
         ]
       },
       "usage_hint": "vivre à / en / avec / de",
@@ -4375,6 +4701,14 @@
           "que nous ayons su",
           "que vous ayez su",
           "qu'ils/elles aient su"
+        ],
+        "indicatif_passe_simple": [
+          "je sus",
+          "tu sus",
+          "il/elle sut",
+          "nous sûmes",
+          "vous sûtes",
+          "ils/elles surent"
         ]
       },
       "irregular": true,
@@ -4480,6 +4814,14 @@
           "que nous ayons convaincu",
           "que vous ayez convaincu",
           "qu'ils/elles aient convaincu"
+        ],
+        "indicatif_passe_simple": [
+          "je convainquis",
+          "tu convainquis",
+          "il/elle convainquit",
+          "nous convainquîmes",
+          "vous convainquîtes",
+          "ils/elles convainquirent"
         ]
       },
       "irregular": true,
@@ -4489,7 +4831,7 @@
     },
     "compromettre": {
       "group": "3e groupe",
-      "level": "B2+",
+      "level": "B2",
       "auxiliary": "avoir",
       "definition": "Mettre en péril une situation ou une réputation.",
       "antonyms": [
@@ -4585,6 +4927,14 @@
           "que nous ayons compromis",
           "que vous ayez compromis",
           "qu'ils/elles aient compromis"
+        ],
+        "indicatif_passe_simple": [
+          "je compromis",
+          "tu compromis",
+          "il/elle compromit",
+          "nous compromîmes",
+          "vous compromîtes",
+          "ils/elles compromirent"
         ]
       },
       "irregular": true,
@@ -4619,20 +4969,20 @@
           "ils/elles se plaignaient"
         ],
         "pc": [
-          "je me suis plaint",
-          "tu t'es plaint",
+          "je me suis plaint(e)",
+          "tu t'es plaint(e)",
           "il/elle s'est plaint(e)",
-          "nous nous sommes plaints",
-          "vous vous êtes plaints",
+          "nous nous sommes plaint(e)s",
+          "vous vous êtes plaint(e)s",
           "ils/elles se sont plaint(e)s"
         ],
         "pqp": [
-          "je m'étais plaint",
-          "tu t'étais plaint",
-          "il/elle s'était plaint",
-          "nous nous étions plaints",
-          "vous vous étiez plaints",
-          "ils/elles s'étaient plaints"
+          "je m'étais plaint(e)",
+          "tu t'étais plaint(e)",
+          "il/elle s'était plaint(e)",
+          "nous nous étions plaint(e)s",
+          "vous vous étiez plaint(e)s",
+          "ils/elles s'étaient plaint(e)s"
         ],
         "indicatif_futur_simple": [
           "je me plaindrai",
@@ -4643,12 +4993,12 @@
           "ils/elles se plaindront"
         ],
         "fut_ant": [
-          "je me serai plaint",
-          "tu te seras plaint",
-          "il/elle se sera plaint",
-          "nous nous serons plaints",
-          "vous vous serez plaints",
-          "ils/elles se seront plaints"
+          "je me serai plaint(e)",
+          "tu te seras plaint(e)",
+          "il/elle se sera plaint(e)",
+          "nous nous serons plaint(e)s",
+          "vous vous serez plaint(e)s",
+          "ils/elles se seront plaint(e)s"
         ],
         "conditionnel_present": [
           "je me plaindrais",
@@ -4659,12 +5009,12 @@
           "ils/elles se plaindraient"
         ],
         "cond_pass": [
-          "je me serais plaint",
-          "tu te serais plaint",
-          "il/elle se serait plaint",
-          "nous nous serions plaints",
-          "vous vous seriez plaints",
-          "ils/elles se seraient plaints"
+          "je me serais plaint(e)",
+          "tu te serais plaint(e)",
+          "il/elle se serait plaint(e)",
+          "nous nous serions plaint(e)s",
+          "vous vous seriez plaint(e)s",
+          "ils/elles se seraient plaint(e)s"
         ],
         "subjonctif_present": [
           "que je me plaigne",
@@ -4675,12 +5025,12 @@
           "qu'ils/elles se plaignent"
         ],
         "subj_pass": [
-          "que je me sois plaint",
-          "que tu te sois plaint",
-          "qu'il/elle se soit plaint",
-          "que nous nous soyons plaints",
-          "que vous vous soyez plaints",
-          "qu'ils/elles se soient plaints"
+          "que je me sois plaint(e)",
+          "que tu te sois plaint(e)",
+          "qu'il/elle se soit plaint(e)",
+          "que nous nous soyons plaint(e)s",
+          "que vous vous soyez plaint(e)s",
+          "qu'ils/elles se soient plaint(e)s"
         ],
         "imperatif": [
           "plains-toi !",
@@ -4690,12 +5040,21 @@
         "part": [
           "se plaignant",
           "plaint"
+        ],
+        "indicatif_passe_simple": [
+          "je me plaignis",
+          "tu te plaignis",
+          "il/elle se plaignit",
+          "nous nous plaignîmes",
+          "vous vous plaignîtes",
+          "ils/elles se plaignirent"
         ]
       },
       "irregular": true,
       "id": "fr:se-plaindre:verb",
       "group_id": "3",
-      "group_label": "3e groupe"
+      "group_label": "3e groupe",
+      "grammar_rule": "💡 À RETENIR : Auxiliaire être ; le participe passé s'accorde avec le sujet."
     },
     "connaître": {
       "group": "3e groupe",
@@ -4795,6 +5154,14 @@
           "que nous ayons connu",
           "que vous ayez connu",
           "qu'ils/elles aient connu"
+        ],
+        "indicatif_passe_simple": [
+          "je connus",
+          "tu connus",
+          "il/elle connut",
+          "nous connûmes",
+          "vous connûtes",
+          "ils/elles connurent"
         ]
       },
       "id": "fr:connaitre:verb",
@@ -4899,6 +5266,14 @@
           "que nous ayons obtenu",
           "que vous ayez obtenu",
           "qu'ils/elles aient obtenu"
+        ],
+        "indicatif_passe_simple": [
+          "j'obtins",
+          "tu obtins",
+          "il/elle obtint",
+          "nous obtînmes",
+          "vous obtîntes",
+          "ils/elles obtinrent"
         ]
       },
       "id": "fr:obtenir:verb",
@@ -5003,9 +5378,17 @@
           "que nous ayons attendu",
           "que vous ayez attendu",
           "qu'ils/elles aient attendu"
+        ],
+        "indicatif_passe_simple": [
+          "j'attendis",
+          "tu attendis",
+          "il/elle attendit",
+          "nous attendîmes",
+          "vous attendîtes",
+          "ils/elles attendirent"
         ]
       },
-      "id": "fr:attendre-expect:verb",
+      "id": "fr:attendre:verb",
       "group_id": "3",
       "group_label": "3e groupe"
     },
@@ -5104,6 +5487,14 @@
           "que nous ayons senti",
           "que vous ayez senti",
           "qu'ils/elles aient senti"
+        ],
+        "indicatif_passe_simple": [
+          "je sentis",
+          "tu sentis",
+          "il/elle sentit",
+          "nous sentîmes",
+          "vous sentîtes",
+          "ils/elles sentirent"
         ]
       },
       "usage_hint": "sentir (qqch) / se sentir + adjectif",
@@ -5207,6 +5598,14 @@
           "que nous ayons résolu",
           "que vous ayez résolu",
           "qu'ils/elles aient résolu"
+        ],
+        "indicatif_passe_simple": [
+          "je résolus",
+          "tu résolus",
+          "il/elle résolut",
+          "nous résolûmes",
+          "vous résolûtes",
+          "ils/elles résolurent"
         ]
       },
       "usage_hint": "résoudre un problème",
@@ -5311,6 +5710,14 @@
         "part": [
           "retordant",
           "retordu"
+        ],
+        "indicatif_passe_simple": [
+          "je retordis",
+          "tu retordis",
+          "il/elle retordit",
+          "nous retordîmes",
+          "vous retordîtes",
+          "ils/elles retordirent"
         ]
       },
       "irregular": true,
@@ -5413,6 +5820,14 @@
         "part": [
           "circonscrivant",
           "circonscrit"
+        ],
+        "indicatif_passe_simple": [
+          "je circonscrivis",
+          "tu circonscrivis",
+          "il/elle circonscrivit",
+          "nous circonscrivîmes",
+          "vous circonscrivîtes",
+          "ils/elles circonscrivirent"
         ]
       },
       "irregular": true,
@@ -5515,6 +5930,14 @@
         "part": [
           "astreignant",
           "astreint"
+        ],
+        "indicatif_passe_simple": [
+          "j'astreignis",
+          "tu astreignis",
+          "il/elle astreignit",
+          "nous astreignîmes",
+          "vous astreignîtes",
+          "ils/elles astreignirent"
         ]
       },
       "irregular": true,
@@ -5617,6 +6040,14 @@
         "part": [
           "contraignant",
           "contraint"
+        ],
+        "indicatif_passe_simple": [
+          "je contraignis",
+          "tu contraignis",
+          "il/elle contraignit",
+          "nous contraignîmes",
+          "vous contraignîtes",
+          "ils/elles contraignirent"
         ]
       },
       "irregular": true,
@@ -5719,6 +6150,14 @@
         "part": [
           "ressentant",
           "ressenti"
+        ],
+        "indicatif_passe_simple": [
+          "je ressentis",
+          "tu ressentis",
+          "il/elle ressentit",
+          "nous ressentîmes",
+          "vous ressentîtes",
+          "ils/elles ressentirent"
         ]
       },
       "irregular": true,
@@ -5752,12 +6191,12 @@
           "ils/elles s'asseyaient"
         ],
         "pc": [
-          "je me suis assis",
-          "tu t'es assis",
-          "il/elle s'est assis",
-          "nous nous sommes assis",
-          "vous vous êtes assis",
-          "ils/elles se sont assis"
+          "je me suis assis(e)",
+          "tu t'es assis(e)",
+          "il/elle s'est assis(e)",
+          "nous nous sommes assis(e)s",
+          "vous vous êtes assis(e)s",
+          "ils/elles se sont assis(e)s"
         ],
         "indicatif_futur_simple": [
           "je m'assiérai",
@@ -5784,36 +6223,36 @@
           "qu'ils/elles s'asseyent"
         ],
         "pqp": [
-          "je m'étais assis",
-          "tu t'étais assis",
-          "il/elle s'était assis",
-          "nous nous étions assis",
-          "vous vous étiez assis",
-          "ils/elles s'étaient assis"
+          "je m'étais assis(e)",
+          "tu t'étais assis(e)",
+          "il/elle s'était assis(e)",
+          "nous nous étions assis(e)s",
+          "vous vous étiez assis(e)s",
+          "ils/elles s'étaient assis(e)s"
         ],
         "fut_ant": [
-          "je me serai assis",
-          "tu te seras assis",
-          "il/elle se sera assis",
-          "nous nous serons assis",
-          "vous vous serez assis",
-          "ils/elles se seront assis"
+          "je me serai assis(e)",
+          "tu te seras assis(e)",
+          "il/elle se sera assis(e)",
+          "nous nous serons assis(e)s",
+          "vous vous serez assis(e)s",
+          "ils/elles se seront assis(e)s"
         ],
         "cond_pass": [
-          "je me serais assis",
-          "tu te serais assis",
-          "il/elle se serait assis",
-          "nous nous serions assis",
-          "vous vous seriez assis",
-          "ils/elles se seraient assis"
+          "je me serais assis(e)",
+          "tu te serais assis(e)",
+          "il/elle se serait assis(e)",
+          "nous nous serions assis(e)s",
+          "vous vous seriez assis(e)s",
+          "ils/elles se seraient assis(e)s"
         ],
         "subj_pass": [
-          "que je me sois assis",
-          "que tu te sois assis",
-          "qu'il/elle se soit assis",
-          "que nous nous soyons assis",
-          "que vous vous soyez assis",
-          "qu'ils/elles se soient assis"
+          "que je me sois assis(e)",
+          "que tu te sois assis(e)",
+          "qu'il/elle se soit assis(e)",
+          "que nous nous soyons assis(e)s",
+          "que vous vous soyez assis(e)s",
+          "qu'ils/elles se soient assis(e)s"
         ],
         "imperatif": [
           "assieds-toi !",
@@ -5823,11 +6262,20 @@
         "part": [
           "s'asseyant",
           "assis"
+        ],
+        "indicatif_passe_simple": [
+          "je m'assis",
+          "tu t'assis",
+          "il/elle s'assit",
+          "nous nous assîmes",
+          "vous vous assîtes",
+          "ils/elles s'assirent"
         ]
       },
       "irregular": true,
       "group_id": "3",
-      "group_label": "3e groupe"
+      "group_label": "3e groupe",
+      "grammar_rule": "💡 À RETENIR : Auxiliaire être ; le participe passé s'accorde avec le sujet."
     },
     "conduire": {
       "id": "fr:conduire:verb",
@@ -5925,6 +6373,14 @@
         "part": [
           "conduisant",
           "conduit"
+        ],
+        "indicatif_passe_simple": [
+          "je conduisis",
+          "tu conduisis",
+          "il/elle conduisit",
+          "nous conduisîmes",
+          "vous conduisîtes",
+          "ils/elles conduisirent"
         ]
       },
       "irregular": true,
@@ -6029,6 +6485,14 @@
         "part": [
           "riant",
           "ri"
+        ],
+        "indicatif_passe_simple": [
+          "je ris",
+          "tu ris",
+          "il/elle rit",
+          "nous rîmes",
+          "vous rîtes",
+          "ils/elles rirent"
         ]
       },
       "irregular": true,
@@ -6133,6 +6597,14 @@
         "part": [
           "souriant",
           "souri"
+        ],
+        "indicatif_passe_simple": [
+          "je souris",
+          "tu souris",
+          "il/elle sourit",
+          "nous sourîmes",
+          "vous sourîtes",
+          "ils/elles sourirent"
         ]
       },
       "irregular": true,
@@ -6235,6 +6707,14 @@
         "part": [
           "croissant",
           "crû"
+        ],
+        "indicatif_passe_simple": [
+          "je crûs",
+          "tu crûs",
+          "il/elle crût",
+          "nous crûmes",
+          "vous crûtes",
+          "ils/elles crûrent"
         ]
       },
       "irregular": true,
@@ -6337,6 +6817,14 @@
         "part": [
           "peignant",
           "peint"
+        ],
+        "indicatif_passe_simple": [
+          "je peignis",
+          "tu peignis",
+          "il/elle peignit",
+          "nous peignîmes",
+          "vous peignîtes",
+          "ils/elles peignirent"
         ]
       },
       "irregular": true,
@@ -6385,6 +6873,9 @@
         "part": [
           "pleuvant",
           "plu"
+        ],
+        "indicatif_passe_simple": [
+          "il plut"
         ]
       },
       "irregular": true,
@@ -6416,12 +6907,12 @@
           "ils/elles revenaient"
         ],
         "pc": [
-          "je suis revenu",
-          "tu es revenu",
-          "il/elle est revenu",
-          "nous sommes revenus",
-          "vous êtes revenus",
-          "ils/elles sont revenus"
+          "je suis revenu(e)",
+          "tu es revenu(e)",
+          "il/elle est revenu(e)",
+          "nous sommes revenu(e)s",
+          "vous êtes revenu(e)s",
+          "ils/elles sont revenu(e)s"
         ],
         "indicatif_futur_simple": [
           "je reviendrai",
@@ -6448,36 +6939,36 @@
           "qu'ils/elles reviennent"
         ],
         "pqp": [
-          "j'étais revenu",
-          "tu étais revenu",
-          "il/elle était revenu",
-          "nous étions revenus",
-          "vous étiez revenus",
-          "ils/elles étaient revenus"
+          "j'étais revenu(e)",
+          "tu étais revenu(e)",
+          "il/elle était revenu(e)",
+          "nous étions revenu(e)s",
+          "vous étiez revenu(e)s",
+          "ils/elles étaient revenu(e)s"
         ],
         "fut_ant": [
-          "je serai revenu",
-          "tu seras revenu",
-          "il/elle sera revenu",
-          "nous serons revenus",
-          "vous serez revenus",
-          "ils/elles seront revenus"
+          "je serai revenu(e)",
+          "tu seras revenu(e)",
+          "il/elle sera revenu(e)",
+          "nous serons revenu(e)s",
+          "vous serez revenu(e)s",
+          "ils/elles seront revenu(e)s"
         ],
         "cond_pass": [
-          "je serais revenu",
-          "tu serais revenu",
-          "il/elle serait revenu",
-          "nous serions revenus",
-          "vous seriez revenus",
-          "ils/elles seraient revenus"
+          "je serais revenu(e)",
+          "tu serais revenu(e)",
+          "il/elle serait revenu(e)",
+          "nous serions revenu(e)s",
+          "vous seriez revenu(e)s",
+          "ils/elles seraient revenu(e)s"
         ],
         "subj_pass": [
-          "que je sois revenu",
-          "que tu sois revenu",
-          "qu'il/elle soit revenu",
-          "que nous soyons revenus",
-          "que vous soyez revenus",
-          "qu'ils/elles soient revenus"
+          "que je sois revenu(e)",
+          "que tu sois revenu(e)",
+          "qu'il/elle soit revenu(e)",
+          "que nous soyons revenu(e)s",
+          "que vous soyez revenu(e)s",
+          "qu'ils/elles soient revenu(e)s"
         ],
         "imperatif": [
           "reviens !",
@@ -6487,6 +6978,14 @@
         "part": [
           "revenant",
           "revenu"
+        ],
+        "indicatif_passe_simple": [
+          "je revins",
+          "tu revins",
+          "il/elle revint",
+          "nous revînmes",
+          "vous revîntes",
+          "ils/elles revinrent"
         ]
       },
       "irregular": true,
@@ -6589,6 +7088,14 @@
         "part": [
           "cousant",
           "cousu"
+        ],
+        "indicatif_passe_simple": [
+          "je cousis",
+          "tu cousis",
+          "il/elle cousit",
+          "nous cousîmes",
+          "vous cousîtes",
+          "ils/elles cousirent"
         ]
       },
       "irregular": true,
@@ -6691,6 +7198,14 @@
         "part": [
           "entretenant",
           "entretenu"
+        ],
+        "indicatif_passe_simple": [
+          "j'entretins",
+          "tu entretins",
+          "il/elle entretint",
+          "nous entretînmes",
+          "vous entretîntes",
+          "ils/elles entretinrent"
         ]
       },
       "irregular": true,
@@ -6793,6 +7308,14 @@
         "part": [
           "recouvrant",
           "recouvert"
+        ],
+        "indicatif_passe_simple": [
+          "je recouvris",
+          "tu recouvris",
+          "il/elle recouvrit",
+          "nous recouvrîmes",
+          "vous recouvrîtes",
+          "ils/elles recouvrirent"
         ]
       },
       "irregular": true,
@@ -6895,6 +7418,14 @@
         "part": [
           "revêtant",
           "revêtu"
+        ],
+        "indicatif_passe_simple": [
+          "je revêtis",
+          "tu revêtis",
+          "il/elle revêtit",
+          "nous revêtîmes",
+          "vous revêtîtes",
+          "ils/elles revêtirent"
         ]
       },
       "irregular": true,
@@ -6997,6 +7528,14 @@
         "part": [
           "vainquant",
           "vaincu"
+        ],
+        "indicatif_passe_simple": [
+          "je vainquis",
+          "tu vainquis",
+          "il/elle vainquit",
+          "nous vainquîmes",
+          "vous vainquîtes",
+          "ils/elles vainquirent"
         ]
       },
       "irregular": true,
@@ -7099,6 +7638,14 @@
         "part": [
           "prescrivant",
           "prescrit"
+        ],
+        "indicatif_passe_simple": [
+          "je prescrivis",
+          "tu prescrivis",
+          "il/elle prescrivit",
+          "nous prescrivîmes",
+          "vous prescrivîtes",
+          "ils/elles prescrivirent"
         ]
       },
       "irregular": true,
@@ -7201,6 +7748,14 @@
         "part": [
           "débattant",
           "débattu"
+        ],
+        "indicatif_passe_simple": [
+          "je débattis",
+          "tu débattis",
+          "il/elle débattit",
+          "nous débattîmes",
+          "vous débattîtes",
+          "ils/elles débattirent"
         ]
       },
       "irregular": true,
@@ -7303,6 +7858,14 @@
         "part": [
           "absolvant",
           "absous"
+        ],
+        "indicatif_passe_simple": [
+          "j'absolus",
+          "tu absolus",
+          "il/elle absolu",
+          "nous absolûmes",
+          "vous absolûtes",
+          "ils/elles absolurent"
         ]
       },
       "irregular": true,
@@ -7405,6 +7968,14 @@
         "part": [
           "équivalant",
           "équivalu"
+        ],
+        "indicatif_passe_simple": [
+          "j'équivalus",
+          "tu équivalus",
+          "il/elle équivalut",
+          "nous équivalûmes",
+          "vous équivalûtes",
+          "ils/elles équivalurent"
         ]
       },
       "irregular": true,
@@ -7507,6 +8078,14 @@
         "part": [
           "contredisant",
           "contredit"
+        ],
+        "indicatif_passe_simple": [
+          "je contredis",
+          "tu contredis",
+          "il/elle contredit",
+          "nous contredîmes",
+          "vous contredîtes",
+          "ils/elles contredirent"
         ]
       },
       "irregular": true,
@@ -7609,6 +8188,14 @@
         "part": [
           "déconstruisant",
           "déconstruit"
+        ],
+        "indicatif_passe_simple": [
+          "je déconstruisis",
+          "tu déconstruisis",
+          "il/elle déconstruisit",
+          "nous déconstruisîmes",
+          "vous déconstruisîtes",
+          "ils/elles déconstruisirent"
         ]
       },
       "irregular": true,
@@ -7711,6 +8298,14 @@
         "part": [
           "contrevenant",
           "contrevenu"
+        ],
+        "indicatif_passe_simple": [
+          "je contrevins",
+          "tu contrevins",
+          "il/elle contrevint",
+          "nous contrevînmes",
+          "vous contrevîntes",
+          "ils/elles contrevinrent"
         ]
       },
       "irregular": true,
@@ -7813,6 +8408,14 @@
         "part": [
           "excluant",
           "exclu"
+        ],
+        "indicatif_passe_simple": [
+          "j'exclus",
+          "tu exclus",
+          "il/elle exclut",
+          "nous exclûmes",
+          "vous exclûtes",
+          "ils/elles exclurent"
         ]
       },
       "irregular": true,
@@ -7915,6 +8518,14 @@
         "part": [
           "sous-tendant",
           "sous-tendu"
+        ],
+        "indicatif_passe_simple": [
+          "je sous-tendis",
+          "tu sous-tendis",
+          "il/elle sous-tendit",
+          "nous sous-tendîmes",
+          "vous sous-tendîtes",
+          "ils/elles sous-tendirent"
         ]
       },
       "irregular": true,
@@ -8017,6 +8628,14 @@
         "part": [
           "dépeignant",
           "dépeint"
+        ],
+        "indicatif_passe_simple": [
+          "je dépeignis",
+          "tu dépeignis",
+          "il/elle dépeignit",
+          "nous dépeignîmes",
+          "vous dépeignîtes",
+          "ils/elles dépeignirent"
         ]
       },
       "irregular": true,
@@ -8119,6 +8738,14 @@
         "part": [
           "battant",
           "battu"
+        ],
+        "indicatif_passe_simple": [
+          "je battis",
+          "tu battis",
+          "il/elle battit",
+          "nous battîmes",
+          "vous battîtes",
+          "ils/elles battirent"
         ]
       },
       "irregular": true,
@@ -8224,6 +8851,14 @@
         "part": [
           "perdant",
           "perdu"
+        ],
+        "indicatif_passe_simple": [
+          "je perdis",
+          "tu perdis",
+          "il/elle perdit",
+          "nous perdîmes",
+          "vous perdîtes",
+          "ils/elles perdirent"
         ]
       },
       "irregular": true,
@@ -8255,12 +8890,12 @@
           "ils/elles devenaient"
         ],
         "pc": [
-          "je suis devenu",
-          "tu es devenu",
-          "il/elle est devenu",
-          "nous sommes devenus",
-          "vous êtes devenus",
-          "ils/elles sont devenus"
+          "je suis devenu(e)",
+          "tu es devenu(e)",
+          "il/elle est devenu(e)",
+          "nous sommes devenu(e)s",
+          "vous êtes devenu(e)s",
+          "ils/elles sont devenu(e)s"
         ],
         "indicatif_futur_simple": [
           "je deviendrai",
@@ -8287,36 +8922,36 @@
           "qu'ils/elles deviennent"
         ],
         "pqp": [
-          "j'étais devenu",
-          "tu étais devenu",
-          "il/elle était devenu",
-          "nous étions devenus",
-          "vous étiez devenus",
-          "ils/elles étaient devenus"
+          "j'étais devenu(e)",
+          "tu étais devenu(e)",
+          "il/elle était devenu(e)",
+          "nous étions devenu(e)s",
+          "vous étiez devenu(e)s",
+          "ils/elles étaient devenu(e)s"
         ],
         "fut_ant": [
-          "je serai devenu",
-          "tu seras devenu",
-          "il/elle sera devenu",
-          "nous serons devenus",
-          "vous serez devenus",
-          "ils/elles seront devenus"
+          "je serai devenu(e)",
+          "tu seras devenu(e)",
+          "il/elle sera devenu(e)",
+          "nous serons devenu(e)s",
+          "vous serez devenu(e)s",
+          "ils/elles seront devenu(e)s"
         ],
         "cond_pass": [
-          "je serais devenu",
-          "tu serais devenu",
-          "il/elle serait devenu",
-          "nous serions devenus",
-          "vous seriez devenus",
-          "ils/elles seraient devenus"
+          "je serais devenu(e)",
+          "tu serais devenu(e)",
+          "il/elle serait devenu(e)",
+          "nous serions devenu(e)s",
+          "vous seriez devenu(e)s",
+          "ils/elles seraient devenu(e)s"
         ],
         "subj_pass": [
-          "que je sois devenu",
-          "que tu sois devenu",
-          "qu'il/elle soit devenu",
-          "que nous soyons devenus",
-          "que vous soyez devenus",
-          "qu'ils/elles soient devenus"
+          "que je sois devenu(e)",
+          "que tu sois devenu(e)",
+          "qu'il/elle soit devenu(e)",
+          "que nous soyons devenu(e)s",
+          "que vous soyez devenu(e)s",
+          "qu'ils/elles soient devenu(e)s"
         ],
         "imperatif": [
           "deviens !",
@@ -8326,6 +8961,14 @@
         "part": [
           "devenant",
           "devenu"
+        ],
+        "indicatif_passe_simple": [
+          "je devins",
+          "tu devins",
+          "il/elle devint",
+          "nous devînmes",
+          "vous devîntes",
+          "ils/elles devinrent"
         ]
       },
       "irregular": true,
@@ -8428,6 +9071,14 @@
         "part": [
           "offrant",
           "offert"
+        ],
+        "indicatif_passe_simple": [
+          "j'offris",
+          "tu offris",
+          "il/elle offrit",
+          "nous offrîmes",
+          "vous offrîtes",
+          "ils/elles offrirent"
         ]
       },
       "irregular": true,
@@ -8530,6 +9181,14 @@
         "part": [
           "servant",
           "servi"
+        ],
+        "indicatif_passe_simple": [
+          "je servis",
+          "tu servis",
+          "il/elle servit",
+          "nous servîmes",
+          "vous servîtes",
+          "ils/elles servirent"
         ]
       },
       "irregular": true,
@@ -8632,6 +9291,14 @@
         "part": [
           "souffrant",
           "souffert"
+        ],
+        "indicatif_passe_simple": [
+          "je souffris",
+          "tu souffris",
+          "il/elle souffrit",
+          "nous souffrîmes",
+          "vous souffrîtes",
+          "ils/elles souffrirent"
         ]
       },
       "irregular": true,
@@ -8734,6 +9401,14 @@
         "part": [
           "rejoignant",
           "rejoint"
+        ],
+        "indicatif_passe_simple": [
+          "je rejoignis",
+          "tu rejoignis",
+          "il/elle rejoignit",
+          "nous rejoignîmes",
+          "vous rejoignîtes",
+          "ils/elles rejoignirent"
         ]
       },
       "irregular": true,
@@ -8836,6 +9511,14 @@
         "part": [
           "permettant",
           "permis"
+        ],
+        "indicatif_passe_simple": [
+          "je permis",
+          "tu permis",
+          "il/elle permit",
+          "nous permîmes",
+          "vous permîtes",
+          "ils/elles permirent"
         ]
       },
       "irregular": true,
@@ -8938,6 +9621,14 @@
         "part": [
           "apparaissant",
           "apparu"
+        ],
+        "indicatif_passe_simple": [
+          "j'apparus",
+          "tu apparus",
+          "il/elle apparut",
+          "nous apparûmes",
+          "vous apparûtes",
+          "ils/elles apparurent"
         ]
       },
       "irregular": true,
@@ -9040,6 +9731,14 @@
         "part": [
           "mordant",
           "mordu"
+        ],
+        "indicatif_passe_simple": [
+          "je mordis",
+          "tu mordis",
+          "il/elle mordit",
+          "nous mordîmes",
+          "vous mordîtes",
+          "ils/elles mordirent"
         ]
       },
       "irregular": true,
@@ -9142,6 +9841,14 @@
         "part": [
           "reprenant",
           "repris"
+        ],
+        "indicatif_passe_simple": [
+          "je repris",
+          "tu repris",
+          "il/elle reprit",
+          "nous reprîmes",
+          "vous reprîtes",
+          "ils/elles reprirent"
         ]
       },
       "irregular": true,
@@ -9173,12 +9880,12 @@
           "ils/elles repartaient"
         ],
         "pc": [
-          "je suis reparti",
-          "tu es reparti",
-          "il/elle est reparti",
-          "nous sommes repartis",
-          "vous êtes repartis",
-          "ils/elles sont repartis"
+          "je suis reparti(e)",
+          "tu es reparti(e)",
+          "il/elle est reparti(e)",
+          "nous sommes reparti(e)s",
+          "vous êtes reparti(e)s",
+          "ils/elles sont reparti(e)s"
         ],
         "indicatif_futur_simple": [
           "je repartirai",
@@ -9205,36 +9912,36 @@
           "qu'ils/elles repartent"
         ],
         "pqp": [
-          "j'étais reparti",
-          "tu étais reparti",
-          "il/elle était reparti",
-          "nous étions repartis",
-          "vous étiez repartis",
-          "ils/elles étaient repartis"
+          "j'étais reparti(e)",
+          "tu étais reparti(e)",
+          "il/elle était reparti(e)",
+          "nous étions reparti(e)s",
+          "vous étiez reparti(e)s",
+          "ils/elles étaient reparti(e)s"
         ],
         "fut_ant": [
-          "je serai reparti",
-          "tu seras reparti",
-          "il/elle sera reparti",
-          "nous serons repartis",
-          "vous serez repartis",
-          "ils/elles seront repartis"
+          "je serai reparti(e)",
+          "tu seras reparti(e)",
+          "il/elle sera reparti(e)",
+          "nous serons reparti(e)s",
+          "vous serez reparti(e)s",
+          "ils/elles seront reparti(e)s"
         ],
         "cond_pass": [
-          "je serais reparti",
-          "tu serais reparti",
-          "il/elle serait reparti",
-          "nous serions repartis",
-          "vous seriez repartis",
-          "ils/elles seraient repartis"
+          "je serais reparti(e)",
+          "tu serais reparti(e)",
+          "il/elle serait reparti(e)",
+          "nous serions reparti(e)s",
+          "vous seriez reparti(e)s",
+          "ils/elles seraient reparti(e)s"
         ],
         "subj_pass": [
-          "que je sois reparti",
-          "que tu sois reparti",
-          "qu'il/elle soit reparti",
-          "que nous soyons repartis",
-          "que vous soyez repartis",
-          "qu'ils/elles soient repartis"
+          "que je sois reparti(e)",
+          "que tu sois reparti(e)",
+          "qu'il/elle soit reparti(e)",
+          "que nous soyons reparti(e)s",
+          "que vous soyez reparti(e)s",
+          "qu'ils/elles soient reparti(e)s"
         ],
         "imperatif": [
           "repars !",
@@ -9244,6 +9951,14 @@
         "part": [
           "repartant",
           "reparti"
+        ],
+        "indicatif_passe_simple": [
+          "je repartis",
+          "tu repartis",
+          "il/elle repartit",
+          "nous repartîmes",
+          "vous repartîtes",
+          "ils/elles repartirent"
         ]
       },
       "irregular": true,
@@ -9346,6 +10061,14 @@
         "part": [
           "plaisant",
           "plu"
+        ],
+        "indicatif_passe_simple": [
+          "je plus",
+          "tu plus",
+          "il/elle plut",
+          "nous plûmes",
+          "vous plûtes",
+          "ils/elles plurent"
         ]
       },
       "irregular": true,
@@ -9448,6 +10171,14 @@
         "part": [
           "cuisant",
           "cuit"
+        ],
+        "indicatif_passe_simple": [
+          "je cuisis",
+          "tu cuisis",
+          "il/elle cuisit",
+          "nous cuisîmes",
+          "vous cuisîtes",
+          "ils/elles cuisirent"
         ]
       },
       "irregular": true,
@@ -9550,6 +10281,14 @@
         "part": [
           "revoyant",
           "revu"
+        ],
+        "indicatif_passe_simple": [
+          "je revis",
+          "tu revis",
+          "il/elle revit",
+          "nous revîmes",
+          "vous revîtes",
+          "ils/elles revirent"
         ]
       },
       "irregular": true,
@@ -9652,6 +10391,14 @@
         "part": [
           "produisant",
           "produit"
+        ],
+        "indicatif_passe_simple": [
+          "je produisis",
+          "tu produisis",
+          "il/elle produisit",
+          "nous produisîmes",
+          "vous produisîtes",
+          "ils/elles produisirent"
         ]
       },
       "irregular": true,
@@ -9754,6 +10501,14 @@
         "part": [
           "promouvant",
           "promu"
+        ],
+        "indicatif_passe_simple": [
+          "je promus",
+          "tu promus",
+          "il/elle promut",
+          "nous promûmes",
+          "vous promûtes",
+          "ils/elles promurent"
         ]
       },
       "irregular": true,
@@ -9856,6 +10611,14 @@
         "part": [
           "poursuivant",
           "poursuivi"
+        ],
+        "indicatif_passe_simple": [
+          "je poursuivis",
+          "tu poursuivis",
+          "il/elle poursuivit",
+          "nous poursuivîmes",
+          "vous poursuivîtes",
+          "ils/elles poursuivirent"
         ]
       },
       "irregular": true,
@@ -9958,6 +10721,14 @@
         "part": [
           "réduisant",
           "réduit"
+        ],
+        "indicatif_passe_simple": [
+          "je réduisis",
+          "tu réduisis",
+          "il/elle réduisit",
+          "nous réduisîmes",
+          "vous réduisîtes",
+          "ils/elles réduisirent"
         ]
       },
       "irregular": true,
@@ -10060,6 +10831,14 @@
         "part": [
           "bouillant",
           "bouilli"
+        ],
+        "indicatif_passe_simple": [
+          "je bouillis",
+          "tu bouillis",
+          "il/elle bouillit",
+          "nous bouillîmes",
+          "vous bouillîtes",
+          "ils/elles bouillirent"
         ]
       },
       "irregular": true,
@@ -10162,6 +10941,14 @@
         "part": [
           "atteignant",
           "atteint"
+        ],
+        "indicatif_passe_simple": [
+          "j'atteignis",
+          "tu atteignis",
+          "il/elle atteignit",
+          "nous atteignîmes",
+          "vous atteignîtes",
+          "ils/elles atteignirent"
         ]
       },
       "irregular": true,
@@ -10264,6 +11051,14 @@
         "part": [
           "décrivant",
           "décrit"
+        ],
+        "indicatif_passe_simple": [
+          "je décrivis",
+          "tu décrivis",
+          "il/elle décrivit",
+          "nous décrivîmes",
+          "vous décrivîtes",
+          "ils/elles décrivirent"
         ]
       },
       "irregular": true,
@@ -10366,6 +11161,14 @@
         "part": [
           "promettant",
           "promis"
+        ],
+        "indicatif_passe_simple": [
+          "je promis",
+          "tu promis",
+          "il/elle promit",
+          "nous promîmes",
+          "vous promîtes",
+          "ils/elles promirent"
         ]
       },
       "irregular": true,
@@ -10468,6 +11271,14 @@
         "part": [
           "incluant",
           "inclus"
+        ],
+        "indicatif_passe_simple": [
+          "j'inclus",
+          "tu inclus",
+          "il/elle inclut",
+          "nous inclûmes",
+          "vous inclûtes",
+          "ils/elles inclurent"
         ]
       },
       "irregular": true,
@@ -10570,6 +11381,14 @@
         "part": [
           "couvrant",
           "couvert"
+        ],
+        "indicatif_passe_simple": [
+          "je couvris",
+          "tu couvris",
+          "il/elle couvrit",
+          "nous couvrîmes",
+          "vous couvrîtes",
+          "ils/elles couvrirent"
         ]
       },
       "irregular": true,
@@ -10672,6 +11491,14 @@
         "part": [
           "soutenant",
           "soutenu"
+        ],
+        "indicatif_passe_simple": [
+          "je soutins",
+          "tu soutins",
+          "il/elle soutint",
+          "nous soutînmes",
+          "vous soutîntes",
+          "ils/elles soutinrent"
         ]
       },
       "irregular": true,
@@ -10774,6 +11601,14 @@
         "part": [
           "contenant",
           "contenu"
+        ],
+        "indicatif_passe_simple": [
+          "je contins",
+          "tu contins",
+          "il/elle contint",
+          "nous contînmes",
+          "vous contîntes",
+          "ils/elles continrent"
         ]
       },
       "irregular": true,
@@ -10876,6 +11711,14 @@
         "part": [
           "fondant",
           "fondu"
+        ],
+        "indicatif_passe_simple": [
+          "je fondis",
+          "tu fondis",
+          "il/elle fondit",
+          "nous fondîmes",
+          "vous fondîtes",
+          "ils/elles fondirent"
         ]
       },
       "irregular": true,
@@ -10978,6 +11821,14 @@
         "part": [
           "appartenant",
           "appartenu"
+        ],
+        "indicatif_passe_simple": [
+          "j'appartins",
+          "tu appartins",
+          "il/elle appartint",
+          "nous appartînmes",
+          "vous appartîntes",
+          "ils/elles appartinrent"
         ]
       },
       "irregular": true,
@@ -11080,6 +11931,14 @@
         "part": [
           "maintenant",
           "maintenu"
+        ],
+        "indicatif_passe_simple": [
+          "je maintins",
+          "tu maintins",
+          "il/elle maintint",
+          "nous maintînmes",
+          "vous maintîntes",
+          "ils/elles maintinrent"
         ]
       },
       "irregular": true,
@@ -11182,6 +12041,14 @@
         "part": [
           "intervenant",
           "intervenu"
+        ],
+        "indicatif_passe_simple": [
+          "j'intervins",
+          "tu intervins",
+          "il/elle intervint",
+          "nous intervînmes",
+          "vous intervîntes",
+          "ils/elles intervinrent"
         ]
       },
       "irregular": true,
@@ -11284,6 +12151,14 @@
         "part": [
           "reconnaissant",
           "reconnu"
+        ],
+        "indicatif_passe_simple": [
+          "je reconnus",
+          "tu reconnus",
+          "il/elle reconnut",
+          "nous reconnûmes",
+          "vous reconnûtes",
+          "ils/elles reconnurent"
         ]
       },
       "irregular": true,
@@ -11386,6 +12261,14 @@
         "part": [
           "asseyant",
           "assis"
+        ],
+        "indicatif_passe_simple": [
+          "j'assis",
+          "tu assis",
+          "il/elle assit",
+          "nous assîmes",
+          "vous assîtes",
+          "ils/elles assirent"
         ]
       },
       "irregular": true,
@@ -11417,12 +12300,12 @@
           "ils/elles parvenaient"
         ],
         "pc": [
-          "je suis parvenu",
-          "tu es parvenu",
-          "il/elle est parvenu",
-          "nous sommes parvenus",
-          "vous êtes parvenus",
-          "ils/elles sont parvenus"
+          "je suis parvenu(e)",
+          "tu es parvenu(e)",
+          "il/elle est parvenu(e)",
+          "nous sommes parvenu(e)s",
+          "vous êtes parvenu(e)s",
+          "ils/elles sont parvenu(e)s"
         ],
         "indicatif_futur_simple": [
           "je parviendrai",
@@ -11449,36 +12332,36 @@
           "qu'ils/elles parviennent"
         ],
         "pqp": [
-          "j'étais parvenu",
-          "tu étais parvenu",
-          "il/elle était parvenu",
-          "nous étions parvenus",
-          "vous étiez parvenus",
-          "ils/elles étaient parvenus"
+          "j'étais parvenu(e)",
+          "tu étais parvenu(e)",
+          "il/elle était parvenu(e)",
+          "nous étions parvenu(e)s",
+          "vous étiez parvenu(e)s",
+          "ils/elles étaient parvenu(e)s"
         ],
         "fut_ant": [
-          "je serai parvenu",
-          "tu seras parvenu",
-          "il/elle sera parvenu",
-          "nous serons parvenus",
-          "vous serez parvenus",
-          "ils/elles seront parvenus"
+          "je serai parvenu(e)",
+          "tu seras parvenu(e)",
+          "il/elle sera parvenu(e)",
+          "nous serons parvenu(e)s",
+          "vous serez parvenu(e)s",
+          "ils/elles seront parvenu(e)s"
         ],
         "cond_pass": [
-          "je serais parvenu",
-          "tu serais parvenu",
-          "il/elle serait parvenu",
-          "nous serions parvenus",
-          "vous seriez parvenus",
-          "ils/elles seraient parvenus"
+          "je serais parvenu(e)",
+          "tu serais parvenu(e)",
+          "il/elle serait parvenu(e)",
+          "nous serions parvenu(e)s",
+          "vous seriez parvenu(e)s",
+          "ils/elles seraient parvenu(e)s"
         ],
         "subj_pass": [
-          "que je sois parvenu",
-          "que tu sois parvenu",
-          "qu'il/elle soit parvenu",
-          "que nous soyons parvenus",
-          "que vous soyez parvenus",
-          "qu'ils/elles soient parvenus"
+          "que je sois parvenu(e)",
+          "que tu sois parvenu(e)",
+          "qu'il/elle soit parvenu(e)",
+          "que nous soyons parvenu(e)s",
+          "que vous soyez parvenu(e)s",
+          "qu'ils/elles soient parvenu(e)s"
         ],
         "imperatif": [
           "parviens !",
@@ -11488,6 +12371,14 @@
         "part": [
           "parvenant",
           "parvenu"
+        ],
+        "indicatif_passe_simple": [
+          "je parvins",
+          "tu parvins",
+          "il/elle parvint",
+          "nous parvînmes",
+          "vous parvîntes",
+          "ils/elles parvinrent"
         ]
       },
       "irregular": true,
@@ -11590,6 +12481,14 @@
         "part": [
           "répandant",
           "répandu"
+        ],
+        "indicatif_passe_simple": [
+          "je répandis",
+          "tu répandis",
+          "il/elle répandit",
+          "nous répandîmes",
+          "vous répandîtes",
+          "ils/elles répandirent"
         ]
       },
       "irregular": true,
@@ -11692,6 +12591,14 @@
         "part": [
           "valant",
           "valu"
+        ],
+        "indicatif_passe_simple": [
+          "je valus",
+          "tu valus",
+          "il/elle valut",
+          "nous valûmes",
+          "vous valûtes",
+          "ils/elles valurent"
         ]
       },
       "irregular": true,
@@ -11794,6 +12701,14 @@
         "part": [
           "tondant",
           "tondu"
+        ],
+        "indicatif_passe_simple": [
+          "je tondis",
+          "tu tondis",
+          "il/elle tondit",
+          "nous tondîmes",
+          "vous tondîtes",
+          "ils/elles tondirent"
         ]
       },
       "irregular": true,
@@ -11827,20 +12742,20 @@
           "ils/elles se souvenaient"
         ],
         "pc": [
-          "je me suis souvenu",
-          "tu t'es souvenu",
+          "je me suis souvenu(e)",
+          "tu t'es souvenu(e)",
           "il/elle s'est souvenu(e)",
-          "nous nous sommes souvenus",
-          "vous vous êtes souvenus",
+          "nous nous sommes souvenu(e)s",
+          "vous vous êtes souvenu(e)s",
           "ils/elles se sont souvenu(e)s"
         ],
         "pqp": [
-          "je m'étais souvenu",
-          "tu t'étais souvenu",
-          "il/elle s'était souvenu",
-          "nous nous étions souvenus",
-          "vous vous étiez souvenus",
-          "ils/elles s'étaient souvenus"
+          "je m'étais souvenu(e)",
+          "tu t'étais souvenu(e)",
+          "il/elle s'était souvenu(e)",
+          "nous nous étions souvenu(e)s",
+          "vous vous étiez souvenu(e)s",
+          "ils/elles s'étaient souvenu(e)s"
         ],
         "indicatif_futur_simple": [
           "je me souviendrai",
@@ -11851,12 +12766,12 @@
           "ils/elles se souviendront"
         ],
         "fut_ant": [
-          "je me serai souvenu",
-          "tu te seras souvenu",
-          "il/elle se sera souvenu",
-          "nous nous serons souvenus",
-          "vous vous serez souvenus",
-          "ils/elles se seront souvenus"
+          "je me serai souvenu(e)",
+          "tu te seras souvenu(e)",
+          "il/elle se sera souvenu(e)",
+          "nous nous serons souvenu(e)s",
+          "vous vous serez souvenu(e)s",
+          "ils/elles se seront souvenu(e)s"
         ],
         "conditionnel_present": [
           "je me souviendrais",
@@ -11867,12 +12782,12 @@
           "ils/elles se souviendraient"
         ],
         "cond_pass": [
-          "je me serais souvenu",
-          "tu te serais souvenu",
-          "il/elle se serait souvenu",
-          "nous nous serions souvenus",
-          "vous vous seriez souvenus",
-          "ils/elles se seraient souvenus"
+          "je me serais souvenu(e)",
+          "tu te serais souvenu(e)",
+          "il/elle se serait souvenu(e)",
+          "nous nous serions souvenu(e)s",
+          "vous vous seriez souvenu(e)s",
+          "ils/elles se seraient souvenu(e)s"
         ],
         "subjonctif_present": [
           "que je me souvienne",
@@ -11883,12 +12798,12 @@
           "qu'ils/elles se souviennent"
         ],
         "subj_pass": [
-          "que je me sois souvenu",
-          "que tu te sois souvenu",
-          "qu'il/elle se soit souvenu",
-          "que nous nous soyons souvenus",
-          "que vous vous soyez souvenus",
-          "qu'ils/elles se soient souvenus"
+          "que je me sois souvenu(e)",
+          "que tu te sois souvenu(e)",
+          "qu'il/elle se soit souvenu(e)",
+          "que nous nous soyons souvenu(e)s",
+          "que vous vous soyez souvenu(e)s",
+          "qu'ils/elles se soient souvenu(e)s"
         ],
         "imperatif": [
           "souviens-toi !",
@@ -11898,12 +12813,21 @@
         "part": [
           "se souvenant",
           "souvenu"
+        ],
+        "indicatif_passe_simple": [
+          "je me souvins",
+          "tu te souvins",
+          "il/elle se souvint",
+          "nous nous souvînmes",
+          "vous vous souvîntes",
+          "ils/elles se souvinrent"
         ]
       },
       "irregular": true,
       "id": "fr:se-souvenir:verb",
       "group_id": "3",
-      "group_label": "3e groupe"
+      "group_label": "3e groupe",
+      "grammar_rule": "💡 À RETENIR : Auxiliaire être ; le participe passé s'accorde avec le sujet."
     },
     "refaire": {
       "group": "3e groupe",
@@ -12002,6 +12926,14 @@
         "part": [
           "refaisant",
           "refait"
+        ],
+        "indicatif_passe_simple": [
+          "je refis",
+          "tu refis",
+          "il/elle refit",
+          "nous refîmes",
+          "vous refîtes",
+          "ils/elles refirent"
         ]
       },
       "usage_hint": "refaire + COD",
@@ -12013,7 +12945,7 @@
       "group_id": "3",
       "group_label": "3e groupe",
       "level": "B1",
-      "definition": "Défaire ce qui était fait.",
+      "definition": "Annuler ce qui a été fait ; séparer ce qui était assemblé.",
       "antonyms": [],
       "auxiliary": "avoir",
       "tenses": {
@@ -12105,6 +13037,14 @@
         "part": [
           "défaisant",
           "défait"
+        ],
+        "indicatif_passe_simple": [
+          "je défis",
+          "tu défis",
+          "il/elle défit",
+          "nous défîmes",
+          "vous défîtes",
+          "ils/elles défirent"
         ]
       },
       "usage_hint": "défaire + COD",
@@ -12208,6 +13148,14 @@
         "part": [
           "surfaisant",
           "surfait"
+        ],
+        "indicatif_passe_simple": [
+          "je surfis",
+          "tu surfis",
+          "il/elle surfit",
+          "nous surfîmes",
+          "vous surfîtes",
+          "ils/elles surfirent"
         ]
       },
       "usage_hint": "surfaire + COD",
@@ -12311,6 +13259,14 @@
         "part": [
           "parfaisant",
           "parfait"
+        ],
+        "indicatif_passe_simple": [
+          "je parfis",
+          "tu parfis",
+          "il/elle parfit",
+          "nous parfîmes",
+          "vous parfîtes",
+          "ils/elles parfirent"
         ]
       },
       "usage_hint": "parfaire + COD",
@@ -12414,6 +13370,14 @@
         "part": [
           "contrefaisant",
           "contrefait"
+        ],
+        "indicatif_passe_simple": [
+          "je contrefis",
+          "tu contrefis",
+          "il/elle contrefit",
+          "nous contrefîmes",
+          "vous contrefîtes",
+          "ils/elles contrefirent"
         ]
       },
       "usage_hint": "contrefaire + COD",
@@ -12517,6 +13481,14 @@
         "part": [
           "surprenant",
           "surpris"
+        ],
+        "indicatif_passe_simple": [
+          "je surpris",
+          "tu surpris",
+          "il/elle surprit",
+          "nous surprîmes",
+          "vous surprîtes",
+          "ils/elles surprirent"
         ]
       },
       "usage_hint": "surprendre + COD",
@@ -12620,6 +13592,14 @@
         "part": [
           "entreprenant",
           "entrepris"
+        ],
+        "indicatif_passe_simple": [
+          "j'entrepris",
+          "tu entrepris",
+          "il/elle entreprit",
+          "nous entreprîmes",
+          "vous entreprîtes",
+          "ils/elles entreprirent"
         ]
       },
       "usage_hint": "entreprendre + COD",
@@ -12723,6 +13703,14 @@
         "part": [
           "redisant",
           "redit"
+        ],
+        "indicatif_passe_simple": [
+          "je redis",
+          "tu redis",
+          "il/elle redit",
+          "nous redîmes",
+          "vous redîtes",
+          "ils/elles redirent"
         ]
       },
       "usage_hint": "redire + COD",
@@ -12826,6 +13814,14 @@
         "part": [
           "prédisant",
           "prédit"
+        ],
+        "indicatif_passe_simple": [
+          "je prédis",
+          "tu prédis",
+          "il/elle prédit",
+          "nous prédîmes",
+          "vous prédîtes",
+          "ils/elles prédirent"
         ]
       },
       "usage_hint": "prédire + COD",
@@ -12929,11 +13925,3022 @@
         "part": [
           "interdisant",
           "interdit"
+        ],
+        "indicatif_passe_simple": [
+          "j'interdis",
+          "tu interdis",
+          "il/elle interdit",
+          "nous interdîmes",
+          "vous interdîtes",
+          "ils/elles interdirent"
         ]
       },
       "usage_hint": "interdire + COD ; interdire à qqn de + infinitif",
       "irregular": true,
       "id": "fr:interdire:verb"
+    },
+    "mentir": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Dire quelque chose que l'on sait faux.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je mens",
+          "tu mens",
+          "il/elle ment",
+          "nous mentons",
+          "vous mentez",
+          "ils/elles mentent"
+        ],
+        "indicatif_imparfait": [
+          "je mentais",
+          "tu mentais",
+          "il/elle mentait",
+          "nous mentions",
+          "vous mentiez",
+          "ils/elles mentaient"
+        ],
+        "pc": [
+          "j'ai menti",
+          "tu as menti",
+          "il/elle a menti",
+          "nous avons menti",
+          "vous avez menti",
+          "ils/elles ont menti"
+        ],
+        "indicatif_futur_simple": [
+          "je mentirai",
+          "tu mentiras",
+          "il/elle mentira",
+          "nous mentirons",
+          "vous mentirez",
+          "ils/elles mentiront"
+        ],
+        "conditionnel_present": [
+          "je mentirais",
+          "tu mentirais",
+          "il/elle mentirait",
+          "nous mentirions",
+          "vous mentiriez",
+          "ils/elles mentiraient"
+        ],
+        "subjonctif_present": [
+          "que je mente",
+          "que tu mentes",
+          "qu'il/elle mente",
+          "que nous mentions",
+          "que vous mentiez",
+          "qu'ils/elles mentent"
+        ],
+        "pqp": [
+          "j'avais menti",
+          "tu avais menti",
+          "il/elle avait menti",
+          "nous avions menti",
+          "vous aviez menti",
+          "ils/elles avaient menti"
+        ],
+        "fut_ant": [
+          "j'aurai menti",
+          "tu auras menti",
+          "il/elle aura menti",
+          "nous aurons menti",
+          "vous aurez menti",
+          "ils/elles auront menti"
+        ],
+        "cond_pass": [
+          "j'aurais menti",
+          "tu aurais menti",
+          "il/elle aurait menti",
+          "nous aurions menti",
+          "vous auriez menti",
+          "ils/elles auraient menti"
+        ],
+        "subj_pass": [
+          "que j'aie menti",
+          "que tu aies menti",
+          "qu'il/elle ait menti",
+          "que nous ayons menti",
+          "que vous ayez menti",
+          "qu'ils/elles aient menti"
+        ],
+        "imperatif": [
+          "mens !",
+          "mentons !",
+          "mentez !"
+        ],
+        "part": [
+          "mentant",
+          "menti"
+        ],
+        "indicatif_passe_simple": [
+          "je mentis",
+          "tu mentis",
+          "il/elle mentit",
+          "nous mentîmes",
+          "vous mentîtes",
+          "ils/elles mentirent"
+        ]
+      },
+      "usage_hint": "mentir à qqn",
+      "irregular": true,
+      "id": "fr:mentir:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "paraître": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Sembler, avoir l'apparence de ; se montrer.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je parais",
+          "tu parais",
+          "il/elle paraît",
+          "nous paraissons",
+          "vous paraissez",
+          "ils/elles paraissent"
+        ],
+        "indicatif_imparfait": [
+          "je paraissais",
+          "tu paraissais",
+          "il/elle paraissait",
+          "nous paraissions",
+          "vous paraissiez",
+          "ils/elles paraissaient"
+        ],
+        "pc": [
+          "j'ai paru",
+          "tu as paru",
+          "il/elle a paru",
+          "nous avons paru",
+          "vous avez paru",
+          "ils/elles ont paru"
+        ],
+        "indicatif_futur_simple": [
+          "je paraîtrai",
+          "tu paraîtras",
+          "il/elle paraîtra",
+          "nous paraîtrons",
+          "vous paraîtrez",
+          "ils/elles paraîtront"
+        ],
+        "conditionnel_present": [
+          "je paraîtrais",
+          "tu paraîtrais",
+          "il/elle paraîtrait",
+          "nous paraîtrions",
+          "vous paraîtriez",
+          "ils/elles paraîtraient"
+        ],
+        "subjonctif_present": [
+          "que je paraisse",
+          "que tu paraisses",
+          "qu'il/elle paraisse",
+          "que nous paraissions",
+          "que vous paraissiez",
+          "qu'ils/elles paraissent"
+        ],
+        "pqp": [
+          "j'avais paru",
+          "tu avais paru",
+          "il/elle avait paru",
+          "nous avions paru",
+          "vous aviez paru",
+          "ils/elles avaient paru"
+        ],
+        "fut_ant": [
+          "j'aurai paru",
+          "tu auras paru",
+          "il/elle aura paru",
+          "nous aurons paru",
+          "vous aurez paru",
+          "ils/elles auront paru"
+        ],
+        "cond_pass": [
+          "j'aurais paru",
+          "tu aurais paru",
+          "il/elle aurait paru",
+          "nous aurions paru",
+          "vous auriez paru",
+          "ils/elles auraient paru"
+        ],
+        "subj_pass": [
+          "que j'aie paru",
+          "que tu aies paru",
+          "qu'il/elle ait paru",
+          "que nous ayons paru",
+          "que vous ayez paru",
+          "qu'ils/elles aient paru"
+        ],
+        "imperatif": [
+          "parais !",
+          "paraissons !",
+          "paraissez !"
+        ],
+        "part": [
+          "paraissant",
+          "paru"
+        ],
+        "indicatif_passe_simple": [
+          "je parus",
+          "tu parus",
+          "il/elle parut",
+          "nous parûmes",
+          "vous parûtes",
+          "ils/elles parurent"
+        ]
+      },
+      "usage_hint": "paraître + adjectif / paraître que",
+      "irregular": true,
+      "id": "fr:paraitre:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "craindre": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Éprouver de la peur ou de l'appréhension devant quelqu'un ou quelque chose.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je crains",
+          "tu crains",
+          "il/elle craint",
+          "nous craignons",
+          "vous craignez",
+          "ils/elles craignent"
+        ],
+        "indicatif_imparfait": [
+          "je craignais",
+          "tu craignais",
+          "il/elle craignait",
+          "nous craignions",
+          "vous craigniez",
+          "ils/elles craignaient"
+        ],
+        "pc": [
+          "j'ai craint",
+          "tu as craint",
+          "il/elle a craint",
+          "nous avons craint",
+          "vous avez craint",
+          "ils/elles ont craint"
+        ],
+        "indicatif_futur_simple": [
+          "je craindrai",
+          "tu craindras",
+          "il/elle craindra",
+          "nous craindrons",
+          "vous craindrez",
+          "ils/elles craindront"
+        ],
+        "conditionnel_present": [
+          "je craindrais",
+          "tu craindrais",
+          "il/elle craindrait",
+          "nous craindrions",
+          "vous craindriez",
+          "ils/elles craindraient"
+        ],
+        "subjonctif_present": [
+          "que je craigne",
+          "que tu craignes",
+          "qu'il/elle craigne",
+          "que nous craignions",
+          "que vous craigniez",
+          "qu'ils/elles craignent"
+        ],
+        "pqp": [
+          "j'avais craint",
+          "tu avais craint",
+          "il/elle avait craint",
+          "nous avions craint",
+          "vous aviez craint",
+          "ils/elles avaient craint"
+        ],
+        "fut_ant": [
+          "j'aurai craint",
+          "tu auras craint",
+          "il/elle aura craint",
+          "nous aurons craint",
+          "vous aurez craint",
+          "ils/elles auront craint"
+        ],
+        "cond_pass": [
+          "j'aurais craint",
+          "tu aurais craint",
+          "il/elle aurait craint",
+          "nous aurions craint",
+          "vous auriez craint",
+          "ils/elles auraient craint"
+        ],
+        "subj_pass": [
+          "que j'aie craint",
+          "que tu aies craint",
+          "qu'il/elle ait craint",
+          "que nous ayons craint",
+          "que vous ayez craint",
+          "qu'ils/elles aient craint"
+        ],
+        "imperatif": [
+          "crains !",
+          "craignons !",
+          "craignez !"
+        ],
+        "part": [
+          "craignant",
+          "craint"
+        ],
+        "indicatif_passe_simple": [
+          "je craignis",
+          "tu craignis",
+          "il/elle craignit",
+          "nous craignîmes",
+          "vous craignîtes",
+          "ils/elles craignirent"
+        ]
+      },
+      "usage_hint": "craindre qqch / craindre de + infinitif",
+      "irregular": true,
+      "id": "fr:craindre:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "joindre": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Mettre en contact ou réunir ; atteindre quelqu'un.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je joins",
+          "tu joins",
+          "il/elle joint",
+          "nous joignons",
+          "vous joignez",
+          "ils/elles joignent"
+        ],
+        "indicatif_imparfait": [
+          "je joignais",
+          "tu joignais",
+          "il/elle joignait",
+          "nous joignions",
+          "vous joigniez",
+          "ils/elles joignaient"
+        ],
+        "pc": [
+          "j'ai joint",
+          "tu as joint",
+          "il/elle a joint",
+          "nous avons joint",
+          "vous avez joint",
+          "ils/elles ont joint"
+        ],
+        "indicatif_futur_simple": [
+          "je joindrai",
+          "tu joindras",
+          "il/elle joindra",
+          "nous joindrons",
+          "vous joindrez",
+          "ils/elles joindront"
+        ],
+        "conditionnel_present": [
+          "je joindrais",
+          "tu joindrais",
+          "il/elle joindrait",
+          "nous joindrions",
+          "vous joindriez",
+          "ils/elles joindraient"
+        ],
+        "subjonctif_present": [
+          "que je joigne",
+          "que tu joignes",
+          "qu'il/elle joigne",
+          "que nous joignions",
+          "que vous joigniez",
+          "qu'ils/elles joignent"
+        ],
+        "pqp": [
+          "j'avais joint",
+          "tu avais joint",
+          "il/elle avait joint",
+          "nous avions joint",
+          "vous aviez joint",
+          "ils/elles avaient joint"
+        ],
+        "fut_ant": [
+          "j'aurai joint",
+          "tu auras joint",
+          "il/elle aura joint",
+          "nous aurons joint",
+          "vous aurez joint",
+          "ils/elles auront joint"
+        ],
+        "cond_pass": [
+          "j'aurais joint",
+          "tu aurais joint",
+          "il/elle aurait joint",
+          "nous aurions joint",
+          "vous auriez joint",
+          "ils/elles auraient joint"
+        ],
+        "subj_pass": [
+          "que j'aie joint",
+          "que tu aies joint",
+          "qu'il/elle ait joint",
+          "que nous ayons joint",
+          "que vous ayez joint",
+          "qu'ils/elles aient joint"
+        ],
+        "imperatif": [
+          "joins !",
+          "joignons !",
+          "joignez !"
+        ],
+        "part": [
+          "joignant",
+          "joint"
+        ],
+        "indicatif_passe_simple": [
+          "je joignis",
+          "tu joignis",
+          "il/elle joignit",
+          "nous joignîmes",
+          "vous joignîtes",
+          "ils/elles joignirent"
+        ]
+      },
+      "usage_hint": "joindre qqn / joindre qqch",
+      "irregular": true,
+      "id": "fr:joindre:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "conclure": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Terminer une réflexion ou un accord par une décision.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je conclus",
+          "tu conclus",
+          "il/elle conclut",
+          "nous concluons",
+          "vous concluez",
+          "ils/elles concluent"
+        ],
+        "indicatif_imparfait": [
+          "je concluais",
+          "tu concluais",
+          "il/elle concluait",
+          "nous concluions",
+          "vous concluiez",
+          "ils/elles concluaient"
+        ],
+        "pc": [
+          "j'ai conclu",
+          "tu as conclu",
+          "il/elle a conclu",
+          "nous avons conclu",
+          "vous avez conclu",
+          "ils/elles ont conclu"
+        ],
+        "indicatif_futur_simple": [
+          "je conclurai",
+          "tu concluras",
+          "il/elle conclura",
+          "nous conclurons",
+          "vous conclurez",
+          "ils/elles concluront"
+        ],
+        "conditionnel_present": [
+          "je conclurais",
+          "tu conclurais",
+          "il/elle conclurait",
+          "nous conclurions",
+          "vous concluriez",
+          "ils/elles concluraient"
+        ],
+        "subjonctif_present": [
+          "que je conclue",
+          "que tu conclues",
+          "qu'il/elle conclue",
+          "que nous concluions",
+          "que vous concluiez",
+          "qu'ils/elles concluent"
+        ],
+        "pqp": [
+          "j'avais conclu",
+          "tu avais conclu",
+          "il/elle avait conclu",
+          "nous avions conclu",
+          "vous aviez conclu",
+          "ils/elles avaient conclu"
+        ],
+        "fut_ant": [
+          "j'aurai conclu",
+          "tu auras conclu",
+          "il/elle aura conclu",
+          "nous aurons conclu",
+          "vous aurez conclu",
+          "ils/elles auront conclu"
+        ],
+        "cond_pass": [
+          "j'aurais conclu",
+          "tu aurais conclu",
+          "il/elle aurait conclu",
+          "nous aurions conclu",
+          "vous auriez conclu",
+          "ils/elles auraient conclu"
+        ],
+        "subj_pass": [
+          "que j'aie conclu",
+          "que tu aies conclu",
+          "qu'il/elle ait conclu",
+          "que nous ayons conclu",
+          "que vous ayez conclu",
+          "qu'ils/elles aient conclu"
+        ],
+        "imperatif": [
+          "conclus !",
+          "concluons !",
+          "concluez !"
+        ],
+        "part": [
+          "concluant",
+          "conclu"
+        ],
+        "indicatif_passe_simple": [
+          "je conclus",
+          "tu conclus",
+          "il/elle conclut",
+          "nous conclûmes",
+          "vous conclûtes",
+          "ils/elles conclurent"
+        ]
+      },
+      "usage_hint": "conclure qqch / conclure à qqch",
+      "irregular": true,
+      "id": "fr:conclure:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "traduire": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Faire passer un texte d'une langue dans une autre.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je traduis",
+          "tu traduis",
+          "il/elle traduit",
+          "nous traduisons",
+          "vous traduisez",
+          "ils/elles traduisent"
+        ],
+        "indicatif_imparfait": [
+          "je traduisais",
+          "tu traduisais",
+          "il/elle traduisait",
+          "nous traduisions",
+          "vous traduisiez",
+          "ils/elles traduisaient"
+        ],
+        "pc": [
+          "j'ai traduit",
+          "tu as traduit",
+          "il/elle a traduit",
+          "nous avons traduit",
+          "vous avez traduit",
+          "ils/elles ont traduit"
+        ],
+        "indicatif_futur_simple": [
+          "je traduirai",
+          "tu traduiras",
+          "il/elle traduira",
+          "nous traduirons",
+          "vous traduirez",
+          "ils/elles traduiront"
+        ],
+        "conditionnel_present": [
+          "je traduirais",
+          "tu traduirais",
+          "il/elle traduirait",
+          "nous traduirions",
+          "vous traduiriez",
+          "ils/elles traduiraient"
+        ],
+        "subjonctif_present": [
+          "que je traduise",
+          "que tu traduises",
+          "qu'il/elle traduise",
+          "que nous traduisions",
+          "que vous traduisiez",
+          "qu'ils/elles traduisent"
+        ],
+        "pqp": [
+          "j'avais traduit",
+          "tu avais traduit",
+          "il/elle avait traduit",
+          "nous avions traduit",
+          "vous aviez traduit",
+          "ils/elles avaient traduit"
+        ],
+        "fut_ant": [
+          "j'aurai traduit",
+          "tu auras traduit",
+          "il/elle aura traduit",
+          "nous aurons traduit",
+          "vous aurez traduit",
+          "ils/elles auront traduit"
+        ],
+        "cond_pass": [
+          "j'aurais traduit",
+          "tu aurais traduit",
+          "il/elle aurait traduit",
+          "nous aurions traduit",
+          "vous auriez traduit",
+          "ils/elles auraient traduit"
+        ],
+        "subj_pass": [
+          "que j'aie traduit",
+          "que tu aies traduit",
+          "qu'il/elle ait traduit",
+          "que nous ayons traduit",
+          "que vous ayez traduit",
+          "qu'ils/elles aient traduit"
+        ],
+        "imperatif": [
+          "traduis !",
+          "traduisons !",
+          "traduisez !"
+        ],
+        "part": [
+          "traduisant",
+          "traduit"
+        ],
+        "indicatif_passe_simple": [
+          "je traduisis",
+          "tu traduisis",
+          "il/elle traduisit",
+          "nous traduisîmes",
+          "vous traduisîtes",
+          "ils/elles traduisirent"
+        ]
+      },
+      "usage_hint": "traduire qqch (en langue)",
+      "irregular": true,
+      "id": "fr:traduire:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "remettre": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Donner de nouveau ou replacer quelque chose à sa place.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je remets",
+          "tu remets",
+          "il/elle remet",
+          "nous remettons",
+          "vous remettez",
+          "ils/elles remettent"
+        ],
+        "indicatif_imparfait": [
+          "je remettais",
+          "tu remettais",
+          "il/elle remettait",
+          "nous remettions",
+          "vous remettiez",
+          "ils/elles remettaient"
+        ],
+        "pc": [
+          "j'ai remis",
+          "tu as remis",
+          "il/elle a remis",
+          "nous avons remis",
+          "vous avez remis",
+          "ils/elles ont remis"
+        ],
+        "indicatif_futur_simple": [
+          "je remettrai",
+          "tu remettras",
+          "il/elle remettra",
+          "nous remettrons",
+          "vous remettrez",
+          "ils/elles remettront"
+        ],
+        "conditionnel_present": [
+          "je remettrais",
+          "tu remettrais",
+          "il/elle remettrait",
+          "nous remettrions",
+          "vous remettriez",
+          "ils/elles remettraient"
+        ],
+        "subjonctif_present": [
+          "que je remette",
+          "que tu remettes",
+          "qu'il/elle remette",
+          "que nous remettions",
+          "que vous remettiez",
+          "qu'ils/elles remettent"
+        ],
+        "pqp": [
+          "j'avais remis",
+          "tu avais remis",
+          "il/elle avait remis",
+          "nous avions remis",
+          "vous aviez remis",
+          "ils/elles avaient remis"
+        ],
+        "fut_ant": [
+          "j'aurai remis",
+          "tu auras remis",
+          "il/elle aura remis",
+          "nous aurons remis",
+          "vous aurez remis",
+          "ils/elles auront remis"
+        ],
+        "cond_pass": [
+          "j'aurais remis",
+          "tu aurais remis",
+          "il/elle aurait remis",
+          "nous aurions remis",
+          "vous auriez remis",
+          "ils/elles auraient remis"
+        ],
+        "subj_pass": [
+          "que j'aie remis",
+          "que tu aies remis",
+          "qu'il/elle ait remis",
+          "que nous ayons remis",
+          "que vous ayez remis",
+          "qu'ils/elles aient remis"
+        ],
+        "imperatif": [
+          "remets !",
+          "remettons !",
+          "remettez !"
+        ],
+        "part": [
+          "remettant",
+          "remis"
+        ],
+        "indicatif_passe_simple": [
+          "je remis",
+          "tu remis",
+          "il/elle remit",
+          "nous remîmes",
+          "vous remîtes",
+          "ils/elles remirent"
+        ]
+      },
+      "usage_hint": "remettre qqch (à qqn)",
+      "irregular": true,
+      "id": "fr:remettre:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "combattre": {
+      "group": "3e groupe",
+      "level": "B2",
+      "definition": "Lutter contre quelqu'un ou quelque chose.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je combats",
+          "tu combats",
+          "il/elle combat",
+          "nous combattons",
+          "vous combattez",
+          "ils/elles combattent"
+        ],
+        "indicatif_imparfait": [
+          "je combattais",
+          "tu combattais",
+          "il/elle combattait",
+          "nous combattions",
+          "vous combattiez",
+          "ils/elles combattaient"
+        ],
+        "pc": [
+          "j'ai combattu",
+          "tu as combattu",
+          "il/elle a combattu",
+          "nous avons combattu",
+          "vous avez combattu",
+          "ils/elles ont combattu"
+        ],
+        "indicatif_futur_simple": [
+          "je combattrai",
+          "tu combattras",
+          "il/elle combattra",
+          "nous combattrons",
+          "vous combattrez",
+          "ils/elles combattront"
+        ],
+        "conditionnel_present": [
+          "je combattrais",
+          "tu combattrais",
+          "il/elle combattrait",
+          "nous combattrions",
+          "vous combattriez",
+          "ils/elles combattraient"
+        ],
+        "subjonctif_present": [
+          "que je combatte",
+          "que tu combattes",
+          "qu'il/elle combatte",
+          "que nous combattions",
+          "que vous combattiez",
+          "qu'ils/elles combattent"
+        ],
+        "pqp": [
+          "j'avais combattu",
+          "tu avais combattu",
+          "il/elle avait combattu",
+          "nous avions combattu",
+          "vous aviez combattu",
+          "ils/elles avaient combattu"
+        ],
+        "fut_ant": [
+          "j'aurai combattu",
+          "tu auras combattu",
+          "il/elle aura combattu",
+          "nous aurons combattu",
+          "vous aurez combattu",
+          "ils/elles auront combattu"
+        ],
+        "cond_pass": [
+          "j'aurais combattu",
+          "tu aurais combattu",
+          "il/elle aurait combattu",
+          "nous aurions combattu",
+          "vous auriez combattu",
+          "ils/elles auraient combattu"
+        ],
+        "subj_pass": [
+          "que j'aie combattu",
+          "que tu aies combattu",
+          "qu'il/elle ait combattu",
+          "que nous ayons combattu",
+          "que vous ayez combattu",
+          "qu'ils/elles aient combattu"
+        ],
+        "imperatif": [
+          "combats !",
+          "combattons !",
+          "combattez !"
+        ],
+        "part": [
+          "combattant",
+          "combattu"
+        ],
+        "indicatif_passe_simple": [
+          "je combattis",
+          "tu combattis",
+          "il/elle combattit",
+          "nous combattîmes",
+          "vous combattîtes",
+          "ils/elles combattirent"
+        ]
+      },
+      "usage_hint": "combattre qqch / combattre qqn",
+      "irregular": true,
+      "id": "fr:combattre:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "rompre": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Mettre fin à une relation ou à un engagement.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je romps",
+          "tu romps",
+          "il/elle rompt",
+          "nous rompons",
+          "vous rompez",
+          "ils/elles rompent"
+        ],
+        "indicatif_imparfait": [
+          "je rompais",
+          "tu rompais",
+          "il/elle rompait",
+          "nous rompions",
+          "vous rompiez",
+          "ils/elles rompaient"
+        ],
+        "pc": [
+          "j'ai rompu",
+          "tu as rompu",
+          "il/elle a rompu",
+          "nous avons rompu",
+          "vous avez rompu",
+          "ils/elles ont rompu"
+        ],
+        "indicatif_futur_simple": [
+          "je romprai",
+          "tu rompras",
+          "il/elle rompra",
+          "nous romprons",
+          "vous romprez",
+          "ils/elles rompront"
+        ],
+        "conditionnel_present": [
+          "je romprais",
+          "tu romprais",
+          "il/elle romprait",
+          "nous romprions",
+          "vous rompriez",
+          "ils/elles rompraient"
+        ],
+        "subjonctif_present": [
+          "que je rompe",
+          "que tu rompes",
+          "qu'il/elle rompe",
+          "que nous rompions",
+          "que vous rompiez",
+          "qu'ils/elles rompent"
+        ],
+        "pqp": [
+          "j'avais rompu",
+          "tu avais rompu",
+          "il/elle avait rompu",
+          "nous avions rompu",
+          "vous aviez rompu",
+          "ils/elles avaient rompu"
+        ],
+        "fut_ant": [
+          "j'aurai rompu",
+          "tu auras rompu",
+          "il/elle aura rompu",
+          "nous aurons rompu",
+          "vous aurez rompu",
+          "ils/elles auront rompu"
+        ],
+        "cond_pass": [
+          "j'aurais rompu",
+          "tu aurais rompu",
+          "il/elle aurait rompu",
+          "nous aurions rompu",
+          "vous auriez rompu",
+          "ils/elles auraient rompu"
+        ],
+        "subj_pass": [
+          "que j'aie rompu",
+          "que tu aies rompu",
+          "qu'il/elle ait rompu",
+          "que nous ayons rompu",
+          "que vous ayez rompu",
+          "qu'ils/elles aient rompu"
+        ],
+        "imperatif": [
+          "romps !",
+          "rompons !",
+          "rompez !"
+        ],
+        "part": [
+          "rompant",
+          "rompu"
+        ],
+        "indicatif_passe_simple": [
+          "je rompis",
+          "tu rompis",
+          "il/elle rompit",
+          "nous rompîmes",
+          "vous rompîtes",
+          "ils/elles rompirent"
+        ]
+      },
+      "usage_hint": "rompre avec qqn / rompre qqch",
+      "irregular": false,
+      "id": "fr:rompre:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "survivre": {
+      "group": "3e groupe",
+      "level": "B2",
+      "definition": "Continuer à vivre après un événement dangereux.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je survis",
+          "tu survis",
+          "il/elle survit",
+          "nous survivons",
+          "vous survivez",
+          "ils/elles survivent"
+        ],
+        "indicatif_imparfait": [
+          "je survivais",
+          "tu survivais",
+          "il/elle survivait",
+          "nous survivions",
+          "vous surviviez",
+          "ils/elles survivaient"
+        ],
+        "pc": [
+          "j'ai survécu",
+          "tu as survécu",
+          "il/elle a survécu",
+          "nous avons survécu",
+          "vous avez survécu",
+          "ils/elles ont survécu"
+        ],
+        "indicatif_futur_simple": [
+          "je survivrai",
+          "tu survivras",
+          "il/elle survivra",
+          "nous survivrons",
+          "vous survivrez",
+          "ils/elles survivront"
+        ],
+        "conditionnel_present": [
+          "je survivrais",
+          "tu survivrais",
+          "il/elle survivrait",
+          "nous survivrions",
+          "vous survivriez",
+          "ils/elles survivraient"
+        ],
+        "subjonctif_present": [
+          "que je survive",
+          "que tu survives",
+          "qu'il/elle survive",
+          "que nous survivions",
+          "que vous surviviez",
+          "qu'ils/elles survivent"
+        ],
+        "pqp": [
+          "j'avais survécu",
+          "tu avais survécu",
+          "il/elle avait survécu",
+          "nous avions survécu",
+          "vous aviez survécu",
+          "ils/elles avaient survécu"
+        ],
+        "fut_ant": [
+          "j'aurai survécu",
+          "tu auras survécu",
+          "il/elle aura survécu",
+          "nous aurons survécu",
+          "vous aurez survécu",
+          "ils/elles auront survécu"
+        ],
+        "cond_pass": [
+          "j'aurais survécu",
+          "tu aurais survécu",
+          "il/elle aurait survécu",
+          "nous aurions survécu",
+          "vous auriez survécu",
+          "ils/elles auraient survécu"
+        ],
+        "subj_pass": [
+          "que j'aie survécu",
+          "que tu aies survécu",
+          "qu'il/elle ait survécu",
+          "que nous ayons survécu",
+          "que vous ayez survécu",
+          "qu'ils/elles aient survécu"
+        ],
+        "imperatif": [
+          "survis !",
+          "survivons !",
+          "survivez !"
+        ],
+        "part": [
+          "survivant",
+          "survécu"
+        ],
+        "indicatif_passe_simple": [
+          "je survécus",
+          "tu survécus",
+          "il/elle survécut",
+          "nous survécûmes",
+          "vous survécûtes",
+          "ils/elles survécurent"
+        ]
+      },
+      "usage_hint": "survivre à qqch",
+      "irregular": true,
+      "id": "fr:survivre:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "inscrire": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Écrire ou enregistrer sur une liste.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "j'inscris",
+          "tu inscris",
+          "il/elle inscrit",
+          "nous inscrivons",
+          "vous inscrivez",
+          "ils/elles inscrivent"
+        ],
+        "indicatif_imparfait": [
+          "j'inscrivais",
+          "tu inscrivais",
+          "il/elle inscrivait",
+          "nous inscrivions",
+          "vous inscriviez",
+          "ils/elles inscrivaient"
+        ],
+        "pc": [
+          "j'ai inscrit",
+          "tu as inscrit",
+          "il/elle a inscrit",
+          "nous avons inscrit",
+          "vous avez inscrit",
+          "ils/elles ont inscrit"
+        ],
+        "indicatif_futur_simple": [
+          "j'inscrirai",
+          "tu inscriras",
+          "il/elle inscrira",
+          "nous inscrirons",
+          "vous inscrirez",
+          "ils/elles inscriront"
+        ],
+        "conditionnel_present": [
+          "j'inscrirais",
+          "tu inscrirais",
+          "il/elle inscrirait",
+          "nous inscririons",
+          "vous inscririez",
+          "ils/elles inscriraient"
+        ],
+        "subjonctif_present": [
+          "que j'inscrive",
+          "que tu inscrives",
+          "qu'il/elle inscrive",
+          "que nous inscrivions",
+          "que vous inscriviez",
+          "qu'ils/elles inscrivent"
+        ],
+        "pqp": [
+          "j'avais inscrit",
+          "tu avais inscrit",
+          "il/elle avait inscrit",
+          "nous avions inscrit",
+          "vous aviez inscrit",
+          "ils/elles avaient inscrit"
+        ],
+        "fut_ant": [
+          "j'aurai inscrit",
+          "tu auras inscrit",
+          "il/elle aura inscrit",
+          "nous aurons inscrit",
+          "vous aurez inscrit",
+          "ils/elles auront inscrit"
+        ],
+        "cond_pass": [
+          "j'aurais inscrit",
+          "tu aurais inscrit",
+          "il/elle aurait inscrit",
+          "nous aurions inscrit",
+          "vous auriez inscrit",
+          "ils/elles auraient inscrit"
+        ],
+        "subj_pass": [
+          "que j'aie inscrit",
+          "que tu aies inscrit",
+          "qu'il/elle ait inscrit",
+          "que nous ayons inscrit",
+          "que vous ayez inscrit",
+          "qu'ils/elles aient inscrit"
+        ],
+        "imperatif": [
+          "inscris !",
+          "inscrivons !",
+          "inscrivez !"
+        ],
+        "part": [
+          "inscrivant",
+          "inscrit"
+        ],
+        "indicatif_passe_simple": [
+          "j'inscrivis",
+          "tu inscrivis",
+          "il/elle inscrivit",
+          "nous inscrivîmes",
+          "vous inscrivîtes",
+          "ils/elles inscrivirent"
+        ]
+      },
+      "usage_hint": "inscrire qqch / inscrire qqn",
+      "irregular": true,
+      "id": "fr:inscrire:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "relire": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Lire de nouveau un texte pour le vérifier.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je relis",
+          "tu relis",
+          "il/elle relit",
+          "nous relisons",
+          "vous relisez",
+          "ils/elles relisent"
+        ],
+        "indicatif_imparfait": [
+          "je relisais",
+          "tu relisais",
+          "il/elle relisait",
+          "nous relisions",
+          "vous relisiez",
+          "ils/elles relisaient"
+        ],
+        "pc": [
+          "j'ai relu",
+          "tu as relu",
+          "il/elle a relu",
+          "nous avons relu",
+          "vous avez relu",
+          "ils/elles ont relu"
+        ],
+        "indicatif_futur_simple": [
+          "je relirai",
+          "tu reliras",
+          "il/elle relira",
+          "nous relirons",
+          "vous relirez",
+          "ils/elles reliront"
+        ],
+        "conditionnel_present": [
+          "je relirais",
+          "tu relirais",
+          "il/elle relirait",
+          "nous relirions",
+          "vous reliriez",
+          "ils/elles reliraient"
+        ],
+        "subjonctif_present": [
+          "que je relise",
+          "que tu relises",
+          "qu'il/elle relise",
+          "que nous relisions",
+          "que vous relisiez",
+          "qu'ils/elles relisent"
+        ],
+        "pqp": [
+          "j'avais relu",
+          "tu avais relu",
+          "il/elle avait relu",
+          "nous avions relu",
+          "vous aviez relu",
+          "ils/elles avaient relu"
+        ],
+        "fut_ant": [
+          "j'aurai relu",
+          "tu auras relu",
+          "il/elle aura relu",
+          "nous aurons relu",
+          "vous aurez relu",
+          "ils/elles auront relu"
+        ],
+        "cond_pass": [
+          "j'aurais relu",
+          "tu aurais relu",
+          "il/elle aurait relu",
+          "nous aurions relu",
+          "vous auriez relu",
+          "ils/elles auraient relu"
+        ],
+        "subj_pass": [
+          "que j'aie relu",
+          "que tu aies relu",
+          "qu'il/elle ait relu",
+          "que nous ayons relu",
+          "que vous ayez relu",
+          "qu'ils/elles aient relu"
+        ],
+        "imperatif": [
+          "relis !",
+          "relisons !",
+          "relisez !"
+        ],
+        "part": [
+          "relisant",
+          "relu"
+        ],
+        "indicatif_passe_simple": [
+          "je relus",
+          "tu relus",
+          "il/elle relut",
+          "nous relûmes",
+          "vous relûtes",
+          "ils/elles relurent"
+        ]
+      },
+      "usage_hint": "relire qqch",
+      "irregular": true,
+      "id": "fr:relire:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "déplaire": {
+      "group": "3e groupe",
+      "level": "B2",
+      "definition": "Être désagréable à quelqu'un.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je déplais",
+          "tu déplais",
+          "il/elle déplaît",
+          "nous déplaisons",
+          "vous déplaisez",
+          "ils/elles déplaisent"
+        ],
+        "indicatif_imparfait": [
+          "je déplaisais",
+          "tu déplaisais",
+          "il/elle déplaisait",
+          "nous déplaisions",
+          "vous déplaisiez",
+          "ils/elles déplaisaient"
+        ],
+        "pc": [
+          "j'ai déplu",
+          "tu as déplu",
+          "il/elle a déplu",
+          "nous avons déplu",
+          "vous avez déplu",
+          "ils/elles ont déplu"
+        ],
+        "indicatif_futur_simple": [
+          "je déplairai",
+          "tu déplairas",
+          "il/elle déplaira",
+          "nous déplairons",
+          "vous déplairez",
+          "ils/elles déplairont"
+        ],
+        "conditionnel_present": [
+          "je déplairais",
+          "tu déplairais",
+          "il/elle déplairait",
+          "nous déplairions",
+          "vous déplairiez",
+          "ils/elles déplairaient"
+        ],
+        "subjonctif_present": [
+          "que je déplaise",
+          "que tu déplaises",
+          "qu'il/elle déplaise",
+          "que nous déplaisions",
+          "que vous déplaisiez",
+          "qu'ils/elles déplaisent"
+        ],
+        "pqp": [
+          "j'avais déplu",
+          "tu avais déplu",
+          "il/elle avait déplu",
+          "nous avions déplu",
+          "vous aviez déplu",
+          "ils/elles avaient déplu"
+        ],
+        "fut_ant": [
+          "j'aurai déplu",
+          "tu auras déplu",
+          "il/elle aura déplu",
+          "nous aurons déplu",
+          "vous aurez déplu",
+          "ils/elles auront déplu"
+        ],
+        "cond_pass": [
+          "j'aurais déplu",
+          "tu aurais déplu",
+          "il/elle aurait déplu",
+          "nous aurions déplu",
+          "vous auriez déplu",
+          "ils/elles auraient déplu"
+        ],
+        "subj_pass": [
+          "que j'aie déplu",
+          "que tu aies déplu",
+          "qu'il/elle ait déplu",
+          "que nous ayons déplu",
+          "que vous ayez déplu",
+          "qu'ils/elles aient déplu"
+        ],
+        "imperatif": [
+          "déplais !",
+          "déplaisons !",
+          "déplaisez !"
+        ],
+        "part": [
+          "déplaisant",
+          "déplu"
+        ],
+        "indicatif_passe_simple": [
+          "je déplus",
+          "tu déplus",
+          "il/elle déplut",
+          "nous déplûmes",
+          "vous déplûtes",
+          "ils/elles déplurent"
+        ]
+      },
+      "usage_hint": "déplaire à qqn",
+      "irregular": true,
+      "id": "fr:deplaire:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "taire": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Garder le silence sur quelque chose.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je tais",
+          "tu tais",
+          "il/elle tait",
+          "nous taisons",
+          "vous taisez",
+          "ils/elles taisent"
+        ],
+        "indicatif_imparfait": [
+          "je taisais",
+          "tu taisais",
+          "il/elle taisait",
+          "nous taisions",
+          "vous taisiez",
+          "ils/elles taisaient"
+        ],
+        "pc": [
+          "j'ai tu",
+          "tu as tu",
+          "il/elle a tu",
+          "nous avons tu",
+          "vous avez tu",
+          "ils/elles ont tu"
+        ],
+        "indicatif_futur_simple": [
+          "je tairai",
+          "tu tairas",
+          "il/elle taira",
+          "nous tairons",
+          "vous tairez",
+          "ils/elles tairont"
+        ],
+        "conditionnel_present": [
+          "je tairais",
+          "tu tairais",
+          "il/elle tairait",
+          "nous tairions",
+          "vous tairiez",
+          "ils/elles tairaient"
+        ],
+        "subjonctif_present": [
+          "que je taise",
+          "que tu taises",
+          "qu'il/elle taise",
+          "que nous taisions",
+          "que vous taisiez",
+          "qu'ils/elles taisent"
+        ],
+        "pqp": [
+          "j'avais tu",
+          "tu avais tu",
+          "il/elle avait tu",
+          "nous avions tu",
+          "vous aviez tu",
+          "ils/elles avaient tu"
+        ],
+        "fut_ant": [
+          "j'aurai tu",
+          "tu auras tu",
+          "il/elle aura tu",
+          "nous aurons tu",
+          "vous aurez tu",
+          "ils/elles auront tu"
+        ],
+        "cond_pass": [
+          "j'aurais tu",
+          "tu aurais tu",
+          "il/elle aurait tu",
+          "nous aurions tu",
+          "vous auriez tu",
+          "ils/elles auraient tu"
+        ],
+        "subj_pass": [
+          "que j'aie tu",
+          "que tu aies tu",
+          "qu'il/elle ait tu",
+          "que nous ayons tu",
+          "que vous ayez tu",
+          "qu'ils/elles aient tu"
+        ],
+        "imperatif": [
+          "tais !",
+          "taisons !",
+          "taisez !"
+        ],
+        "part": [
+          "taisant",
+          "tu"
+        ],
+        "indicatif_passe_simple": [
+          "je tus",
+          "tu tus",
+          "il/elle tut",
+          "nous tûmes",
+          "vous tûtes",
+          "ils/elles turent"
+        ]
+      },
+      "usage_hint": "taire qqch",
+      "irregular": true,
+      "id": "fr:taire:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "satisfaire": {
+      "group": "3e groupe",
+      "level": "B2",
+      "definition": "Répondre à un besoin ou à une attente.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je satisfais",
+          "tu satisfais",
+          "il/elle satisfait",
+          "nous satisfaisons",
+          "vous satisfaites",
+          "ils/elles satisfont"
+        ],
+        "indicatif_imparfait": [
+          "je satisfaisais",
+          "tu satisfaisais",
+          "il/elle satisfaisait",
+          "nous satisfaisions",
+          "vous satisfaisiez",
+          "ils/elles satisfaisaient"
+        ],
+        "pc": [
+          "j'ai satisfait",
+          "tu as satisfait",
+          "il/elle a satisfait",
+          "nous avons satisfait",
+          "vous avez satisfait",
+          "ils/elles ont satisfait"
+        ],
+        "indicatif_futur_simple": [
+          "je satisferai",
+          "tu satisferas",
+          "il/elle satisfera",
+          "nous satisferons",
+          "vous satisferez",
+          "ils/elles satisferont"
+        ],
+        "conditionnel_present": [
+          "je satisferais",
+          "tu satisferais",
+          "il/elle satisferait",
+          "nous satisferions",
+          "vous satisferiez",
+          "ils/elles satisferaient"
+        ],
+        "subjonctif_present": [
+          "que je satisfasse",
+          "que tu satisfasses",
+          "qu'il/elle satisfasse",
+          "que nous satisfassions",
+          "que vous satisfassiez",
+          "qu'ils/elles satisfassent"
+        ],
+        "pqp": [
+          "j'avais satisfait",
+          "tu avais satisfait",
+          "il/elle avait satisfait",
+          "nous avions satisfait",
+          "vous aviez satisfait",
+          "ils/elles avaient satisfait"
+        ],
+        "fut_ant": [
+          "j'aurai satisfait",
+          "tu auras satisfait",
+          "il/elle aura satisfait",
+          "nous aurons satisfait",
+          "vous aurez satisfait",
+          "ils/elles auront satisfait"
+        ],
+        "cond_pass": [
+          "j'aurais satisfait",
+          "tu aurais satisfait",
+          "il/elle aurait satisfait",
+          "nous aurions satisfait",
+          "vous auriez satisfait",
+          "ils/elles auraient satisfait"
+        ],
+        "subj_pass": [
+          "que j'aie satisfait",
+          "que tu aies satisfait",
+          "qu'il/elle ait satisfait",
+          "que nous ayons satisfait",
+          "que vous ayez satisfait",
+          "qu'ils/elles aient satisfait"
+        ],
+        "imperatif": [
+          "satisfais !",
+          "satisfaisons !",
+          "satisfaites !"
+        ],
+        "part": [
+          "satisfaisant",
+          "satisfait"
+        ],
+        "indicatif_passe_simple": [
+          "je satisfis",
+          "tu satisfis",
+          "il/elle satisfit",
+          "nous satisfîmes",
+          "vous satisfîtes",
+          "ils/elles satisfirent"
+        ]
+      },
+      "usage_hint": "satisfaire qqn / satisfaire à qqch",
+      "irregular": true,
+      "id": "fr:satisfaire:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "suffire": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Être assez pour un besoin.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je suffis",
+          "tu suffis",
+          "il/elle suffit",
+          "nous suffisons",
+          "vous suffisez",
+          "ils/elles suffisent"
+        ],
+        "indicatif_imparfait": [
+          "je suffisais",
+          "tu suffisais",
+          "il/elle suffisait",
+          "nous suffisions",
+          "vous suffisiez",
+          "ils/elles suffisaient"
+        ],
+        "pc": [
+          "j'ai suffi",
+          "tu as suffi",
+          "il/elle a suffi",
+          "nous avons suffi",
+          "vous avez suffi",
+          "ils/elles ont suffi"
+        ],
+        "indicatif_futur_simple": [
+          "je suffirai",
+          "tu suffiras",
+          "il/elle suffira",
+          "nous suffirons",
+          "vous suffirez",
+          "ils/elles suffiront"
+        ],
+        "conditionnel_present": [
+          "je suffirais",
+          "tu suffirais",
+          "il/elle suffirait",
+          "nous suffirions",
+          "vous suffiriez",
+          "ils/elles suffiraient"
+        ],
+        "subjonctif_present": [
+          "que je suffise",
+          "que tu suffises",
+          "qu'il/elle suffise",
+          "que nous suffisions",
+          "que vous suffisiez",
+          "qu'ils/elles suffisent"
+        ],
+        "pqp": [
+          "j'avais suffi",
+          "tu avais suffi",
+          "il/elle avait suffi",
+          "nous avions suffi",
+          "vous aviez suffi",
+          "ils/elles avaient suffi"
+        ],
+        "fut_ant": [
+          "j'aurai suffi",
+          "tu auras suffi",
+          "il/elle aura suffi",
+          "nous aurons suffi",
+          "vous aurez suffi",
+          "ils/elles auront suffi"
+        ],
+        "cond_pass": [
+          "j'aurais suffi",
+          "tu aurais suffi",
+          "il/elle aurait suffi",
+          "nous aurions suffi",
+          "vous auriez suffi",
+          "ils/elles auraient suffi"
+        ],
+        "subj_pass": [
+          "que j'aie suffi",
+          "que tu aies suffi",
+          "qu'il/elle ait suffi",
+          "que nous ayons suffi",
+          "que vous ayez suffi",
+          "qu'ils/elles aient suffi"
+        ],
+        "imperatif": [
+          "suffis !",
+          "suffisons !",
+          "suffisez !"
+        ],
+        "part": [
+          "suffisant",
+          "suffi"
+        ],
+        "indicatif_passe_simple": [
+          "je suffis",
+          "tu suffis",
+          "il/elle suffit",
+          "nous suffîmes",
+          "vous suffîtes",
+          "ils/elles suffirent"
+        ]
+      },
+      "usage_hint": "suffire à qqch / il suffit de",
+      "irregular": true,
+      "id": "fr:suffire:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "nuire": {
+      "group": "3e groupe",
+      "level": "B2",
+      "definition": "Causer du tort à quelqu'un ou à quelque chose.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je nuis",
+          "tu nuis",
+          "il/elle nuit",
+          "nous nuisons",
+          "vous nuisez",
+          "ils/elles nuisent"
+        ],
+        "indicatif_imparfait": [
+          "je nuisais",
+          "tu nuisais",
+          "il/elle nuisait",
+          "nous nuisions",
+          "vous nuisiez",
+          "ils/elles nuisaient"
+        ],
+        "pc": [
+          "j'ai nui",
+          "tu as nui",
+          "il/elle a nui",
+          "nous avons nui",
+          "vous avez nui",
+          "ils/elles ont nui"
+        ],
+        "indicatif_futur_simple": [
+          "je nuirai",
+          "tu nuiras",
+          "il/elle nuira",
+          "nous nuirons",
+          "vous nuirez",
+          "ils/elles nuiront"
+        ],
+        "conditionnel_present": [
+          "je nuirais",
+          "tu nuirais",
+          "il/elle nuirait",
+          "nous nuirions",
+          "vous nuiriez",
+          "ils/elles nuiraient"
+        ],
+        "subjonctif_present": [
+          "que je nuise",
+          "que tu nuises",
+          "qu'il/elle nuise",
+          "que nous nuisions",
+          "que vous nuisiez",
+          "qu'ils/elles nuisent"
+        ],
+        "pqp": [
+          "j'avais nui",
+          "tu avais nui",
+          "il/elle avait nui",
+          "nous avions nui",
+          "vous aviez nui",
+          "ils/elles avaient nui"
+        ],
+        "fut_ant": [
+          "j'aurai nui",
+          "tu auras nui",
+          "il/elle aura nui",
+          "nous aurons nui",
+          "vous aurez nui",
+          "ils/elles auront nui"
+        ],
+        "cond_pass": [
+          "j'aurais nui",
+          "tu aurais nui",
+          "il/elle aurait nui",
+          "nous aurions nui",
+          "vous auriez nui",
+          "ils/elles auraient nui"
+        ],
+        "subj_pass": [
+          "que j'aie nui",
+          "que tu aies nui",
+          "qu'il/elle ait nui",
+          "que nous ayons nui",
+          "que vous ayez nui",
+          "qu'ils/elles aient nui"
+        ],
+        "imperatif": [
+          "nuis !",
+          "nuisons !",
+          "nuisez !"
+        ],
+        "part": [
+          "nuisant",
+          "nui"
+        ],
+        "indicatif_passe_simple": [
+          "je nuisis",
+          "tu nuisis",
+          "il/elle nuisit",
+          "nous nuisîmes",
+          "vous nuisîtes",
+          "ils/elles nuisirent"
+        ]
+      },
+      "usage_hint": "nuire à qqn / nuire à qqch",
+      "irregular": true,
+      "id": "fr:nuire:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "fuir": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "S'éloigner rapidement pour échapper à un danger.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je fuis",
+          "tu fuis",
+          "il/elle fuit",
+          "nous fuyons",
+          "vous fuyez",
+          "ils/elles fuient"
+        ],
+        "indicatif_imparfait": [
+          "je fuyais",
+          "tu fuyais",
+          "il/elle fuyait",
+          "nous fuyions",
+          "vous fuyiez",
+          "ils/elles fuyaient"
+        ],
+        "pc": [
+          "j'ai fui",
+          "tu as fui",
+          "il/elle a fui",
+          "nous avons fui",
+          "vous avez fui",
+          "ils/elles ont fui"
+        ],
+        "indicatif_futur_simple": [
+          "je fuirai",
+          "tu fuiras",
+          "il/elle fuira",
+          "nous fuirons",
+          "vous fuirez",
+          "ils/elles fuiront"
+        ],
+        "conditionnel_present": [
+          "je fuirais",
+          "tu fuirais",
+          "il/elle fuirait",
+          "nous fuirions",
+          "vous fuiriez",
+          "ils/elles fuiraient"
+        ],
+        "subjonctif_present": [
+          "que je fuie",
+          "que tu fuies",
+          "qu'il/elle fuie",
+          "que nous fuyions",
+          "que vous fuyiez",
+          "qu'ils/elles fuient"
+        ],
+        "pqp": [
+          "j'avais fui",
+          "tu avais fui",
+          "il/elle avait fui",
+          "nous avions fui",
+          "vous aviez fui",
+          "ils/elles avaient fui"
+        ],
+        "fut_ant": [
+          "j'aurai fui",
+          "tu auras fui",
+          "il/elle aura fui",
+          "nous aurons fui",
+          "vous aurez fui",
+          "ils/elles auront fui"
+        ],
+        "cond_pass": [
+          "j'aurais fui",
+          "tu aurais fui",
+          "il/elle aurait fui",
+          "nous aurions fui",
+          "vous auriez fui",
+          "ils/elles auraient fui"
+        ],
+        "subj_pass": [
+          "que j'aie fui",
+          "que tu aies fui",
+          "qu'il/elle ait fui",
+          "que nous ayons fui",
+          "que vous ayez fui",
+          "qu'ils/elles aient fui"
+        ],
+        "imperatif": [
+          "fuis !",
+          "fuyons !",
+          "fuyez !"
+        ],
+        "part": [
+          "fuyant",
+          "fui"
+        ],
+        "indicatif_passe_simple": [
+          "je fuis",
+          "tu fuis",
+          "il/elle fuit",
+          "nous fuîmes",
+          "vous fuîtes",
+          "ils/elles fuirent"
+        ]
+      },
+      "usage_hint": "fuir qqch / fuir qqn",
+      "irregular": true,
+      "id": "fr:fuir:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "acquérir": {
+      "group": "3e groupe",
+      "level": "B1",
+      "definition": "Obtenir quelque chose par l'achat ou l'effort.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "j'acquiers",
+          "tu acquiers",
+          "il/elle acquiert",
+          "nous acquérons",
+          "vous acquérez",
+          "ils/elles acquièrent"
+        ],
+        "indicatif_imparfait": [
+          "j'acquérais",
+          "tu acquérais",
+          "il/elle acquérait",
+          "nous acquérions",
+          "vous acquériez",
+          "ils/elles acquéraient"
+        ],
+        "pc": [
+          "j'ai acquis",
+          "tu as acquis",
+          "il/elle a acquis",
+          "nous avons acquis",
+          "vous avez acquis",
+          "ils/elles ont acquis"
+        ],
+        "indicatif_futur_simple": [
+          "j'acquerrai",
+          "tu acquerras",
+          "il/elle acquerra",
+          "nous acquerrons",
+          "vous acquerrez",
+          "ils/elles acquerront"
+        ],
+        "conditionnel_present": [
+          "j'acquerrais",
+          "tu acquerrais",
+          "il/elle acquerrait",
+          "nous acquerrions",
+          "vous acquerriez",
+          "ils/elles acquerraient"
+        ],
+        "subjonctif_present": [
+          "que j'acquière",
+          "que tu acquières",
+          "qu'il/elle acquière",
+          "que nous acquérions",
+          "que vous acquériez",
+          "qu'ils/elles acquièrent"
+        ],
+        "pqp": [
+          "j'avais acquis",
+          "tu avais acquis",
+          "il/elle avait acquis",
+          "nous avions acquis",
+          "vous aviez acquis",
+          "ils/elles avaient acquis"
+        ],
+        "fut_ant": [
+          "j'aurai acquis",
+          "tu auras acquis",
+          "il/elle aura acquis",
+          "nous aurons acquis",
+          "vous aurez acquis",
+          "ils/elles auront acquis"
+        ],
+        "cond_pass": [
+          "j'aurais acquis",
+          "tu aurais acquis",
+          "il/elle aurait acquis",
+          "nous aurions acquis",
+          "vous auriez acquis",
+          "ils/elles auraient acquis"
+        ],
+        "subj_pass": [
+          "que j'aie acquis",
+          "que tu aies acquis",
+          "qu'il/elle ait acquis",
+          "que nous ayons acquis",
+          "que vous ayez acquis",
+          "qu'ils/elles aient acquis"
+        ],
+        "imperatif": [
+          "acquiers !",
+          "acquérons !",
+          "acquérez !"
+        ],
+        "part": [
+          "acquérant",
+          "acquis"
+        ],
+        "indicatif_passe_simple": [
+          "j'acquis",
+          "tu acquis",
+          "il/elle acquit",
+          "nous acquîmes",
+          "vous acquîtes",
+          "ils/elles acquirent"
+        ]
+      },
+      "usage_hint": "acquérir qqch",
+      "irregular": true,
+      "id": "fr:acquerir:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "conquérir": {
+      "group": "3e groupe",
+      "level": "B2",
+      "definition": "Prendre possession de quelque chose par la force ou l'effort.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je conquiers",
+          "tu conquiers",
+          "il/elle conquiert",
+          "nous conquérons",
+          "vous conquérez",
+          "ils/elles conquièrent"
+        ],
+        "indicatif_imparfait": [
+          "je conquérais",
+          "tu conquérais",
+          "il/elle conquérait",
+          "nous conquérions",
+          "vous conquériez",
+          "ils/elles conquéraient"
+        ],
+        "pc": [
+          "j'ai conquis",
+          "tu as conquis",
+          "il/elle a conquis",
+          "nous avons conquis",
+          "vous avez conquis",
+          "ils/elles ont conquis"
+        ],
+        "indicatif_futur_simple": [
+          "je conquerrai",
+          "tu conquerras",
+          "il/elle conquerra",
+          "nous conquerrons",
+          "vous conquerrez",
+          "ils/elles conquerront"
+        ],
+        "conditionnel_present": [
+          "je conquerrais",
+          "tu conquerrais",
+          "il/elle conquerrait",
+          "nous conquerrions",
+          "vous conquerriez",
+          "ils/elles conquerraient"
+        ],
+        "subjonctif_present": [
+          "que je conquière",
+          "que tu conquières",
+          "qu'il/elle conquière",
+          "que nous conquérions",
+          "que vous conquériez",
+          "qu'ils/elles conquièrent"
+        ],
+        "pqp": [
+          "j'avais conquis",
+          "tu avais conquis",
+          "il/elle avait conquis",
+          "nous avions conquis",
+          "vous aviez conquis",
+          "ils/elles avaient conquis"
+        ],
+        "fut_ant": [
+          "j'aurai conquis",
+          "tu auras conquis",
+          "il/elle aura conquis",
+          "nous aurons conquis",
+          "vous aurez conquis",
+          "ils/elles auront conquis"
+        ],
+        "cond_pass": [
+          "j'aurais conquis",
+          "tu aurais conquis",
+          "il/elle aurait conquis",
+          "nous aurions conquis",
+          "vous auriez conquis",
+          "ils/elles auraient conquis"
+        ],
+        "subj_pass": [
+          "que j'aie conquis",
+          "que tu aies conquis",
+          "qu'il/elle ait conquis",
+          "que nous ayons conquis",
+          "que vous ayez conquis",
+          "qu'ils/elles aient conquis"
+        ],
+        "imperatif": [
+          "conquiers !",
+          "conquérons !",
+          "conquérez !"
+        ],
+        "part": [
+          "conquérant",
+          "conquis"
+        ],
+        "indicatif_passe_simple": [
+          "je conquis",
+          "tu conquis",
+          "il/elle conquit",
+          "nous conquîmes",
+          "vous conquîtes",
+          "ils/elles conquirent"
+        ]
+      },
+      "usage_hint": "conquérir qqch / conquérir qqn",
+      "irregular": true,
+      "id": "fr:conquerir:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "maudire": {
+      "group": "3e groupe",
+      "level": "B2",
+      "definition": "Exprimer une malédiction contre quelqu'un.",
+      "antonyms": [],
+      "auxiliary": "avoir",
+      "tenses": {
+        "indicatif_present": [
+          "je maudis",
+          "tu maudis",
+          "il/elle maudit",
+          "nous maudissons",
+          "vous maudissez",
+          "ils/elles maudissent"
+        ],
+        "indicatif_imparfait": [
+          "je maudissais",
+          "tu maudissais",
+          "il/elle maudissait",
+          "nous maudissions",
+          "vous maudissiez",
+          "ils/elles maudissaient"
+        ],
+        "pc": [
+          "j'ai maudit",
+          "tu as maudit",
+          "il/elle a maudit",
+          "nous avons maudit",
+          "vous avez maudit",
+          "ils/elles ont maudit"
+        ],
+        "indicatif_futur_simple": [
+          "je maudirai",
+          "tu maudiras",
+          "il/elle maudira",
+          "nous maudirons",
+          "vous maudirez",
+          "ils/elles maudiront"
+        ],
+        "conditionnel_present": [
+          "je maudirais",
+          "tu maudirais",
+          "il/elle maudirait",
+          "nous maudirions",
+          "vous maudiriez",
+          "ils/elles maudiraient"
+        ],
+        "subjonctif_present": [
+          "que je maudisse",
+          "que tu maudisses",
+          "qu'il/elle maudisse",
+          "que nous maudissions",
+          "que vous maudissiez",
+          "qu'ils/elles maudissent"
+        ],
+        "pqp": [
+          "j'avais maudit",
+          "tu avais maudit",
+          "il/elle avait maudit",
+          "nous avions maudit",
+          "vous aviez maudit",
+          "ils/elles avaient maudit"
+        ],
+        "fut_ant": [
+          "j'aurai maudit",
+          "tu auras maudit",
+          "il/elle aura maudit",
+          "nous aurons maudit",
+          "vous aurez maudit",
+          "ils/elles auront maudit"
+        ],
+        "cond_pass": [
+          "j'aurais maudit",
+          "tu aurais maudit",
+          "il/elle aurait maudit",
+          "nous aurions maudit",
+          "vous auriez maudit",
+          "ils/elles auraient maudit"
+        ],
+        "subj_pass": [
+          "que j'aie maudit",
+          "que tu aies maudit",
+          "qu'il/elle ait maudit",
+          "que nous ayons maudit",
+          "que vous ayez maudit",
+          "qu'ils/elles aient maudit"
+        ],
+        "imperatif": [
+          "maudis !",
+          "maudissons !",
+          "maudissez !"
+        ],
+        "part": [
+          "maudissant",
+          "maudit"
+        ],
+        "indicatif_passe_simple": [
+          "je maudis",
+          "tu maudis",
+          "il/elle maudit",
+          "nous maudîmes",
+          "vous maudîtes",
+          "ils/elles maudirent"
+        ]
+      },
+      "usage_hint": "maudire qqn / maudire qqch",
+      "irregular": true,
+      "id": "fr:maudire:verb",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "se sentir": {
+      "id": "fr:se-sentir:verb",
+      "group": "3e groupe",
+      "auxiliary": "être",
+      "level": "A1",
+      "definition": "Avoir une sensation.",
+      "antonyms": [],
+      "irregular": true,
+      "tenses": {
+        "indicatif_present": [
+          "je me sens",
+          "tu te sens",
+          "il/elle se sent",
+          "nous nous sentons",
+          "vous vous sentez",
+          "ils/elles se sentent"
+        ],
+        "indicatif_imparfait": [
+          "je me sentais",
+          "tu te sentais",
+          "il/elle se sentait",
+          "nous nous sentions",
+          "vous vous sentiez",
+          "ils/elles se sentaient"
+        ],
+        "pc": [
+          "je me suis senti(e)",
+          "tu t'es senti(e)",
+          "il/elle s'est senti(e)",
+          "nous nous sommes senti(e)s",
+          "vous vous êtes senti(e)s",
+          "ils/elles se sont senti(e)s"
+        ],
+        "indicatif_futur_simple": [
+          "je me sentirai",
+          "tu te sentiras",
+          "il/elle se sentira",
+          "nous nous sentirons",
+          "vous vous sentirez",
+          "ils/elles se sentiront"
+        ],
+        "conditionnel_present": [
+          "je me sentirais",
+          "tu te sentirais",
+          "il/elle se sentirait",
+          "nous nous sentirions",
+          "vous vous sentiriez",
+          "ils/elles se sentiraient"
+        ],
+        "subjonctif_present": [
+          "que je me sente",
+          "que tu te sentes",
+          "qu'il/elle se sente",
+          "que nous nous sentions",
+          "que vous vous sentiez",
+          "qu'ils/elles se sentent"
+        ],
+        "imperatif": [
+          "sens-toi !",
+          "sentons-nous !",
+          "sentez-vous !"
+        ],
+        "part": [
+          "se sentant",
+          "senti"
+        ],
+        "pqp": [
+          "je m'étais senti(e)",
+          "tu t'étais senti(e)",
+          "il/elle s'était senti(e)",
+          "nous nous étions senti(e)s",
+          "vous vous étiez senti(e)s",
+          "ils/elles s'étaient senti(e)s"
+        ],
+        "fut_ant": [
+          "je me serai senti(e)",
+          "tu te seras senti(e)",
+          "il/elle se sera senti(e)",
+          "nous nous serons senti(e)s",
+          "vous vous serez senti(e)s",
+          "ils/elles se seront senti(e)s"
+        ],
+        "cond_pass": [
+          "je me serais senti(e)",
+          "tu te serais senti(e)",
+          "il/elle se serait senti(e)",
+          "nous nous serions senti(e)s",
+          "vous vous seriez senti(e)s",
+          "ils/elles se seraient senti(e)s"
+        ],
+        "subj_pass": [
+          "que je me sois senti(e)",
+          "que tu te sois senti(e)",
+          "qu'il/elle se soit senti(e)",
+          "que nous nous soyons senti(e)s",
+          "que vous vous soyez senti(e)s",
+          "qu'ils/elles se soient senti(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je me sentis",
+          "tu te sentis",
+          "il/elle se sentit",
+          "nous nous sentîmes",
+          "vous vous sentîtes",
+          "ils/elles se sentirent"
+        ]
+      },
+      "usage_hint": "se sentir + adjectif / bien / mal",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "se détendre": {
+      "id": "fr:se-detendre:verb",
+      "group": "3e groupe",
+      "auxiliary": "être",
+      "level": "A2",
+      "definition": "Se reposer en éliminant les tensions.",
+      "antonyms": [],
+      "irregular": false,
+      "tenses": {
+        "indicatif_present": [
+          "je me détends",
+          "tu te détends",
+          "il/elle se détend",
+          "nous nous détendons",
+          "vous vous détendez",
+          "ils/elles se détendent"
+        ],
+        "indicatif_imparfait": [
+          "je me détendais",
+          "tu te détendais",
+          "il/elle se détendait",
+          "nous nous détendions",
+          "vous vous détendiez",
+          "ils/elles se détendaient"
+        ],
+        "pc": [
+          "je me suis détendu(e)",
+          "tu t'es détendu(e)",
+          "il/elle s'est détendu(e)",
+          "nous nous sommes détendu(e)s",
+          "vous vous êtes détendu(e)s",
+          "ils/elles se sont détendu(e)s"
+        ],
+        "indicatif_futur_simple": [
+          "je me détendrai",
+          "tu te détendras",
+          "il/elle se détendra",
+          "nous nous détendrons",
+          "vous vous détendrez",
+          "ils/elles se détendront"
+        ],
+        "conditionnel_present": [
+          "je me détendrais",
+          "tu te détendrais",
+          "il/elle se détendrait",
+          "nous nous détendrions",
+          "vous vous détendriez",
+          "ils/elles se détendraient"
+        ],
+        "subjonctif_present": [
+          "que je me détende",
+          "que tu te détendes",
+          "qu'il/elle se détende",
+          "que nous nous détendions",
+          "que vous vous détendiez",
+          "qu'ils/elles se détendent"
+        ],
+        "imperatif": [
+          "détends-toi !",
+          "détendons-nous !",
+          "détendez-vous !"
+        ],
+        "part": [
+          "se détendant",
+          "détendu"
+        ],
+        "pqp": [
+          "je m'étais détendu(e)",
+          "tu t'étais détendu(e)",
+          "il/elle s'était détendu(e)",
+          "nous nous étions détendu(e)s",
+          "vous vous étiez détendu(e)s",
+          "ils/elles s'étaient détendu(e)s"
+        ],
+        "fut_ant": [
+          "je me serai détendu(e)",
+          "tu te seras détendu(e)",
+          "il/elle se sera détendu(e)",
+          "nous nous serons détendu(e)s",
+          "vous vous serez détendu(e)s",
+          "ils/elles se seront détendu(e)s"
+        ],
+        "cond_pass": [
+          "je me serais détendu(e)",
+          "tu te serais détendu(e)",
+          "il/elle se serait détendu(e)",
+          "nous nous serions détendu(e)s",
+          "vous vous seriez détendu(e)s",
+          "ils/elles se seraient détendu(e)s"
+        ],
+        "subj_pass": [
+          "que je me sois détendu(e)",
+          "que tu te sois détendu(e)",
+          "qu'il/elle se soit détendu(e)",
+          "que nous nous soyons détendu(e)s",
+          "que vous vous soyez détendu(e)s",
+          "qu'ils/elles se soient détendu(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je me détendis",
+          "tu te détendis",
+          "il/elle se détendit",
+          "nous nous détendîmes",
+          "vous vous détendîtes",
+          "ils/elles se détendirent"
+        ]
+      },
+      "usage_hint": "se détendre",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "se battre": {
+      "id": "fr:se-battre:verb",
+      "group": "3e groupe",
+      "auxiliary": "être",
+      "level": "A1",
+      "definition": "Faire mal à quelqu'un.",
+      "antonyms": [],
+      "irregular": true,
+      "tenses": {
+        "indicatif_present": [
+          "je me bats",
+          "tu te bats",
+          "il/elle se bat",
+          "nous nous battons",
+          "vous vous battez",
+          "ils/elles se battent"
+        ],
+        "indicatif_imparfait": [
+          "je me battais",
+          "tu te battais",
+          "il/elle se battait",
+          "nous nous battions",
+          "vous vous battiez",
+          "ils/elles se battaient"
+        ],
+        "pc": [
+          "je me suis battu(e)",
+          "tu t'es battu(e)",
+          "il/elle s'est battu(e)",
+          "nous nous sommes battu(e)s",
+          "vous vous êtes battu(e)s",
+          "ils/elles se sont battu(e)s"
+        ],
+        "indicatif_futur_simple": [
+          "je me battrai",
+          "tu te battras",
+          "il/elle se battra",
+          "nous nous battrons",
+          "vous vous battrez",
+          "ils/elles se battront"
+        ],
+        "conditionnel_present": [
+          "je me battrais",
+          "tu te battrais",
+          "il/elle se battrait",
+          "nous nous battrions",
+          "vous vous battriez",
+          "ils/elles se battraient"
+        ],
+        "subjonctif_present": [
+          "que je me batte",
+          "que tu te battes",
+          "qu'il/elle se batte",
+          "que nous nous battions",
+          "que vous vous battiez",
+          "qu'ils/elles se battent"
+        ],
+        "imperatif": [
+          "bats-toi !",
+          "battons-nous !",
+          "battez-vous !"
+        ],
+        "part": [
+          "se battant",
+          "battu"
+        ],
+        "pqp": [
+          "je m'étais battu(e)",
+          "tu t'étais battu(e)",
+          "il/elle s'était battu(e)",
+          "nous nous étions battu(e)s",
+          "vous vous étiez battu(e)s",
+          "ils/elles s'étaient battu(e)s"
+        ],
+        "fut_ant": [
+          "je me serai battu(e)",
+          "tu te seras battu(e)",
+          "il/elle se sera battu(e)",
+          "nous nous serons battu(e)s",
+          "vous vous serez battu(e)s",
+          "ils/elles se seront battu(e)s"
+        ],
+        "cond_pass": [
+          "je me serais battu(e)",
+          "tu te serais battu(e)",
+          "il/elle se serait battu(e)",
+          "nous nous serions battu(e)s",
+          "vous vous seriez battu(e)s",
+          "ils/elles se seraient battu(e)s"
+        ],
+        "subj_pass": [
+          "que je me sois battu(e)",
+          "que tu te sois battu(e)",
+          "qu'il/elle se soit battu(e)",
+          "que nous nous soyons battu(e)s",
+          "que vous vous soyez battu(e)s",
+          "qu'ils/elles se soient battu(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je me battis",
+          "tu te battis",
+          "il/elle se battit",
+          "nous nous battîmes",
+          "vous vous battîtes",
+          "ils/elles se battirent"
+        ]
+      },
+      "usage_hint": "se battre contre / pour",
+      "group_id": "3",
+      "group_label": "3e groupe"
+    },
+    "se tenir": {
+      "id": "fr:se-tenir:verb",
+      "group": "3e groupe",
+      "group_id": "3",
+      "group_label": "3e groupe",
+      "auxiliary": "être",
+      "level": "A1",
+      "definition": "Rester dans une position ou se comporter.",
+      "antonyms": [],
+      "irregular": true,
+      "tenses": {
+        "indicatif_present": [
+          "je me tiens",
+          "tu te tiens",
+          "il/elle se tient",
+          "nous nous tenons",
+          "vous vous tenez",
+          "ils/elles se tiennent"
+        ],
+        "indicatif_imparfait": [
+          "je me tenais",
+          "tu te tenais",
+          "il/elle se tenait",
+          "nous nous tenions",
+          "vous vous teniez",
+          "ils/elles se tenaient"
+        ],
+        "pc": [
+          "je me suis tenu(e)",
+          "tu t'es tenu(e)",
+          "il/elle s'est tenu(e)",
+          "nous nous sommes tenu(e)s",
+          "vous vous êtes tenu(e)s",
+          "ils/elles se sont tenu(e)s"
+        ],
+        "indicatif_futur_simple": [
+          "je me tiendrai",
+          "tu te tiendras",
+          "il/elle se tiendra",
+          "nous nous tiendrons",
+          "vous vous tiendrez",
+          "ils/elles se tiendront"
+        ],
+        "conditionnel_present": [
+          "je me tiendrais",
+          "tu te tiendrais",
+          "il/elle se tiendrait",
+          "nous nous tiendrions",
+          "vous vous tiendriez",
+          "ils/elles se tiendraient"
+        ],
+        "subjonctif_present": [
+          "que je me tienne",
+          "que tu te tiennes",
+          "qu'il/elle se tienne",
+          "que nous nous tenions",
+          "que vous vous teniez",
+          "qu'ils/elles se tiennent"
+        ],
+        "imperatif": [
+          "tiens-toi !",
+          "tenons-nous !",
+          "tenez-vous !"
+        ],
+        "part": [
+          "se tenant",
+          "tenu"
+        ],
+        "pqp": [
+          "je m'étais tenu(e)",
+          "tu t'étais tenu(e)",
+          "il/elle s'était tenu(e)",
+          "nous nous étions tenu(e)s",
+          "vous vous étiez tenu(e)s",
+          "ils/elles s'étaient tenu(e)s"
+        ],
+        "fut_ant": [
+          "je me serai tenu(e)",
+          "tu te seras tenu(e)",
+          "il/elle se sera tenu(e)",
+          "nous nous serons tenu(e)s",
+          "vous vous serez tenu(e)s",
+          "ils/elles se seront tenu(e)s"
+        ],
+        "cond_pass": [
+          "je me serais tenu(e)",
+          "tu te serais tenu(e)",
+          "il/elle se serait tenu(e)",
+          "nous nous serions tenu(e)s",
+          "vous vous seriez tenu(e)s",
+          "ils/elles se seraient tenu(e)s"
+        ],
+        "subj_pass": [
+          "que je me sois tenu(e)",
+          "que tu te sois tenu(e)",
+          "qu'il/elle se soit tenu(e)",
+          "que nous nous soyons tenu(e)s",
+          "que vous vous soyez tenu(e)s",
+          "qu'ils/elles se soient tenu(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je me tins",
+          "tu te tins",
+          "il/elle se tint",
+          "nous nous tînmes",
+          "vous vous tîntes",
+          "ils/elles se tinrent"
+        ]
+      },
+      "usage_hint": "se tenir debout / se tenir à"
+    },
+    "se débattre": {
+      "id": "fr:se-debattre:verb",
+      "group": "3e groupe",
+      "group_id": "3",
+      "group_label": "3e groupe",
+      "auxiliary": "être",
+      "level": "B2",
+      "definition": "Se défendre en résistant.",
+      "antonyms": [],
+      "irregular": true,
+      "tenses": {
+        "indicatif_present": [
+          "je me débats",
+          "tu te débats",
+          "il/elle se débat",
+          "nous nous débattons",
+          "vous vous débattez",
+          "ils/elles se débattent"
+        ],
+        "indicatif_imparfait": [
+          "je me débattais",
+          "tu te débattais",
+          "il/elle se débattait",
+          "nous nous débattions",
+          "vous vous débattiez",
+          "ils/elles se débattaient"
+        ],
+        "pc": [
+          "je me suis débattu(e)",
+          "tu t'es débattu(e)",
+          "il/elle s'est débattu(e)",
+          "nous nous sommes débattu(e)s",
+          "vous vous êtes débattu(e)s",
+          "ils/elles se sont débattu(e)s"
+        ],
+        "indicatif_futur_simple": [
+          "je me débattrai",
+          "tu te débattras",
+          "il/elle se débattra",
+          "nous nous débattrons",
+          "vous vous débattrez",
+          "ils/elles se débattront"
+        ],
+        "conditionnel_present": [
+          "je me débattrais",
+          "tu te débattrais",
+          "il/elle se débattrait",
+          "nous nous débattrions",
+          "vous vous débattriez",
+          "ils/elles se débattraient"
+        ],
+        "subjonctif_present": [
+          "que je me débatte",
+          "que tu te débattes",
+          "qu'il/elle se débatte",
+          "que nous nous débattions",
+          "que vous vous débattiez",
+          "qu'ils/elles se débattent"
+        ],
+        "imperatif": [
+          "débats-toi !",
+          "débattons-nous !",
+          "débattez-vous !"
+        ],
+        "part": [
+          "se débattant",
+          "débattu"
+        ],
+        "pqp": [
+          "je m'étais débattu(e)",
+          "tu t'étais débattu(e)",
+          "il/elle s'était débattu(e)",
+          "nous nous étions débattu(e)s",
+          "vous vous étiez débattu(e)s",
+          "ils/elles s'étaient débattu(e)s"
+        ],
+        "fut_ant": [
+          "je me serai débattu(e)",
+          "tu te seras débattu(e)",
+          "il/elle se sera débattu(e)",
+          "nous nous serons débattu(e)s",
+          "vous vous serez débattu(e)s",
+          "ils/elles se seront débattu(e)s"
+        ],
+        "cond_pass": [
+          "je me serais débattu(e)",
+          "tu te serais débattu(e)",
+          "il/elle se serait débattu(e)",
+          "nous nous serions débattu(e)s",
+          "vous vous seriez débattu(e)s",
+          "ils/elles se seraient débattu(e)s"
+        ],
+        "subj_pass": [
+          "que je me sois débattu(e)",
+          "que tu te sois débattu(e)",
+          "qu'il/elle se soit débattu(e)",
+          "que nous nous soyons débattu(e)s",
+          "que vous vous soyez débattu(e)s",
+          "qu'ils/elles se soient débattu(e)s"
+        ],
+        "indicatif_passe_simple": [
+          "je me débattis",
+          "tu te débattis",
+          "il/elle se débattit",
+          "nous nous débattîmes",
+          "vous vous débattîtes",
+          "ils/elles se débattirent"
+        ]
+      },
+      "usage_hint": "se débattre avec / contre"
+    },
+    "frire": {
+      "id": "fr:frire:verb",
+      "group": "3e groupe",
+      "group_id": "3",
+      "group_label": "3e groupe",
+      "auxiliary": "avoir",
+      "level": "A2",
+      "definition": "Cuire un aliment dans de la matière grasse très chaude.",
+      "antonyms": [],
+      "irregular": true,
+      "defective": true,
+      "tenses": {
+        "indicatif_present": [
+          "je fris",
+          "tu fris",
+          "il/elle frit"
+        ],
+        "indicatif_imparfait": [],
+        "pc": [
+          "j'ai frit",
+          "tu as frit",
+          "il/elle a frit",
+          "nous avons frit",
+          "vous avez frit",
+          "ils/elles ont frit"
+        ],
+        "indicatif_futur_simple": [
+          "je frirai",
+          "tu friras",
+          "il/elle frira",
+          "nous frirons",
+          "vous frirez",
+          "ils/elles friront"
+        ],
+        "conditionnel_present": [
+          "je frirais",
+          "tu frirais",
+          "il/elle frirait",
+          "nous fririons",
+          "vous fririez",
+          "ils/elles friraient"
+        ],
+        "subjonctif_present": [],
+        "imperatif": [
+          "fris !"
+        ],
+        "part": [
+          "frisant",
+          "frit"
+        ],
+        "pqp": [
+          "j'avais frit",
+          "tu avais frit",
+          "il/elle avait frit",
+          "nous avions frit",
+          "vous aviez frit",
+          "ils/elles avaient frit"
+        ],
+        "fut_ant": [
+          "j'aurai frit",
+          "tu auras frit",
+          "il/elle aura frit",
+          "nous aurons frit",
+          "vous aurez frit",
+          "ils/elles auront frit"
+        ],
+        "cond_pass": [
+          "j'aurais frit",
+          "tu aurais frit",
+          "il/elle aurait frit",
+          "nous aurions frit",
+          "vous auriez frit",
+          "ils/elles auraient frit"
+        ],
+        "subj_pass": [
+          "que j'aie frit",
+          "que tu aies frit",
+          "qu'il/elle ait frit",
+          "que nous ayons frit",
+          "que vous ayez frit",
+          "qu'ils/elles aient frit"
+        ],
+        "indicatif_passe_simple": []
+      },
+      "usage_hint": "Verbe défectif : seules certaines formes existent. On préfère « faire frire » aux formes manquantes."
+    },
+    "forclore": {
+      "id": "fr:forclore:verb",
+      "group": "3e groupe",
+      "group_id": "3",
+      "group_label": "3e groupe",
+      "auxiliary": "avoir",
+      "level": "C2",
+      "definition": "Empêcher une possibilité d'être envisagée ; exclure.",
+      "antonyms": [],
+      "irregular": true,
+      "defective": true,
+      "tenses": {
+        "indicatif_present": [],
+        "indicatif_imparfait": [],
+        "pc": [],
+        "indicatif_futur_simple": [],
+        "conditionnel_present": [],
+        "subjonctif_present": [],
+        "imperatif": [],
+        "part": [
+          "—",
+          "forclos"
+        ],
+        "pqp": [],
+        "fut_ant": [],
+        "cond_pass": [],
+        "subj_pass": [],
+        "indicatif_passe_simple": []
+      },
+      "usage_hint": "Verbe défectif : usité seulement à l'infinitif et au participe passé."
     }
   }
 }

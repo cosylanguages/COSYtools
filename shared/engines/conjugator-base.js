@@ -16,9 +16,9 @@
 /* global SpacedRepetitionStore, PracticeEngine, COSYEscape */
 class ConjugatorEngineBase {
   /**
-   * @param {{storeKey: string, dataUrl?: string, practiceModes?: string[]}} options
+   * @param {{storeKey: string, dataUrl?: string, practiceModes?: string[], practiceOptions?: object}} options
    */
-  constructor({ storeKey, dataUrl = 'data/verbs.json', practiceModes = ['conjugate'] }) {
+  constructor({ storeKey, dataUrl = 'data/verbs.json', practiceModes = ['conjugate'], practiceOptions = {} }) {
     this.verbDb = {};
     this.isGameActive = false;
     this.practiceGroup = 'all';
@@ -33,6 +33,7 @@ class ConjugatorEngineBase {
             srsStore: this.srsStore,
             containerId: 'practice-card-content',
             practiceModes,
+            ...practiceOptions,
           })
         : null;
     this.init();
@@ -135,14 +136,16 @@ class ConjugatorEngineBase {
   }
 
   handleInput(query) {
-    const q = query.trim().toLowerCase();
+    const norm = (value) => value.trim().toLowerCase().replace(/[\u0300-\u036f]/g, '').replace(/ё/g, 'е');
+    const q = norm(query);
     const box = document.getElementById('search-suggestions');
     if (!q) {
+      box.innerHTML = '';
       box.style.display = 'none';
       return;
     }
     const esc = COSYEscape.escapeHtml;
-    const matches = Object.keys(this.verbDb).filter((v) => v.startsWith(q));
+    const matches = Object.keys(this.verbDb).filter((v) => norm(v).startsWith(q));
     if (matches.length > 0) {
       box.innerHTML = matches
         .slice(0, 6)
@@ -157,6 +160,7 @@ class ConjugatorEngineBase {
         .join('');
       box.style.display = 'block';
     } else {
+      box.innerHTML = '';
       box.style.display = 'none';
     }
   }

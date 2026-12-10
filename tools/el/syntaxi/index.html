@@ -30,7 +30,7 @@
 </head>
 <body data-product="professional">
     <!-- Shared Ecosystem Strip -->
-<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="el"><button id="cosy-theme-toggle" class="cosy-theme-toggle-btn" aria-label="Αλλαγή θέματος" style="background:none; cursor:pointer;">Dark</button></div>
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="el"></div>
 <!-- /Shared Ecosystem Strip -->
     <div class="app-container">
         <!-- Cozy Header -->
@@ -63,8 +63,8 @@
 
                     <div class="search-box">
                         <span class="search-icon">🔍</span>
-                        <input type="text" id="verb-search-input" placeholder="Αναζήτηση ρήματος (π.χ. περιμένω, ζητάω, ενδιαφέρομαι, ασχολούμαι)..." autocomplete="off" autofocus aria-label="Search verb or entry">
-                        <button id="clear-search-btn" class="clear-btn" style="display: none;" aria-label="Clear search">&times;</button>
+                        <input type="text" id="verb-search-input" placeholder="Αναζήτηση ρήματος (π.χ. περιμένω, ζητάω, ενδιαφέρομαι, ασχολούμαι)..." autocomplete="off" autofocus aria-label="Αναζήτηση ρήματος ή λήμματος">
+                        <button id="clear-search-btn" class="clear-btn" style="display: none;" aria-label="Καθαρισμός αναζήτησης">&times;</button>
                     </div>
                     <div id="search-suggestions" class="suggestions-list" style="display: none;"></div>
                 </section>
@@ -155,17 +155,19 @@
     <!-- Shared Shell Footer -->
 <footer class="app-footer cosy-footer">
   <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
-    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
-    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+    <p><strong>COSYtools</strong> — Εργαλεία γλωσσικής αναφοράς σε 14 γλώσσες. 100% client-side & ιδιωτικά.</p>
+    <p><small>© COSYlanguages. Ανοιχτά εργαλεία γλωσσικής αναφοράς.</small></p>
   </div>
 </footer>
     </div>
 
     <script src="../../../shared/engines/srs-store.js"></script>
     <script src="../../../shared/engines/practice-engine.js"></script>
-    <script src="js/practice.js"></script>
+    <script src="js/practice.js?v=20261209d"></script>
     <script src="../../../shared/js/escape.js"></script>
-    <script src="js/engine.js"></script>
+    <script src="../../../shared/js/greek-search.js"></script>
+    <script src="../../../shared/js/verb-families.js"></script>
+    <script src="js/engine.js?v=20261209d"></script>
     <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
           <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>

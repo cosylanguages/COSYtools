@@ -76,62 +76,49 @@
             prefix: 'πρόθεμα',
             base: 'βάση',
             level: 'επίπεδο',
-            current: 'τρέχον ρήμα',
-            relations: { prefix: 'πρόθεμα', suffix: 'επίθημα', compound: 'σύνθετο', negative: 'αρνητικό', variant: 'παραλλαγή', aspect: 'όψη', opposite: 'αντίθετο', passive: 'παθητικό', related: 'σχετικό' }
+            current: 'τρέχον ρήμα'
         },
         br: {
             title: 'Familh ar verb',
-            intro: 'Ar verboù-mañ a rann ar memes gwrizienn. Ar rakger, al lostger pe ar ger kenaozet a cheñch ar ster, met an displegadur a heuilh alies ar memes patrom.',
+            intro: "Ar verboù-mañ a rann ar memes diazez. Ar rakger a cheñch ar ster, met an anvlazh a heul alies ar memes patrom.",
             prefix: 'rakger',
-            base: 'gwrizienn',
             level: 'live',
-            current: 'verb diskwelet',
-            relations: { prefix: 'rakger', suffix: 'lostger', compound: 'kenstroll', negative: "nac'h", variant: 'doare', aspect: 'arvez', opposite: 'enep', passive: 'pasivel', related: 'kar' }
-        },
-        hy: {
-            title: 'Բայի ընտանիք',
-            intro: 'Այս բայերը կիսում են նույն արմատը։ Նախածանցը, ածանցը կամ բաղադրյալ մասը փոխում է իմաստը, սակայն խոնարհումը հաճախ հետևում է նույն ձևին։',
-            prefix: 'նախածանց',
-            base: 'արմատ',
-            level: 'մակարդակ',
-            current: 'ցուցադրված բայ',
-            relations: { prefix: 'նախածանց', suffix: 'ածանց', compound: 'բաղադրյալ', negative: 'ժխտական', variant: 'տարբերակ', aspect: 'կերպ', opposite: 'հակադիր', passive: 'կրավորական', related: 'կապակցված' }
-        },
-        ka: {
-            title: 'ზმნის ოჯახი',
-            intro: 'ეს ზმნები საერთო ფუძეს იზიარებენ. თავსართი ან ბოლოსართი ცვლის მნიშვნელობას; სახელზმნური ფორმები იმავე ფუძიდან მიიღება.',
-            prefix: 'თავსართი',
-            base: 'ფუძე',
-            level: 'დონე',
-            current: 'ნაჩვენები ზმნა',
-            relations: { prefix: 'თავსართი', suffix: 'ბოლოსართი', compound: 'რთული', negative: 'უარყოფითი', variant: 'ვარიანტი', aspect: 'ასპექტი', opposite: 'საპირისპირო', passive: 'ვნებითი', related: 'დაკავშირებული', noun: 'სახელზმნა' }
+            current: 'verb diskouezet'
         },
         ba: {
             title: 'Ҡылым ғаиләһе',
-            intro: 'Был ҡылымдар уртаҡ нигеҙгә эйә. Ҡушымта, ялғау йәки ҡушма өлөш мәғәнәне үҙгәртә, әммә төрләнеш йыш ҡына шул уҡ өлгөгә эйә.',
-            prefix: 'ҡушымта',
-            base: 'нигеҙ',
+            intro: 'Был ҡылымдар уртаҡ нигеҙҙән яһалған. Префикс мәғәнәне үҙгәртә, әммә ҡалып йыш ҡына шул уҡ схема буйынса бара.',
+            prefix: 'префикс',
             level: 'кимәл',
-            current: 'күрһәтелгән ҡылым',
-            relations: { prefix: 'ҡушымта', suffix: 'ялғау', compound: 'ҡушма', negative: 'юҡлыҡ', variant: 'вариант', aspect: 'төр', opposite: 'ҡаршы', passive: 'төшөм', related: 'бәйле' }
-        },
-        tt: {
-            title: 'Фигыль гаиләсе',
-            intro: 'Бу фигыльләр уртак нигезгә ия. Алкушымча, кушымча яки кушма өлеш мәгънәне үзгәртә, әмма төрләнеш еш кына шул ук модель буенча бара.',
-            prefix: 'алкушымча',
-            base: 'нигез',
-            level: 'дәрәҗә',
-            current: 'күрсәтелгән фигыль',
-            relations: { prefix: 'алкушымча', suffix: 'кушымча', compound: 'кушма', negative: 'юклык', variant: 'вариант', aspect: 'төр', opposite: 'каршы', passive: 'төшем', related: 'бәйле' }
+            current: 'күрһәтелгән ҡылым'
         },
         cv: {
             title: 'Глагол çемйи',
-            intro: 'Ку глаголсем пĕр никĕсе çинче тăраççĕ. Префикс, аффикс е хутăш пай пĕлтерĕшне улăштарать, анчах тăвăм тăтăшах пĕр евĕр пулать.',
+            intro: 'Ку глаголсем пĕр никĕсрен пулнă. Префикс пĕлтерĕшне улăштара, анчах сăпăрлану час-часах çавнах схемапа пырать.',
             prefix: 'префикс',
-            base: 'никĕс',
-            level: 'шарт',
-            current: 'кăтартнă глагол',
-            relations: { prefix: 'префикс', suffix: 'аффикс', compound: 'хутăш', negative: 'ҫуклăх', variant: 'вариант', aspect: 'тĕс', opposite: 'хирĕҫ', passive: 'тăвăм', related: 'ҫыхăннă' }
+            level: 'шай',
+            current: 'кăтартнă глагол'
+        },
+        hy: {
+            title: 'Բայի ընտանիք',
+            intro: 'Այս բայերը կազմված են նույն հիմքից։ Նախածանցը փոխում է իմաստը, սակայն խոնարհումը հաճախ հետևում է նույն ձևին։',
+            prefix: 'նախածանց',
+            level: 'մակարդակ',
+            current: 'ցուցադրված բայ'
+        },
+        ka: {
+            title: 'ზმნის ოჯახი',
+            intro: 'ეს ზმნები ერთი და იმავე ფუძიდანაა წარმოებული. პრეფიქსი ცვლის მნიშვნელობას, მაგრამ უღვლილება ხშირად იმავე ნიმუშს მიჰყვება.',
+            prefix: 'პრეფიქსი',
+            level: 'დონე',
+            current: 'ნაჩვენები ზმნა'
+        },
+        tt: {
+            title: 'Фигыль гаиләсе',
+            intro: 'Бу фигыльләр бер үк нигездән ясалган. Префикс мәгънәне үзгәртә, әмма затланыш еш кына шул ук схема буенча бара.',
+            prefix: 'префикс',
+            level: 'дәрәҗә',
+            current: 'күрсәтелгән фигыль'
         }
     };
 
@@ -168,11 +155,22 @@
     function aspectLabel(lang, aspect) {
         if (!aspect) return '';
         const a = String(aspect).toLowerCase();
+        const ASPECT = {
+            ru: ['несов.', 'сов.'],
+            fr: ['imperfectif', 'perfectif'],
+            de: ['imperfektiv', 'perfektiv'],
+            br: ['imperfectif', 'perfectif'],
+            ba: ['тамамланмаған', 'тамамланған'],
+            cv: ['тулă мар', 'тулă'],
+            hy: ['անկատար', 'կատարյալ'],
+            ka: ['უსრული', 'სრული'],
+            tt: ['тәмамланмаган', 'тәмамланган']
+        };
         if (/impf|imperfect|несоверш/.test(a)) {
-            return lang === 'ru' ? 'несов.' : (lang === 'fr' ? 'imperfectif' : (lang === 'de' ? 'imperfektiv' : 'imperfective'));
+            return (ASPECT[lang] || ['imperfective', 'perfective'])[0];
         }
         if (/perf|perfect|соверш/.test(a)) {
-            return lang === 'ru' ? 'сов.' : (lang === 'fr' ? 'perfectif' : (lang === 'de' ? 'perfektiv' : 'perfective'));
+            return (ASPECT[lang] || ['imperfective', 'perfective'])[1];
         }
         return '';
     }
@@ -223,7 +221,7 @@
                 <span class="verb-family-base">${escapeHtml(labels.base || 'base')}: <strong>${escapeHtml(family.base)}</strong></span>
             </div>
             <p class="verb-family-intro">${escapeHtml(labels.intro)}</p>
-            <div class="verb-family-list">${members}</div>
+            <div class="verb-family-list" role="group">${members}</div>
         `;
 
         section.querySelectorAll('.verb-family-pill').forEach(button => {

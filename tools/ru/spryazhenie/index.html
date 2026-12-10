@@ -5,22 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Спряжение глаголов русского языка | COSYtools</title>
     <link rel="icon" href="../../../shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
-    <meta name="description" content="Таблицы спряжения русских глаголов, видовые пары и ударения.">
+    <meta name="description" content="Таблицы спряжения русских глаголов, видовые пары, ударения и семьи однокоренных глаголов.">
     <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/ru/spryazhenie/index.html">
     <meta property="og:title" content="Спряжение глаголов русского языка | COSYtools">
-    <meta property="og:description" content="Таблицы спряжения русских глаголов, видовые пары и ударения.">
+    <meta property="og:description" content="Таблицы спряжения русских глаголов, видовые пары, ударения и семьи однокоренных глаголов.">
     <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/ru/spryazhenie/index.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="ru_RU">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Спряжение глаголов русского языка | COSYtools">
-    <meta name="twitter:description" content="Таблицы спряжения русских глаголов, видовые пары и ударения.">
+    <meta name="twitter:description" content="Таблицы спряжения русских глаголов, видовые пары, ударения и семьи однокоренных глаголов.">
     <script src="../../../shared/js/cosy-theme.js"></script>
     <link rel="stylesheet" href="../../../shared/css/fonts.css">
     <link rel="stylesheet" href="../../../shared/css/cosy-tokens.css">
     <link rel="stylesheet" href="../../../shared/css/tokens.css">
     <link rel="stylesheet" href="../../../shared/css/tool-lookup.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261212">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="../../../shared/images/pwa/apple-touch-icon.png">
     <meta name="theme-color" content="#0ABBB5">
@@ -30,15 +30,15 @@
 </head>
 <body data-product="professional">
     <!-- Shared Ecosystem Strip -->
-<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="ru"><button id="cosy-theme-toggle" class="cosy-theme-toggle-btn" aria-label="Переключить тему" style="background:none; cursor:pointer;">Dark</button></div>
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="ru"></div>
 <!-- /Shared Ecosystem Strip -->
     <div class="app-container">
         <header class="app-header">
             <div class="logo-badge">
                 <span class="brand-icon">🇷🇺</span>
                 <div class="brand-text">
-                    <h1>Спряжение Глаголов</h1>
-                    <p class="tagline">Спряжение, вид (НСВ/СВ), ударения & антонимы</p>
+                    <h1>Спряжение глаголов</h1>
+                    <p class="tagline">Спряжение, вид (НСВ/СВ), ударения и антонимы</p>
                 </div>
             </div>
             <div class="header-actions">
@@ -52,33 +52,48 @@
             <section id="search-section-container" class="search-section">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="verb-search-input" placeholder="Введите глагол (например: читать, любить, знать, мочь)..." autocomplete="off" autofocus aria-label="Search verb or entry">
-                    <button id="clear-search-btn" class="clear-btn" aria-label="Clear search">&times;</button>
+                    <input type="text" id="verb-search-input" placeholder="Введите глагол (например: читать, любить, знать, мочь)..." autocomplete="off" autofocus aria-label="Поиск глагола">
+                    <button id="clear-search-btn" class="clear-btn" aria-label="Очистить поиск">&times;</button>
                 </div>
                 <div id="search-suggestions" class="suggestions-list"></div>
             </section>
 
             <section id="game-container" class="game-card" style="display: none;">
-                <div class="game-filter-bar" style="display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; margin-bottom:1rem;">
-                    <label for="game-group-filter" style="font-weight:700; font-size:.9rem;">Группа:
-                        <select id="game-group-filter" data-all-label="Все группы" style="margin-left:.35rem; padding:.35rem .5rem; border-radius:.5rem; border:1px solid var(--cosy-line, #d8d1c5); background:var(--cosy-color-surface, #fff); color:inherit;"></select>
-                    </label>
-                    <label for="game-regularity-filter" style="font-weight:700; font-size:.9rem;">Тип:
-                        <select id="game-regularity-filter" style="margin-left:.35rem; padding:.35rem .5rem; border-radius:.5rem; border:1px solid var(--cosy-line, #d8d1c5); background:var(--cosy-color-surface, #fff); color:inherit;">
+                <div id="verb-game-filters" class="game-filter-bar">
+                    <label>Спряжение:
+                        <select id="verb-conjugation-filter">
                             <option value="all">Все</option>
-                            <option value="regular">Правильные</option>
-                            <option value="irregular">Неправильные</option>
+                            <option value="I">1-е спряжение</option>
+                            <option value="II">2-е спряжение</option>
+                            <option value="разноспрягаемое">Разноспрягаемые</option>
+                            <option value="особое">Особое спряжение</option>
+                        </select>
+                    </label>
+                    <label>Вид:
+                        <select id="verb-aspect-filter">
+                            <option value="all">Все</option>
+                            <option value="НСВ">НСВ</option>
+                            <option value="СВ">СВ</option>
+                        </select>
+                    </label>
+                    <label>Время:
+                        <select id="verb-tense-filter">
+                            <option value="all">Все</option>
+                            <option value="pres">Настоящее</option>
+                            <option value="past">Прошедшее</option>
+                            <option value="fut">Будущее</option>
                         </select>
                     </label>
                 </div>
+                <p class="game-help">Введите все формы выбранного времени. Ударения можно не ставить. После проверки тренажёр покажет ошибки и сохранит прогресс.</p>
                 <div id="practice-card-content"></div>
             </section>
 
             <section id="verb-result-container" class="verb-result-card" style="display: none;">
                 <div class="verb-header">
                     <div class="verb-title-group">
-                        <h2 id="verb-infinitive">чита́ть</h2>
-                        <span id="verb-group-badge" class="badge">I спряжение (НСВ)</span>
+                        <div class="verb-title-line"><h2 id="verb-infinitive">чита́ть</h2><button id="verb-speak-btn" type="button" class="speak-btn" data-speak="чита́ть" aria-label="Прослушать глагол">🔊</button></div>
+                        <span id="verb-group-badge" class="badge">1-е спряжение (НСВ)</span>
                         <span id="verb-aspect-badge" class="badge aux-badge">Пара: прочита́ть (СВ)</span>
                     </div>
                     <div class="lexical-box">
@@ -87,16 +102,21 @@
                             <span id="verb-definition" class="def-text">Воспринимать и понимать письменный текст.</span>
                         </div>
                         <div id="usage-container" class="usage-block">
-                            <span class="lexical-label">💡 Предлоги & Падежи:</span>
+                            <span class="lexical-label">💡 Предлоги и падежи:</span>
                             <span id="verb-usage-hint" class="usage-text">читать + винительный падеж (что?)</span>
                         </div>
                         <div id="grammar-rule-container" class="grammar-rule-block">
-                            <span class="lexical-label">📌 Грамматическое Правило:</span>
+                            <span class="lexical-label">📌 Грамматическое правило:</span>
                             <span id="grammar-rule-text" class="rule-text"></span>
                         </div>
                         <div id="antonyms-container" class="antonyms-block">
                             <span class="lexical-label">↔️ Антонимы:</span>
                             <div id="antonyms-pills" class="pills-list"></div>
+                        </div>
+                        <div id="verb-family-container" class="family-block">
+                            <span class="lexical-label">🌳 Семья глаголов:</span>
+                            <p id="verb-family-note" class="family-note"></p>
+                            <div id="verb-family-pills" class="pills-list family-pills" role="group" aria-label="Однокоренные глаголы"></div>
                         </div>
                     </div>
                 </div>
@@ -104,13 +124,13 @@
                 <div class="tense-grid-layout">
                     <div class="mode-section">
                         <h3>Времена и наклонения</h3>
-                        <div class="tense-cards" role="region" aria-label="Спряжения глагола">
+                        <div class="tense-cards" role="region" aria-label="Спряжение глагола">
                             <div class="tense-card"><h4 id="lbl-ru-pres">Настоящее время</h4><ul id="tense-pres" class="conjugation-list" role="list" aria-labelledby="lbl-ru-pres"></ul></div>
                             <div class="tense-card"><h4 id="lbl-ru-past">Прошедшее время</h4><ul id="tense-past" class="conjugation-list" role="list" aria-labelledby="lbl-ru-past"></ul></div>
                             <div class="tense-card"><h4 id="lbl-ru-fut">Будущее время</h4><ul id="tense-fut" class="conjugation-list" role="list" aria-labelledby="lbl-ru-fut"></ul></div>
                             <div class="tense-card"><h4 id="lbl-ru-cond">Условное наклонение</h4><ul id="tense-cond" class="conjugation-list" role="list" aria-labelledby="lbl-ru-cond"></ul></div>
                             <div class="tense-card"><h4 id="lbl-ru-impv">Повелительное наклонение</h4><ul id="tense-impv" class="conjugation-list" role="list" aria-labelledby="lbl-ru-impv"></ul></div>
-                            <div class="tense-card"><h4 id="lbl-ru-part">Причастие & Деепричастие</h4><ul id="tense-part" class="conjugation-list" role="list" aria-labelledby="lbl-ru-part"></ul></div>
+                            <div class="tense-card"><h4 id="lbl-ru-part">Причастие и деепричастие</h4><ul id="tense-part" class="conjugation-list" role="list" aria-labelledby="lbl-ru-part"></ul></div>
                         </div>
                     </div>
                 </div>
@@ -123,6 +143,7 @@
                 <div class="quick-tags">
                     <span>Быстрый выбор:</span>
                     <button class="tag-btn" onclick="appEngine.searchVerb('читать')">читать</button>
+                    <button class="tag-btn" onclick="appEngine.searchVerb('вести')">вести</button>
                     <button class="tag-btn" onclick="appEngine.searchVerb('любить')">любить</button>
                     <button class="tag-btn" onclick="appEngine.searchVerb('знать')">знать</button>
                     <button class="tag-btn" onclick="appEngine.searchVerb('мочь')">мочь</button>
@@ -133,17 +154,17 @@
     <!-- Shared Shell Footer -->
 <footer class="app-footer cosy-footer">
   <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
-    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
-    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+    <p><strong>COSYtools</strong> — Языковые справочные инструменты для 14 языков. 100% на стороне клиента и конфиденциально.</p>
+    <p><small>© COSYlanguages. Открытые языковые справочные инструменты.</small></p>
   </div>
 </footer>
     </div>
     <script src="../../../shared/engines/srs-store.js"></script>
-    <script src="../../../shared/engines/practice-engine.js"></script>
+    <script src="../../../shared/engines/practice-engine.js?v=20261210b"></script>
     <script src="../../../shared/js/escape.js"></script>
-    <script src="../../../shared/js/verb-families.js"></script>
-    <script src="../../../shared/engines/conjugator-base.js"></script>
-    <script src="js/engine.js"></script>
+    <script src="../../../shared/engines/conjugator-base.js?v=20261210"></script>
+    <script src="../../../shared/js/speech.js"></script>
+    <script src="js/engine.js?v=20261212"></script>
     <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
       <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>

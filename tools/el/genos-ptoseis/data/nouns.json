@@ -17,6 +17,7 @@
       "voc_plur": "άνθρωποι"
     },
     "irregular": false,
+    "vocabulary_id": "el:anthropos:noun",
     "regularity": "regular"
   },
   "φίλος": {
@@ -37,11 +38,12 @@
       "voc_plur": "φίλοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:filos:noun",
     "regularity": "regular"
   },
   "εχθρός": {
     "gender": "Αρσενικό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Πρόσωπο που τρέφει εχθρότητα.",
     "antonyms": [
       "φίλος"
@@ -57,6 +59,7 @@
       "voc_plur": "εχθροί"
     },
     "irregular": false,
+    "vocabulary_id": "el:echthros:noun",
     "regularity": "regular"
   },
   "αδελφός": {
@@ -77,6 +80,7 @@
       "voc_plur": "αδελφοί"
     },
     "irregular": false,
+    "vocabulary_id": "el:adelfos:noun",
     "regularity": "regular"
   },
   "πατέρας": {
@@ -97,6 +101,7 @@
       "voc_plur": "πατέρες"
     },
     "irregular": false,
+    "vocabulary_id": "el:pateras:noun",
     "regularity": "regular"
   },
   "άνδρας": {
@@ -117,6 +122,7 @@
       "voc_plur": "άνδρες"
     },
     "irregular": false,
+    "vocabulary_id": "el:andras:noun",
     "regularity": "regular"
   },
   "μαθητής": {
@@ -137,6 +143,7 @@
       "voc_plur": "μαθητές"
     },
     "irregular": false,
+    "vocabulary_id": "el:mathitis:noun",
     "regularity": "regular"
   },
   "δάσκαλος": {
@@ -157,26 +164,29 @@
       "voc_plur": "δάσκαλοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:daskalos:noun",
     "regularity": "regular"
   },
   "γιατρός": {
-    "gender": "Αρσενικό",
+    "gender": "Αρσενικό / Θηλυκό",
     "level": "A1",
     "definition": "Επιστήμονας που θεραπεύει ασθενείς.",
     "antonyms": [
       "ασθενής"
     ],
     "cases": {
-      "nom_sing": "ο γιατρός",
-      "gen_sing": "του γιατρού",
-      "acc_sing": "τον γιατρό",
+      "nom_sing": "ο/η γιατρός",
+      "gen_sing": "του/της γιατρού",
+      "acc_sing": "τον/τη γιατρό",
       "voc_sing": "γιατρέ",
       "nom_plur": "οι γιατροί",
       "gen_plur": "των γιατρών",
-      "acc_plur": "τους γιατρούς",
+      "acc_plur": "τους/τις γιατρούς",
       "voc_plur": "γιατροί"
     },
     "irregular": false,
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Χρησιμοποιείται και για γυναίκες ('η γιατρός', 'της γιατρού').",
+    "vocabulary_id": "el:giatros:noun",
     "regularity": "regular"
   },
   "ήλιος": {
@@ -197,6 +207,7 @@
       "voc_plur": "ήλιοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:ilios:noun",
     "regularity": "regular"
   },
   "ουρανός": {
@@ -217,6 +228,7 @@
       "voc_plur": "ουρανοί"
     },
     "irregular": false,
+    "vocabulary_id": "el:oyranos:noun",
     "regularity": "regular"
   },
   "καιρός": {
@@ -237,6 +249,7 @@
       "voc_plur": "καιροί"
     },
     "irregular": false,
+    "vocabulary_id": "el:kairos:noun",
     "regularity": "regular"
   },
   "δρόμος": {
@@ -257,6 +270,7 @@
       "voc_plur": "δρόμοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:dromos:noun",
     "regularity": "regular"
   },
   "κήπος": {
@@ -277,6 +291,7 @@
       "voc_plur": "κήποι"
     },
     "irregular": false,
+    "vocabulary_id": "el:kipos:noun",
     "regularity": "regular"
   },
   "τοίχος": {
@@ -297,6 +312,7 @@
       "voc_plur": "τοίχοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:toichos:noun",
     "regularity": "regular"
   },
   "υπολογιστής": {
@@ -317,6 +333,7 @@
       "voc_plur": "υπολογιστές"
     },
     "irregular": false,
+    "vocabulary_id": "el:ypologistis:noun",
     "regularity": "regular"
   },
   "σταθμός": {
@@ -337,6 +354,7 @@
       "voc_plur": "σταθμοί"
     },
     "irregular": false,
+    "vocabulary_id": "el:stathmos:noun",
     "regularity": "regular"
   },
   "μήνας": {
@@ -357,6 +375,7 @@
       "voc_plur": "μήνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:minas:noun",
     "regularity": "regular"
   },
   "αγώνας": {
@@ -377,6 +396,7 @@
       "voc_plur": "αγώνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:agonas:noun",
     "regularity": "regular"
   },
   "σκύλος": {
@@ -397,6 +417,7 @@
       "voc_plur": "σκύλοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:skylos:noun",
     "regularity": "regular"
   },
   "καφές": {
@@ -417,6 +438,7 @@
       "voc_plur": "καφέδες"
     },
     "irregular": false,
+    "vocabulary_id": "el:kafes:noun",
     "regularity": "regular"
   },
   "αέρας": {
@@ -437,6 +459,7 @@
       "voc_plur": "αέρες"
     },
     "irregular": false,
+    "vocabulary_id": "el:aeras:noun",
     "regularity": "regular"
   },
   "αριθμός": {
@@ -457,6 +480,7 @@
       "voc_plur": "αριθμοί"
     },
     "irregular": false,
+    "vocabulary_id": "el:arithmos:noun",
     "regularity": "regular"
   },
   "τομέας": {
@@ -477,6 +501,7 @@
       "voc_plur": "τομείς"
     },
     "irregular": false,
+    "vocabulary_id": "el:tomeas:noun",
     "regularity": "regular"
   },
   "αρχηγός": {
@@ -497,11 +522,12 @@
       "voc_plur": "αρχηγοί"
     },
     "irregular": false,
+    "vocabulary_id": "el:archigos:noun",
     "regularity": "regular"
   },
   "λόγος": {
     "gender": "Αρσενικό",
-    "level": "A1",
+    "level": "B2",
     "definition": "Αιτία ή ομιλία.",
     "antonyms": [
       "έργο"
@@ -517,11 +543,12 @@
       "voc_plur": "λόγοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:logos:noun",
     "regularity": "regular"
   },
   "νόμος": {
     "gender": "Αρσενικό",
-    "level": "A2",
+    "level": "B1",
     "definition": "Κανόνας δικαίου της πολιτείας.",
     "antonyms": [
       "αναρχία"
@@ -537,12 +564,13 @@
       "voc_plur": "νόμοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:nomos:noun",
     "regularity": "regular"
   },
   "τρόπος": {
     "gender": "Αρσενικό",
-    "level": "A1",
-    "definition": "Mέθοδος ή μορφή ενέργειας.",
+    "level": "B1",
+    "definition": "Μέθοδος ή μορφή ενέργειας.",
     "antonyms": [
       "αποτέλεσμα"
     ],
@@ -557,6 +585,7 @@
       "voc_plur": "τρόποι"
     },
     "irregular": false,
+    "vocabulary_id": "el:tropos:noun",
     "regularity": "regular"
   },
   "τόπος": {
@@ -577,11 +606,12 @@
       "voc_plur": "τόποι"
     },
     "irregular": false,
+    "vocabulary_id": "el:topos:noun",
     "regularity": "regular"
   },
   "πόλεμος": {
     "gender": "Αρσενικό",
-    "level": "A2",
+    "level": "B1",
     "definition": "Ένοπλη σύγκρουση κρατών.",
     "antonyms": [
       "ειρήνη"
@@ -597,6 +627,7 @@
       "voc_plur": "πόλεμοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:polemos:noun",
     "regularity": "regular"
   },
   "κόσμος": {
@@ -617,11 +648,12 @@
       "voc_plur": "κόσμοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:kosmos:noun",
     "regularity": "regular"
   },
   "υπουργός": {
     "gender": "Αρσενικό",
-    "level": "A2",
+    "level": "B1",
     "definition": "Μέλος της κυβέρνησης.",
     "antonyms": [
       "πολίτης"
@@ -637,11 +669,12 @@
       "voc_plur": "υπουργοί"
     },
     "irregular": false,
+    "vocabulary_id": "el:ypourgos:noun",
     "regularity": "regular"
   },
   "σεισμός": {
     "gender": "Αρσενικό",
-    "level": "A2",
+    "level": "B2",
     "definition": "Φυσικό φαινόμενο δόνησης της γης.",
     "antonyms": [
       "νηνεμία"
@@ -657,6 +690,7 @@
       "voc_plur": "σεισμοί"
     },
     "irregular": false,
+    "vocabulary_id": "el:seismos:noun",
     "regularity": "regular"
   },
   "γυναίκα": {
@@ -677,6 +711,7 @@
       "voc_plur": "γυναίκες"
     },
     "irregular": false,
+    "vocabulary_id": "el:gynaika:noun",
     "regularity": "regular"
   },
   "μητέρα": {
@@ -697,6 +732,7 @@
       "voc_plur": "μητέρες"
     },
     "irregular": false,
+    "vocabulary_id": "el:mitera:noun",
     "regularity": "regular"
   },
   "αδελφή": {
@@ -717,6 +753,7 @@
       "voc_plur": "αδελφές"
     },
     "irregular": false,
+    "vocabulary_id": "el:adelfi:noun",
     "regularity": "regular"
   },
   "κόρη": {
@@ -737,6 +774,7 @@
       "voc_plur": "κόρες"
     },
     "irregular": false,
+    "vocabulary_id": "el:kori:noun",
     "regularity": "regular"
   },
   "πόλη": {
@@ -757,6 +795,7 @@
       "voc_plur": "πόλεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:poli:noun",
     "regularity": "regular"
   },
   "θάλασσα": {
@@ -777,6 +816,7 @@
       "voc_plur": "θάλασσες"
     },
     "irregular": false,
+    "vocabulary_id": "el:thalassa:noun",
     "regularity": "regular"
   },
   "γη": {
@@ -791,13 +831,15 @@
       "gen_sing": "της γης",
       "acc_sing": "τη γη",
       "voc_sing": "γη",
-      "nom_plur": "οι γαίες",
-      "gen_plur": "των γαιών",
-      "acc_plur": "τις γαίες",
-      "voc_plur": "γαίες"
+      "nom_plur": "—",
+      "gen_plur": "—",
+      "acc_plur": "—",
+      "voc_plur": "—"
     },
     "irregular": true,
-    "regularity": "irregular"
+    "vocabulary_id": "el:gi:noun",
+    "regularity": "irregular",
+    "usage_hint": "Συνήθως χωρίς πληθυντικό."
   },
   "ημέρα": {
     "gender": "Θηλυκό",
@@ -817,6 +859,7 @@
       "voc_plur": "ημέρες"
     },
     "irregular": false,
+    "vocabulary_id": "el:imera:noun",
     "regularity": "regular"
   },
   "νύχτα": {
@@ -837,6 +880,7 @@
       "voc_plur": "νύχτες"
     },
     "irregular": false,
+    "vocabulary_id": "el:nychta:noun",
     "regularity": "regular"
   },
   "ώρα": {
@@ -856,8 +900,9 @@
       "acc_plur": "τις ώρες",
       "voc_plur": "ώρες"
     },
-    "irregular": true,
-    "regularity": "irregular"
+    "vocabulary_id": "el:ora:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "ζωή": {
     "gender": "Θηλυκό",
@@ -876,8 +921,9 @@
       "acc_plur": "τις ζωές",
       "voc_plur": "ζωές"
     },
-    "irregular": true,
-    "regularity": "irregular"
+    "vocabulary_id": "el:zoi:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "αγάπη": {
     "gender": "Θηλυκό",
@@ -897,6 +943,7 @@
       "voc_plur": "αγάπες"
     },
     "irregular": false,
+    "vocabulary_id": "el:agapi:noun",
     "regularity": "regular"
   },
   "ειρήνη": {
@@ -917,11 +964,12 @@
       "voc_plur": "ειρήνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:eirini:noun",
     "regularity": "regular"
   },
   "αλήθεια": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Η πραγματική κατάσταση πραγμάτων.",
     "antonyms": [
       "ψέμα"
@@ -937,6 +985,7 @@
       "voc_plur": "αλήθειες"
     },
     "irregular": false,
+    "vocabulary_id": "el:alitheia:noun",
     "regularity": "regular"
   },
   "καρδιά": {
@@ -957,6 +1006,7 @@
       "voc_plur": "καρδιές"
     },
     "irregular": false,
+    "vocabulary_id": "el:kardia:noun",
     "regularity": "regular"
   },
   "ψυχή": {
@@ -977,6 +1027,7 @@
       "voc_plur": "ψυχές"
     },
     "irregular": false,
+    "vocabulary_id": "el:psychi:noun",
     "regularity": "regular"
   },
   "φωνή": {
@@ -997,11 +1048,12 @@
       "voc_plur": "φωνές"
     },
     "irregular": false,
+    "vocabulary_id": "el:foni:noun",
     "regularity": "regular"
   },
   "σιωπή": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "B1",
     "definition": "Απουσία ήχου ή ομιλίας.",
     "antonyms": [
       "φωνή"
@@ -1017,11 +1069,12 @@
       "voc_plur": "σιωπές"
     },
     "irregular": false,
+    "vocabulary_id": "el:siopi:noun",
     "regularity": "regular"
   },
   "αρχή": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "B2",
     "definition": "Το πρώτο σημείο μιας ενέργειας.",
     "antonyms": [
       "τέλος"
@@ -1037,6 +1090,7 @@
       "voc_plur": "αρχές"
     },
     "irregular": false,
+    "vocabulary_id": "el:archi:noun",
     "regularity": "regular"
   },
   "τέχνη": {
@@ -1057,6 +1111,7 @@
       "voc_plur": "τέχνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:techni:noun",
     "regularity": "regular"
   },
   "φύση": {
@@ -1077,11 +1132,12 @@
       "voc_plur": "φύσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:fysi:noun",
     "regularity": "regular"
   },
   "επιστήμη": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "B2",
     "definition": "Συστηματική γνώση του κόσμου.",
     "antonyms": [
       "άγνοια"
@@ -1097,11 +1153,12 @@
       "voc_plur": "επιστήμες"
     },
     "irregular": false,
+    "vocabulary_id": "el:epistimi:noun",
     "regularity": "regular"
   },
   "ελευθερία": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "B1",
     "definition": "Η δυνατότητα αυτόνομης επιλογής.",
     "antonyms": [
       "δουλεία"
@@ -1117,11 +1174,12 @@
       "voc_plur": "ελευθερίες"
     },
     "irregular": false,
+    "vocabulary_id": "el:eleytheria:noun",
     "regularity": "regular"
   },
   "δικαιοσύνη": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "B2",
     "definition": "Η απόδοση του ορθού και δίκαιου.",
     "antonyms": [
       "αδικία"
@@ -1137,6 +1195,7 @@
       "voc_plur": "δικαιοσύνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:dikaiosyni:noun",
     "regularity": "regular"
   },
   "οικογένεια": {
@@ -1157,6 +1216,7 @@
       "voc_plur": "οικογένειες"
     },
     "irregular": false,
+    "vocabulary_id": "el:oikogeneia:noun",
     "regularity": "regular"
   },
   "επαναστάτρια": {
@@ -1177,6 +1237,7 @@
       "voc_plur": "επαναστάτριες"
     },
     "irregular": false,
+    "vocabulary_id": "el:epanastatria:noun",
     "regularity": "regular"
   },
   "εξουσία": {
@@ -1197,6 +1258,7 @@
       "voc_plur": "εξουσίες"
     },
     "irregular": false,
+    "vocabulary_id": "el:exousia:noun",
     "regularity": "regular"
   },
   "ιδέα": {
@@ -1217,6 +1279,7 @@
       "voc_plur": "ιδέες"
     },
     "irregular": false,
+    "vocabulary_id": "el:idea:noun",
     "regularity": "regular"
   },
   "αποστολή": {
@@ -1237,11 +1300,12 @@
       "voc_plur": "αποστολές"
     },
     "irregular": false,
+    "vocabulary_id": "el:apostoli:noun",
     "regularity": "regular"
   },
   "ευθύνη": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "B1",
     "definition": "Η υποχρέωση λογοδοσίας.",
     "antonyms": [
       "ανευθυνότητα"
@@ -1257,11 +1321,12 @@
       "voc_plur": "ευθύνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:eythyni:noun",
     "regularity": "regular"
   },
   "ελπίδα": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Προσδοκία θετικού αποτελέσματος.",
     "antonyms": [
       "απελπισία"
@@ -1277,11 +1342,12 @@
       "voc_plur": "ελπίδες"
     },
     "irregular": false,
+    "vocabulary_id": "el:elpida:noun",
     "regularity": "regular"
   },
   "χαρά": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Συναίσθημα ευτυχίας.",
     "antonyms": [
       "λύπη"
@@ -1297,11 +1363,12 @@
       "voc_plur": "χαρές"
     },
     "irregular": false,
+    "vocabulary_id": "el:chara:noun",
     "regularity": "regular"
   },
   "λύπη": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Συναίσθημα στενοχώριας.",
     "antonyms": [
       "χαρά"
@@ -1317,11 +1384,12 @@
       "voc_plur": "λύπες"
     },
     "irregular": false,
+    "vocabulary_id": "el:lypi:noun",
     "regularity": "regular"
   },
   "νίκη": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Επιτυχία σε αγώνα ή πόλεμο.",
     "antonyms": [
       "ήττα"
@@ -1337,6 +1405,7 @@
       "voc_plur": "νίκες"
     },
     "irregular": false,
+    "vocabulary_id": "el:niki:noun",
     "regularity": "regular"
   },
   "σπίτι": {
@@ -1357,6 +1426,7 @@
       "voc_plur": "σπίτια"
     },
     "irregular": false,
+    "vocabulary_id": "el:spiti:noun",
     "regularity": "regular"
   },
   "παιδί": {
@@ -1377,6 +1447,7 @@
       "voc_plur": "παιδιά"
     },
     "irregular": false,
+    "vocabulary_id": "el:paidi:noun",
     "regularity": "regular"
   },
   "βιβλίο": {
@@ -1397,6 +1468,7 @@
       "voc_plur": "βιβλία"
     },
     "irregular": false,
+    "vocabulary_id": "el:vivlio:noun",
     "regularity": "regular"
   },
   "σχολείο": {
@@ -1417,6 +1489,7 @@
       "voc_plur": "σχολεία"
     },
     "irregular": false,
+    "vocabulary_id": "el:scholeio:noun",
     "regularity": "regular"
   },
   "νερό": {
@@ -1437,6 +1510,7 @@
       "voc_plur": "νερά"
     },
     "irregular": false,
+    "vocabulary_id": "el:nero:noun",
     "regularity": "regular"
   },
   "ψωμί": {
@@ -1457,6 +1531,7 @@
       "voc_plur": "ψωμιά"
     },
     "irregular": false,
+    "vocabulary_id": "el:psomi:noun",
     "regularity": "regular"
   },
   "δέντρο": {
@@ -1477,6 +1552,7 @@
       "voc_plur": "δέντρα"
     },
     "irregular": false,
+    "vocabulary_id": "el:dentro:noun",
     "regularity": "regular"
   },
   "λουλούδι": {
@@ -1497,6 +1573,7 @@
       "voc_plur": "λουλούδια"
     },
     "irregular": false,
+    "vocabulary_id": "el:loyloydi:noun",
     "regularity": "regular"
   },
   "αυτοκίνητο": {
@@ -1517,6 +1594,7 @@
       "voc_plur": "αυτοκίνητα"
     },
     "irregular": false,
+    "vocabulary_id": "el:aytokinito:noun",
     "regularity": "regular"
   },
   "τρένο": {
@@ -1537,6 +1615,7 @@
       "voc_plur": "τρένα"
     },
     "irregular": false,
+    "vocabulary_id": "el:treno:noun",
     "regularity": "regular"
   },
   "αεροπλάνο": {
@@ -1557,6 +1636,7 @@
       "voc_plur": "αεροπλάνα"
     },
     "irregular": false,
+    "vocabulary_id": "el:aeroplano:noun",
     "regularity": "regular"
   },
   "πλοίο": {
@@ -1577,6 +1657,7 @@
       "voc_plur": "πλοία"
     },
     "irregular": false,
+    "vocabulary_id": "el:ploio:noun",
     "regularity": "regular"
   },
   "γράμμα": {
@@ -1597,6 +1678,7 @@
       "voc_plur": "γράμματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:gramma:noun",
     "regularity": "regular"
   },
   "όνομα": {
@@ -1617,6 +1699,7 @@
       "voc_plur": "ονόματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:onoma:noun",
     "regularity": "regular"
   },
   "πράγμα": {
@@ -1637,6 +1720,7 @@
       "voc_plur": "πράγματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:pragma:noun",
     "regularity": "regular"
   },
   "σώμα": {
@@ -1657,11 +1741,12 @@
       "voc_plur": "σώματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:soma:noun",
     "regularity": "regular"
   },
   "φως": {
     "gender": "Ουδέτερο",
-    "level": "A1",
+    "level": "A2",
     "definition": "Η ακτινοβολία που κάνει τα πράγματα ορατά.",
     "antonyms": [
       "σκότος"
@@ -1677,6 +1762,7 @@
       "voc_plur": "φώτα"
     },
     "irregular": true,
+    "vocabulary_id": "el:phos:noun",
     "regularity": "irregular"
   },
   "σκότος": {
@@ -1697,11 +1783,12 @@
       "voc_plur": "σκότη"
     },
     "irregular": false,
+    "vocabulary_id": "el:skotos:noun",
     "regularity": "regular"
   },
   "τέλος": {
     "gender": "Ουδέτερο",
-    "level": "A1",
+    "level": "A2",
     "definition": "Το σημείο ολοκλήρωσης.",
     "antonyms": [
       "αρχή"
@@ -1717,6 +1804,7 @@
       "voc_plur": "τέλη"
     },
     "irregular": false,
+    "vocabulary_id": "el:telos:noun",
     "regularity": "regular"
   },
   "μέρος": {
@@ -1737,11 +1825,12 @@
       "voc_plur": "μέρη"
     },
     "irregular": false,
+    "vocabulary_id": "el:meros:noun",
     "regularity": "regular"
   },
   "έτος": {
     "gender": "Ουδέτερο",
-    "level": "A1",
+    "level": "A2",
     "definition": "Χρονική περίοδος 365 ημερών.",
     "antonyms": [
       "μήνας"
@@ -1757,6 +1846,7 @@
       "voc_plur": "έτη"
     },
     "irregular": true,
+    "vocabulary_id": "el:etos:noun",
     "regularity": "irregular"
   },
   "κράτος": {
@@ -1777,6 +1867,7 @@
       "voc_plur": "κράτη"
     },
     "irregular": false,
+    "vocabulary_id": "el:kratos:noun",
     "regularity": "regular"
   },
   "μέλλον": {
@@ -1797,6 +1888,7 @@
       "voc_plur": "μέλλοντα"
     },
     "irregular": false,
+    "vocabulary_id": "el:mellon:noun",
     "regularity": "regular"
   },
   "παρελθόν": {
@@ -1817,12 +1909,13 @@
       "voc_plur": "παρελθόντα"
     },
     "irregular": false,
+    "vocabulary_id": "el:parelthon:noun",
     "regularity": "regular"
   },
   "πρόσωπο": {
     "gender": "Ουδέτερο",
     "level": "A1",
-    "definition": "To μπροστινό μέρος του κεφαλιού.",
+    "definition": "Το μπροστινό μέρος του κεφαλιού.",
     "antonyms": [
       "πλάτη"
     ],
@@ -1837,6 +1930,7 @@
       "voc_plur": "πρόσωπα"
     },
     "irregular": false,
+    "vocabulary_id": "el:prosopo:noun",
     "regularity": "regular"
   },
   "χέρι": {
@@ -1857,6 +1951,7 @@
       "voc_plur": "χέρια"
     },
     "irregular": false,
+    "vocabulary_id": "el:cheri:noun",
     "regularity": "regular"
   },
   "πόδι": {
@@ -1877,6 +1972,7 @@
       "voc_plur": "πόδια"
     },
     "irregular": false,
+    "vocabulary_id": "el:podi:noun",
     "regularity": "regular"
   },
   "μάτι": {
@@ -1897,6 +1993,7 @@
       "voc_plur": "μάτια"
     },
     "irregular": false,
+    "vocabulary_id": "el:mati:noun",
     "regularity": "regular"
   },
   "αυτί": {
@@ -1917,6 +2014,7 @@
       "voc_plur": "αυτιά"
     },
     "irregular": false,
+    "vocabulary_id": "el:avti:noun",
     "regularity": "regular"
   },
   "στόμα": {
@@ -1937,6 +2035,7 @@
       "voc_plur": "στόματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:stoma:noun",
     "regularity": "regular"
   },
   "τυρί": {
@@ -1957,6 +2056,7 @@
       "voc_plur": "τυριά"
     },
     "irregular": false,
+    "vocabulary_id": "el:tyri:noun",
     "regularity": "regular"
   },
   "γάλα": {
@@ -1972,11 +2072,12 @@
       "acc_sing": "το γάλα",
       "voc_sing": "γάλα",
       "nom_plur": "τα γάλατα",
-      "gen_plur": "των γαλάκτων",
+      "gen_plur": "των γαλάτων",
       "acc_plur": "τα γάλατα",
       "voc_plur": "γάλατα"
     },
     "irregular": false,
+    "vocabulary_id": "el:gala:noun",
     "regularity": "regular"
   },
   "κρέας": {
@@ -1997,6 +2098,7 @@
       "voc_plur": "κρέατα"
     },
     "irregular": false,
+    "vocabulary_id": "el:kreas:noun",
     "regularity": "regular"
   },
   "τραπέζι": {
@@ -2017,6 +2119,7 @@
       "voc_plur": "τραπέζια"
     },
     "irregular": false,
+    "vocabulary_id": "el:trapezi:noun",
     "regularity": "regular"
   },
   "αγορά": {
@@ -2037,6 +2140,7 @@
       "voc_plur": "αγορές"
     },
     "irregular": false,
+    "vocabulary_id": "el:agora:noun",
     "regularity": "regular"
   },
   "αγρός": {
@@ -2057,11 +2161,12 @@
       "voc_plur": "αγροί"
     },
     "irregular": false,
+    "vocabulary_id": "el:agros:noun",
     "regularity": "regular"
   },
   "αίθουσα": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Μεγάλο δωμάτιο.",
     "antonyms": [
       "διάδρομος"
@@ -2077,6 +2182,7 @@
       "voc_plur": "αίθουσες"
     },
     "irregular": false,
+    "vocabulary_id": "el:aithousa:noun",
     "regularity": "regular"
   },
   "άνοιξη": {
@@ -2096,13 +2202,14 @@
       "acc_plur": "τις ανοίξεις",
       "voc_plur": "ανοίξεις"
     },
-    "grammar_rule": "💡 REMEMBER: Τα ονόματα των εποχών στην ελληνική έχουν διαφορετικό γένος: η άνοιξη (θηλυκό), το καλοκαίρι (ουδέτερο), το φθινόπωρο (ουδέτερο), ο χειμώνας (αρσενικό).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Τα ονόματα των εποχών στην ελληνική έχουν διαφορετικό γένος: η άνοιξη (θηλυκό), το καλοκαίρι (ουδέτερο), το φθινόπωρο (ουδέτερο), ο χειμώνας (αρσενικό).",
     "irregular": false,
+    "vocabulary_id": "el:anoixi:noun",
     "regularity": "regular"
   },
   "αυλή": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Υπαίθριος χώρος σπιτιού.",
     "antonyms": [
       "σπίτι"
@@ -2118,6 +2225,7 @@
       "voc_plur": "αυλές"
     },
     "irregular": false,
+    "vocabulary_id": "el:ayli:noun",
     "regularity": "regular"
   },
   "βουνό": {
@@ -2138,6 +2246,7 @@
       "voc_plur": "βουνά"
     },
     "irregular": false,
+    "vocabulary_id": "el:voyno:noun",
     "regularity": "regular"
   },
   "γλάστρα": {
@@ -2158,6 +2267,7 @@
       "voc_plur": "γλάστρες"
     },
     "irregular": false,
+    "vocabulary_id": "el:glastra:noun",
     "regularity": "regular"
   },
   "δωμάτιο": {
@@ -2178,6 +2288,7 @@
       "voc_plur": "δωμάτια"
     },
     "irregular": false,
+    "vocabulary_id": "el:domatio:noun",
     "regularity": "regular"
   },
   "εικόνα": {
@@ -2198,6 +2309,7 @@
       "voc_plur": "εικόνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:eikona:noun",
     "regularity": "regular"
   },
   "καρέκλα": {
@@ -2218,11 +2330,12 @@
       "voc_plur": "καρέκλες"
     },
     "irregular": false,
+    "vocabulary_id": "el:karekla:noun",
     "regularity": "regular"
   },
   "αίμα": {
     "gender": "Ουδέτερο",
-    "level": "A1",
+    "level": "A2",
     "definition": "Κόκκινο υγρό σώματος.",
     "antonyms": [
       "νερό"
@@ -2238,6 +2351,7 @@
       "voc_plur": "αίματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:aima:noun",
     "regularity": "regular"
   },
   "ακρογιάλι": {
@@ -2258,6 +2372,7 @@
       "voc_plur": "ακρογιάλια"
     },
     "irregular": false,
+    "vocabulary_id": "el:akrogiali:noun",
     "regularity": "regular"
   },
   "αμάξι": {
@@ -2278,6 +2393,7 @@
       "voc_plur": "αμάξια"
     },
     "irregular": false,
+    "vocabulary_id": "el:amaxi:noun",
     "regularity": "regular"
   },
   "άγγελος": {
@@ -2298,6 +2414,7 @@
       "voc_plur": "άγγελοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:aggelos:noun",
     "regularity": "regular"
   },
   "άνεμος": {
@@ -2318,6 +2435,7 @@
       "voc_plur": "άνεμοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:anemos:noun",
     "regularity": "regular"
   },
   "αστέρι": {
@@ -2338,6 +2456,7 @@
       "voc_plur": "αστέρια"
     },
     "irregular": false,
+    "vocabulary_id": "el:asteri:noun",
     "regularity": "regular"
   },
   "βασιλιάς": {
@@ -2358,6 +2477,7 @@
       "voc_plur": "βασιλιάδες"
     },
     "irregular": false,
+    "vocabulary_id": "el:vasilias:noun",
     "regularity": "regular"
   },
   "βροχή": {
@@ -2378,11 +2498,12 @@
       "voc_plur": "βροχές"
     },
     "irregular": false,
+    "vocabulary_id": "el:vrochi:noun",
     "regularity": "regular"
   },
   "γήπεδο": {
     "gender": "Ουδέτερο",
-    "level": "A1",
+    "level": "A2",
     "definition": "Χώρος αθλητισμού.",
     "antonyms": [
       "σπίτι"
@@ -2398,6 +2519,7 @@
       "voc_plur": "γήπεδα"
     },
     "irregular": false,
+    "vocabulary_id": "el:gipedo:noun",
     "regularity": "regular"
   },
   "γλώσσα": {
@@ -2418,11 +2540,12 @@
       "voc_plur": "γλώσσες"
     },
     "irregular": false,
+    "vocabulary_id": "el:glossa:noun",
     "regularity": "regular"
   },
   "δείπνο": {
     "gender": "Ουδέτερο",
-    "level": "A1",
+    "level": "A2",
     "definition": "Βραδινό φαγητό.",
     "antonyms": [
       "γεύμα"
@@ -2438,6 +2561,7 @@
       "voc_plur": "δείπνα"
     },
     "irregular": false,
+    "vocabulary_id": "el:deipno:noun",
     "regularity": "regular"
   },
   "δεσποινίς": {
@@ -2450,7 +2574,7 @@
     "cases": {
       "nom_sing": "η δεσποινίς",
       "gen_sing": "της δεσποινίδος",
-      "acc_sing": "την δεσποινίδα",
+      "acc_sing": "τη δεσποινίδα",
       "voc_sing": "δεσποινίς",
       "nom_plur": "οι δεσποινίδες",
       "gen_plur": "των δεσποινίδων",
@@ -2458,6 +2582,7 @@
       "voc_plur": "δεσποινίδες"
     },
     "irregular": false,
+    "vocabulary_id": "el:despoinis:noun",
     "regularity": "regular"
   },
   "διαβήτης": {
@@ -2478,6 +2603,7 @@
       "voc_plur": "διαβήτες"
     },
     "irregular": false,
+    "vocabulary_id": "el:diavitis:noun",
     "regularity": "regular"
   },
   "δραχμή": {
@@ -2498,11 +2624,12 @@
       "voc_plur": "δραχμές"
     },
     "irregular": false,
+    "vocabulary_id": "el:drachmi:noun",
     "regularity": "regular"
   },
   "δύναμη": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Ισχύς.",
     "antonyms": [
       "αδυναμία"
@@ -2518,6 +2645,7 @@
       "voc_plur": "δυνάμεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:dynami:noun",
     "regularity": "regular"
   },
   "εβδομάδα": {
@@ -2538,6 +2666,7 @@
       "voc_plur": "εβδομάδες"
     },
     "irregular": false,
+    "vocabulary_id": "el:evdomada:noun",
     "regularity": "regular"
   },
   "ελάφι": {
@@ -2558,6 +2687,7 @@
       "voc_plur": "ελάφια"
     },
     "irregular": false,
+    "vocabulary_id": "el:elafi:noun",
     "regularity": "regular"
   },
   "επιστολή": {
@@ -2578,11 +2708,12 @@
       "voc_plur": "επιστολές"
     },
     "irregular": false,
+    "vocabulary_id": "el:epistoli:noun",
     "regularity": "regular"
   },
   "ευτυχία": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Χαρά.",
     "antonyms": [
       "δυστυχία"
@@ -2598,6 +2729,7 @@
       "voc_plur": "ευτυχίες"
     },
     "irregular": false,
+    "vocabulary_id": "el:eytychia:noun",
     "regularity": "regular"
   },
   "εφημερίδα": {
@@ -2618,6 +2750,7 @@
       "voc_plur": "εφημερίδες"
     },
     "irregular": false,
+    "vocabulary_id": "el:efimerida:noun",
     "regularity": "regular"
   },
   "ζώο": {
@@ -2637,8 +2770,9 @@
       "acc_plur": "τα ζώα",
       "voc_plur": "ζώα"
     },
-    "irregular": true,
-    "regularity": "irregular"
+    "vocabulary_id": "el:zoo:noun",
+    "regularity": "regular",
+    "irregular": false
   },
   "πρόβλημα": {
     "gender": "Ουδέτερο",
@@ -2657,8 +2791,9 @@
       "acc_plur": "τα προβλήματα",
       "voc_plur": "προβλήματα"
     },
-    "grammar_rule": "💡 REMEMBER: Ουδέτερο ουσιαστικό της κλίσης σε -μα (γενική ενικού σε -ματος, πληθυντικός σε -ματα, -μάτων).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Ουδέτερο ουσιαστικό της κλίσης σε -μα (γενική ενικού σε -ματος, πληθυντικός σε -ματα, -μάτων).",
     "irregular": false,
+    "vocabulary_id": "el:provlima:noun",
     "regularity": "regular"
   },
   "λαός": {
@@ -2678,8 +2813,9 @@
       "acc_plur": "τους λαούς",
       "voc_plur": "λαοί"
     },
-    "grammar_rule": "💡 REMEMBER: Αρσενικό σε -ός (κανονική κλίση). Προσοχή στη διάκριση από το επίθετο 'λαϊκός' (δημοφιλής).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Αρσενικό σε -ός (κανονική κλίση). Προσοχή στη διάκριση από το επίθετο 'λαϊκός' (δημοφιλής).",
     "irregular": false,
+    "vocabulary_id": "el:laos:noun",
     "regularity": "regular"
   },
   "κόκκινο": {
@@ -2698,6 +2834,7 @@
       "voc_plur": "κόκκινα"
     },
     "irregular": false,
+    "vocabulary_id": "el:kokkino:noun",
     "regularity": "regular"
   },
   "μπλε": {
@@ -2716,6 +2853,7 @@
       "voc_plur": "μπλε"
     },
     "irregular": true,
+    "vocabulary_id": "el:mple:noun",
     "regularity": "irregular"
   },
   "πράσινο": {
@@ -2734,6 +2872,7 @@
       "voc_plur": "πράσινα"
     },
     "irregular": false,
+    "vocabulary_id": "el:prasino:noun",
     "regularity": "regular"
   },
   "κίτρινο": {
@@ -2752,6 +2891,7 @@
       "voc_plur": "κίτρινα"
     },
     "irregular": false,
+    "vocabulary_id": "el:kitrino:noun",
     "regularity": "regular"
   },
   "μαύρο": {
@@ -2772,6 +2912,7 @@
       "voc_plur": "μαύρα"
     },
     "irregular": false,
+    "vocabulary_id": "el:mayro:noun",
     "regularity": "regular"
   },
   "άσπρο": {
@@ -2792,6 +2933,7 @@
       "voc_plur": "άσπρα"
     },
     "irregular": false,
+    "vocabulary_id": "el:aspro:noun",
     "regularity": "regular"
   },
   "πορτοκαλί": {
@@ -2810,6 +2952,7 @@
       "voc_plur": "πορτοκαλί"
     },
     "irregular": true,
+    "vocabulary_id": "el:portokali:noun",
     "regularity": "irregular"
   },
   "μοβ": {
@@ -2828,6 +2971,7 @@
       "voc_plur": "μοβ"
     },
     "irregular": true,
+    "vocabulary_id": "el:mov:noun",
     "regularity": "irregular"
   },
   "ροζ": {
@@ -2846,6 +2990,7 @@
       "voc_plur": "ροζ"
     },
     "irregular": true,
+    "vocabulary_id": "el:roz:noun",
     "regularity": "irregular"
   },
   "καφέ": {
@@ -2864,6 +3009,7 @@
       "voc_plur": "καφέ"
     },
     "irregular": true,
+    "vocabulary_id": "el:kafe:noun",
     "regularity": "irregular"
   },
   "γκρι": {
@@ -2882,11 +3028,12 @@
       "voc_plur": "γκρι"
     },
     "irregular": true,
+    "vocabulary_id": "el:gkri:noun",
     "regularity": "irregular"
   },
   "αδερφός": {
     "gender": "Αρσενικό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Αρσενικό τέκνο των ίδιων γονέων.",
     "antonyms": [
       "αδελφή"
@@ -2902,6 +3049,7 @@
       "voc_plur": "αδερφοί"
     },
     "irregular": false,
+    "vocabulary_id": "el:aderfos:noun",
     "regularity": "regular"
   },
   "γιος": {
@@ -2922,6 +3070,7 @@
       "voc_plur": "γιοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:gios:noun",
     "regularity": "regular"
   },
   "παππούς": {
@@ -2941,8 +3090,9 @@
       "acc_plur": "τους παππούδες",
       "voc_plur": "παππούδες"
     },
-    "grammar_rule": "💡 REMEMBER: Αρσενικό ουσιαστικό σε -ούς με ανισοσύλλαβο πληθυντικό σε -δες (παππούδες, παππούδων).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Αρσενικό ουσιαστικό σε -ούς με ανισοσύλλαβο πληθυντικό σε -δες (παππούδες, παππούδων).",
     "irregular": false,
+    "vocabulary_id": "el:pappoys:noun",
     "regularity": "regular"
   },
   "γιαγιά": {
@@ -2962,8 +3112,9 @@
       "acc_plur": "τις γιαγιάδες",
       "voc_plur": "γιαγιάδες"
     },
-    "grammar_rule": "💡 REMEMBER: Θηλυκό ουσιαστικό σε -ά με ανισοσύλλαβο πληθυντικό σε -δες (γιαγιάδες, γιαγιάδων).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Θηλυκό ουσιαστικό σε -ά με ανισοσύλλαβο πληθυντικό σε -δες (γιαγιάδες, γιαγιάδων).",
     "irregular": false,
+    "vocabulary_id": "el:giagia:noun",
     "regularity": "regular"
   },
   "μύτη": {
@@ -2984,6 +3135,7 @@
       "voc_plur": "μύτες"
     },
     "irregular": false,
+    "vocabulary_id": "el:myti:noun",
     "regularity": "regular"
   },
   "πιάτο": {
@@ -3004,6 +3156,7 @@
       "voc_plur": "πιάτα"
     },
     "irregular": false,
+    "vocabulary_id": "el:piato:noun",
     "regularity": "regular"
   },
   "ποτήρι": {
@@ -3024,6 +3177,7 @@
       "voc_plur": "ποτήρια"
     },
     "irregular": false,
+    "vocabulary_id": "el:potiri:noun",
     "regularity": "regular"
   },
   "πιρούνι": {
@@ -3044,6 +3198,7 @@
       "voc_plur": "πιρούνια"
     },
     "irregular": false,
+    "vocabulary_id": "el:pironi:noun",
     "regularity": "regular"
   },
   "μαχαίρι": {
@@ -3064,6 +3219,7 @@
       "voc_plur": "μαχαίρια"
     },
     "irregular": false,
+    "vocabulary_id": "el:machairi:noun",
     "regularity": "regular"
   },
   "κουτάλι": {
@@ -3084,6 +3240,7 @@
       "voc_plur": "κουτάλια"
     },
     "irregular": false,
+    "vocabulary_id": "el:koytali:noun",
     "regularity": "regular"
   },
   "αλάτι": {
@@ -3104,6 +3261,7 @@
       "voc_plur": "αλάτια"
     },
     "irregular": false,
+    "vocabulary_id": "el:alati:noun",
     "regularity": "regular"
   },
   "πιπέρι": {
@@ -3124,6 +3282,7 @@
       "voc_plur": "πιπέρια"
     },
     "irregular": false,
+    "vocabulary_id": "el:piperi:noun",
     "regularity": "regular"
   },
   "ζάχαρη": {
@@ -3144,6 +3303,7 @@
       "voc_plur": "ζάχαρες"
     },
     "irregular": false,
+    "vocabulary_id": "el:zachari:noun",
     "regularity": "regular"
   },
   "πουκάμισο": {
@@ -3164,6 +3324,7 @@
       "voc_plur": "πουκάμισα"
     },
     "irregular": false,
+    "vocabulary_id": "el:poykamiso:noun",
     "regularity": "regular"
   },
   "φόρεμα": {
@@ -3182,6 +3343,7 @@
       "voc_plur": "φορέματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:forema:noun",
     "regularity": "regular"
   },
   "φούστα": {
@@ -3202,12 +3364,13 @@
       "voc_plur": "φούστες"
     },
     "irregular": false,
+    "vocabulary_id": "el:foysta:noun",
     "regularity": "regular"
   },
   "ζακέτα": {
     "gender": "Θηλυκό",
     "level": "A1",
-    "definition": "Ένδυμα με μανίκια που φοριέται πάνω από τη μπλούζα.",
+    "definition": "Ένδυμα με μανίκια που φοριέται πάνω από την μπλούζα.",
     "antonyms": [],
     "cases": {
       "nom_sing": "η ζακέτα",
@@ -3220,11 +3383,12 @@
       "voc_plur": "ζακέτες"
     },
     "irregular": false,
+    "vocabulary_id": "el:zaketa:noun",
     "regularity": "regular"
   },
   "κάλτσα": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Ένδυμα που καλύπτει το πόδι.",
     "antonyms": [
       "παπούτσι"
@@ -3240,6 +3404,7 @@
       "voc_plur": "κάλτσες"
     },
     "irregular": false,
+    "vocabulary_id": "el:kaltsa:noun",
     "regularity": "regular"
   },
   "παπούτσι": {
@@ -3260,11 +3425,12 @@
       "voc_plur": "παπούτσια"
     },
     "irregular": false,
+    "vocabulary_id": "el:papoutsi:noun",
     "regularity": "regular"
   },
   "γάντι": {
     "gender": "Ουδέτερο",
-    "level": "A1",
+    "level": "A2",
     "definition": "Ένδυμα προστασίας για το χέρι.",
     "antonyms": [
       "κάλτσα"
@@ -3280,6 +3446,7 @@
       "voc_plur": "γάντια"
     },
     "irregular": false,
+    "vocabulary_id": "el:ganti:noun",
     "regularity": "regular"
   },
   "χιόνι": {
@@ -3300,11 +3467,12 @@
       "voc_plur": "χιόνια"
     },
     "irregular": false,
+    "vocabulary_id": "el:chioni:noun",
     "regularity": "regular"
   },
   "πάγος": {
     "gender": "Αρσενικό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Νερό σε στερεά μορφή λόγω ψύχους.",
     "antonyms": [
       "φωτιά"
@@ -3320,6 +3488,7 @@
       "voc_plur": "πάγοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:pagos:noun",
     "regularity": "regular"
   },
   "σύννεφο": {
@@ -3340,6 +3509,7 @@
       "voc_plur": "σύννεφα"
     },
     "irregular": false,
+    "vocabulary_id": "el:synnefo:noun",
     "regularity": "regular"
   },
   "φεγγάρι": {
@@ -3360,6 +3530,7 @@
       "voc_plur": "φεγγάρια"
     },
     "irregular": false,
+    "vocabulary_id": "el:feggari:noun",
     "regularity": "regular"
   },
   "ποτάμι": {
@@ -3380,6 +3551,7 @@
       "voc_plur": "ποτάμια"
     },
     "irregular": false,
+    "vocabulary_id": "el:potami:noun",
     "regularity": "regular"
   },
   "δάσος": {
@@ -3399,13 +3571,14 @@
       "acc_plur": "τα δάση",
       "voc_plur": "δάση"
     },
-    "grammar_rule": "💡 REMEMBER: Ουδέτερο σε -ος της γ' κλίσης (γενική ενικού -ους, πληθυντικός -η, -ών).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Ουδέτερο σε -ος της γ' κλίσης (γενική ενικού -ους, πληθυντικός -η, -ών).",
     "irregular": false,
+    "vocabulary_id": "el:dasos:noun",
     "regularity": "regular"
   },
   "μαγαζί": {
     "gender": "Ουδέτερο",
-    "level": "A2",
+    "level": "A1",
     "definition": "Κατάστημα εμπορίου.",
     "antonyms": [
       "αγορά"
@@ -3421,6 +3594,7 @@
       "voc_plur": "μαγαζιά"
     },
     "irregular": false,
+    "vocabulary_id": "el:magazi:noun",
     "regularity": "regular"
   },
   "τράπεζα": {
@@ -3441,6 +3615,7 @@
       "voc_plur": "τράπεζες"
     },
     "irregular": false,
+    "vocabulary_id": "el:trapeza:noun",
     "regularity": "regular"
   },
   "εκκλησία": {
@@ -3459,6 +3634,7 @@
       "voc_plur": "εκκλησίες"
     },
     "irregular": false,
+    "vocabulary_id": "el:ekklisia:noun",
     "regularity": "regular"
   },
   "νοσοκομείο": {
@@ -3479,11 +3655,12 @@
       "voc_plur": "νοσοκομεία"
     },
     "irregular": false,
+    "vocabulary_id": "el:nosokomeio:noun",
     "regularity": "regular"
   },
   "φαρμακείο": {
     "gender": "Ουδέτερο",
-    "level": "A1",
+    "level": "A2",
     "definition": "Κατάστημα διάθεσης φαρμάκων.",
     "antonyms": [
       "νοσοκομείο"
@@ -3499,11 +3676,12 @@
       "voc_plur": "φαρμακεία"
     },
     "irregular": false,
+    "vocabulary_id": "el:farmakeio:noun",
     "regularity": "regular"
   },
   "γέφυρα": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Κατασκευή πάνω από εμπόδιο.",
     "antonyms": [],
     "cases": {
@@ -3517,6 +3695,7 @@
       "voc_plur": "γέφυρες"
     },
     "irregular": false,
+    "vocabulary_id": "el:gefyra:noun",
     "regularity": "regular"
   },
   "καθηγητής": {
@@ -3536,55 +3715,58 @@
       "acc_plur": "τους καθηγητές",
       "voc_plur": "καθηγητές"
     },
-    "grammar_rule": "💡 REMEMBER: Το θηλυκό είναι 'καθηγήτρια' (διαφορετική κλίση σε -τρια: της καθηγήτριας, οι καθηγήτριες).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Το θηλυκό είναι 'καθηγήτρια' (διαφορετική κλίση σε -τρια: της καθηγήτριας, οι καθηγήτριες).",
     "irregular": false,
+    "vocabulary_id": "el:kathigitis:noun",
     "regularity": "regular"
   },
   "δικηγόρος": {
-    "gender": "Αρσενικό",
+    "gender": "Αρσενικό / Θηλυκό",
     "level": "A1",
     "definition": "Νομικός που υπερασπίζεται πολίτες στο δικαστήριο.",
     "antonyms": [
       "πελάτης"
     ],
     "cases": {
-      "nom_sing": "ο δικηγόρος",
-      "gen_sing": "του δικηγόρου",
-      "acc_sing": "τον δικηγόρο",
+      "nom_sing": "ο/η δικηγόρος",
+      "gen_sing": "του/της δικηγόρου",
+      "acc_sing": "τον/τη δικηγόρο",
       "voc_sing": "δικηγόρε",
       "nom_plur": "οι δικηγόροι",
       "gen_plur": "των δικηγόρων",
-      "acc_plur": "τους δικηγόρους",
+      "acc_plur": "τους/τις δικηγόρους",
       "voc_plur": "δικηγόροι"
     },
-    "grammar_rule": "💡 REMEMBER: Χρησιμοποιείται αμετάβλητο και για γυναίκες στην πρότυπη γλώσσα ('η δικηγόρος', 'της δικηγόρου').",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Χρησιμοποιείται αμετάβλητο και για γυναίκες στην πρότυπη γλώσσα ('η δικηγόρος', 'της δικηγόρου').",
     "irregular": false,
+    "vocabulary_id": "el:dikigoros:noun",
     "regularity": "regular"
   },
   "μηχανικός": {
-    "gender": "Αρσενικό",
+    "gender": "Αρσενικό / Θηλυκό",
     "level": "A1",
     "definition": "Επιστήμονας σχεδιασμού και κατασκευής τεχνικών έργων.",
     "antonyms": [
       "εργάτης"
     ],
     "cases": {
-      "nom_sing": "ο μηχανικός",
-      "gen_sing": "του μηχανικού",
-      "acc_sing": "τον μηχανικό",
+      "nom_sing": "ο/η μηχανικός",
+      "gen_sing": "του/της μηχανικού",
+      "acc_sing": "τον/τη μηχανικό",
       "voc_sing": "μηχανικέ",
       "nom_plur": "οι μηχανικοί",
       "gen_plur": "των μηχανικών",
-      "acc_plur": "τους μηχανικούς",
+      "acc_plur": "τους/τις μηχανικούς",
       "voc_plur": "μηχανικοί"
     },
-    "grammar_rule": "💡 REMEMBER: Χρησιμοποιείται αμετάβλητο και για γυναίκες στην πρότυπη γλώσσα ('η μηχανικός', 'της μηχανικού').",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Χρησιμοποιείται αμετάβλητο και για γυναίκες στην πρότυπη γλώσσα ('η μηχανικός', 'της μηχανικού').",
     "irregular": false,
+    "vocabulary_id": "el:michanikos:noun",
     "regularity": "regular"
   },
   "νοσοκόμος": {
     "gender": "Αρσενικό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Επαγγελματίας υγείας που φροντίζει ασθενείς.",
     "antonyms": [
       "ασθενής"
@@ -3599,29 +3781,31 @@
       "acc_plur": "τους νοσοκόμους",
       "voc_plur": "νοσοκόμοι"
     },
-    "grammar_rule": "💡 REMEMBER: Το θηλυκό σχηματίζεται κανονικά σε -α ('η νοσοκόμα', 'οι νοσοκόμες').",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Το θηλυκό σχηματίζεται κανονικά σε -α ('η νοσοκόμα', 'οι νοσοκόμες').",
     "irregular": false,
+    "vocabulary_id": "el:nosokomos:noun",
     "regularity": "regular"
   },
   "αστυνομικός": {
-    "gender": "Αρσενικό",
+    "gender": "Αρσενικό / Θηλυκό",
     "level": "A1",
     "definition": "Όργανο επιβολής του νόμου και τάξης.",
     "antonyms": [
       "εγκληματίας"
     ],
     "cases": {
-      "nom_sing": "ο αστυνομικός",
-      "gen_sing": "του αστυνομικού",
-      "acc_sing": "τον αστυνομικό",
+      "nom_sing": "ο/η αστυνομικός",
+      "gen_sing": "του/της αστυνομικού",
+      "acc_sing": "τον/την αστυνομικό",
       "voc_sing": "αστυνομικέ",
       "nom_plur": "οι αστυνομικοί",
       "gen_plur": "των αστυνομικών",
-      "acc_plur": "τους αστυνομικούς",
+      "acc_plur": "τους/τις αστυνομικούς",
       "voc_plur": "αστυνομικοί"
     },
-    "grammar_rule": "💡 REMEMBER: Χρησιμοποιείται αμετάβλητο για γυναίκες ('η αστυνομικός'), αν και υπάρχει και ο τύπος 'αρχιφύλακας/αστυνομικίνα' στον προφορικό λόγο.",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Χρησιμοποιείται αμετάβλητο για γυναίκες ('η αστυνομικός'), αν και υπάρχει και ο προφορικός τύπος 'αστυνομικίνα'.",
     "irregular": false,
+    "vocabulary_id": "el:astynomikos:noun",
     "regularity": "regular"
   },
   "μάγειρας": {
@@ -3636,18 +3820,19 @@
       "gen_sing": "του μάγειρα",
       "acc_sing": "τον μάγειρα",
       "voc_sing": "μάγειρα",
-      "nom_plur": "οι μάγειροι",
+      "nom_plur": "οι μάγειρες",
       "gen_plur": "των μαγείρων",
-      "acc_plur": "τους μάγειρους",
-      "voc_plur": "μάγειροι"
+      "acc_plur": "τους μάγειρες",
+      "voc_plur": "μάγειρες"
     },
-    "grammar_rule": "💡 REMEMBER: Το θηλυκό είναι 'μαγείρισσα' ('η μαγείρισσα', 'οι μαγείρισσες').",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Το θηλυκό είναι 'μαγείρισσα' ('η μαγείρισσα', 'οι μαγείρισσες').",
     "irregular": false,
+    "vocabulary_id": "el:mageiras:noun",
     "regularity": "regular"
   },
   "φιλία": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Σχέση αμοιβαίας αγάπης και εκτίμησης.",
     "antonyms": [
       "έκθρα"
@@ -3663,11 +3848,12 @@
       "voc_plur": "φιλίες"
     },
     "irregular": false,
+    "vocabulary_id": "el:filia:noun",
     "regularity": "regular"
   },
   "εμπιστοσύνη": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Συναίσθημα σιγουριάς για κάποιον.",
     "antonyms": [
       "καχυποψία"
@@ -3683,6 +3869,7 @@
       "voc_plur": "εμπιστοσύνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:empistosyni:noun",
     "regularity": "regular"
   },
   "υπομονή": {
@@ -3703,19 +3890,20 @@
       "voc_plur": "υπομονές"
     },
     "irregular": false,
+    "vocabulary_id": "el:ypomoni:noun",
     "regularity": "regular"
   },
   "ντροπή": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Συναίσθημα αμηχανίας ή ταπείνωσης.",
     "antonyms": [
-      "περηφάνια"
+      "περηφάνεια"
     ],
     "cases": {
       "nom_sing": "η ντροπή",
       "gen_sing": "της ντροπής",
-      "acc_sing": "τη ντροπή",
+      "acc_sing": "την ντροπή",
       "voc_sing": "ντροπή",
       "nom_plur": "οι ντροπές",
       "gen_plur": "των ντροπών",
@@ -3723,9 +3911,10 @@
       "voc_plur": "ντροπές"
     },
     "irregular": false,
+    "vocabulary_id": "el:ntropi:noun",
     "regularity": "regular"
   },
-  "περηφάνια": {
+  "περηφάνεια": {
     "gender": "Θηλυκό",
     "level": "A1",
     "definition": "Αίσθημα ικανοποίησης και αυτοσεβασμού.",
@@ -3733,16 +3922,17 @@
       "ντροπή"
     ],
     "cases": {
-      "nom_sing": "η περηφάνια",
-      "gen_sing": "της περηφάνιας",
-      "acc_sing": "την περηφάνια",
-      "voc_sing": "περηφάνια",
-      "nom_plur": "οι περηφάνιες",
-      "gen_plur": "των περηφάνιων",
-      "acc_plur": "τις περηφάνιες",
-      "voc_plur": "περηφάνιες"
+      "nom_sing": "η περηφάνεια",
+      "gen_sing": "της περηφάνειας",
+      "acc_sing": "την περηφάνεια",
+      "voc_sing": "περηφάνεια",
+      "nom_plur": "οι περηφάνειες",
+      "gen_plur": "των περηφανειών",
+      "acc_plur": "τις περηφάνειες",
+      "voc_plur": "περηφάνειες"
     },
     "irregular": false,
+    "vocabulary_id": "el:perifaneia:noun",
     "regularity": "regular"
   },
   "περιέργεια": {
@@ -3763,6 +3953,7 @@
       "voc_plur": "περιέργειες"
     },
     "irregular": false,
+    "vocabulary_id": "el:periergeia:noun",
     "regularity": "regular"
   },
   "τηλέφωνο": {
@@ -3783,6 +3974,7 @@
       "voc_plur": "τηλέφωνα"
     },
     "irregular": false,
+    "vocabulary_id": "el:tilefono:noun",
     "regularity": "regular"
   },
   "ίντερνετ": {
@@ -3800,8 +3992,9 @@
       "acc_plur": "τα ίντερνετ",
       "voc_plur": "ίντερνετ"
     },
-    "grammar_rule": "💡 REMEMBER: Άκλιτο ουδέτερο δάνειο από τα αγγλικά (διατηρεί την ίδια μορφή σε όλες τις πτώσεις).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Άκλιτο ουδέτερο δάνειο από τα αγγλικά (διατηρεί την ίδια μορφή σε όλες τις πτώσεις).",
     "irregular": true,
+    "vocabulary_id": "el:internet:noun",
     "regularity": "irregular"
   },
   "οθόνη": {
@@ -3822,6 +4015,7 @@
       "voc_plur": "οθόνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:othoni:noun",
     "regularity": "regular"
   },
   "πληκτρολόγιο": {
@@ -3842,11 +4036,12 @@
       "voc_plur": "πληκτρολόγια"
     },
     "irregular": false,
+    "vocabulary_id": "el:pliktrologio:noun",
     "regularity": "regular"
   },
   "μήνυμα": {
     "gender": "Ουδέτερο",
-    "level": "A2",
+    "level": "A1",
     "definition": "Γραπτό ή προφορικό κείμενο επικοινωνίας.",
     "antonyms": [
       "σιωπή"
@@ -3862,6 +4057,7 @@
       "voc_plur": "μηνύματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:minima:noun",
     "regularity": "regular"
   },
   "Ιανουάριος": {
@@ -3880,6 +4076,7 @@
       "voc_plur": "Ιανουάριοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:ianouarios:noun",
     "regularity": "regular"
   },
   "Φεβρουάριος": {
@@ -3898,6 +4095,7 @@
       "voc_plur": "Φεβρουάριοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:fevrouarios:noun",
     "regularity": "regular"
   },
   "Μάρτιος": {
@@ -3916,6 +4114,7 @@
       "voc_plur": "Μάρτιοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:martios:noun",
     "regularity": "regular"
   },
   "Απρίλιος": {
@@ -3934,6 +4133,7 @@
       "voc_plur": "Απρίλιοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:aprilios:noun",
     "regularity": "regular"
   },
   "Μάιος": {
@@ -3952,6 +4152,7 @@
       "voc_plur": "Μάιοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:maios:noun",
     "regularity": "regular"
   },
   "Ιούνιος": {
@@ -3970,6 +4171,7 @@
       "voc_plur": "Ιούνιοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:iounios:noun",
     "regularity": "regular"
   },
   "Ιούλιος": {
@@ -3988,6 +4190,7 @@
       "voc_plur": "Ιούλιοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:ioulios:noun",
     "regularity": "regular"
   },
   "Αύγουστος": {
@@ -4006,6 +4209,7 @@
       "voc_plur": "Αύγουστοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:avgoustos:noun",
     "regularity": "regular"
   },
   "Σεπτέμβριος": {
@@ -4024,6 +4228,7 @@
       "voc_plur": "Σεπτέμβριοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:septembrios:noun",
     "regularity": "regular"
   },
   "Οκτώβριος": {
@@ -4042,6 +4247,7 @@
       "voc_plur": "Οκτώβριοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:oktovrios:noun",
     "regularity": "regular"
   },
   "Νοέμβριος": {
@@ -4060,6 +4266,7 @@
       "voc_plur": "Νοέμβριοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:noembrios:noun",
     "regularity": "regular"
   },
   "Δεκέμβριος": {
@@ -4078,6 +4285,7 @@
       "voc_plur": "Δεκέμβριοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:dekembrios:noun",
     "regularity": "regular"
   },
   "καλοκαίρι": {
@@ -4097,8 +4305,9 @@
       "acc_plur": "τα καλοκαίρια",
       "voc_plur": "καλοκαίρια"
     },
-    "grammar_rule": "💡 REMEMBER: Τα ονόματα των εποχών στην ελληνική έχουν διαφορετικό γένος: η άνοιξη (θηλυκό), το καλοκαίρι (ουδέτερο), το φθινόπωρο (ουδέτερο), ο χειμώνας (αρσενικό).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Τα ονόματα των εποχών στην ελληνική έχουν διαφορετικό γένος: η άνοιξη (θηλυκό), το καλοκαίρι (ουδέτερο), το φθινόπωρο (ουδέτερο), ο χειμώνας (αρσενικό).",
     "irregular": false,
+    "vocabulary_id": "el:kalokairi:noun",
     "regularity": "regular"
   },
   "φθινόπωρο": {
@@ -4118,8 +4327,9 @@
       "acc_plur": "τα φθινόπωρα",
       "voc_plur": "φθινόπωρα"
     },
-    "grammar_rule": "💡 REMEMBER: Τα ονόματα των εποχών στην ελληνική έχουν διαφορετικό γένος: η άνοιξη (θηλυκό), το καλοκαίρι (ουδέτερο), το φθινόπωρο (ουδέτερο), ο χειμώνας (αρσενικό).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Τα ονόματα των εποχών στην ελληνική έχουν διαφορετικό γένος: η άνοιξη (θηλυκό), το καλοκαίρι (ουδέτερο), το φθινόπωρο (ουδέτερο), ο χειμώνας (αρσενικό).",
     "irregular": false,
+    "vocabulary_id": "el:fthinoporo:noun",
     "regularity": "regular"
   },
   "χειμώνας": {
@@ -4139,13 +4349,14 @@
       "acc_plur": "τους χειμώνες",
       "voc_plur": "χειμώνες"
     },
-    "grammar_rule": "💡 REMEMBER: Τα ονόματα των εποχών στην ελληνική έχουν διαφορετικό γένος: η άνοιξη (θηλυκό), το καλοκαίρι (ουδέτερο), το φθινόπωρο (ουδέτερο), ο χειμώνας (αρσενικό).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Τα ονόματα των εποχών στην ελληνική έχουν διαφορετικό γένος: η άνοιξη (θηλυκό), το καλοκαίρι (ουδέτερο), το φθινόπωρο (ουδέτερο), ο χειμώνας (αρσενικό).",
     "irregular": false,
+    "vocabulary_id": "el:cheimonas:noun",
     "regularity": "regular"
   },
   "βαλίτσα": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "A1",
     "definition": "Αποσκευή για τη μεταφορά ρούχων στο ταξίδι.",
     "antonyms": [],
     "cases": {
@@ -4159,11 +4370,12 @@
       "voc_plur": "βαλίτσες"
     },
     "irregular": false,
+    "vocabulary_id": "el:valitsa:noun",
     "regularity": "regular"
   },
   "εισιτήριο": {
     "gender": "Ουδέτερο",
-    "level": "A2",
+    "level": "A1",
     "definition": "Έγγραφο που επιτρέπει την είσοδο ή τη μετακίνηση.",
     "antonyms": [],
     "cases": {
@@ -4177,11 +4389,12 @@
       "voc_plur": "εισιτήρια"
     },
     "irregular": false,
+    "vocabulary_id": "el:eisitirio:noun",
     "regularity": "regular"
   },
   "αεροδρόμιο": {
     "gender": "Ουδέτερο",
-    "level": "A2",
+    "level": "A1",
     "definition": "Εγκατάσταση για την απογείωση και προσγείωση αεροπλάνων.",
     "antonyms": [],
     "cases": {
@@ -4195,6 +4408,7 @@
       "voc_plur": "αεροδρόμια"
     },
     "irregular": false,
+    "vocabulary_id": "el:aerodromio:noun",
     "regularity": "regular"
   },
   "διαβατήριο": {
@@ -4213,6 +4427,7 @@
       "voc_plur": "διαβατήρια"
     },
     "irregular": false,
+    "vocabulary_id": "el:diavatirio:noun",
     "regularity": "regular"
   },
   "άθλημα": {
@@ -4220,7 +4435,7 @@
     "level": "A2",
     "definition": "Σωματική δραστηριότητα με κανόνες.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Ουδέτερο ουσιαστικό σε '-μα' (γενική ενικού σε '-ματος', πληθυντικός σε '-ματα').",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Ουδέτερο ουσιαστικό σε '-μα' (γενική ενικού σε '-ματος', πληθυντικός σε '-ματα').",
     "cases": {
       "nom_sing": "το άθλημα",
       "gen_sing": "του αθλήματος",
@@ -4232,11 +4447,12 @@
       "voc_plur": "αθλήματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:athlima:noun",
     "regularity": "regular"
   },
   "ομάδα": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "A1",
     "definition": "Σύνολο ατόμων που συνεργάζονται.",
     "antonyms": [],
     "cases": {
@@ -4250,6 +4466,7 @@
       "voc_plur": "ομάδες"
     },
     "irregular": false,
+    "vocabulary_id": "el:omada:noun",
     "regularity": "regular"
   },
   "πισίνα": {
@@ -4268,11 +4485,12 @@
       "voc_plur": "πισίνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:pisina:noun",
     "regularity": "regular"
   },
   "τιμή": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "A1",
     "definition": "Το χρηματικό ποσό που απαιτείται για την αγορά αγαθού.",
     "antonyms": [],
     "cases": {
@@ -4286,6 +4504,7 @@
       "voc_plur": "τιμές"
     },
     "irregular": false,
+    "vocabulary_id": "el:timi:noun",
     "regularity": "regular"
   },
   "χρήμα": {
@@ -4293,7 +4512,7 @@
     "level": "A2",
     "definition": "Μέσο συναλλαγής για την αγορά αγαθών.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Ουδέτερο ουσιαστικό σε '-μα' (γενική ενικού σε '-ματος', πληθυντικός σε '-ματα').",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Ουδέτερο ουσιαστικό σε '-μα' (γενική ενικού σε '-ματος', πληθυντικός σε '-ματα').",
     "cases": {
       "nom_sing": "το χρήμα",
       "gen_sing": "του χρήματος",
@@ -4305,11 +4524,12 @@
       "voc_plur": "χρήματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:chrima:noun",
     "regularity": "regular"
   },
   "διαφήμιση": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "B1",
     "definition": "Προβολή προϊόντος ή υπηρεσίας στο κοινό.",
     "antonyms": [],
     "cases": {
@@ -4323,11 +4543,12 @@
       "voc_plur": "διαφημίσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:diafimisi:noun",
     "regularity": "regular"
   },
   "εκπομπή": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "B2",
     "definition": "Πρόγραμμα στην τηλεόραση ή το ραδιόφωνο.",
     "antonyms": [],
     "cases": {
@@ -4341,11 +4562,12 @@
       "voc_plur": "εκπομπές"
     },
     "irregular": false,
+    "vocabulary_id": "el:ekpombi:noun",
     "regularity": "regular"
   },
   "υγεία": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "A1",
     "definition": "Κατάσταση σωματικής και ψυχικής ευεξίας.",
     "antonyms": [
       "ασθένεια"
@@ -4361,6 +4583,7 @@
       "voc_plur": "υγείες"
     },
     "irregular": false,
+    "vocabulary_id": "el:ygeia:noun",
     "regularity": "regular"
   },
   "φάρμακο": {
@@ -4379,6 +4602,7 @@
       "voc_plur": "φάρμακα"
     },
     "irregular": false,
+    "vocabulary_id": "el:farmako:noun",
     "regularity": "regular"
   },
   "πυρετός": {
@@ -4397,6 +4621,7 @@
       "voc_plur": "πυρετοί"
     },
     "irregular": false,
+    "vocabulary_id": "el:pyretos:noun",
     "regularity": "regular"
   },
   "κρυολόγημα": {
@@ -4404,7 +4629,7 @@
     "level": "A2",
     "definition": "Ήπια λοίμωξη του αναπνευστικού.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Ουδέτερο ουσιαστικό σε '-μα' (γενική ενικού σε '-ματος', πληθυντικός σε '-ματα').",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Ουδέτερο ουσιαστικό σε '-μα' (γενική ενικού σε '-ματος', πληθυντικός σε '-ματα').",
     "cases": {
       "nom_sing": "το κρυολόγημα",
       "gen_sing": "του κρυολογήματος",
@@ -4416,6 +4641,7 @@
       "voc_plur": "κρυολογήματα"
     },
     "irregular": false,
+    "vocabulary_id": "el:kryologima:noun",
     "regularity": "regular"
   },
   "περιβάλλον": {
@@ -4434,11 +4660,12 @@
       "voc_plur": "περιβάλλοντα"
     },
     "irregular": false,
+    "vocabulary_id": "el:perivallon:noun",
     "regularity": "regular"
   },
   "μόλυνση": {
     "gender": "Θηλυκό",
-    "level": "B1",
+    "level": "B2",
     "definition": "Επιβάρυνση του φυσικού περιβάλλοντος από τοξικές ουσίες.",
     "antonyms": [],
     "cases": {
@@ -4452,6 +4679,7 @@
       "voc_plur": "μολύνσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:molynsi:noun",
     "regularity": "regular"
   },
   "κοινωνία": {
@@ -4470,11 +4698,12 @@
       "voc_plur": "κοινωνίες"
     },
     "irregular": false,
+    "vocabulary_id": "el:koinonia:noun",
     "regularity": "regular"
   },
   "κυβέρνηση": {
     "gender": "Θηλυκό",
-    "level": "B1",
+    "level": "A2",
     "definition": "Το ανώτατο εκτελεστικό όργανο διοίκησης ενός κράτους.",
     "antonyms": [],
     "cases": {
@@ -4488,11 +4717,12 @@
       "voc_plur": "κυβερνήσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:kyvernisi:noun",
     "regularity": "regular"
   },
   "οικονομία": {
     "gender": "Θηλυκό",
-    "level": "B1",
+    "level": "B2",
     "definition": "Το σύστημα παραγωγής, διανομής και κατανάλωσης αγαθών.",
     "antonyms": [],
     "cases": {
@@ -4506,11 +4736,12 @@
       "voc_plur": "οικονομίες"
     },
     "irregular": false,
+    "vocabulary_id": "el:oikonomia:noun",
     "regularity": "regular"
   },
   "επιχείρηση": {
     "gender": "Θηλυκό",
-    "level": "B1",
+    "level": "A2",
     "definition": "Οικονομική μονάδα που παράγει αγαθά ή προσφέρει υπηρεσίες.",
     "antonyms": [],
     "cases": {
@@ -4524,6 +4755,7 @@
       "voc_plur": "επιχειρήσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:epicheirisi:noun",
     "regularity": "regular"
   },
   "συνάδελφος": {
@@ -4531,11 +4763,11 @@
     "level": "B1",
     "definition": "Πρόσωπο που εργάζεται στον ίδιο χώρο ή επάγγελμα.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Ίδια μορφή για αρσενικό και θηλυκό ('ο συνάδελφος' / 'η συνάδελφος').",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Ίδια μορφή για αρσενικό και θηλυκό ('ο συνάδελφος' / 'η συνάδελφος').",
     "cases": {
       "nom_sing": "ο/η συνάδελφος",
       "gen_sing": "του/της συναδέλφου",
-      "acc_sing": "τον/την συνάδελφο",
+      "acc_sing": "τον/τη συνάδελφο",
       "voc_sing": "συνάδελφε",
       "nom_plur": "οι συνάδελφοι",
       "gen_plur": "των συναδέλφων",
@@ -4543,11 +4775,12 @@
       "voc_plur": "συνάδελφοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:synadelfos:noun",
     "regularity": "regular"
   },
   "συνάντηση": {
     "gender": "Θηλυκό",
-    "level": "B1",
+    "level": "A2",
     "definition": "Προγραμματισμένη επαφή προσώπων για συζήτηση.",
     "antonyms": [],
     "cases": {
@@ -4561,11 +4794,12 @@
       "voc_plur": "συναντήσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:synantisi:noun",
     "regularity": "regular"
   },
   "καριέρα": {
     "gender": "Θηλυκό",
-    "level": "B1",
+    "level": "A2",
     "definition": "Επαγγελματική πορεία και εξέλιξη στη διάρκεια του βίου.",
     "antonyms": [],
     "cases": {
@@ -4579,11 +4813,12 @@
       "voc_plur": "καριέρες"
     },
     "irregular": false,
+    "vocabulary_id": "el:kariera:noun",
     "regularity": "regular"
   },
   "μισθός": {
     "gender": "Αρσενικό",
-    "level": "B1",
+    "level": "A2",
     "definition": "Χρηματική αμοιβή που καταβάλλεται στον εργαζόμενο.",
     "antonyms": [],
     "cases": {
@@ -4597,6 +4832,7 @@
       "voc_plur": "μισθοί"
     },
     "irregular": false,
+    "vocabulary_id": "el:misthos:noun",
     "regularity": "regular"
   },
   "σχέση": {
@@ -4615,6 +4851,7 @@
       "voc_plur": "σχέσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:schesi:noun",
     "regularity": "regular"
   },
   "παρεξήγηση": {
@@ -4635,11 +4872,12 @@
       "voc_plur": "παρεξηγήσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:parexigisi:noun",
     "regularity": "regular"
   },
   "απογοήτευση": {
     "gender": "Θηλυκό",
-    "level": "B1",
+    "level": "A2",
     "definition": "Πικρό αίσθημα που προκαλείται όταν διαψεύδονται οι προσδοκίες.",
     "antonyms": [
       "ικανοποίηση"
@@ -4655,6 +4893,7 @@
       "voc_plur": "απογοητεύσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:apogoitefsi:noun",
     "regularity": "regular"
   },
   "γνώμη": {
@@ -4673,11 +4912,12 @@
       "voc_plur": "γνώμες"
     },
     "irregular": false,
+    "vocabulary_id": "el:gnomi:noun",
     "regularity": "regular"
   },
   "συζήτηση": {
     "gender": "Θηλυκό",
-    "level": "B1",
+    "level": "A2",
     "definition": "Διάλογος μεταξύ προσώπων για την ανταλλαγή αμερόληπτων απόψεων.",
     "antonyms": [],
     "cases": {
@@ -4691,6 +4931,7 @@
       "voc_plur": "συζητήσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:syzitisi:noun",
     "regularity": "regular"
   },
   "μέσα ενημέρωσης": {
@@ -4698,18 +4939,19 @@
     "level": "B1",
     "definition": "Οργανισμοί και δίαυλοι μαζικής επικοινωνίας και ειδήσεων.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Ουσιαστικό σε πληθυντικό αριθμό για τα μέσα μαζικής ενημέρωσης.",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Ουσιαστικό σε πληθυντικό αριθμό για τα μέσα μαζικής ενημέρωσης.",
     "cases": {
-      "nom_sing": "τα μέσα ενημέρωσης",
-      "gen_sing": "των μέσων ενημέρωσης",
-      "acc_sing": "τα μέσα ενημέρωσης",
-      "voc_sing": "μέσα ενημέρωσης",
+      "nom_sing": "—",
+      "gen_sing": "—",
+      "acc_sing": "—",
+      "voc_sing": "—",
       "nom_plur": "τα μέσα ενημέρωσης",
       "gen_plur": "των μέσων ενημέρωσης",
       "acc_plur": "τα μέσα ενημέρωσης",
       "voc_plur": "μέσα ενημέρωσης"
     },
     "irregular": true,
+    "vocabulary_id": "el:mesa-enimerosis:noun",
     "regularity": "irregular"
   },
   "δίκτυο": {
@@ -4728,6 +4970,7 @@
       "voc_plur": "δίκτυα"
     },
     "irregular": false,
+    "vocabulary_id": "el:diktyo:noun",
     "regularity": "regular"
   },
   "ντουλάπα": {
@@ -4738,7 +4981,7 @@
     "cases": {
       "nom_sing": "η ντουλάπα",
       "gen_sing": "της ντουλάπας",
-      "acc_sing": "τη ντουλάπα",
+      "acc_sing": "την ντουλάπα",
       "voc_sing": "ντουλάπα",
       "nom_plur": "οι ντουλάπες",
       "gen_plur": "των ντουλαπών",
@@ -4746,6 +4989,7 @@
       "voc_plur": "ντουλάπες"
     },
     "irregular": false,
+    "vocabulary_id": "el:ntoylapa:noun",
     "regularity": "regular"
   },
   "ράφι": {
@@ -4764,11 +5008,12 @@
       "voc_plur": "ράφια"
     },
     "irregular": false,
+    "vocabulary_id": "el:rafi:noun",
     "regularity": "regular"
   },
   "συρτάρι": {
     "gender": "Ουδέτερο",
-    "level": "A1",
+    "level": "A2",
     "definition": "Κινητό πλαίσιο επίπλου που σύρεται για φύλαξη αντικειμένων.",
     "antonyms": [],
     "cases": {
@@ -4782,6 +5027,7 @@
       "voc_plur": "συρτάρια"
     },
     "irregular": false,
+    "vocabulary_id": "el:syrtari:noun",
     "regularity": "regular"
   },
   "λάμπα": {
@@ -4800,6 +5046,7 @@
       "voc_plur": "λάμπες"
     },
     "irregular": false,
+    "vocabulary_id": "el:lampa:noun",
     "regularity": "regular"
   },
   "καναπές": {
@@ -4818,6 +5065,7 @@
       "voc_plur": "καναπέδες"
     },
     "irregular": false,
+    "vocabulary_id": "el:kanapes:noun",
     "regularity": "regular"
   },
   "λαχανικό": {
@@ -4838,6 +5086,7 @@
       "voc_plur": "λαχανικά"
     },
     "irregular": false,
+    "vocabulary_id": "el:lachaniko:noun",
     "regularity": "regular"
   },
   "ρύζι": {
@@ -4856,6 +5105,7 @@
       "voc_plur": "ρύζια"
     },
     "irregular": false,
+    "vocabulary_id": "el:ryzi:noun",
     "regularity": "regular"
   },
   "ζυμαρικά": {
@@ -4863,18 +5113,19 @@
     "level": "A1",
     "definition": "Τρόφιμα παρασκευασμένα από ζύμη σιμιγδαλιού (μακαρόνια, σπαγγέτι).",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Ουσιαστικό σε πληθυντικό αριθμό για τα ζυμαρικά / μακαρόνια.",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Ουσιαστικό σε πληθυντικό αριθμό για τα ζυμαρικά / μακαρόνια.",
     "cases": {
-      "nom_sing": "τα ζυμαρικά",
-      "gen_sing": "των ζυμαρικών",
-      "acc_sing": "τα ζυμαρικά",
-      "voc_sing": "ζυμαρικά",
+      "nom_sing": "—",
+      "gen_sing": "—",
+      "acc_sing": "—",
+      "voc_sing": "—",
       "nom_plur": "τα ζυμαρικά",
       "gen_plur": "των ζυμαρικών",
       "acc_plur": "τα ζυμαρικά",
       "voc_plur": "ζυμαρικά"
     },
     "irregular": false,
+    "vocabulary_id": "el:zymarika:noun",
     "regularity": "regular"
   },
   "αυγό": {
@@ -4893,6 +5144,7 @@
       "voc_plur": "αυγά"
     },
     "irregular": false,
+    "vocabulary_id": "el:avgo:noun",
     "regularity": "regular"
   },
   "ποδήλατο": {
@@ -4911,6 +5163,7 @@
       "voc_plur": "ποδήλατα"
     },
     "irregular": false,
+    "vocabulary_id": "el:podilato:noun",
     "regularity": "regular"
   },
   "λεωφορείο": {
@@ -4929,6 +5182,7 @@
       "voc_plur": "λεωφορεία"
     },
     "irregular": false,
+    "vocabulary_id": "el:leoforeio:noun",
     "regularity": "regular"
   },
   "μηχανή": {
@@ -4947,6 +5201,7 @@
       "voc_plur": "μηχανές"
     },
     "irregular": false,
+    "vocabulary_id": "el:michani:noun",
     "regularity": "regular"
   },
   "ταξί": {
@@ -4954,7 +5209,7 @@
     "level": "A1",
     "definition": "Επιβατικό αυτοκίνητο δημόσιας χρήσης με ναύλο.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Άκλιτο ουσιαστικό — η μορφή παραμένει ίδια σε όλες τις πτώσεις.",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Άκλιτο ουσιαστικό — η μορφή παραμένει ίδια σε όλες τις πτώσεις.",
     "cases": {
       "nom_sing": "το ταξί",
       "gen_sing": "του ταξί",
@@ -4966,6 +5221,7 @@
       "voc_plur": "ταξί"
     },
     "irregular": true,
+    "vocabulary_id": "el:taxi:noun",
     "regularity": "irregular"
   },
   "μαθηματικά": {
@@ -4973,23 +5229,24 @@
     "level": "A2",
     "definition": "Επιστήμη των αριθμών, των σχημάτων και των λογικών υπολογισμών.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Ουσιαστικό σε πληθυντικό αριθμό (pluralia tantum) για τη σχολική επιστήμη.",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Ουσιαστικό σε πληθυντικό αριθμό (μόνο πληθυντικού) για τη σχολική επιστήμη.",
     "cases": {
-      "nom_sing": "τα μαθηματικά",
-      "gen_sing": "των μαθηματικών",
-      "acc_sing": "τα μαθηματικά",
-      "voc_sing": "μαθηματικά",
+      "nom_sing": "—",
+      "gen_sing": "—",
+      "acc_sing": "—",
+      "voc_sing": "—",
       "nom_plur": "τα μαθηματικά",
       "gen_plur": "των μαθηματικών",
       "acc_plur": "τα μαθηματικά",
       "voc_plur": "μαθηματικά"
     },
     "irregular": false,
+    "vocabulary_id": "el:mathimatika:noun",
     "regularity": "regular"
   },
   "ιστορία": {
     "gender": "Θηλυκό",
-    "level": "A2",
+    "level": "A1",
     "definition": "Επιστήμη που μελετά και καταγράφει το παρελθόν της ανθρωπότητας.",
     "antonyms": [],
     "cases": {
@@ -5003,6 +5260,7 @@
       "voc_plur": "ιστορίες"
     },
     "irregular": false,
+    "vocabulary_id": "el:istoria:noun",
     "regularity": "regular"
   },
   "γεωγραφία": {
@@ -5021,6 +5279,7 @@
       "voc_plur": "γεωγραφίες"
     },
     "irregular": false,
+    "vocabulary_id": "el:geografia:noun",
     "regularity": "regular"
   },
   "επώνυμο": {
@@ -5041,6 +5300,7 @@
       "voc_plur": "επώνυμα"
     },
     "irregular": false,
+    "vocabulary_id": "el:eponymo:noun",
     "regularity": "regular"
   },
   "ηλικία": {
@@ -5059,11 +5319,12 @@
       "voc_plur": "ηλικίες"
     },
     "irregular": false,
+    "vocabulary_id": "el:ilikia:noun",
     "regularity": "regular"
   },
   "διεύθυνση": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Πληροφορίες τόπου κατοικίας με οδό, αριθμό και ταχυδρομικό κώδικα.",
     "antonyms": [],
     "cases": {
@@ -5077,6 +5338,7 @@
       "voc_plur": "διευθύνσεις"
     },
     "irregular": false,
+    "vocabulary_id": "el:diefthynsi:noun",
     "regularity": "regular"
   },
   "γενέθλια": {
@@ -5084,23 +5346,24 @@
     "level": "A1",
     "definition": "Η ετήσια επέτειος της ημέρας γέννησης ενός ατόμου.",
     "antonyms": [],
-    "grammar_rule": "💡 REMEMBER: Ουσιαστικό μόνο στον πληθυντικό αριθμό (pluralia tantum).",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Ουσιαστικό μόνο στον πληθυντικό αριθμό (μόνο πληθυντικού).",
     "cases": {
-      "nom_sing": "τα γενέθλια",
-      "gen_sing": "των γενεθλίων",
-      "acc_sing": "τα γενέθλια",
-      "voc_sing": "γενέθλια",
+      "nom_sing": "—",
+      "gen_sing": "—",
+      "acc_sing": "—",
+      "voc_sing": "—",
       "nom_plur": "τα γενέθλια",
       "gen_plur": "των γενεθλίων",
       "acc_plur": "τα γενέθλια",
       "voc_plur": "γενέθλια"
     },
     "irregular": false,
+    "vocabulary_id": "el:genethlia:noun",
     "regularity": "regular"
   },
   "λίμνη": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Μεγάλη φυσική συγκέντρωση νερού στην ξηρά.",
     "antonyms": [],
     "cases": {
@@ -5114,11 +5377,12 @@
       "voc_plur": "λίμνες"
     },
     "irregular": false,
+    "vocabulary_id": "el:limni:noun",
     "regularity": "regular"
   },
   "νησί": {
     "gender": "Ουδέτερο",
-    "level": "A1",
+    "level": "A2",
     "definition": "Έκταση ξηράς που περιβάλλεται πλήρως από νερό.",
     "antonyms": [
       "ήπειρος"
@@ -5134,16 +5398,17 @@
       "voc_plur": "νησιά"
     },
     "irregular": false,
+    "vocabulary_id": "el:nisi:noun",
     "regularity": "regular"
   },
   "έρημος": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Εκτεταμένη αμμώδης ή ξερή περιοχή χωρίς νερό.",
     "antonyms": [
       "δάσος"
     ],
-    "grammar_rule": "💡 REMEMBER: Θηλυκό ουσιαστικό σε '-ος' ('η έρημος').",
+    "grammar_rule": "💡 ΘΥΜΗΣΟΥ: Θηλυκό ουσιαστικό σε '-ος' ('η έρημος').",
     "cases": {
       "nom_sing": "η έρημος",
       "gen_sing": "της ερήμου",
@@ -5155,11 +5420,12 @@
       "voc_plur": "έρημοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:erimos:noun",
     "regularity": "regular"
   },
   "κοιλάδα": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Χαμηλή έκταση γης ανάμεσα σε βουνά.",
     "antonyms": [
       "βουνό"
@@ -5175,11 +5441,12 @@
       "voc_plur": "κοιλάδες"
     },
     "irregular": false,
+    "vocabulary_id": "el:koilada:noun",
     "regularity": "regular"
   },
   "λόφος": {
     "gender": "Αρσενικό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Φυσικό ύψωμα του εδάφους χαμηλότερο από βουνό.",
     "antonyms": [
       "κοιλάδα"
@@ -5195,11 +5462,12 @@
       "voc_plur": "λόφοι"
     },
     "irregular": false,
+    "vocabulary_id": "el:lofos:noun",
     "regularity": "regular"
   },
   "καταιγίδα": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Έντονο και βίαιο καιρικό φαινόμενο με βροχή και αστραπές.",
     "antonyms": [
       "νηνεμία"
@@ -5215,6 +5483,7 @@
       "voc_plur": "καταιγίδες"
     },
     "irregular": false,
+    "vocabulary_id": "el:kataigida:noun",
     "regularity": "regular"
   },
   "βροντή": {
@@ -5233,11 +5502,12 @@
       "voc_plur": "βροντές"
     },
     "irregular": false,
+    "vocabulary_id": "el:vronti:noun",
     "regularity": "regular"
   },
   "ομίχλη": {
     "gender": "Θηλυκό",
-    "level": "A1",
+    "level": "A2",
     "definition": "Σύννεφο κοντά στην επιφάνεια του εδάφους που μειώνει την ορατότητα.",
     "antonyms": [],
     "cases": {
@@ -5251,6 +5521,144 @@
       "voc_plur": "ομίχλες"
     },
     "irregular": false,
+    "vocabulary_id": "el:omichli:noun",
+    "regularity": "regular"
+  },
+  "μουσική": {
+    "gender": "Θηλυκό",
+    "level": "A1",
+    "definition": "Η τέχνη των ήχων, των μελωδιών και του ρυθμού.",
+    "antonyms": [],
+    "cases": {
+      "nom_sing": "η μουσική",
+      "gen_sing": "της μουσικής",
+      "acc_sing": "τη μουσική",
+      "voc_sing": "μουσική",
+      "nom_plur": "οι μουσικές",
+      "gen_plur": "των μουσικών",
+      "acc_plur": "τις μουσικές",
+      "voc_plur": "μουσικές"
+    },
+    "irregular": false,
+    "vocabulary_id": "el:mousiki:noun",
+    "regularity": "regular"
+  },
+  "φαγητό": {
+    "gender": "Ουδέτερο",
+    "level": "A1",
+    "definition": "Η τροφή που καταναλώνεται σε γεύμα.",
+    "antonyms": [],
+    "cases": {
+      "nom_sing": "το φαγητό",
+      "gen_sing": "του φαγητού",
+      "acc_sing": "το φαγητό",
+      "voc_sing": "φαγητό",
+      "nom_plur": "τα φαγητά",
+      "gen_plur": "των φαγητών",
+      "acc_plur": "τα φαγητά",
+      "voc_plur": "φαγητά"
+    },
+    "irregular": false,
+    "vocabulary_id": "el:fagito:noun",
+    "regularity": "regular"
+  },
+  "βοήθεια": {
+    "gender": "Θηλυκό",
+    "level": "A1",
+    "definition": "Η ενέργεια ή το μέσο που διευκολύνει κάποιον.",
+    "antonyms": [],
+    "cases": {
+      "nom_sing": "η βοήθεια",
+      "gen_sing": "της βοήθειας",
+      "acc_sing": "τη βοήθεια",
+      "voc_sing": "βοήθεια",
+      "nom_plur": "οι βοήθειες",
+      "gen_plur": "των βοηθειών",
+      "acc_plur": "τις βοήθειες",
+      "voc_plur": "βοήθειες"
+    },
+    "irregular": false,
+    "vocabulary_id": "el:voitheia:noun",
+    "regularity": "regular"
+  },
+  "τηλεόραση": {
+    "gender": "Θηλυκό",
+    "level": "B1",
+    "definition": "Συσκευή λήψης και προβολής τηλεοπτικών εκπομπών.",
+    "antonyms": [],
+    "cases": {
+      "nom_sing": "η τηλεόραση",
+      "gen_sing": "της τηλεόρασης",
+      "acc_sing": "την τηλεόραση",
+      "voc_sing": "τηλεόραση",
+      "nom_plur": "οι τηλεοράσεις",
+      "gen_plur": "των τηλεοράσεων",
+      "acc_plur": "τις τηλεοράσεις",
+      "voc_plur": "τηλεοράσεις"
+    },
+    "irregular": false,
+    "vocabulary_id": "el:tileorasi:noun",
+    "regularity": "regular"
+  },
+  "εμπειρία": {
+    "gender": "Θηλυκό",
+    "level": "A2",
+    "definition": "Η γνώση που αποκτάται μέσω πράξης ή παρατήρησης.",
+    "antonyms": [
+      "απειρία"
+    ],
+    "cases": {
+      "nom_sing": "η εμπειρία",
+      "gen_sing": "της εμπειρίας",
+      "acc_sing": "την εμπειρία",
+      "voc_sing": "εμπειρία",
+      "nom_plur": "οι εμπειρίες",
+      "gen_plur": "των εμπειριών",
+      "acc_plur": "τις εμπειρίες",
+      "voc_plur": "εμπειρίες"
+    },
+    "irregular": false,
+    "vocabulary_id": "el:empeiria:noun",
+    "regularity": "regular"
+  },
+  "γνώση": {
+    "gender": "Θηλυκό",
+    "level": "B1",
+    "definition": "Η κατανόηση και η πληροφορία που κατέχει κάποιος.",
+    "antonyms": [
+      "άγνοια"
+    ],
+    "cases": {
+      "nom_sing": "η γνώση",
+      "gen_sing": "της γνώσης",
+      "acc_sing": "τη γνώση",
+      "voc_sing": "γνώση",
+      "nom_plur": "οι γνώσεις",
+      "gen_plur": "των γνώσεων",
+      "acc_plur": "τις γνώσεις",
+      "voc_plur": "γνώσεις"
+    },
+    "irregular": false,
+    "vocabulary_id": "el:gnosi:noun",
+    "regularity": "regular"
+  },
+  "εργασία": {
+    "gender": "Θηλυκό",
+    "level": "A1",
+    "definition": "Η δραστηριότητα ή το έργο που εκτελείται έναντι αμοιβής.",
+    "antonyms": [],
+    "cases": {
+      "nom_sing": "η εργασία",
+      "gen_sing": "της εργασίας",
+      "acc_sing": "την εργασία",
+      "voc_sing": "εργασία",
+      "nom_plur": "οι εργασίες",
+      "gen_plur": "των εργασιών",
+      "acc_plur": "τις εργασίες",
+      "voc_plur": "εργασίες"
+    },
+    "irregular": false,
+    "vocabulary_id": "el:ergasia:noun",
     "regularity": "regular"
   }
 }

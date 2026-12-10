@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="../../../shared/css/fonts.css">
     <link rel="stylesheet" href="../../../shared/css/cosy-tokens.css">
     <link rel="stylesheet" href="../../../shared/css/tokens.css">
-    <link rel="stylesheet" href="../../../shared/css/tool-lookup.css">
+    <link rel="stylesheet" href="../../../shared/css/tool-lookup.css?v=20261209b">
     <link rel="stylesheet" href="style.css">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="../../../shared/images/pwa/apple-touch-icon.png">
@@ -30,7 +30,7 @@
 </head>
 <body data-product="professional">
     <!-- Shared Ecosystem Strip -->
-<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="el"><button id="cosy-theme-toggle" class="cosy-theme-toggle-btn" aria-label="Αλλαγή θέματος" style="background:none; cursor:pointer;">Dark</button></div>
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="el"></div>
 <!-- /Shared Ecosystem Strip -->
     <div class="app-container">
         <header class="app-header">
@@ -49,11 +49,16 @@
         </header>
 
         <main class="app-main">
+            <div class="tool-filter-row">
+                <label for="regularity-filter">Τύπος κλίσης</label>
+                <select id="regularity-filter" data-all-label="Όλα τα ουσιαστικά" aria-label="Φιλτράρισμα ουσιαστικών σε ομαλά και ανώμαλα"></select>
+            </div>
+
             <section id="search-section-container" class="search-section">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="noun-search-input" placeholder="Αναζητήστε ουσιαστικό (π.χ. δρόμος, ημέρα, σπίτι)..." autocomplete="off" autofocus aria-label="Search noun">
-                    <button id="clear-search-btn" class="clear-btn" aria-label="Clear search">&times;</button>
+                    <input type="text" id="noun-search-input" placeholder="Αναζητήστε ουσιαστικό (π.χ. δρόμος, ημέρα, σπίτι)..." autocomplete="off" autofocus aria-label="Αναζήτηση ουσιαστικού">
+                    <button id="clear-search-btn" class="clear-btn" aria-label="Καθαρισμός αναζήτησης">&times;</button>
                 </div>
                 <div id="search-suggestions" class="suggestions-list"></div>
             </section>
@@ -82,9 +87,9 @@
                 <div class="game-choice-group">
                     <button class="choice-btn masc-btn" onclick="appEngine.checkGameChoice('Αρσενικό')">Αρσενικό (Ο)</button>
                     <button class="choice-btn fem-btn" onclick="appEngine.checkGameChoice('Θηλυκό')">Θηλυκό (Η)</button>
-                    <button class="choice-btn neut-btn" onclick="appEngine.checkGameChoice('Oυδέτερο')">Ουδέτερο (Το)</button>
+                    <button class="choice-btn neut-btn" onclick="appEngine.checkGameChoice('Ουδέτερο')">Ουδέτερο (Το)</button>
                 </div>
-                <div id="game-feedback-box" class="feedback-card hidden"></div>
+                <div id="game-feedback-box" class="feedback-card hidden" role="status" aria-live="polite"></div>
                 <button id="game-next-btn" class="game-btn secondary-btn hidden" onclick="appEngine.nextGameQuestion()">Επόμενη Ερώτηση ➔</button>
             </section>
 
@@ -94,6 +99,8 @@
                         <h2 id="noun-title">δρόμος</h2>
                         <span id="gender-badge" class="badge gender-masc">Αρσενικό (Ο)</span>
                         <span id="gender-pattern-badge" class="badge">Κλάση κατάληξης</span>
+                        <span id="regularity-badge" class="badge">Ομαλό</span>
+                        <button id="speak-noun-btn" class="tts-btn" title="Ακρόαση προφοράς" aria-label="Ακρόαση προφοράς">🔊 Προφορά</button>
                     </div>
                     <div class="lexical-box">
                         <div class="def-block">
@@ -130,7 +137,7 @@
 
             <section id="empty-state" class="empty-state-box">
                 <span class="empty-icon">🍃</span>
-                <h3>Αναζητήστε οποιοδήποτε ελληνικό ουσιαστικό</h3>
+                <h2>Αναζητήστε οποιοδήποτε ελληνικό ουσιαστικό</h2>
                 <p>Δείτε το γένος, τις 4 πτώσεις με <strong class="text-terracotta">χρωματισμένες καταλήξεις</strong>, σημασίες και αντίθετα.</p>
                 <div class="quick-tags">
                     <span>Γρήγορες επιλογές:</span>
@@ -144,12 +151,13 @@
     <!-- Shared Shell Footer -->
 <footer class="app-footer cosy-footer">
   <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
-    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
-    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+    <p><strong>COSYtools</strong> — Εργαλεία γλωσσικής αναφοράς σε 14 γλώσσες. 100% client-side & ιδιωτικά.</p>
+    <p><small>© COSYlanguages. Ανοιχτά εργαλεία γλωσσικής αναφοράς.</small></p>
   </div>
 </footer>
     </div>
-    <script src="js/engine.js"></script>
+    <script src="../../../shared/js/greek-search.js"></script>
+    <script src="js/engine.js?v=20261209d"></script>
 <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
   <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>

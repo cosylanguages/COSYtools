@@ -1,1 +1,4 @@
-/* Tool-specific overrides for el-syntaxi (if any) */
+/* Tool-specific overrides for el-syntaxi */
+.choice-btn:disabled { cursor: default; opacity: 0.72; transform: none; }
+.choice-btn:disabled:hover { border-color: var(--border-color); transform: none; }
+.game-input-group input:disabled { opacity: 0.72; cursor: default; }

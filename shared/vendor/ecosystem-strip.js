@@ -129,7 +129,20 @@
             signedInNote: 'Вы вошли. Ваше пространство открыто.',
             openSpace: 'Открыть пространство',
             nav: { label: 'Экосистема COSYlanguages', languages: 'Языки', events: 'Клубы и события', magazine: 'Журнал', practice: 'Практика', login: 'Войти', contact: 'Связаться' },
-            groups: { learn: 'Учиться и исследовать', live: 'Жить и играть', space: 'Ваше пространство' }
+            groups: { learn: 'Учиться и исследовать', live: 'Жить и играть', space: 'Ваше пространство' },
+            destinations: {
+                languages: { label: 'COSYlanguages', promise: 'Уроки, преподаватели и вся карта' },
+                data: { label: 'COSYdata', promise: 'Словарь, словари и открытые данные' },
+                tools: { label: 'COSYtools', promise: 'Спряжение, грамматика и справочники' },
+                practice: { label: 'COSYpractice', promise: 'Ежедневные упражнения и темы для говорения' },
+                manuals: { label: 'COSYmanuals', promise: 'Грамматические справочники и учебники' },
+                events: { label: 'COSYevents', promise: 'Разговорные клубы и живые мастерские' },
+                games: { label: 'COSYgames', promise: 'Игры, превращающие практику в игру' },
+                magazine: { label: 'COSYmagazine', promise: 'Статьи, руководства и подкасты' },
+                world: { label: 'COSYworld', promise: 'Открытый мир языковых приключений' },
+                platform: { label: 'COSYplatform', promise: 'Ваши курсы, прогресс и класс' },
+                'live-classroom': { label: 'Живой класс', promise: 'Войти в забронированную комнату разговорного клуба' }
+            }
         },
         el: {
             brand: '🌐 Οικοσύστημα COSYlanguages:',
@@ -252,7 +265,15 @@
         });
     }
 
+    function localizedDestination(dest, t) {
+        var local = t && t.destinations && t.destinations[dest.key];
+        if (!local) return dest;
+        return { key: dest.key, icon: dest.icon, url: dest.url, group: dest.group, isGated: dest.isGated,
+            label: local.label || dest.label, promise: local.promise || dest.promise };
+    }
+
     function cardHTML(dest, signedIn, t) {
+        dest = localizedDestination(dest, t);
         var locked = Boolean(dest.isGated && !signedIn);
         var href = locked ? loginUrl(dest.url) : dest.url;
         var lock = locked ? ' <span class="cosy-eco-card-lock" aria-hidden="true">🔒</span>' : '';
@@ -262,7 +283,7 @@
             '<span class="cosy-eco-card-icon" aria-hidden="true">' + escapeHTML(dest.icon) + '</span>' +
             '<span class="cosy-eco-card-body">' +
                 '<span class="cosy-eco-card-title">' + escapeHTML(dest.label) + lock + '</span>' +
-                '<span class="cosy-eco-card-promise" lang="en">' + escapeHTML(dest.promise) + '</span>' +
+                '<span class="cosy-eco-card-promise" lang="' + (t && t.destinations ? 'ru' : 'en') + '">' + escapeHTML(dest.promise) + '</span>' +
             '</span>' +
             '<span class="cosy-eco-card-arrow" aria-hidden="true">↗</span>' +
             '</a>';

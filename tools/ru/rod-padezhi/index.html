@@ -3,24 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Род и 6 падежей имен существительных | COSYtools</title>
+    <title>Род и 6 падежей имён существительных | COSYtools</title>
     <link rel="icon" href="../../../shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
     <meta name="description" content="Определитель рода и таблица 6 падежей существительных русского языка.">
     <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/ru/rod-padezhi/index.html">
-    <meta property="og:title" content="Род и 6 падежей имен существительных | COSYtools">
+    <meta property="og:title" content="Род и 6 падежей имён существительных | COSYtools">
     <meta property="og:description" content="Определитель рода и таблица 6 падежей существительных русского языка.">
     <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/ru/rod-padezhi/index.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="ru_RU">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Род и 6 падежей имен существительных | COSYtools">
+    <meta name="twitter:title" content="Род и 6 падежей имён существительных | COSYtools">
     <meta name="twitter:description" content="Определитель рода и таблица 6 падежей существительных русского языка.">
     <script src="../../../shared/js/cosy-theme.js"></script>
     <link rel="stylesheet" href="../../../shared/css/fonts.css">
     <link rel="stylesheet" href="../../../shared/css/cosy-tokens.css">
     <link rel="stylesheet" href="../../../shared/css/tokens.css">
     <link rel="stylesheet" href="../../../shared/css/tool-lookup.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261212">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="../../../shared/images/pwa/apple-touch-icon.png">
     <meta name="theme-color" content="#0ABBB5">
@@ -30,15 +30,15 @@
 </head>
 <body data-product="professional">
     <!-- Shared Ecosystem Strip -->
-<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="ru"><button id="cosy-theme-toggle" class="cosy-theme-toggle-btn" aria-label="Переключить тему" style="background:none; cursor:pointer;">Dark</button></div>
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="ru"></div>
 <!-- /Shared Ecosystem Strip -->
     <div class="app-container">
         <header class="app-header">
             <div class="logo-badge">
                 <span class="brand-icon">🇷🇺</span>
                 <div class="brand-text">
-                    <h1>Род & 6 Падежей</h1>
-                    <p class="tagline">Род, одушевлённость & таблицы 6 падежей с ударениями</p>
+                    <h1>Род и 6 падежей</h1>
+                    <p class="tagline">Род, одушевлённость и таблицы 6 падежей с ударениями</p>
                 </div>
             </div>
             <div class="header-actions">
@@ -52,48 +52,71 @@
             <section id="search-section-container" class="search-section">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="noun-search-input" placeholder="Введите существительное (например: стол, книга, окно)..." autocomplete="off" autofocus aria-label="Search noun">
-                    <button id="clear-search-btn" class="clear-btn" aria-label="Clear search">&times;</button>
+                    <input type="text" id="noun-search-input" placeholder="Введите существительное (например: стол, книга, окно)..." autocomplete="off" autofocus aria-label="Поиск существительного">
+                    <button id="clear-search-btn" class="clear-btn" aria-label="Очистить поиск">&times;</button>
                 </div>
                 <div id="search-suggestions" class="suggestions-list"></div>
             </section>
 
             <section id="game-container" class="game-card" style="display: none;">
+                <div class="game-filter-bar">
+                    <label>Склонение:
+                        <select id="noun-declension-filter">
+                            <option value="all">Все</option>
+                            <option value="1-е">1-е склонение</option>
+                            <option value="2-е">2-е склонение</option>
+                            <option value="3-е">3-е склонение</option>
+                            <option value="разносклоняемое">Разносклоняемые</option>
+                            <option value="несклоняемое">Несклоняемые</option>
+                            <option value="только мн. ч.">Только множественное число</option>
+                        </select>
+                    </label>
+                    <label>Правильность:
+                        <select id="noun-regularity-filter">
+                            <option value="all">Все</option>
+                            <option value="regular">Правильные</option>
+                            <option value="irregular">Неправильные</option>
+                        </select>
+                    </label>
+                </div>
                 <div class="game-header">
                     <div class="game-title">
-                        <h2>🎮 Тренажёр Рода</h2>
-                        <div class="game-mode-selector" style="margin-top: 6px;"><button id="mode-gender-btn" class="badge active-mode" onclick="appEngine.setPracticeMode('gender')">🏷️ Род</button> <button id="mode-ending-btn" class="badge" onclick="appEngine.setPracticeMode('ending')">🔤 Окончания</button> <button id="mode-cases-btn" class="badge" onclick="appEngine.setPracticeMode('cases')">📌 Падежи & Окончания</button></div>
+                        <h2 id="game-title">🎮 Тренажёр рода</h2>
+                        <div class="game-mode-selector" style="margin-top: 6px;"><button id="mode-gender-btn" class="badge active-mode" onclick="appEngine.setPracticeMode('gender')">🏷️ Род</button> <button id="mode-ending-btn" class="badge" onclick="appEngine.setPracticeMode('ending')">🔤 Окончания</button> <button id="mode-cases-btn" class="badge" onclick="appEngine.setPracticeMode('cases')">📌 Падежи и окончания</button></div>
                     </div>
                     <div class="score-badge">
                         <span>Счёт: <strong id="game-score">0</strong></span>
                         <span class="streak">🔥 Серия: <strong id="game-streak">0</strong></span>
                     </div>
                 </div>
-                <div class="game-mode-selector" style="margin-top: 6px;" role="group" aria-label="Фильтр по типу существительного">
-                    <span class="practice-filter-label">Тип:</span>
-                    <button id="regularity-all-btn" class="badge active-mode" onclick="appEngine.setRegularityFilter('all')">Все</button>
-                    <button id="regularity-regular-btn" class="badge" onclick="appEngine.setRegularityFilter('regular')">Правильные</button>
-                    <button id="regularity-irregular-btn" class="badge" onclick="appEngine.setRegularityFilter('irregular')">Неправильные</button>
+                <p id="game-help" class="game-help">Выберите род существительного. После ответа появится объяснение.</p>
+                <div class="game-stats-row" aria-live="polite">
+                    <span>Вопрос: <strong id="game-progress">1</strong></span>
+                    <span>Верно: <strong id="game-correct">0</strong> из <strong id="game-answered">0</strong></span>
+                    <span>Точность: <strong id="game-accuracy">—</strong></span>
                 </div>
                 <div class="game-prompt-box">
-                    <span class="prompt-label">Какого рода слово:</span>
+                    <span id="game-prompt-label" class="prompt-label">Какого рода слово:</span>
                     <h3 id="game-noun-prompt">стол</h3>
                 </div>
                 <div class="game-choice-group">
-                    <button class="choice-btn masc-btn" onclick="appEngine.checkGameChoice('Мужской')">Мужской род (Он)</button>
-                    <button class="choice-btn fem-btn" onclick="appEngine.checkGameChoice('Женский')">Женский род (Она)</button>
-                    <button class="choice-btn neut-btn" onclick="appEngine.checkGameChoice('Средний')">Средний род (Оно)</button>
+                    <button class="choice-btn masc-btn" data-choice="Мужской" onclick="appEngine.checkGameChoice('Мужской')">Мужской род (Он)</button>
+                    <button class="choice-btn fem-btn" data-choice="Женский" onclick="appEngine.checkGameChoice('Женский')">Женский род (Она)</button>
+                    <button class="choice-btn neut-btn" data-choice="Средний" onclick="appEngine.checkGameChoice('Средний')">Средний род (Оно)</button>
                 </div>
-                <div id="game-feedback-box" class="feedback-card" style="display: none;"></div>
+                <div id="game-feedback-box" class="feedback-card" role="status" aria-live="polite" style="display: none;"></div>
+                <p id="game-keyboard-hint" class="game-keyboard-hint">Клавиши 1–3 выбирают ответ, «Ввод» открывает следующий вопрос.</p>
                 <button id="game-next-btn" class="game-btn secondary-btn" style="display: none;" onclick="appEngine.nextGameQuestion()">Следующий вопрос ➔</button>
             </section>
 
             <section id="noun-result-container" class="noun-result-card" style="display: none;">
                 <div class="noun-header">
                     <div class="noun-title-group">
-                        <h2 id="noun-title">стол</h2>
+                        <div class="noun-title-line"><h2 id="noun-title">стол</h2><button id="noun-speak-btn" type="button" class="speak-btn" data-speak="стол" aria-label="Прослушать слово">🔊</button></div>
                         <span id="gender-badge" class="badge gender-masc">Мужской род (Он)</span>
                         <span id="animacy-badge" class="badge">Неодушевлённое</span>
+                        <span id="declension-badge" class="badge">1-е склонение</span>
+                        <span id="regularity-badge" class="badge">Правильное</span>
                         <span id="gender-pattern-badge" class="badge">Класс окончания</span>
                     </div>
                     <div class="lexical-box">
@@ -102,7 +125,7 @@
                             <span id="noun-definition" class="def-text">Предмет мебели в виде широкой горизонтальной доски на ножках.</span>
                         </div>
                         <div id="grammar-rule-container" class="grammar-rule-block">
-                            <span class="lexical-label">📌 Грамматическое Правило:</span>
+                            <span class="lexical-label">📌 Грамматическое правило:</span>
                             <span id="grammar-rule-text" class="rule-text"></span>
                         </div>
                         <div id="antonyms-container" class="antonyms-block">
@@ -116,7 +139,7 @@
                     <h3>Таблица 6 падежей</h3>
                     <div class="table-wrap">
                         <table class="cases-table">
-                            <caption>Падежные окончания существительного в единственном и множественном числе</caption>
+                            <caption id="cases-caption">Падежные окончания существительного в единственном и множественном числе</caption>
                             <thead>
                                 <tr>
                                     <th scope="col">Падеж</th>
@@ -147,12 +170,13 @@
     <!-- Shared Shell Footer -->
 <footer class="app-footer cosy-footer">
   <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
-    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
-    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+    <p><strong>COSYtools</strong> — Языковые справочные инструменты для 14 языков. 100% на стороне клиента и конфиденциально.</p>
+    <p><small>© COSYlanguages. Открытые языковые справочные инструменты.</small></p>
   </div>
 </footer>
     </div>
-    <script src="js/engine.js"></script>
+    <script src="../../../shared/js/speech.js"></script>
+    <script src="js/engine.js?v=20261212"></script>
 <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
   <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>
