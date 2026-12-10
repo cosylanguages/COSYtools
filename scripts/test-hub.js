@@ -58,9 +58,9 @@ const click = (doc, sel) => doc.querySelector(sel).click();
   check('every card links to an existing page', [...d.querySelectorAll('.engine-card')].every(a => fs.existsSync(path.join(ROOT, a.getAttribute('href'), 'index.html'))));
   check('cards render task category badges', [...d.querySelectorAll('.card-type-tag')].length === catalog.length);
   check('language filters use stable language codes', [...d.querySelectorAll('[data-filter-lang]:not([data-filter-lang="all"])')].every(button =>
-    button.querySelector('.hub-lang-code')?.textContent.trim().toLowerCase() === button.dataset.filterLang));
+    button.dataset.code === button.dataset.filterLang));
   check('primary language buttons follow the central registry', primaryLanguages.join(',') ===
-    [...d.querySelectorAll('#hub-primary-languages [data-filter-lang]')].map(button => button.dataset.filterLang).join(','));
+    [...d.querySelectorAll('#hub-primary-languages [data-filter-lang]:not([data-filter-lang="all"])')].map(button => button.dataset.filterLang).join(','));
   check('tool cards use stable language codes', [...d.querySelectorAll('.engine-card')].every(card =>
     card.querySelector('.engine-icon')?.textContent.trim().toLowerCase() === card.dataset.lang));
   check('section icons use COSY masks', [...d.querySelectorAll('.hub-section .category-header .cosy-icon')].length === d.querySelectorAll('.hub-section').length);
@@ -68,8 +68,8 @@ const click = (doc, sel) => doc.querySelector(sel).click();
   check('search input has aria-describedby search hint', d.getElementById('hub-search-input').getAttribute('aria-describedby') === 'search-hint');
 
   console.log('Hub: defaults');
-  check('five primary languages are shown first', [...d.querySelectorAll('#hub-primary-languages [data-filter-lang]')].map(b => b.dataset.filterLang).join(',') === 'en,fr,it,el,ru');
-  check('nine other languages are grouped in a collapsed section', d.querySelectorAll('#hub-more-languages [data-filter-lang]:not([data-filter-lang="all"])').length === 9 && !d.getElementById('hub-more-languages').open);
+  check('five primary languages are shown first', [...d.querySelectorAll('#hub-primary-languages [data-filter-lang]:not([data-filter-lang="all"])')].map(b => b.dataset.filterLang).join(',') === 'en,fr,it,el,ru');
+  check('nine other languages are grouped in a collapsed section', d.querySelectorAll('.clm-more .clm-item[data-filter-lang]:not([data-filter-lang="all"])').length === 9 && d.querySelector('.clm-more .clm-menu').hidden);
   check('language-specific tools wait for a language choice', d.getElementById('hub-tool-results').hidden && visibleIds(d).length === 0);
   check('language prompt is visible before a choice', !d.getElementById('hub-language-prompt').hidden);
   check('tools navigation waits for a language or search', d.querySelector('.sd-jump-link[href="#hub-tool-results"]').hidden);

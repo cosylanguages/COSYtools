@@ -1993,160 +1993,6 @@
     "regularity": "irregular",
     "irregular": true
   },
-  "run": {
-    "base": "run",
-    "past_simple": "ran",
-    "past_participle": "run",
-    "third_person_singular": "runs",
-    "pattern_group": "vowel_change",
-    "level": "A1",
-    "definition": "To move swiftly on foot.",
-    "examples": [
-      "He runs five kilometers every morning.",
-      "She ran to catch the train.",
-      "They have run two marathons this year."
-    ],
-    "subgroup": "base_past_base",
-    "vowel_pattern": "u-a-u",
-    "family": {
-      "root": "run",
-      "members": [
-        {
-          "verb": "run",
-          "prefix": null,
-          "gloss": "To move swiftly on foot.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "outrun",
-          "prefix": "out-",
-          "gloss": "To run faster or further than.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        },
-        {
-          "verb": "overrun",
-          "prefix": "over-",
-          "gloss": "To swarm over or exceed limit.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "group": "vowel_change",
-    "group_label": "Vowel Change",
-    "group_id": "vowel_change",
-    "regularity": "irregular",
-    "irregular": true
-  },
-  "outrun": {
-    "base": "outrun",
-    "past_simple": "outran",
-    "past_participle": "outrun",
-    "third_person_singular": "outruns",
-    "pattern_group": "vowel_change",
-    "level": "B1",
-    "definition": "To run faster or further than.",
-    "examples": [
-      "The cheetah outruns its prey easily.",
-      "He outran the defender to score.",
-      "They have outrun the police car."
-    ],
-    "subgroup": "base_past_base",
-    "vowel_pattern": "u-a-u",
-    "family_prefix": "out-",
-    "family_meaning": "run faster than",
-    "family": {
-      "root": "run",
-      "members": [
-        {
-          "verb": "run",
-          "prefix": null,
-          "gloss": "To move swiftly on foot.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "outrun",
-          "prefix": "out-",
-          "gloss": "To run faster or further than.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        },
-        {
-          "verb": "overrun",
-          "prefix": "over-",
-          "gloss": "To swarm over or exceed limit.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "family_root": "run",
-    "group": "vowel_change",
-    "group_label": "Vowel Change",
-    "group_id": "vowel_change",
-    "regularity": "irregular",
-    "irregular": true
-  },
-  "overrun": {
-    "base": "overrun",
-    "past_simple": "overran",
-    "past_participle": "overrun",
-    "third_person_singular": "overruns",
-    "pattern_group": "vowel_change",
-    "level": "B2",
-    "definition": "To swarm over or exceed limit.",
-    "examples": [
-      "Weeds overrun neglected gardens.",
-      "Enemy forces overran the border post.",
-      "The budget has overrun its initial estimate."
-    ],
-    "subgroup": "base_past_base",
-    "vowel_pattern": "u-a-u",
-    "family": {
-      "root": "run",
-      "members": [
-        {
-          "verb": "run",
-          "prefix": null,
-          "gloss": "To move swiftly on foot.",
-          "aspect": null,
-          "pair": null,
-          "level": "A1"
-        },
-        {
-          "verb": "outrun",
-          "prefix": "out-",
-          "gloss": "To run faster or further than.",
-          "aspect": null,
-          "pair": null,
-          "level": "B1"
-        },
-        {
-          "verb": "overrun",
-          "prefix": "over-",
-          "gloss": "To swarm over or exceed limit.",
-          "aspect": null,
-          "pair": null,
-          "level": "B2"
-        }
-      ]
-    },
-    "family_root": "run",
-    "group": "vowel_change",
-    "group_label": "Vowel Change",
-    "group_id": "vowel_change",
-    "regularity": "irregular",
-    "irregular": true
-  },
   "tear": {
     "base": "tear",
     "past_simple": "tore",
@@ -6919,6 +6765,160 @@
     ],
     "subgroup": "other",
     "vowel_pattern": "i-o-i",
+    "group": "vowel_change",
+    "group_label": "Vowel Change",
+    "group_id": "vowel_change",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "run": {
+    "base": "run",
+    "past_simple": "ran",
+    "past_participle": "run",
+    "third_person_singular": "runs",
+    "pattern_group": "vowel_change",
+    "level": "A1",
+    "definition": "To move swiftly on foot.",
+    "examples": [
+      "He runs five kilometers every morning.",
+      "She ran to catch the train.",
+      "They have run two marathons this year."
+    ],
+    "subgroup": "base_past_base",
+    "vowel_pattern": "u-a-u",
+    "family": {
+      "root": "run",
+      "members": [
+        {
+          "verb": "run",
+          "prefix": null,
+          "gloss": "To move swiftly on foot.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "outrun",
+          "prefix": "out-",
+          "gloss": "To run faster or further than.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "overrun",
+          "prefix": "over-",
+          "gloss": "To swarm over or exceed limit.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "vowel_change",
+    "group_label": "Vowel Change",
+    "group_id": "vowel_change",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "outrun": {
+    "base": "outrun",
+    "past_simple": "outran",
+    "past_participle": "outrun",
+    "third_person_singular": "outruns",
+    "pattern_group": "vowel_change",
+    "level": "B1",
+    "definition": "To run faster or further than.",
+    "examples": [
+      "The cheetah outruns its prey easily.",
+      "He outran the defender to score.",
+      "They have outrun the police car."
+    ],
+    "subgroup": "base_past_base",
+    "vowel_pattern": "u-a-u",
+    "family_prefix": "out-",
+    "family_meaning": "run faster than",
+    "family": {
+      "root": "run",
+      "members": [
+        {
+          "verb": "run",
+          "prefix": null,
+          "gloss": "To move swiftly on foot.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "outrun",
+          "prefix": "out-",
+          "gloss": "To run faster or further than.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "overrun",
+          "prefix": "over-",
+          "gloss": "To swarm over or exceed limit.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "run",
+    "group": "vowel_change",
+    "group_label": "Vowel Change",
+    "group_id": "vowel_change",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "overrun": {
+    "base": "overrun",
+    "past_simple": "overran",
+    "past_participle": "overrun",
+    "third_person_singular": "overruns",
+    "pattern_group": "vowel_change",
+    "level": "B2",
+    "definition": "To swarm over or exceed limit.",
+    "examples": [
+      "Weeds overrun neglected gardens.",
+      "Enemy forces overran the border post.",
+      "The budget has overrun its initial estimate."
+    ],
+    "subgroup": "base_past_base",
+    "vowel_pattern": "u-a-u",
+    "family": {
+      "root": "run",
+      "members": [
+        {
+          "verb": "run",
+          "prefix": null,
+          "gloss": "To move swiftly on foot.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "outrun",
+          "prefix": "out-",
+          "gloss": "To run faster or further than.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "overrun",
+          "prefix": "over-",
+          "gloss": "To swarm over or exceed limit.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "run",
     "group": "vowel_change",
     "group_label": "Vowel Change",
     "group_id": "vowel_change",

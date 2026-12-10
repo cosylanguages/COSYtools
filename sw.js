@@ -141,6 +141,7 @@ const PRECACHE_URLS = [
   './shared/images/cosylanguages.png',
   './shared/vendor/ecosystem-strip.css',
   './shared/vendor/ecosystem-strip.js',
+  './shared/vendor/language-menu.js',
   './shared/vendor/practice-kit-scheduler.js',
   './shared/vendor/practice-kit-store.js',
 ];
