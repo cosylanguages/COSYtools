@@ -72,6 +72,12 @@
                     <button id="practice-group-2" class="badge" onclick="appEngine.setGroupFilter('2')">2e groupe</button>
                     <button id="practice-group-3" class="badge" onclick="appEngine.setGroupFilter('3')">3e groupe</button>
                 </div>
+                <div class="practice-filter-bar" role="group" aria-label="Filtrer les verbes par régularité">
+                    <span class="practice-filter-label">Type :</span>
+                    <button id="practice-regularity-all" class="badge active-mode" onclick="appEngine.setRegularityFilter('all')">Tous</button>
+                    <button id="practice-regularity-regular" class="badge" onclick="appEngine.setRegularityFilter('regular')">Réguliers</button>
+                    <button id="practice-regularity-irregular" class="badge" onclick="appEngine.setRegularityFilter('irregular')">Irréguliers</button>
+                </div>
                 <div id="practice-card-content"></div>
             </section>
 

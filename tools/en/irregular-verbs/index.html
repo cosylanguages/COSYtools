@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>English Irregular Verbs Engine | COSYtools</title>
+    <title>English Verb Conjugator | COSYtools</title>
     <link rel="icon" href="../../../shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
     <meta name="description" content="English irregular verb forms, vowel patterns, and practice drills.">
     <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/en/irregular-verbs/index.html">
-    <meta property="og:title" content="English Irregular Verbs Engine | COSYtools">
+    <meta property="og:title" content="English Verb Conjugator | COSYtools">
     <meta property="og:description" content="English irregular verb forms, vowel patterns, and practice drills.">
     <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/en/irregular-verbs/index.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="English Irregular Verbs Engine | COSYtools">
+    <meta name="twitter:title" content="English Verb Conjugator | COSYtools">
     <meta name="twitter:description" content="English irregular verb forms, vowel patterns, and practice drills.">
     <script src="../../../shared/js/cosy-theme.js"></script>
     <link rel="stylesheet" href="../../../shared/css/fonts.css">
@@ -38,8 +38,8 @@
             <div class="logo-badge">
                 <span class="brand-icon">🇬🇧</span>
                 <div class="brand-text">
-                    <h1>English Irregular Verbs Engine</h1>
-                    <p class="tagline">Principal Parts (Base, Past Simple, Past Participle) &amp; Pattern Groups</p>
+                    <h1>English Verb Conjugator</h1>
+                    <p class="tagline">Conjugation, principal parts, patterns &amp; practice</p>
                 </div>
             </div>
 
@@ -59,7 +59,7 @@
                         <span style="font-size: 1.5rem;">🔥</span>
                         <div>
                             <strong style="color: var(--sage-dark, #234027); font-size: 1.05rem;">Top 10 English Core Verbs — Present Tense Practice</strong>
-                            <div style="font-size: 0.88rem; color: var(--ink-soft, #555);">Master present simple conjugation for <em>be, have, think, know, like, want, work, study, go, can, eat, drink</em>.</div>
+                            <div style="font-size: 0.88rem; color: var(--ink-soft, #555);">Master present simple conjugation for <em>be, have, do, say, go, get, make, know, think, take</em>.</div>
                         </div>
                     </div>
                     <button id="quick-top10-present-btn" class="start-session-btn" style="background: var(--sage-primary, #416b49); color: #fff; padding: 0.55rem 1.1rem; border-radius: 8px; font-weight: bold; border: none; cursor: pointer;" onclick="appEngine.practice.setPracticeMode('present_top10')">
@@ -104,7 +104,7 @@
                 <div id="practice-pattern-bar" class="pattern-selector-bar" style="display: none;">
                     <button id="pchip-all" class="pattern-chip active" onclick="appEngine.practice.setPatternGroupFilter('all')">All Patterns</button>
                     <button id="pchip-no_change" class="pattern-chip" onclick="appEngine.practice.setPatternGroupFilter('no_change')">Cut-Cut-Cut</button>
-                    <button id="pchip-vowel_change" class="pattern-chip" onclick="appEngine.practice.setPatternGroupFilter('vowel_change')">Sing-Sang-Sung</button>
+                    <button id="pchip-vowel_change" class="pattern-chip" onclick="appEngine.practice.setPatternGroupFilter('vowel_change')">Vowel Change</button>
                     <button id="pchip-same_past_participle" class="pattern-chip" onclick="appEngine.practice.setPatternGroupFilter('same_past_participle')">Buy-Bought-Bought</button>
                     <button id="pchip-totally_irregular" class="pattern-chip" onclick="appEngine.practice.setPatternGroupFilter('totally_irregular')">Go-Went-Gone</button>
                     <button id="pchip-add_en_or_n" class="pattern-chip" onclick="appEngine.practice.setPatternGroupFilter('add_en_or_n')">Speak-Spoke-Spoken</button>
@@ -113,6 +113,7 @@
                 <div id="practice-form-pattern-bar" class="pattern-selector-bar" style="display: none;">
                     <button id="fpchip-all" class="pattern-chip active" onclick="appEngine.practice.setFormPatternFilter('all')">All Form Shapes</button>
                     <button id="fpchip-aaa" class="pattern-chip" onclick="appEngine.practice.setFormPatternFilter('aaa')">A-A-A</button>
+                    <button id="fpchip-aab" class="pattern-chip" onclick="appEngine.practice.setFormPatternFilter('aab')">A-A-B</button>
                     <button id="fpchip-aba" class="pattern-chip" onclick="appEngine.practice.setFormPatternFilter('aba')">A-B-A</button>
                     <button id="fpchip-abb" class="pattern-chip" onclick="appEngine.practice.setFormPatternFilter('abb')">A-B-B</button>
                     <button id="fpchip-abc" class="pattern-chip" onclick="appEngine.practice.setFormPatternFilter('abc')">A-B-C</button>
@@ -141,7 +142,7 @@
 
                     <div class="search-box">
                         <span class="search-icon">🔍</span>
-                        <input type="text" id="verb-search-input" placeholder="Search an irregular verb (e.g. go, went, gone, speak, spoke, buy, bought)..." autocomplete="off" autofocus aria-label="Search verb or entry">
+                        <input type="text" id="verb-search-input" placeholder="Search any English verb (e.g. go, went, speak, work, study, prefer)..." autocomplete="off" autofocus aria-label="Search verb or entry">
                         <button id="clear-search-btn" class="clear-btn" style="display: none;" aria-label="Clear search">&times;</button>
                     </div>
                     <div id="search-suggestions" class="suggestions-list" style="display: none;"></div>
@@ -196,14 +197,23 @@
                                 <ul id="examples-list" class="examples-list"></ul>
                             </div>
                         </div>
+
+                        <!-- Full Conjugation -->
+                        <details class="conjugation-details" id="full-conjugation" open>
+                            <summary>
+                                <span>Full conjugation</span>
+                                <span class="conj-summary-note">Active voice · main tenses</span>
+                            </summary>
+                            <div id="full-conjugation-content"></div>
+                        </details>
                     </div>
                 </section>
 
                 <!-- Initial Empty State -->
                 <section id="empty-state" class="empty-state-box">
                     <span class="empty-icon">🌿</span>
-                    <h3>Search 200+ English Irregular Verbs</h3>
-                    <p>Look up base forms, past simple (V2), past participle (V3), and 3rd person singular forms. Drill by <strong style="color: var(--sage-dark);">pattern groups</strong>, flashcards, timed sprints, and fill-the-blank practice.</p>
+                    <h3>Search any English verb</h3>
+                    <p>Look up principal parts and full conjugation for irregular and regular verbs. Drill irregular patterns with flashcards, timed sprints, and fill-the-blank practice.</p>
                     <div class="quick-tags">
                         <span>Essential Irregular Verbs:</span>
                         <button class="tag-btn" onclick="appEngine.searchVerb('go')">go</button>

@@ -15,7 +15,7 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 
-const ALLOWED_TYPES = new Set(['conjugation', 'gender', 'case', 'gender-case', 'prepositions', 'syntax', 'speaking']);
+const ALLOWED_TYPES = new Set(['conjugation', 'gender', 'case', 'gender-case', 'nouns', 'prepositions', 'syntax', 'speaking']);
 const ALLOWED_STATUSES = new Set(['stable', 'beta', 'stub']);
 
 function readLanguages() {
@@ -48,6 +48,9 @@ function calculateDatasetEntries(filePath) {
   } else if (data && typeof data === 'object') {
     if (data.scenarios && Array.isArray(data.scenarios)) {
       return { count: data.scenarios.length };
+    }
+    if (data.rules && Array.isArray(data.rules)) {
+      return { count: data.rules.length };
     }
     return { count: Object.keys(data).length };
   }

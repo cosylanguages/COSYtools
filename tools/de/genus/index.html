@@ -54,7 +54,9 @@
                 const item = db[v];
                 if (!item) return;
                 const articles = item.indefinite_article ? `${item.article} / ${item.indefinite_article}` : item.article;
-                display.innerHTML = `<h2>${v} <span class="tag">${item.level || 'A1'}</span></h2><p><strong>Articles:</strong> ${articles}</p><p><strong>Definition:</strong> ${item.definition || ''}</p><p><strong>Example:</strong> ${item.examples ? item.examples[0] : ''}</p>`;
+                const regularity = item.regularity || (item.irregular ? 'irregular' : '');
+                const regularityLabel = regularity === 'irregular' ? 'Unregelmäßig' : regularity === 'regular' ? 'Regelmäßig' : '';
+                display.innerHTML = `<h2>${v} <span class="tag">${item.level || 'A1'}</span></h2><p><strong>Articles:</strong> ${articles}</p><p><strong>Definition:</strong> ${item.definition || ''}</p><p><strong>Example:</strong> ${item.examples ? item.examples[0] : ''}</p>${regularityLabel ? `<p><strong>Type:</strong> ${regularityLabel}</p>` : ''}`;
             }
             const firstKey = Object.keys(db)[0];
             if (firstKey) render(firstKey);

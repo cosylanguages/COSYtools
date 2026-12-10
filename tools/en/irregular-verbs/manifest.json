@@ -1,17 +1,17 @@
 {
-  "name": "English Irregular Verbs",
-  "short_name": "EN Irregular Verbs",
+  "name": "English Verb Conjugator",
+  "short_name": "EN Verbs",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#FAF7F2",
   "theme_color": "#416b49",
   "description": "Master English irregular verb forms (base, past simple, past participle) client-side.",
   "practiceModes": [
+    "present_top10",
     "flashcard",
     "blank",
     "sprint",
-    "pattern",
-    "match"
+    "pattern"
   ],
   "icons": [
     {

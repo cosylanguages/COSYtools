@@ -285,7 +285,6 @@ class ItalianConjugationEngine extends ConjugatorEngineBase {
         } else {
             document.getElementById('antonyms-container').style.display = 'none';
         }
-        this.renderVerbFamily(verb, data);
 
         const pronouns = ['io', 'tu', 'lui/lei', 'noi', 'voi', 'loro'];
         const tenseIdList = ['pres', 'imp', 'pass_rem', 'pc', 'trap_pass', 'trap_rem', 'fut', 'fut_ant', 'subj', 'subj_pass', 'subj_imp', 'subj_trap', 'cond', 'cond_pass', 'impv', 'part'];

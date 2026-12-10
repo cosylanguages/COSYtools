@@ -69,6 +69,12 @@
                         <span class="streak">🔥 Σερί: <strong id="game-streak">0</strong></span>
                     </div>
                 </div>
+                <div class="game-mode-selector" style="margin-top: 6px;" role="group" aria-label="Φίλτρο τύπου ουσιαστικού">
+                    <span class="practice-filter-label">Τύπος:</span>
+                    <button id="regularity-all-btn" class="badge active-mode" onclick="appEngine.setRegularityFilter('all')">Όλα</button>
+                    <button id="regularity-regular-btn" class="badge" onclick="appEngine.setRegularityFilter('regular')">Κανονικά</button>
+                    <button id="regularity-irregular-btn" class="badge" onclick="appEngine.setRegularityFilter('irregular')">Ανώμαλα</button>
+                </div>
                 <div class="game-prompt-box">
                     <span class="prompt-label">Ποιο είναι το γένος της λέξης:</span>
                     <h3 id="game-noun-prompt">δρόμος</h3>

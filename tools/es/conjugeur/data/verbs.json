@@ -75,7 +75,10 @@
       "Hablo español con mis amigos todos los días."
     ],
     "en_lemma": "speak",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "comer": {
     "group": "2do grupo (-er)",
@@ -152,7 +155,10 @@
       "Comemos una paella deliciosa los domingos."
     ],
     "en_lemma": "eat",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "vivir": {
     "group": "3er grupo (-ir)",
@@ -229,10 +235,13 @@
       "Vivo en una casa cerca del mar."
     ],
     "en_lemma": "live",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "ser": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Tener una cualidad o identidad permanente.",
     "antonyms": [],
@@ -304,10 +313,13 @@
       "Soy estudiante de idiomas."
     ],
     "en_lemma": "be",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "estar": {
-    "group": "Irregular",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Ubicarse en un lugar o estar en un estado.",
     "antonyms": [],
@@ -378,10 +390,13 @@
     "examples": [
       "¿Cómo estás hoy? Estoy muy bien."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "tener": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Poseer o sostener algo.",
     "antonyms": [],
@@ -453,10 +468,13 @@
       "Tengo dos hermanos y un perro."
     ],
     "en_lemma": "have",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "ir": {
-    "group": "Irregular",
+    "group": "3er grupo (-ir)",
     "level": "A1",
     "definition": "Moverse de un lugar hacia otro.",
     "antonyms": [
@@ -530,10 +548,13 @@
       "Voy al parque con mi familia."
     ],
     "en_lemma": "go",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "hacer": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Realizar o crear algo.",
     "antonyms": [],
@@ -605,10 +626,13 @@
       "Hago mis tareas por la tarde."
     ],
     "en_lemma": "do",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "querer": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Desear o tener afecto por alguien.",
     "antonyms": [],
@@ -680,10 +704,13 @@
       "Quiero aprender francés e italiano."
     ],
     "en_lemma": "want",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "poder": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Tener la capacidad o facultad de hacer algo.",
     "antonyms": [],
@@ -755,7 +782,10 @@
       "¿Puedo ayudarte con la maleta?"
     ],
     "en_lemma": "can",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "escribir": {
     "group": "3er grupo (-ir)",
@@ -832,7 +862,10 @@
       "Escribo una carta a mi amigo."
     ],
     "en_lemma": "write",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "escuchar": {
     "group": "1er grupo (-ar)",
@@ -909,7 +942,10 @@
       "Escucho música latina por las mañanas."
     ],
     "en_lemma": "listen",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "leer": {
     "group": "2do grupo (-er)",
@@ -986,10 +1022,13 @@
       "Leo las noticias todos los días."
     ],
     "en_lemma": "read",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "saber": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Tener conocimiento o información sobre algo.",
     "antonyms": [
@@ -1063,10 +1102,13 @@
       "Sé hablar tres idiomas."
     ],
     "en_lemma": "know",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "ver": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Percibir con los ojos algo mediante la luz.",
     "antonyms": [],
@@ -1138,7 +1180,10 @@
       "Veo una película en el cine."
     ],
     "en_lemma": "see",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "trabajar": {
     "group": "1er grupo (-ar)",
@@ -1215,7 +1260,10 @@
       "Trabajo en un hospital céntrico."
     ],
     "en_lemma": "work",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "aprender": {
     "group": "2do grupo (-er)",
@@ -1291,7 +1339,10 @@
     "examples": [
       "Aprendo español con mucho entusiasmo."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "comprar": {
     "group": "1er grupo (-ar)",
@@ -1368,7 +1419,10 @@
       "Compro frutas frescas en el mercado."
     ],
     "en_lemma": "buy",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "vender": {
     "group": "2do grupo (-er)",
@@ -1444,10 +1498,13 @@
     "examples": [
       "Vende su coche antiguo a buen precio."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "jugar": {
-    "group": "Irregular",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Hacer algo con alegría para divertirse.",
     "antonyms": [],
@@ -1519,7 +1576,10 @@
       "Los niños juegan en el parque."
     ],
     "en_lemma": "play",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "cocinar": {
     "group": "1er grupo (-ar)",
@@ -1593,7 +1653,10 @@
     "examples": [
       "Cocino la cena para toda la familia."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "necesitar": {
     "group": "1er grupo (-ar)",
@@ -1668,7 +1731,10 @@
       "Necesito más información sobre este curso."
     ],
     "en_lemma": "need",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "buscar": {
     "group": "1er grupo (-ar)",
@@ -1744,10 +1810,13 @@
     "examples": [
       "Busco mis llaves por toda la casa."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "encontrar": {
-    "group": "Irregular",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Dar con alguien o algo que se buscaba.",
     "antonyms": [
@@ -1821,7 +1890,10 @@
       "Por fin encuentro una solución clara."
     ],
     "en_lemma": "meet",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "tomar": {
     "group": "1er grupo (-ar)",
@@ -1896,10 +1968,13 @@
       "Tomo un vaso de agua bien fría."
     ],
     "en_lemma": "take",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "dar": {
-    "group": "Irregular",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Entregar o traspasar algo a alguien.",
     "antonyms": [
@@ -1973,7 +2048,10 @@
       "Le doy un regalo por su cumpleaños."
     ],
     "en_lemma": "give",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "llevar": {
     "group": "1er grupo (-ar)",
@@ -2049,10 +2127,13 @@
     "examples": [
       "Llevo una chaqueta verde hoy."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "traer": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Mover o conducir hacia el lugar donde se habla.",
     "antonyms": [
@@ -2125,10 +2206,13 @@
     "examples": [
       "El camarero trae el postre a la mesa."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "pensar": {
-    "group": "Irregular",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Formar o combinar ideas en la mente.",
     "antonyms": [],
@@ -2200,10 +2284,13 @@
       "Pienso viajar a España el próximo año."
     ],
     "en_lemma": "think",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "conocer": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Tener noción o trato con alguien o algo.",
     "antonyms": [
@@ -2276,10 +2363,13 @@
     "examples": [
       "Conozco muy bien esta ciudad hermosa."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "poner": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Colocar a alguien o algo en un sitio.",
     "antonyms": [
@@ -2352,10 +2442,13 @@
     "examples": [
       "Pongo los platos sobre la mesa."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "salir": {
-    "group": "Irregular",
+    "group": "3er grupo (-ir)",
     "level": "A1",
     "definition": "Pasar de dentro a fuera de un lugar.",
     "antonyms": [
@@ -2428,7 +2521,10 @@
     "examples": [
       "Salgo de casa a las ocho en punto."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "llegar": {
     "group": "1er grupo (-ar)",
@@ -2504,7 +2600,10 @@
     "examples": [
       "El tren llega puntualmente a la estación."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "entrar": {
     "group": "1er grupo (-ar)",
@@ -2580,10 +2679,13 @@
     "examples": [
       "Entro en la biblioteca silenciosamente."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "volver": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Regresar al lugar de donde se salió.",
     "antonyms": [
@@ -2657,7 +2759,10 @@
     "examples": [
       "Vuelvo a casa al atardecer."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "viajar": {
     "group": "1er grupo (-ar)",
@@ -2731,7 +2836,10 @@
     "examples": [
       "Viajo en avión durante las vacaciones."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "caminar": {
     "group": "1er grupo (-ar)",
@@ -2805,7 +2913,10 @@
     "examples": [
       "Camino treinta minutos cada mañana."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "correr": {
     "group": "2do grupo (-er)",
@@ -2881,7 +2992,10 @@
     "examples": [
       "Corro en el parque antes de trabajar."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "nadar": {
     "group": "1er grupo (-ar)",
@@ -2955,7 +3069,10 @@
     "examples": [
       "Nado en la piscina olímpica los sábados."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "llamar": {
     "group": "1er grupo (-ar)",
@@ -3029,10 +3146,13 @@
     "examples": [
       "Llamo a mi madre todas las semanas."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "recordar": {
-    "group": "Irregular",
+    "group": "1er grupo (-ar)",
     "level": "A2",
     "definition": "Traer algo a la memoria.",
     "antonyms": [
@@ -3106,7 +3226,10 @@
       "Recuerdo con alegría mis días de infancia."
     ],
     "en_lemma": "remember",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "olvidar": {
     "group": "1er grupo (-ar)",
@@ -3183,7 +3306,10 @@
       "A veces olvido dónde puse las llaves."
     ],
     "en_lemma": "forget",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "intentar": {
     "group": "1er grupo (-ar)",
@@ -3257,7 +3383,10 @@
     "examples": [
       "Intento resolver el ejercicio correctamente."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "usar": {
     "group": "1er grupo (-ar)",
@@ -3331,10 +3460,13 @@
     "examples": [
       "Uso la computadora para estudiar."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "elegir": {
-    "group": "Irregular",
+    "group": "3er grupo (-ir)",
     "level": "A2",
     "definition": "Escoger preferentemente a alguien o algo.",
     "antonyms": [],
@@ -3405,7 +3537,10 @@
     "examples": [
       "Elijo la opción más conveniente."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "decidir": {
     "group": "3er grupo (-ir)",
@@ -3480,10 +3615,13 @@
       "Decido tomar unas vacaciones cortas."
     ],
     "en_lemma": "decide",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "sentir": {
-    "group": "Irregular",
+    "group": "3er grupo (-ir)",
     "level": "A2",
     "definition": "Experimentar una sensación física o emocional.",
     "antonyms": [],
@@ -3555,7 +3693,10 @@
       "Me siento muy feliz por tu logro."
     ],
     "en_lemma": "feel",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "gustar": {
     "group": "1er grupo (-ar)",
@@ -3632,7 +3773,10 @@
       "Me gusta mucho el helado de chocolate."
     ],
     "en_lemma": "like",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "encantar": {
     "group": "1er grupo (-ar)",
@@ -3706,7 +3850,10 @@
     "examples": [
       "Me encanta viajar por la costa."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "pasar": {
     "group": "1er grupo (-ar)",
@@ -3780,7 +3927,10 @@
     "examples": [
       "Paso las vacaciones en la playa."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "durar": {
     "group": "1er grupo (-ar)",
@@ -3854,7 +4004,10 @@
     "examples": [
       "La película dura dos horas completas."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "parar": {
     "group": "1er grupo (-ar)",
@@ -3930,10 +4083,13 @@
     "examples": [
       "El autobús para justo enfrente del parque."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "seguir": {
-    "group": "Irregular",
+    "group": "3er grupo (-ir)",
     "level": "A2",
     "definition": "Continuar haciendo algo o ir detrás de alguien.",
     "antonyms": [
@@ -4006,10 +4162,13 @@
     "examples": [
       "Sigo las instrucciones cuidadosamente."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "empezar": {
-    "group": "Irregular",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Dar principio a una acción o cosa.",
     "antonyms": [
@@ -4082,7 +4241,10 @@
     "examples": [
       "La clase empieza a las nueve de la mañana."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "terminar": {
     "group": "1er grupo (-ar)",
@@ -4158,7 +4320,10 @@
     "examples": [
       "Termino mis tareas antes del almuerzo."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "ganar": {
     "group": "1er grupo (-ar)",
@@ -4234,10 +4399,13 @@
     "examples": [
       "Nuestro equipo gana el partido decisivo."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "perder": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A2",
     "definition": "Dejar de tener algo o no ganar un juego.",
     "antonyms": [
@@ -4311,7 +4479,10 @@
     "examples": [
       "A veces pierdo el autobús por llegar tarde."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "regalar": {
     "group": "1er grupo (-ar)",
@@ -4385,7 +4556,10 @@
     "examples": [
       "Le regalo un libro a mi hermano."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "recibir": {
     "group": "3er grupo (-ir)",
@@ -4461,10 +4635,13 @@
     "examples": [
       "Recibo una postal desde Madrid."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "enviar": {
-    "group": "Irregular",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Mandar algo a un destino.",
     "antonyms": [
@@ -4538,7 +4715,10 @@
       "Envío un mensaje de texto a mi amigo."
     ],
     "en_lemma": "send",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "alquilar": {
     "group": "1er grupo (-ar)",
@@ -4612,7 +4792,10 @@
     "examples": [
       "Alquilamos un apartamento cerca del centro."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "quedar": {
     "group": "1er grupo (-ar)",
@@ -4686,10 +4869,13 @@
     "examples": [
       "Quedamos a las seis en la cafetería."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "parecer": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A2",
     "definition": "Tener aspecto o causar una opinión.",
     "antonyms": [],
@@ -4760,7 +4946,10 @@
     "examples": [
       "Esta idea me parece brillante."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "romper": {
     "group": "2do grupo (-er)",
@@ -4836,7 +5025,10 @@
     "examples": [
       "A veces se rompe un plato al lavarlo."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "abrir": {
     "group": "3er grupo (-ir)",
@@ -4912,10 +5104,13 @@
     "examples": [
       "Abro la ventana para que entre aire fresco."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "cerrar": {
-    "group": "Irregular",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Asegurar con cerrojo o tapar una abertura.",
     "antonyms": [
@@ -4988,7 +5183,10 @@
     "examples": [
       "Por favor, cierra la puerta al salir."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "tocar": {
     "group": "1er grupo (-ar)",
@@ -5062,7 +5260,10 @@
     "examples": [
       "Toco la guitarra en mis ratos libres."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "mirar": {
     "group": "1er grupo (-ar)",
@@ -5137,7 +5338,10 @@
       "Miro los árboles desde mi ventana."
     ],
     "en_lemma": "look",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "estudiar": {
     "group": "1er grupo (-ar)",
@@ -5212,7 +5416,10 @@
       "Estudio gramática todas las tardes."
     ],
     "en_lemma": "study",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "explicar": {
     "group": "1er grupo (-ar)",
@@ -5286,7 +5493,10 @@
     "examples": [
       "La profesora explica la lección con paciencia."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "significar": {
     "group": "1er grupo (-ar)",
@@ -5360,7 +5570,10 @@
     "examples": [
       "¿Qué significa esta palabra en español?"
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "preguntar": {
     "group": "1er grupo (-ar)",
@@ -5437,7 +5650,10 @@
       "Pregunto al guía por la dirección correcta."
     ],
     "en_lemma": "ask",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "responder": {
     "group": "2do grupo (-er)",
@@ -5514,10 +5730,13 @@
       "Respondo a todas las preguntas del examen."
     ],
     "en_lemma": "answer",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "agradecer": {
-    "group": "Irregular",
+    "group": "2do grupo (-er)",
     "level": "A2",
     "definition": "Dar las gracias por un favor o beneficio.",
     "antonyms": [],
@@ -5588,10 +5807,13 @@
     "examples": [
       "Agradezco enormemente tu valiosa ayuda."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "pedir": {
-    "group": "Irregular",
+    "group": "3er grupo (-ir)",
     "level": "A1",
     "definition": "Rogar a alguien que dé o haga algo.",
     "antonyms": [],
@@ -5662,10 +5884,13 @@
     "examples": [
       "Pido un café con leche en el bar."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "decir": {
-    "group": "Irregular",
+    "group": "3er grupo (-ir)",
     "level": "A1",
     "definition": "Manifestar un pensamiento o idea con palabras.",
     "antonyms": [
@@ -5739,10 +5964,13 @@
       "Digo siempre la verdad a mis amigos."
     ],
     "en_lemma": "say",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "contar": {
-    "group": "Irregular",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Narrar un suceso o enumerar objetos.",
     "antonyms": [],
@@ -5814,7 +6042,10 @@
       "Mi abuelo me cuenta historias fascinantes."
     ],
     "en_lemma": "tell",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "creer": {
     "group": "2do grupo (-er)",
@@ -5890,7 +6121,10 @@
     "examples": [
       "Creo que mañana va a hacer sol."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "esperar": {
     "group": "1er grupo (-ar)",
@@ -5965,10 +6199,13 @@
       "Espero el autobús en la parada."
     ],
     "en_lemma": "wait",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "reír": {
-    "group": "Irregular",
+    "group": "3er grupo (-ir)",
     "level": "A1",
     "definition": "Manifestar alegría con movimientos de la boca y sonido.",
     "antonyms": [
@@ -6041,7 +6278,10 @@
     "examples": [
       "Reímos mucho con las comedias teatrales."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "llorar": {
     "group": "1er grupo (-ar)",
@@ -6117,7 +6357,10 @@
     "examples": [
       "El bebé llora cuando tiene hambre."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "bailar": {
     "group": "1er grupo (-ar)",
@@ -6191,7 +6434,10 @@
     "examples": [
       "Bailamos salsa las noches de sábado."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "cantar": {
     "group": "1er grupo (-ar)",
@@ -6265,7 +6511,10 @@
     "examples": [
       "Canto una canción alegre bajo la ducha."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "pintar": {
     "group": "1er grupo (-ar)",
@@ -6339,7 +6588,10 @@
     "examples": [
       "Pinto un cuadro hermoso con acuarelas."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "dibujar": {
     "group": "1er grupo (-ar)",
@@ -6413,7 +6665,10 @@
     "examples": [
       "Dibujo un mapa sencillo para el viajero."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "visitar": {
     "group": "1er grupo (-ar)",
@@ -6487,7 +6742,10 @@
     "examples": [
       "Visito a mis tíos el fin de semana."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "invitar": {
     "group": "1er grupo (-ar)",
@@ -6561,10 +6819,13 @@
     "examples": [
       "Te invito a cenar a mi restaurante favorito."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "haber": {
-    "group": "Auxiliar / Irregular",
+    "group": "2do grupo (-er)",
     "level": "A1",
     "definition": "Existir o constituir el verbo auxiliar principal para tiempos compuestos.",
     "antonyms": [
@@ -6632,7 +6893,10 @@
     "examples": [
       "Hay muchas personas en la plaza hoy."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2do grupo (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "adorar": {
     "group": "1er grupo (-ar)",
@@ -6708,7 +6972,10 @@
     "examples": [
       "Ella adora viajar a lugares antiguos."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "amar": {
     "group": "1er grupo (-ar)",
@@ -6785,7 +7052,10 @@
       "Amo la música clásica y el arte."
     ],
     "en_lemma": "love",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "odiar": {
     "group": "1er grupo (-ar)",
@@ -6863,7 +7133,10 @@
       "No me gusta odiar a nadie."
     ],
     "en_lemma": "hate",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "disgustar": {
     "group": "1er grupo (-ar)",
@@ -6939,7 +7212,10 @@
     "examples": [
       "A él le disgusta el ruido fuerte."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "descansar": {
     "group": "1er grupo (-ar)",
@@ -7016,7 +7292,10 @@
     "examples": [
       "Voy a descansar un poco después del trabajo."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "beber": {
     "group": "2do grupo (-er)",
@@ -7093,7 +7372,10 @@
       "Debes beber suficiente agua todos los días."
     ],
     "en_lemma": "drink",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "fabricar": {
     "group": "1er grupo (-ar)",
@@ -7169,7 +7451,10 @@
     "examples": [
       "Esta fábrica fabrica piezas de automóviles."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "comprender": {
     "group": "2do grupo (-er)",
@@ -7245,7 +7530,10 @@
     "examples": [
       "Ahora comprendo perfectamente tu punto de vista."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "entender": {
     "group": "2do grupo (-er)",
@@ -7322,7 +7610,10 @@
       "¿Entiendes lo que te estoy explicando?"
     ],
     "en_lemma": "understand",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "conversar": {
     "group": "1er grupo (-ar)",
@@ -7399,7 +7690,10 @@
       "Nos gusta conversar en el café por las tardes."
     ],
     "en_lemma": "talk",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "observar": {
     "group": "1er grupo (-ar)",
@@ -7476,7 +7770,10 @@
       "El científico observa los resultados del experimento."
     ],
     "en_lemma": "watch",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "contestar": {
     "group": "1er grupo (-ar)",
@@ -7552,7 +7849,10 @@
     "examples": [
       "Por favor, contesta a mi pregunta."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "conseguir": {
     "group": "3er grupo (-ir)",
@@ -7629,7 +7929,10 @@
       "Logró conseguir el trabajo que deseaba."
     ],
     "en_lemma": "get",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "deber": {
     "group": "2do grupo (-er)",
@@ -7706,7 +8009,10 @@
       "Debes estudiar más para el examen."
     ],
     "en_lemma": "must",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "habitar": {
     "group": "1er grupo (-ar)",
@@ -7782,7 +8088,10 @@
     "examples": [
       "Muchas especies habitan en esta selva."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "oír": {
     "group": "3er grupo (-ir)",
@@ -7859,12 +8168,15 @@
       "¿Puedes oír el canto de los pájaros?"
     ],
     "en_lemma": "hear",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": false,
+    "group_id": null
   },
   "detestar": {
     "en_lemma": "dislike",
     "infinitive": "detestar",
-    "group": "Standard",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Sentir aversión hacia algo o alguien.",
     "tenses": {
@@ -7934,7 +8246,10 @@
     "examples": [
       "Detesto esperar en las colas."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "pagar": {
     "group": "1er grupo (-ar)",
@@ -8009,7 +8324,10 @@
       "Pago con tarjeta."
     ],
     "en_lemma": "pay",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "gastar": {
     "group": "1er grupo (-ar)",
@@ -8084,7 +8402,10 @@
       "Gasto mucho dinero en libros."
     ],
     "en_lemma": "spend",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "desperdiciar": {
     "group": "1er grupo (-ar)",
@@ -8159,12 +8480,15 @@
       "No desperdicio comida."
     ],
     "en_lemma": "waste",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "discrepar": {
     "en_lemma": "disagree",
     "infinitive": "discrepar",
-    "group": "Standard",
+    "group": "1er grupo (-ar)",
     "level": "A1",
     "definition": "Tener una opinión distinta de la de otra persona.",
     "tenses": {
@@ -8234,10 +8558,13 @@
     "examples": [
       "Discrepo de tu propuesta, pero la escucho."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "venir": {
-    "group": "Irregular",
+    "group": "3er grupo (-ir)",
     "level": "A1",
     "definition": "Moverse hacia el lugar donde está el que habla.",
     "antonyms": [],
@@ -8309,7 +8636,10 @@
       "Vengo de la escuela."
     ],
     "en_lemma": "come",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3er grupo (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "resolver": {
     "group": "2do grupo (-er)",
@@ -8384,7 +8714,10 @@
       "Resuelvo el problema."
     ],
     "en_lemma": "solve",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2do grupo (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "ayudar": {
     "group": "1er grupo (-ar)",
@@ -8459,7 +8792,10 @@
       "Ayudo a mi madre en casa."
     ],
     "en_lemma": "help",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "aceptar": {
     "group": "1er grupo (-ar)",
@@ -8534,6 +8870,9 @@
       "Acepto tu invitación."
     ],
     "en_lemma": "agree",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1er grupo (-ar)",
+    "irregular": false,
+    "group_id": "1"
   }
 }

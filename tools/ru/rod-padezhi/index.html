@@ -69,6 +69,12 @@
                         <span class="streak">🔥 Серия: <strong id="game-streak">0</strong></span>
                     </div>
                 </div>
+                <div class="game-mode-selector" style="margin-top: 6px;" role="group" aria-label="Фильтр по типу существительного">
+                    <span class="practice-filter-label">Тип:</span>
+                    <button id="regularity-all-btn" class="badge active-mode" onclick="appEngine.setRegularityFilter('all')">Все</button>
+                    <button id="regularity-regular-btn" class="badge" onclick="appEngine.setRegularityFilter('regular')">Правильные</button>
+                    <button id="regularity-irregular-btn" class="badge" onclick="appEngine.setRegularityFilter('irregular')">Неправильные</button>
+                </div>
                 <div class="game-prompt-box">
                     <span class="prompt-label">Какого рода слово:</span>
                     <h3 id="game-noun-prompt">стол</h3>

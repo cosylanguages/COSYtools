@@ -69,7 +69,10 @@
       "Eu falo português todos os dias."
     ],
     "en_lemma": "speak",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "comer": {
     "group": "2ª conjugação (-er)",
@@ -140,7 +143,10 @@
       "Nós comemos uma sopa quente."
     ],
     "en_lemma": "eat",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "viver": {
     "group": "2ª conjugação (-er)",
@@ -211,10 +217,13 @@
       "Eles vivem numa cidade acolhedora."
     ],
     "en_lemma": "live",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "ser": {
-    "group": "Irregular",
+    "group": "2ª conjugação (-er)",
     "level": "A1",
     "definition": "Ter uma qualidade permanente ou identidade.",
     "antonyms": [],
@@ -280,10 +289,13 @@
       "Eu sou estudante de línguas."
     ],
     "en_lemma": "be",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "estar": {
-    "group": "Irregular",
+    "group": "1ª conjugação (-ar)",
     "level": "A1",
     "definition": "Achar-se num estado ou lugar temporário.",
     "antonyms": [],
@@ -348,10 +360,13 @@
     "examples": [
       "Como estás? Estou muito bem, obrigado."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "ter": {
-    "group": "Irregular",
+    "group": "2ª conjugação (-er)",
     "level": "A1",
     "definition": "Possuir ou segurar algo.",
     "antonyms": [],
@@ -417,10 +432,13 @@
       "Nós temos muitos livros em casa."
     ],
     "en_lemma": "have",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "ir": {
-    "group": "Irregular",
+    "group": "3ª conjugação (-ir)",
     "level": "A1",
     "definition": "Mover-se de um lugar para outro.",
     "antonyms": [
@@ -488,10 +506,13 @@
       "Amanhã vou ao mercado."
     ],
     "en_lemma": "go",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "fazer": {
-    "group": "Irregular",
+    "group": "2ª conjugação (-er)",
     "level": "A1",
     "definition": "Realizar ou criar alguma coisa.",
     "antonyms": [],
@@ -557,7 +578,10 @@
       "Eu faço os meus trabalhos de manhã."
     ],
     "en_lemma": "do",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "trabalhar": {
     "group": "1ª conjugação (-ar)",
@@ -628,7 +652,10 @@
       "Trabalho num escritório no centro."
     ],
     "en_lemma": "work",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "aprender": {
     "group": "2ª conjugação (-er)",
@@ -698,7 +725,10 @@
     "examples": [
       "Aprendo português com facilidade."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "comprar": {
     "group": "1ª conjugação (-ar)",
@@ -769,7 +799,10 @@
       "Compro pão fresco todos os dias."
     ],
     "en_lemma": "buy",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "vender": {
     "group": "2ª conjugação (-er)",
@@ -839,7 +872,10 @@
     "examples": [
       "Ele vende o seu carro usado."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "jogar": {
     "group": "1ª conjugação (-ar)",
@@ -908,7 +944,10 @@
       "As crianças jogam futebol no parque."
     ],
     "en_lemma": "play",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "cozinhar": {
     "group": "1ª conjugação (-ar)",
@@ -976,7 +1015,10 @@
     "examples": [
       "Cozinho um jantar delicioso para a família."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "precisar": {
     "group": "1ª conjugação (-ar)",
@@ -1045,7 +1087,10 @@
       "Preciso de ajuda com este exercício."
     ],
     "en_lemma": "need",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "procurar": {
     "group": "1ª conjugação (-ar)",
@@ -1115,7 +1160,10 @@
     "examples": [
       "Procuro as minhas chaves de casa."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "encontrar": {
     "group": "1ª conjugação (-ar)",
@@ -1186,7 +1234,10 @@
       "Encontro os meus amigos na praça."
     ],
     "en_lemma": "meet",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "tomar": {
     "group": "1ª conjugação (-ar)",
@@ -1255,10 +1306,13 @@
       "Tomo o pequeno-almoço às oito horas."
     ],
     "en_lemma": "take",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "dar": {
-    "group": "Irregular",
+    "group": "1ª conjugação (-ar)",
     "level": "A1",
     "definition": "Entregar algo a alguém gratuitamente.",
     "antonyms": [
@@ -1326,7 +1380,10 @@
       "Dou um presente ao meu irmão."
     ],
     "en_lemma": "give",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": true,
+    "group_id": "1"
   },
   "levar": {
     "group": "1ª conjugação (-ar)",
@@ -1396,10 +1453,13 @@
     "examples": [
       "Levo o guarda-chuva porque vai chover."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "trazer": {
-    "group": "Irregular",
+    "group": "2ª conjugação (-er)",
     "level": "A1",
     "definition": "Conduzir ou transportar para onde se está.",
     "antonyms": [
@@ -1466,7 +1526,10 @@
     "examples": [
       "O empregado traz o café quente."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "pensar": {
     "group": "1ª conjugação (-ar)",
@@ -1535,7 +1598,10 @@
       "Penso muitas vezes nas minhas férias."
     ],
     "en_lemma": "think",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "conhecer": {
     "group": "2ª conjugação (-er)",
@@ -1605,10 +1671,13 @@
     "examples": [
       "Conheço muito bem a cidade de Lisboa."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "pôr": {
-    "group": "Irregular",
+    "group": "2ª conjugação (-er)",
     "level": "A1",
     "definition": "Colocar alguma coisa num determinado local.",
     "antonyms": [
@@ -1675,10 +1744,13 @@
     "examples": [
       "Ponho os pratos sobre a mesa."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "sair": {
-    "group": "Irregular",
+    "group": "3ª conjugação (-ir)",
     "level": "A1",
     "definition": "Passar do interior para o exterior.",
     "antonyms": [
@@ -1745,7 +1817,10 @@
     "examples": [
       "Saio de casa bem cedo."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "chegar": {
     "group": "1ª conjugação (-ar)",
@@ -1815,7 +1890,10 @@
     "examples": [
       "O comboio chega à estação a tempo."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "entrar": {
     "group": "1ª conjugação (-ar)",
@@ -1885,7 +1963,10 @@
     "examples": [
       "Entro na biblioteca com calma."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "voltar": {
     "group": "1ª conjugação (-ar)",
@@ -1955,7 +2036,10 @@
     "examples": [
       "Volto a casa ao fim da tarde."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "viajar": {
     "group": "1ª conjugação (-ar)",
@@ -2023,7 +2107,10 @@
     "examples": [
       "Viajo pelo país durante o Verão."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "caminhar": {
     "group": "1ª conjugação (-ar)",
@@ -2091,7 +2178,10 @@
     "examples": [
       "Caminho meia hora na praia."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "correr": {
     "group": "2ª conjugação (-er)",
@@ -2161,7 +2251,10 @@
     "examples": [
       "Corro no parque todas as manhãs."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "nadar": {
     "group": "1ª conjugação (-ar)",
@@ -2229,7 +2322,10 @@
     "examples": [
       "Nado no mar durante as férias."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "chamar": {
     "group": "1ª conjugação (-ar)",
@@ -2297,7 +2393,10 @@
     "examples": [
       "Chamo o táxi para ir ao centro."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "lembrar": {
     "group": "1ª conjugação (-ar)",
@@ -2368,7 +2467,10 @@
       "Lembro-me com carinho desses tempos."
     ],
     "en_lemma": "remember",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "esquecer": {
     "group": "2ª conjugação (-er)",
@@ -2439,7 +2541,10 @@
       "Às vezes esqueço-me das chaves."
     ],
     "en_lemma": "forget",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "tentar": {
     "group": "1ª conjugação (-ar)",
@@ -2507,7 +2612,10 @@
     "examples": [
       "Tento resolver o problema sozinho."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "usar": {
     "group": "1ª conjugação (-ar)",
@@ -2575,7 +2683,10 @@
     "examples": [
       "Uso o computador para trabalhar."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "escolher": {
     "group": "2ª conjugação (-er)",
@@ -2643,7 +2754,10 @@
     "examples": [
       "Escolho um livro na livraria."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "decidir": {
     "group": "3ª conjugação (-ir)",
@@ -2712,10 +2826,13 @@
       "Decido ir passear esta tarde."
     ],
     "en_lemma": "decide",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "sentir": {
-    "group": "Irregular",
+    "group": "3ª conjugação (-ir)",
     "level": "A2",
     "definition": "Experimentar uma sensação física ou emoção.",
     "antonyms": [],
@@ -2781,7 +2898,10 @@
       "Sinto-me muito feliz com o resultado."
     ],
     "en_lemma": "feel",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "gostar": {
     "group": "1ª conjugação (-ar)",
@@ -2852,7 +2972,10 @@
       "Gosto muito de ler romances."
     ],
     "en_lemma": "like",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "passar": {
     "group": "1ª conjugação (-ar)",
@@ -2920,7 +3043,10 @@
     "examples": [
       "Passo o fim de semana com a família."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "durar": {
     "group": "1ª conjugação (-ar)",
@@ -2988,7 +3114,10 @@
     "examples": [
       "O filme dura duas horas."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "parar": {
     "group": "1ª conjugação (-ar)",
@@ -3058,7 +3187,10 @@
     "examples": [
       "O autocarro para na paragem."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "continuar": {
     "group": "1ª conjugação (-ar)",
@@ -3128,7 +3260,10 @@
     "examples": [
       "Continuo a estudar à noite."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "começar": {
     "group": "1ª conjugação (-ar)",
@@ -3199,7 +3334,10 @@
     "examples": [
       "A aula começa às nove da manhã."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "terminar": {
     "group": "1ª conjugação (-ar)",
@@ -3269,7 +3407,10 @@
     "examples": [
       "Termino o trabalho antes do almoço."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "ganhar": {
     "group": "1ª conjugação (-ar)",
@@ -3339,10 +3480,13 @@
     "examples": [
       "A nossa equipa ganha o jogo."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "perder": {
-    "group": "Irregular",
+    "group": "2ª conjugação (-er)",
     "level": "A2",
     "definition": "Deixar de ter a posse de algo.",
     "antonyms": [
@@ -3410,7 +3554,10 @@
     "examples": [
       "Às vezes perco o autocarro por atraso."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "oferecer": {
     "group": "2ª conjugação (-er)",
@@ -3478,7 +3625,10 @@
     "examples": [
       "Ofereço flores à minha mãe."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "receber": {
     "group": "2ª conjugação (-er)",
@@ -3548,7 +3698,10 @@
     "examples": [
       "Recebo uma carta do meu amigo."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "enviar": {
     "group": "1ª conjugação (-ar)",
@@ -3619,7 +3772,10 @@
       "Envio uma mensagem de texto."
     ],
     "en_lemma": "send",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "alugar": {
     "group": "1ª conjugação (-ar)",
@@ -3687,7 +3843,10 @@
     "examples": [
       "Alugamos uma casa de férias na praia."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "ficar": {
     "group": "1ª conjugação (-ar)",
@@ -3755,7 +3914,10 @@
     "examples": [
       "Fico em casa durante o fim de semana."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "parecer": {
     "group": "2ª conjugação (-er)",
@@ -3823,7 +3985,10 @@
     "examples": [
       "Esta ideia parece excelente."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "quebrar": {
     "group": "1ª conjugação (-ar)",
@@ -3893,7 +4058,10 @@
     "examples": [
       "O copo de vidro quebra ao cair."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "abrir": {
     "group": "3ª conjugação (-ir)",
@@ -3963,7 +4131,10 @@
     "examples": [
       "Abro a janela para arejar o quarto."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "fechar": {
     "group": "1ª conjugação (-ar)",
@@ -4033,7 +4204,10 @@
     "examples": [
       "Por favor, fecha a porta da entrada."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "tocar": {
     "group": "1ª conjugação (-ar)",
@@ -4101,7 +4275,10 @@
     "examples": [
       "Toco piano nas horas vagas."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "olhar": {
     "group": "1ª conjugação (-ar)",
@@ -4170,7 +4347,10 @@
       "Olho para as estrelas no céu."
     ],
     "en_lemma": "look",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "estudar": {
     "group": "1ª conjugação (-ar)",
@@ -4239,7 +4419,10 @@
       "Estudo línguas estrangeiras diariamente."
     ],
     "en_lemma": "study",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "explicar": {
     "group": "1ª conjugação (-ar)",
@@ -4307,7 +4490,10 @@
     "examples": [
       "O professor explica a matéria com atenção."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "significar": {
     "group": "1ª conjugação (-ar)",
@@ -4375,7 +4561,10 @@
     "examples": [
       "O que significa esta palavra em português?"
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "perguntar": {
     "group": "1ª conjugação (-ar)",
@@ -4446,7 +4635,10 @@
       "Pergunto a direção ao transeunte."
     ],
     "en_lemma": "ask",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "responder": {
     "group": "2ª conjugação (-er)",
@@ -4517,7 +4709,10 @@
       "Respondo a todas as mensagens com brevidade."
     ],
     "en_lemma": "answer",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "agradecer": {
     "group": "2ª conjugação (-er)",
@@ -4585,10 +4780,13 @@
     "examples": [
       "Agradeço a tua ajuda preciosa."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "pedir": {
-    "group": "Irregular",
+    "group": "3ª conjugação (-ir)",
     "level": "A1",
     "definition": "Solicitar algo a alguém.",
     "antonyms": [],
@@ -4653,10 +4851,13 @@
     "examples": [
       "Peço a conta ao empregado de mesa."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "dizer": {
-    "group": "Irregular",
+    "group": "2ª conjugação (-er)",
     "level": "A1",
     "definition": "Exprimir pensamentos por meio de palavras.",
     "antonyms": [
@@ -4724,7 +4925,10 @@
       "Digo sempre a verdade."
     ],
     "en_lemma": "say",
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": true,
+    "group_id": "2"
   },
   "contar": {
     "group": "1ª conjugação (-ar)",
@@ -4793,7 +4997,10 @@
       "O avô conta histórias aos netos."
     ],
     "en_lemma": "tell",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "acreditar": {
     "group": "1ª conjugação (-ar)",
@@ -4863,7 +5070,10 @@
     "examples": [
       "Acredito que tudo vai correr bem."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "esperar": {
     "group": "1ª conjugação (-ar)",
@@ -4932,10 +5142,13 @@
       "Espero o autocarro na paragem."
     ],
     "en_lemma": "wait",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "rir": {
-    "group": "Irregular",
+    "group": "3ª conjugação (-ir)",
     "level": "A1",
     "definition": "Manifestar alegria emitindo risos.",
     "antonyms": [
@@ -5002,7 +5215,10 @@
     "examples": [
       "Rimos bastante com o espetáculo."
     ],
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "chorar": {
     "group": "1ª conjugação (-ar)",
@@ -5072,7 +5288,10 @@
     "examples": [
       "O bebé chora quando sente fome."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "dançar": {
     "group": "1ª conjugação (-ar)",
@@ -5140,7 +5359,10 @@
     "examples": [
       "Dançamos na festa de aniversário."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "cantar": {
     "group": "1ª conjugação (-ar)",
@@ -5208,7 +5430,10 @@
     "examples": [
       "Canto uma canção tradicional."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "pintar": {
     "group": "1ª conjugação (-ar)",
@@ -5276,7 +5501,10 @@
     "examples": [
       "Pinto um quadro bonito."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "desenhar": {
     "group": "1ª conjugação (-ar)",
@@ -5344,7 +5572,10 @@
     "examples": [
       "Desenho uma paisagem de montanhas."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "visitar": {
     "group": "1ª conjugação (-ar)",
@@ -5412,7 +5643,10 @@
     "examples": [
       "Visito os meus avós ao fim de semana."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "convidar": {
     "group": "1ª conjugação (-ar)",
@@ -5480,7 +5714,10 @@
     "examples": [
       "Convido os meus amigos para jantar."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "haver": {
     "group": "2ª conjugação (-er)",
@@ -5548,7 +5785,10 @@
     "examples": [
       "Há muitos livros interessantes na biblioteca."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "saber": {
     "group": "2ª conjugação (-er)",
@@ -5617,7 +5857,10 @@
       "Eu sei falar três línguas com facilidade."
     ],
     "en_lemma": "know",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "adorar": {
     "group": "1ª conjugação (-ar)",
@@ -5685,7 +5928,10 @@
     "examples": [
       "Ela adora ouvir música enquanto estuda."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "amar": {
     "group": "1ª conjugação (-ar)",
@@ -5754,7 +6000,10 @@
       "Eles amam viajar pelo mundo nas férias."
     ],
     "en_lemma": "love",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "odiar": {
     "group": "1ª conjugação (-ar)",
@@ -5824,7 +6073,10 @@
       "Eu odeio chegar atrasado aos compromissos."
     ],
     "en_lemma": "hate",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "querer": {
     "group": "2ª conjugação (-er)",
@@ -5893,7 +6145,10 @@
       "Nós queremos aprender português fluentemente."
     ],
     "en_lemma": "want",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "descansar": {
     "group": "1ª conjugação (-ar)",
@@ -5961,7 +6216,10 @@
     "examples": [
       "Vou descansar um pouco depois do almoço."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "poder": {
     "group": "2ª conjugação (-er)",
@@ -6028,7 +6286,10 @@
       "Você pode me ajudar com esta tarefa?"
     ],
     "en_lemma": "can",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "beber": {
     "group": "2ª conjugação (-er)",
@@ -6097,7 +6358,10 @@
       "É importante beber bastante água todos os dias."
     ],
     "en_lemma": "drink",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "criar": {
     "group": "1ª conjugação (-ar)",
@@ -6165,7 +6429,10 @@
     "examples": [
       "O artista criou uma pintura maravilhosa."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "entender": {
     "group": "2ª conjugação (-er)",
@@ -6233,7 +6500,10 @@
     "examples": [
       "Eu entendo a sua explicação agora."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "compreender": {
     "group": "2ª conjugação (-er)",
@@ -6302,7 +6572,10 @@
       "Todos conseguiram compreender a mensagem."
     ],
     "en_lemma": "understand",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "conversar": {
     "group": "1ª conjugação (-ar)",
@@ -6371,7 +6644,10 @@
       "Gostamos de conversar na praça à tarde."
     ],
     "en_lemma": "talk",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "observar": {
     "group": "1ª conjugação (-ar)",
@@ -6440,7 +6716,10 @@
       "O cientista observa o comportamento das aves."
     ],
     "en_lemma": "watch",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "assistir": {
     "group": "3ª conjugação (-ir)",
@@ -6506,7 +6785,10 @@
     "examples": [
       "Vamos assistir a um filme no cinema hoje."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "ver": {
     "group": "2ª conjugação (-er)",
@@ -6573,7 +6855,10 @@
       "Eu vejo um lindo pôr do sol pela janela."
     ],
     "en_lemma": "see",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "pegar": {
     "group": "1ª conjugação (-ar)",
@@ -6641,7 +6926,10 @@
     "examples": [
       "Por favor, pega o meu casaco no armário."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "obter": {
     "group": "2ª conjugação (-er)",
@@ -6710,7 +6998,10 @@
       "Ela conseguiu obter uma excelente nota na prova."
     ],
     "en_lemma": "get",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "dever": {
     "group": "2ª conjugação (-er)",
@@ -6777,7 +7068,10 @@
       "Nós devemos respeitar as regras de trânsito."
     ],
     "en_lemma": "must",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "morar": {
     "group": "1ª conjugação (-ar)",
@@ -6843,7 +7137,10 @@
     "examples": [
       "Eu moro perto do centro da cidade."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "escutar": {
     "group": "1ª conjugação (-ar)",
@@ -6910,7 +7207,10 @@
       "Gosto de escutar podcasts no caminho para o trabalho."
     ],
     "en_lemma": "hear",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "ouvir": {
     "group": "3ª conjugação (-ir)",
@@ -6977,12 +7277,15 @@
       "Consegues ouvir aquele barulho lá fora?"
     ],
     "en_lemma": "listen",
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "detestar": {
     "en_lemma": "dislike",
     "infinitive": "detestar",
-    "group": "Standard",
+    "group": "1ª conjugação (-ar)",
     "level": "A1",
     "definition": "Verb form for dislike",
     "tenses": {
@@ -6998,7 +7301,10 @@
     "examples": [
       "Example sentence for detestar."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "pagar": {
     "group": "1ª conjugação (-ar)",
@@ -7028,12 +7334,15 @@
     ],
     "en_lemma": "pay",
     "needs_review": true,
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "escrever": {
     "en_lemma": "write",
     "infinitive": "escrever",
-    "group": "Standard",
+    "group": "2ª conjugação (-er)",
     "level": "A1",
     "definition": "Verb form for write",
     "tenses": {
@@ -7049,12 +7358,15 @@
     "examples": [
       "Example sentence for escrever."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "ler": {
     "en_lemma": "read",
     "infinitive": "ler",
-    "group": "Standard",
+    "group": "2ª conjugação (-er)",
     "level": "A1",
     "definition": "Verb form for read",
     "tenses": {
@@ -7070,12 +7382,15 @@
     "examples": [
       "Example sentence for ler."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "digitar": {
     "en_lemma": "type",
     "infinitive": "digitar",
-    "group": "Standard",
+    "group": "1ª conjugação (-ar)",
     "level": "A1",
     "definition": "Verb form for type",
     "tenses": {
@@ -7091,7 +7406,10 @@
     "examples": [
       "Example sentence for digitar."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "gastar": {
     "group": "1ª conjugação (-ar)",
@@ -7121,7 +7439,10 @@
     ],
     "en_lemma": "spend",
     "needs_review": true,
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "desperdiçar": {
     "group": "1ª conjugação (-ar)",
@@ -7151,7 +7472,10 @@
     ],
     "en_lemma": "waste",
     "needs_review": true,
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "concordar": {
     "group": "1ª conjugação (-ar)",
@@ -7181,12 +7505,15 @@
     ],
     "en_lemma": "agree",
     "needs_review": true,
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "discordar": {
     "en_lemma": "disagree",
     "infinitive": "discordar",
-    "group": "Standard",
+    "group": "1ª conjugação (-ar)",
     "level": "A1",
     "definition": "Verb form for disagree",
     "tenses": {
@@ -7202,10 +7529,13 @@
     "examples": [
       "Example sentence for discordar."
     ],
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   },
   "vir": {
-    "group": "Irregular",
+    "group": "3ª conjugação (-ir)",
     "level": "A1",
     "definition": "Deslocar-se para o lugar onde está quem fala.",
     "antonyms": [],
@@ -7232,7 +7562,10 @@
     ],
     "en_lemma": "come",
     "needs_review": true,
-    "regularity": "regular"
+    "regularity": "irregular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": true,
+    "group_id": "3"
   },
   "partir": {
     "group": "3ª conjugação (-ir)",
@@ -7262,7 +7595,10 @@
     ],
     "en_lemma": "leave",
     "needs_review": true,
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "3ª conjugação (-ir)",
+    "irregular": false,
+    "group_id": "3"
   },
   "resolver": {
     "group": "2ª conjugação (-er)",
@@ -7292,7 +7628,10 @@
     ],
     "en_lemma": "solve",
     "needs_review": true,
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "2ª conjugação (-er)",
+    "irregular": false,
+    "group_id": "2"
   },
   "ajudar": {
     "group": "1ª conjugação (-ar)",
@@ -7322,6 +7661,9 @@
     ],
     "en_lemma": "help",
     "needs_review": true,
-    "regularity": "regular"
+    "regularity": "regular",
+    "group_label": "1ª conjugação (-ar)",
+    "irregular": false,
+    "group_id": "1"
   }
 }

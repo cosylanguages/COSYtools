@@ -1,6 +1,6 @@
 {
   "говорить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "сказа́ть",
     "level": "A1",
     "definition": "Выражать мысли словами.",
@@ -48,10 +48,14 @@
       ]
     },
     "usage_hint": "+ с + творительный падеж / + дательный падеж",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular"
   },
   "смотреть": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "посмотре́ть",
     "level": "A1",
     "definition": "Направлять взгляд на объект.",
@@ -100,10 +104,35 @@
     },
     "usage_hint": "на + винительный (на кого?) / + винительный (фильм)",
     "grammar_rule": "💡 REMEMBER: Глагол-исключение II спряжения на -еть (смотрю, смотришь, смотрят).",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "смотреть",
+      "members": [
+        {
+          "verb": "смотреть",
+          "prefix": null,
+          "gloss": "Направлять взгляд на объект.",
+          "aspect": "imperfective",
+          "pair": "посмотре́ть",
+          "level": "A1"
+        },
+        {
+          "verb": "посмотреть",
+          "prefix": "по-",
+          "gloss": "Направлять взгляд на объект.",
+          "aspect": "perfective",
+          "pair": "смотреть",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "видеть": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "уви́деть",
     "level": "A1",
     "definition": "Воспринимать органом зрения.",
@@ -152,10 +181,35 @@
     },
     "usage_hint": "+ винительный падеж (кого/что?)",
     "grammar_rule": "💡 REMEMBER: Глагол-исключение II спряжения на -еть (вижу, видишь, видят).",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "видеть",
+      "members": [
+        {
+          "verb": "видеть",
+          "prefix": null,
+          "gloss": "Воспринимать органом зрения.",
+          "aspect": "imperfective",
+          "pair": "уви́деть",
+          "level": "A1"
+        },
+        {
+          "verb": "увидеть",
+          "prefix": "у-",
+          "gloss": "Воспринимать органом зрения.",
+          "aspect": "perfective",
+          "pair": "видеть",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "слышать": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "услы́шать",
     "level": "A1",
     "definition": "Воспринимать органом слуха.",
@@ -203,10 +257,35 @@
       ]
     },
     "usage_hint": "+ винительный падеж (кого/что?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "слышать",
+      "members": [
+        {
+          "verb": "слышать",
+          "prefix": null,
+          "gloss": "Воспринимать органом слуха.",
+          "aspect": "imperfective",
+          "pair": "услы́шать",
+          "level": "A1"
+        },
+        {
+          "verb": "услышать",
+          "prefix": "у-",
+          "gloss": "Воспринимать органом слуха.",
+          "aspect": "perfective",
+          "pair": "слышать",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "любить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "полюби́ть",
     "level": "A1",
     "definition": "Испытывать глубокую привязанность.",
@@ -255,10 +334,35 @@
     },
     "usage_hint": "+ винительный падеж (кого? что?)",
     "grammar_rule": "💡 REMEMBER: Чередование б/бл в 1-м лице ед.ч. (люблю, любишь, любят).",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "любить",
+      "members": [
+        {
+          "verb": "любить",
+          "prefix": null,
+          "gloss": "Испытывать глубокую привязанность.",
+          "aspect": "imperfective",
+          "pair": "полюби́ть",
+          "level": "A1"
+        },
+        {
+          "verb": "полюбить",
+          "prefix": "по-",
+          "gloss": "Испытывать глубокую привязанность.",
+          "aspect": "perfective",
+          "pair": "любить",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "ходить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "пойти́",
     "level": "A1",
     "definition": "Передвигаться пешком.",
@@ -306,10 +410,51 @@
       ]
     },
     "usage_hint": "в/на + винительный (куда?) / по + дательный (где?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "ходить",
+      "members": [
+        {
+          "verb": "ходить",
+          "prefix": null,
+          "gloss": "Передвигаться пешком.",
+          "aspect": "imperfective",
+          "pair": "пойти́",
+          "level": "A1"
+        },
+        {
+          "verb": "выходить",
+          "prefix": "вы-",
+          "gloss": "Идти наружу.",
+          "aspect": "imperfective",
+          "pair": "вы́йти",
+          "level": "A1"
+        },
+        {
+          "verb": "приходить",
+          "prefix": "при-",
+          "gloss": "Прибывать пешком в какое-либо место.",
+          "aspect": "imperfective",
+          "pair": "прийти́",
+          "level": "A1"
+        },
+        {
+          "verb": "уходить",
+          "prefix": "у-",
+          "gloss": "Покидать место, идти прочь.",
+          "aspect": "imperfective",
+          "pair": "уйти́",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "просить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "попроси́ть",
     "level": "A2",
     "definition": "Обращаться с просьбой.",
@@ -357,10 +502,43 @@
       ]
     },
     "usage_hint": "+ винительный (кого?) о + предложный / инфинитив",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "просить",
+      "members": [
+        {
+          "verb": "просить",
+          "prefix": null,
+          "gloss": "Обращаться с просьбой.",
+          "aspect": "imperfective",
+          "pair": "попроси́ть",
+          "level": "A2"
+        },
+        {
+          "verb": "попросить",
+          "prefix": "по-",
+          "gloss": "Обращаться с просьбой.",
+          "aspect": "perfective",
+          "pair": "просить",
+          "level": "A2"
+        },
+        {
+          "verb": "спросить",
+          "prefix": "с-",
+          "gloss": "Обращаться с вопросом.",
+          "aspect": "perfective",
+          "pair": "спрашивать",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "курить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "покури́ть",
     "level": "A2",
     "definition": "Вдыхать дым табака.",
@@ -408,10 +586,35 @@
       ]
     },
     "usage_hint": "+ винительный падеж (что?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "курить",
+      "members": [
+        {
+          "verb": "курить",
+          "prefix": null,
+          "gloss": "Вдыхать дым табака.",
+          "aspect": "imperfective",
+          "pair": "покури́ть",
+          "level": "A2"
+        },
+        {
+          "verb": "покурить",
+          "prefix": "по-",
+          "gloss": "Вдыхать дым табака.",
+          "aspect": "perfective",
+          "pair": "курить",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "спешить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "поспеши́ть",
     "level": "A2",
     "definition": "Стараться сделать быстрее.",
@@ -459,10 +662,35 @@
       ]
     },
     "usage_hint": "в/на + винительный (куда?) / + инфинитив",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "спешить",
+      "members": [
+        {
+          "verb": "спешить",
+          "prefix": null,
+          "gloss": "Стараться сделать быстрее.",
+          "aspect": "imperfective",
+          "pair": "поспеши́ть",
+          "level": "A2"
+        },
+        {
+          "verb": "поспешить",
+          "prefix": "по-",
+          "gloss": "Стараться сделать быстрее.",
+          "aspect": "perfective",
+          "pair": "спешить",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "платить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "заплати́ть",
     "level": "A2",
     "definition": "Отдавать деньги за покупку.",
@@ -510,10 +738,35 @@
       ]
     },
     "usage_hint": "за + винительный (за что?) / + дательный (кому?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "платить",
+      "members": [
+        {
+          "verb": "платить",
+          "prefix": null,
+          "gloss": "Отдавать деньги за покупку.",
+          "aspect": "imperfective",
+          "pair": "заплати́ть",
+          "level": "A2"
+        },
+        {
+          "verb": "заплатить",
+          "prefix": "за-",
+          "gloss": "Отдавать деньги за покупку.",
+          "aspect": "perfective",
+          "pair": "платить",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "кормить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "покорми́ть",
     "level": "A2",
     "definition": "Давать пищу животному или человеку.",
@@ -561,10 +814,35 @@
       ]
     },
     "usage_hint": "+ винительный (кого?) + творительный (чем?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "кормить",
+      "members": [
+        {
+          "verb": "кормить",
+          "prefix": null,
+          "gloss": "Давать пищу животному или человеку.",
+          "aspect": "imperfective",
+          "pair": "покорми́ть",
+          "level": "A2"
+        },
+        {
+          "verb": "покормить",
+          "prefix": "по-",
+          "gloss": "Давать пищу животному или человеку.",
+          "aspect": "perfective",
+          "pair": "кормить",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "учить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "вы́учить",
     "level": "A1",
     "definition": "Передавать или усваивать знания.",
@@ -612,10 +890,43 @@
       ]
     },
     "usage_hint": "+ винительный (что?) / + винительный (кого?) + дательный (чему?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "учить",
+      "members": [
+        {
+          "verb": "учить",
+          "prefix": null,
+          "gloss": "Передавать или усваивать знания.",
+          "aspect": "imperfective",
+          "pair": "вы́учить",
+          "level": "A1"
+        },
+        {
+          "verb": "выучить",
+          "prefix": "вы-",
+          "gloss": "Передавать или усваивать знания.",
+          "aspect": "perfective",
+          "pair": "учить",
+          "level": "A1"
+        },
+        {
+          "verb": "изучить",
+          "prefix": "из-",
+          "gloss": "Осваивать знания.",
+          "aspect": "perfective",
+          "pair": "изучать",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "лечить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "вы́лечить",
     "level": "A2",
     "definition": "Оказывать медицинскую помощь.",
@@ -663,10 +974,35 @@
       ]
     },
     "usage_hint": "+ винительный (кого?) от + родительный (от чего?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "лечить",
+      "members": [
+        {
+          "verb": "лечить",
+          "prefix": null,
+          "gloss": "Оказывать медицинскую помощь.",
+          "aspect": "imperfective",
+          "pair": "вы́лечить",
+          "level": "A2"
+        },
+        {
+          "verb": "вылечить",
+          "prefix": "вы-",
+          "gloss": "Оказывать медицинскую помощь.",
+          "aspect": "perfective",
+          "pair": "лечить",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "звонить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "позвони́ть",
     "level": "A1",
     "definition": "Вызывать по телефону.",
@@ -714,10 +1050,35 @@
       ]
     },
     "usage_hint": "+ дательный падеж (кому?) / в/на (куда?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "звонить",
+      "members": [
+        {
+          "verb": "звонить",
+          "prefix": null,
+          "gloss": "Вызывать по телефону.",
+          "aspect": "imperfective",
+          "pair": "позвони́ть",
+          "level": "A1"
+        },
+        {
+          "verb": "позвонить",
+          "prefix": "по-",
+          "gloss": "Вызывать по телефону.",
+          "aspect": "perfective",
+          "pair": "звонить",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "верить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "пове́рить",
     "level": "A1",
     "definition": "Доверять информации.",
@@ -765,10 +1126,35 @@
       ]
     },
     "usage_hint": "+ в + винительный падеж",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "верить",
+      "members": [
+        {
+          "verb": "верить",
+          "prefix": null,
+          "gloss": "Доверять информации.",
+          "aspect": "imperfective",
+          "pair": "пове́рить",
+          "level": "A1"
+        },
+        {
+          "verb": "поверить",
+          "prefix": "по-",
+          "gloss": "Доверять информации.",
+          "aspect": "perfective",
+          "pair": "верить",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "ненавидеть": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "возненави́деть",
     "level": "A1",
     "definition": "Испытывать вражду.",
@@ -816,10 +1202,35 @@
       ]
     },
     "usage_hint": "+ винительный падеж (кого? что?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "ненавидеть",
+      "members": [
+        {
+          "verb": "ненавидеть",
+          "prefix": null,
+          "gloss": "Испытывать вражду.",
+          "aspect": "imperfective",
+          "pair": "возненави́деть",
+          "level": "A1"
+        },
+        {
+          "verb": "возненавидеть",
+          "prefix": "воз-",
+          "gloss": "Испытывать вражду.",
+          "aspect": "perfective",
+          "pair": "ненавидеть",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "жить": {
-    "group": "II спряжение (НСВ)",
+    "group": "I спряжение",
     "pair": "пожи́ть",
     "level": "A1",
     "definition": "Находиться в живых.",
@@ -867,10 +1278,35 @@
       ]
     },
     "usage_hint": "+ в / на + предложный падеж",
-    "irregular": false
+    "irregular": false,
+    "group_label": "I спряжение",
+    "group_id": "I",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "жить",
+      "members": [
+        {
+          "verb": "жить",
+          "prefix": null,
+          "gloss": "Находиться в живых.",
+          "aspect": "imperfective",
+          "pair": "пожи́ть",
+          "level": "A1"
+        },
+        {
+          "verb": "пожить",
+          "prefix": "по-",
+          "gloss": "Находиться в живых.",
+          "aspect": "perfective",
+          "pair": "жить",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "будить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "разбуди́ть",
     "level": "A1",
     "definition": "Прерывать чей-то сон.",
@@ -918,10 +1354,35 @@
       ]
     },
     "usage_hint": "+ винительный падеж (кого?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "будить",
+      "members": [
+        {
+          "verb": "будить",
+          "prefix": null,
+          "gloss": "Прерывать чей-то сон.",
+          "aspect": "imperfective",
+          "pair": "разбуди́ть",
+          "level": "A1"
+        },
+        {
+          "verb": "разбудить",
+          "prefix": "раз-",
+          "gloss": "Прерывать чей-то сон.",
+          "aspect": "perfective",
+          "pair": "будить",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "выходить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "вы́йти",
     "level": "A1",
     "definition": "Идти наружу.",
@@ -969,10 +1430,52 @@
       ]
     },
     "usage_hint": "из + родительный (откуда?) / в/на + винительный",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "ходить",
+      "members": [
+        {
+          "verb": "ходить",
+          "prefix": null,
+          "gloss": "Передвигаться пешком.",
+          "aspect": "imperfective",
+          "pair": "пойти́",
+          "level": "A1"
+        },
+        {
+          "verb": "выходить",
+          "prefix": "вы-",
+          "gloss": "Идти наружу.",
+          "aspect": "imperfective",
+          "pair": "вы́йти",
+          "level": "A1"
+        },
+        {
+          "verb": "приходить",
+          "prefix": "при-",
+          "gloss": "Прибывать пешком в какое-либо место.",
+          "aspect": "imperfective",
+          "pair": "прийти́",
+          "level": "A1"
+        },
+        {
+          "verb": "уходить",
+          "prefix": "у-",
+          "gloss": "Покидать место, идти прочь.",
+          "aspect": "imperfective",
+          "pair": "уйти́",
+          "level": "A1"
+        }
+      ]
+    },
+    "family_root": "ходить"
   },
   "гладить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "погла́дить",
     "level": "A2",
     "definition": "Делать ровным утюгом.",
@@ -1020,10 +1523,35 @@
       ]
     },
     "usage_hint": "+ винительный падеж (что?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "гладить",
+      "members": [
+        {
+          "verb": "гладить",
+          "prefix": null,
+          "gloss": "Делать ровным утюгом.",
+          "aspect": "imperfective",
+          "pair": "погла́дить",
+          "level": "A2"
+        },
+        {
+          "verb": "погладить",
+          "prefix": "по-",
+          "gloss": "Делать ровным утюгом.",
+          "aspect": "perfective",
+          "pair": "гладить",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "дежурить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "подежу́рить",
     "level": "A2",
     "definition": "Исполнять обязанности по смене.",
@@ -1071,10 +1599,35 @@
       ]
     },
     "usage_hint": "в/на + предложный (где?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "дежурить",
+      "members": [
+        {
+          "verb": "дежурить",
+          "prefix": null,
+          "gloss": "Исполнять обязанности по смене.",
+          "aspect": "imperfective",
+          "pair": "подежу́рить",
+          "level": "A2"
+        },
+        {
+          "verb": "подежурить",
+          "prefix": "по-",
+          "gloss": "Исполнять обязанности по смене.",
+          "aspect": "perfective",
+          "pair": "дежурить",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "знакомить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "познако́мить",
     "level": "A1",
     "definition": "Представлять людей друг другу.",
@@ -1122,11 +1675,36 @@
       ]
     },
     "usage_hint": "+ винительный (кого?) с + творительный (с кем?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "знакомить",
+      "members": [
+        {
+          "verb": "знакомить",
+          "prefix": null,
+          "gloss": "Представлять людей друг другу.",
+          "aspect": "imperfective",
+          "pair": "познако́мить",
+          "level": "A1"
+        },
+        {
+          "verb": "познакомить",
+          "prefix": "по-",
+          "gloss": "Представлять людей друг другу.",
+          "aspect": "perfective",
+          "pair": "знакомить",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "находить": {
-    "group": "2-е спряжение",
-    "aspect": "несовершенный",
+    "group": "II спряжение",
+    "aspect": "НСВ",
     "level": "A1",
     "definition": "Обнаруживать потерянное.",
     "antonyms": [
@@ -1174,11 +1752,14 @@
     },
     "usage_hint": "+ винительный падеж (кого/что?)",
     "irregular": false,
-    "pair": "найти́"
+    "pair": "найти́",
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "regularity": "regular"
   },
   "спать": {
-    "group": "2-е спряжение",
-    "aspect": "несовершенный",
+    "group": "II спряжение",
+    "aspect": "НСВ",
     "level": "A1",
     "definition": "Находиться в сне.",
     "antonyms": [
@@ -1226,11 +1807,35 @@
     },
     "usage_hint": "в/на + предложный (где?) / до + родительный",
     "irregular": false,
-    "pair": "поспа́ть"
+    "pair": "поспа́ть",
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "regularity": "regular",
+    "family": {
+      "root": "спать",
+      "members": [
+        {
+          "verb": "спать",
+          "prefix": null,
+          "gloss": "Находиться в сне.",
+          "aspect": "imperfective",
+          "pair": "поспа́ть",
+          "level": "A1"
+        },
+        {
+          "verb": "поспать",
+          "prefix": "по-",
+          "gloss": "Находиться в сне.",
+          "aspect": "perfective",
+          "pair": "спать",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "стоять": {
-    "group": "2-е спряжение",
-    "aspect": "несовершенный",
+    "group": "II спряжение",
+    "aspect": "НСВ",
     "level": "A1",
     "definition": "Находиться на ногах.",
     "antonyms": [
@@ -1278,11 +1883,35 @@
     },
     "usage_hint": "в/на + предложный падеж (где?)",
     "irregular": false,
-    "pair": "постоя́ть"
+    "pair": "постоя́ть",
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "regularity": "regular",
+    "family": {
+      "root": "стоять",
+      "members": [
+        {
+          "verb": "стоять",
+          "prefix": null,
+          "gloss": "Находиться на ногах.",
+          "aspect": "imperfective",
+          "pair": "постоя́ть",
+          "level": "A1"
+        },
+        {
+          "verb": "постоять",
+          "prefix": "по-",
+          "gloss": "Находиться на ногах.",
+          "aspect": "perfective",
+          "pair": "стоять",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "шуметь": {
-    "group": "2-е спряжение",
-    "aspect": "несовершенный",
+    "group": "II спряжение",
+    "aspect": "НСВ",
     "level": "A2",
     "definition": "Издавать шум.",
     "antonyms": [
@@ -1330,10 +1959,34 @@
     },
     "usage_hint": "в/на + предложный (где?)",
     "irregular": false,
-    "pair": "пошуме́ть"
+    "pair": "пошуме́ть",
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "regularity": "regular",
+    "family": {
+      "root": "шуметь",
+      "members": [
+        {
+          "verb": "шуметь",
+          "prefix": null,
+          "gloss": "Издавать шум.",
+          "aspect": "imperfective",
+          "pair": "пошуме́ть",
+          "level": "A2"
+        },
+        {
+          "verb": "пошуметь",
+          "prefix": "по-",
+          "gloss": "Издавать шум.",
+          "aspect": "perfective",
+          "pair": "шуметь",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "спорить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "поспо́рить",
     "level": "A2",
     "definition": "Высказывать противоположное мнение, возражать.",
@@ -1357,12 +2010,12 @@
         "они спо́рили"
       ],
       "fut": [
-        "буду спорить",
-        "будешь спорить",
-        "будет спорить",
-        "будем спорить",
-        "будете спорить",
-        "будут спорить"
+        "я буду спорить",
+        "ты будешь спорить",
+        "он/она будет спорить",
+        "мы будем спорить",
+        "вы будете спорить",
+        "они будут спорить"
       ],
       "cond": [
         "я бы спо́рил",
@@ -1381,10 +2034,35 @@
         "спо́ривший"
       ]
     },
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "спорить",
+      "members": [
+        {
+          "verb": "спорить",
+          "prefix": null,
+          "gloss": "Высказывать противоположное мнение, возражать.",
+          "aspect": "imperfective",
+          "pair": "поспо́рить",
+          "level": "A2"
+        },
+        {
+          "verb": "поспорить",
+          "prefix": "по-",
+          "gloss": "Высказывать противоположное мнение, возражать.",
+          "aspect": "perfective",
+          "pair": "спорить",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "приходить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "прийти́",
     "level": "A1",
     "definition": "Прибывать пешком в какое-либо место.",
@@ -1432,10 +2110,52 @@
       ]
     },
     "usage_hint": "+ из / с + родительный падеж",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "ходить",
+      "members": [
+        {
+          "verb": "ходить",
+          "prefix": null,
+          "gloss": "Передвигаться пешком.",
+          "aspect": "imperfective",
+          "pair": "пойти́",
+          "level": "A1"
+        },
+        {
+          "verb": "выходить",
+          "prefix": "вы-",
+          "gloss": "Идти наружу.",
+          "aspect": "imperfective",
+          "pair": "вы́йти",
+          "level": "A1"
+        },
+        {
+          "verb": "приходить",
+          "prefix": "при-",
+          "gloss": "Прибывать пешком в какое-либо место.",
+          "aspect": "imperfective",
+          "pair": "прийти́",
+          "level": "A1"
+        },
+        {
+          "verb": "уходить",
+          "prefix": "у-",
+          "gloss": "Покидать место, идти прочь.",
+          "aspect": "imperfective",
+          "pair": "уйти́",
+          "level": "A1"
+        }
+      ]
+    },
+    "family_root": "ходить"
   },
   "ссориться": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "поссориться",
     "level": "B1",
     "definition": "Вступать в состязание или ссору с кем-либо.",
@@ -1483,10 +2203,35 @@
         "ссо́рившийся"
       ]
     },
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "ссориться",
+      "members": [
+        {
+          "verb": "ссориться",
+          "prefix": null,
+          "gloss": "Вступать в состязание или ссору с кем-либо.",
+          "aspect": "imperfective",
+          "pair": "поссориться",
+          "level": "B1"
+        },
+        {
+          "verb": "поссориться",
+          "prefix": "по-",
+          "gloss": "Вступать в состязание или ссору с кем-либо.",
+          "aspect": "perfective",
+          "pair": "ссориться",
+          "level": "B1"
+        }
+      ]
+    }
   },
   "помнить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "вспомнить",
     "level": "A1",
     "definition": "Удерживать в памяти или иметь в воспоминаниях.",
@@ -1534,10 +2279,35 @@
         "по́мнивший"
       ]
     },
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "помнить",
+      "members": [
+        {
+          "verb": "помнить",
+          "prefix": null,
+          "gloss": "Удерживать в памяти или иметь в воспоминаниях.",
+          "aspect": "imperfective",
+          "pair": "вспомнить",
+          "level": "A1"
+        },
+        {
+          "verb": "вспомнить",
+          "prefix": "вс-",
+          "gloss": "Удерживать в памяти или иметь в воспоминаниях.",
+          "aspect": "perfective",
+          "pair": "помнить",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "становиться": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "стать",
     "level": "A1",
     "definition": "Переходить из одного состояния в другое.",
@@ -1583,10 +2353,14 @@
       ]
     },
     "usage_hint": "+ творительный падеж (кем? чем?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular"
   },
   "значить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "означать",
     "level": "A1",
     "definition": "Иметь тот или иной смысл.",
@@ -1632,10 +2406,14 @@
       ]
     },
     "usage_hint": "+ винительный падеж (что?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular"
   },
   "нравиться": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "понравиться",
     "level": "A1",
     "definition": "Быть по вкусу, вызывать симпатию.",
@@ -1681,10 +2459,14 @@
       ]
     },
     "usage_hint": "+ дательный падеж (кому?)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular"
   },
   "учиться": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "научи́ться",
     "level": "A1",
     "definition": "Приобретать знания, навыки.",
@@ -1732,10 +2514,14 @@
       ]
     },
     "usage_hint": "где? (в школе, в университете) / чему? (дательный падеж)",
-    "irregular": false
+    "irregular": false,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular"
   },
   "уходить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "уйти́",
     "level": "A1",
     "definition": "Покидать место, идти прочь.",
@@ -1751,11 +2537,11 @@
       ],
       "fut": [
         "я буду уходи́ть",
-        "ты буду уходи́ть",
-        "он/она буду уходи́ть",
-        "мы буду уходи́ть",
-        "вы буду уходи́ть",
-        "они буду уходи́ть"
+        "ты будешь уходи́ть",
+        "он/она будет уходи́ть",
+        "мы будем уходи́ть",
+        "вы будете уходи́ть",
+        "они будут уходи́ть"
       ],
       "past": [
         "он уходи́л",
@@ -1782,10 +2568,52 @@
     },
     "usage_hint": "уходить из/с + родительный (откуда?) / в/на + винительный (куда?)",
     "irregular": false,
-    "needs_review": true
+    "needs_review": true,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "ходить",
+      "members": [
+        {
+          "verb": "ходить",
+          "prefix": null,
+          "gloss": "Передвигаться пешком.",
+          "aspect": "imperfective",
+          "pair": "пойти́",
+          "level": "A1"
+        },
+        {
+          "verb": "выходить",
+          "prefix": "вы-",
+          "gloss": "Идти наружу.",
+          "aspect": "imperfective",
+          "pair": "вы́йти",
+          "level": "A1"
+        },
+        {
+          "verb": "приходить",
+          "prefix": "при-",
+          "gloss": "Прибывать пешком в какое-либо место.",
+          "aspect": "imperfective",
+          "pair": "прийти́",
+          "level": "A1"
+        },
+        {
+          "verb": "уходить",
+          "prefix": "у-",
+          "gloss": "Покидать место, идти прочь.",
+          "aspect": "imperfective",
+          "pair": "уйти́",
+          "level": "A1"
+        }
+      ]
+    },
+    "family_root": "ходить"
   },
   "тратить": {
-    "group": "II спряжение (НСВ)",
+    "group": "II спряжение",
     "pair": "потра́тить",
     "level": "A2",
     "definition": "Расходовать деньги, время или силы.",
@@ -1801,11 +2629,11 @@
       ],
       "fut": [
         "я буду тра́тить",
-        "ты буду тра́тить",
-        "он/она буду тра́тить",
-        "мы буду тра́тить",
-        "вы буду тра́тить",
-        "они буду тра́тить"
+        "ты будешь тра́тить",
+        "он/она будет тра́тить",
+        "мы будем тра́тить",
+        "вы будете тра́тить",
+        "они будут тра́тить"
       ],
       "past": [
         "он тра́тил",
@@ -1832,6 +2660,203 @@
     },
     "usage_hint": "тратить деньги / время на + винительный (на что?)",
     "irregular": false,
-    "needs_review": true
+    "needs_review": true,
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "НСВ",
+    "regularity": "regular",
+    "family": {
+      "root": "тратить",
+      "members": [
+        {
+          "verb": "тратить",
+          "prefix": null,
+          "gloss": "Расходовать деньги, время или силы.",
+          "aspect": "imperfective",
+          "pair": "потра́тить",
+          "level": "A2"
+        },
+        {
+          "verb": "потратить",
+          "prefix": "по-",
+          "gloss": "Израсходовать деньги, время или ресурсы.",
+          "aspect": "perfective",
+          "pair": "тра́тить",
+          "level": "A2"
+        }
+      ]
+    }
+  },
+  "потратить": {
+    "group": "II спряжение",
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "СВ",
+    "pair": "тра́тить",
+    "level": "A2",
+    "definition": "Израсходовать деньги, время или ресурсы.",
+    "antonyms": [],
+    "tenses": {
+      "pres": [],
+      "past": [
+        "он потра́тил",
+        "она́ потра́тила",
+        "оно́ потра́тило",
+        "они́ потра́тили"
+      ],
+      "fut": [
+        "я потра́чу",
+        "ты потра́тишь",
+        "он/она́ потра́тит",
+        "мы потра́тим",
+        "вы потра́тите",
+        "они́ потра́тят"
+      ],
+      "cond": [
+        "я бы потра́тил",
+        "ты бы потра́тил",
+        "он бы потра́тил / она бы потра́тила",
+        "мы бы потра́тили",
+        "вы бы потра́тили",
+        "они бы потра́тили"
+      ],
+      "impv": [
+        "потра́ть!",
+        "потра́тьте!"
+      ],
+      "part": [
+        "—",
+        "потра́тивший"
+      ]
+    },
+    "usage_hint": "потратить + винительный (что?) на + винительный (на что?)",
+    "examples": [
+      "Я потратил все деньги на книги."
+    ],
+    "en_lemma": "to spend",
+    "irregular": false,
+    "regularity": "regular",
+    "family": {
+      "root": "тратить",
+      "members": [
+        {
+          "verb": "тратить",
+          "prefix": null,
+          "gloss": "Расходовать деньги, время или силы.",
+          "aspect": "imperfective",
+          "pair": "потра́тить",
+          "level": "A2"
+        },
+        {
+          "verb": "потратить",
+          "prefix": "по-",
+          "gloss": "Израсходовать деньги, время или ресурсы.",
+          "aspect": "perfective",
+          "pair": "тра́тить",
+          "level": "A2"
+        }
+      ]
+    },
+    "family_root": "тратить"
+  },
+  "встретиться": {
+    "group": "II спряжение",
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "СВ",
+    "pair": "встреча́ться",
+    "level": "A2",
+    "definition": "Сойтись с кем-либо, увидеться.",
+    "antonyms": [],
+    "tenses": {
+      "pres": [],
+      "past": [
+        "он встре́тился",
+        "она́ встре́тилась",
+        "оно́ встре́тилось",
+        "они́ встре́тились"
+      ],
+      "fut": [
+        "я встре́чусь",
+        "ты встре́тишься",
+        "он/она́ встре́тится",
+        "мы встре́тимся",
+        "вы встре́титесь",
+        "они́ встре́тятся"
+      ],
+      "cond": [
+        "я бы встре́тился",
+        "ты бы встре́тился",
+        "он бы встре́тился / она бы встре́тилась",
+        "мы бы встре́тились",
+        "вы бы встре́тились",
+        "они бы встре́тились"
+      ],
+      "impv": [
+        "встре́ться!",
+        "встре́тьтесь!"
+      ],
+      "part": [
+        "—",
+        "встре́тившийся"
+      ]
+    },
+    "usage_hint": "встретиться с + творительный (с кем?)",
+    "examples": [
+      "Мы встретились в парке."
+    ],
+    "en_lemma": "to meet",
+    "irregular": false,
+    "regularity": "regular"
+  },
+  "отправить": {
+    "group": "II спряжение",
+    "group_label": "II спряжение",
+    "group_id": "II",
+    "aspect": "СВ",
+    "pair": "отправля́ть",
+    "level": "A2",
+    "definition": "Послать кого-либо или что-либо куда-либо.",
+    "antonyms": [],
+    "tenses": {
+      "pres": [],
+      "past": [
+        "он отпра́вил",
+        "она́ отпра́вила",
+        "оно́ отпра́вило",
+        "они́ отпра́вили"
+      ],
+      "fut": [
+        "я отпра́влю",
+        "ты отпра́вишь",
+        "он/она́ отпра́вит",
+        "мы отпра́вим",
+        "вы отпра́вите",
+        "они́ отпра́вят"
+      ],
+      "cond": [
+        "я бы отпра́вил",
+        "ты бы отпра́вил",
+        "он бы отпра́вил / она бы отпра́вила",
+        "мы бы отпра́вили",
+        "вы бы отпра́вили",
+        "они бы отпра́вили"
+      ],
+      "impv": [
+        "отпра́вь!",
+        "отпра́вьте!"
+      ],
+      "part": [
+        "—",
+        "отпра́вивший"
+      ]
+    },
+    "usage_hint": "отправить + винительный (кого/что?) в/на + винительный (куда?)",
+    "examples": [
+      "Я отправил письмо другу."
+    ],
+    "en_lemma": "to send",
+    "irregular": false,
+    "regularity": "regular"
   }
 }

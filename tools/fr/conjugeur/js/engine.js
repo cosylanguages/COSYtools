@@ -9,6 +9,7 @@ class ConjugationEngine {
         this.formToInfinitiveMap = {};
         this.isGameActive = false;
         this.groupFilter = 'all';
+        this.regularityFilter = 'all';
         this.srsStore = typeof SpacedRepetitionStore !== 'undefined' ? new SpacedRepetitionStore('cosy-fr-conjugeur') : null;
         this.practice = typeof PracticeEngine !== 'undefined' ? new PracticeEngine({
             engine: this,
@@ -226,42 +227,6 @@ class ConjugationEngine {
         return words.join(' ');
     }
 
-    renderVerbFamily(infinitive, data) {
-        const existing = document.getElementById('verb-family-container');
-        const familyData = (data && data.family) || (data && data.family_root && this.verbDb[data.family_root] && this.verbDb[data.family_root].family);
-        if (!familyData || !Array.isArray(familyData.members) || !familyData.members.length) {
-            if (existing) existing.remove();
-            return;
-        }
-        const esc = COSYEscape.escapeHtml;
-        const rootKey = familyData.root || data.family_root || infinitive;
-        let box = existing;
-        if (!box) {
-            box = document.createElement('div');
-            box.id = 'verb-family-container';
-            box.className = 'verb-family-card';
-            const anchor = document.querySelector('.lexical-box') || document.getElementById('verb-infinitive');
-            if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling);
-            else if (anchor) anchor.appendChild(box);
-            box.addEventListener('click', (event) => {
-                const target = event.target.closest('[data-family-verb]');
-                if (target && target.dataset.familyVerb) this.searchVerb(target.dataset.familyVerb);
-            });
-        }
-        const list = familyData.members.filter((m) => m && (typeof m === 'string' ? m : m.verb));
-        const members = [{ verb: rootKey }].concat(list.filter((m) => (typeof m === 'string' ? m : m.verb) !== rootKey));
-        box.innerHTML = `<div class="verb-family-heading"><span class="lexical-label">${esc(familyData.label || '🌱 Verb family / derivatives:')}</span> <strong>${esc(rootKey)}</strong></div>` +
-            (familyData.note ? `<p class="verb-family-note">${esc(familyData.note)}</p>` : '') +
-            `<div class="verb-family-pills">${members.map((m) => {
-                const key = typeof m === 'string' ? m : m.verb;
-                const entry = this.verbDb[key];
-                const prefix = typeof m === 'object' && m.prefix ? m.prefix : (entry && entry.family_prefix || '');
-                const meaning = typeof m === 'object' && m.meaning ? m.meaning : (entry && entry.family_meaning || '');
-                return `<button type="button" class="verb-family-pill${key === infinitive ? ' is-current' : ''}" data-family-verb="${esc(key)}"${key === infinitive ? ' aria-current="true"' : ''}><strong>${esc(key)}</strong>${prefix ? `<small>${esc(prefix)}</small>` : ''}${meaning ? `<span>${esc(meaning)}</span>` : ''}</button>`;
-            }).join('')}</div>`;
-        box.style.display = 'block';
-    }
-
     renderVerbResult(infinitive, data) {
         for (const id of ['pres', 'imp', 'ps', 'pc', 'pqp', 'fut', 'fut_ant', 'subj', 'subj_pass', 'cond', 'cond_pass', 'impv', 'part', 'ger']) {
             const list = document.getElementById(`tense-${id}`);
@@ -314,7 +279,6 @@ class ConjugationEngine {
         } else {
             document.getElementById('antonyms-container').style.display = 'none';
         }
-        this.renderVerbFamily(infinitive, data);
 
         const pronounsMap = {
             indicatif_present: ["je", "tu", "il/elle", "nous", "vous", "ils/elles"],
@@ -394,6 +358,28 @@ class ConjugationEngine {
         this.currentPracticeVerb = verb;
         if (!this.isGameActive) {
             this.toggleGameMode();
+        }
+    }
+
+    matchesPracticeFilter(entry) {
+        if (!entry) return false;
+        if (this.groupFilter !== 'all' && String(entry.group_id) !== String(this.groupFilter)) return false;
+        if (this.regularityFilter !== 'all') {
+            const irregular = entry.regularity ? entry.regularity === 'irregular' : entry.irregular === true;
+            if ((this.regularityFilter === 'irregular') !== irregular) return false;
+        }
+        return true;
+    }
+
+    setRegularityFilter(value) {
+        this.regularityFilter = value;
+        const ids = { all: 'practice-regularity-all', regular: 'practice-regularity-regular', irregular: 'practice-regularity-irregular' };
+        for (const [filter, id] of Object.entries(ids)) {
+            const btn = document.getElementById(id);
+            if (btn) btn.className = filter === value ? 'badge active-mode' : 'badge';
+        }
+        if (this.isGameActive && this.practice) {
+            this.practice.startSession('all', 'all', false, { group: this.groupFilter });
         }
     }
 

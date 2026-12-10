@@ -6,6 +6,7 @@ class RussianGenderCasesEngine {
         this.gameStreak = 0;
         this.currentQuestion = null;
         this.gamePracticeMode = 'gender';
+        this.regularityFilter = 'all';
         this.srsStore = typeof SpacedRepetitionStore !== 'undefined' ? new SpacedRepetitionStore('cosy-ru-rod-padezhi') : null;
         this.init();
     }
@@ -170,6 +171,26 @@ class RussianGenderCasesEngine {
         if (this.isGameActive) this.nextGameQuestion();
     }
 
+    regularityOf(data) {
+        return data.regularity || (data.irregular ? 'irregular' : 'regular');
+    }
+
+    filteredNouns() {
+        const all = Object.keys(this.nounDb);
+        if (this.regularityFilter === 'all') return all;
+        return all.filter((n) => this.regularityOf(this.nounDb[n]) === this.regularityFilter);
+    }
+
+    setRegularityFilter(value) {
+        this.regularityFilter = value;
+        const ids = { all: 'regularity-all-btn', regular: 'regularity-regular-btn', irregular: 'regularity-irregular-btn' };
+        for (const [filter, id] of Object.entries(ids)) {
+            const btn = document.getElementById(id);
+            if (btn) btn.className = filter === value ? 'badge active-mode' : 'badge';
+        }
+        if (this.isGameActive) this.nextGameQuestion();
+    }
+
     nextGameQuestion() {
         if (this.gamePracticeMode === 'ending') {
             this.nextEndingQuestion();
@@ -183,7 +204,8 @@ class RussianGenderCasesEngine {
         const mcGroup = document.getElementById('game-mc-options');
         if (choiceGroup) choiceGroup.style.display = 'flex';
         if (mcGroup) mcGroup.style.display = 'none';
-        const nouns = Object.keys(this.nounDb);
+        const nouns = this.filteredNouns();
+        if (nouns.length === 0) { document.getElementById('game-noun-prompt').textContent = 'Нет слов для выбранного фильтра.'; return; }
         const randomNoun = nouns[Math.floor(Math.random() * nouns.length)];
         this.currentQuestion = { noun: randomNoun, expectedGender: this.nounDb[randomNoun].gender };
         document.getElementById('game-noun-prompt').textContent = randomNoun;
@@ -212,7 +234,8 @@ class RussianGenderCasesEngine {
             document.querySelector('.game-prompt-box').insertAdjacentElement('afterend', mcGroup);
         }
         mcGroup.style.display = 'grid';
-        const nouns = Object.keys(this.nounDb);
+        const nouns = this.filteredNouns();
+        if (nouns.length === 0) { document.getElementById('game-noun-prompt').textContent = 'Нет слов для выбранного фильтра.'; return; }
         const noun = nouns[Math.floor(Math.random() * nouns.length)];
         const pattern = this.getEndingClass(noun, this.nounDb[noun]);
         const keys = ['masculine', 'feminine', 'neuter', 'ambiguous', 'exception'];
@@ -259,8 +282,8 @@ class RussianGenderCasesEngine {
         }
         mcGroup.style.display = 'grid';
 
-        const nouns = Object.keys(this.nounDb);
-        if (nouns.length === 0) return;
+        const nouns = this.filteredNouns();
+        if (nouns.length === 0) { document.getElementById('game-noun-prompt').textContent = 'Нет слов для выбранного фильтра.'; return; }
 
         const targetNoun = nouns[Math.floor(Math.random() * nouns.length)];
         const data = this.nounDb[targetNoun];

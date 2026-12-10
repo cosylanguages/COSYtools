@@ -57,9 +57,23 @@
             <div class="practice-heading">
                 <div>
                     <span class="practice-kicker">Práctica</span>
-                    <h2 id="practice-title">Formas irregulares</h2>
+                    <h2 id="practice-title">Formas verbales</h2>
                 </div>
                 <span id="practice-family" class="practice-family"></span>
+            </div>
+                        <div class="practice-filters" style="display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; margin:.5rem 0;">
+                <label for="practice-group-filter" style="font-weight:700; font-size:.9rem;">Grupo:
+                    <select id="practice-group-filter" style="margin-left:.35rem; padding:.35rem .5rem; border-radius:.5rem; border:1px solid var(--cosy-line, #d8d1c5); background:var(--cosy-color-surface, #fff); color:inherit;">
+                        <option value="all">Todos</option>
+                    </select>
+                </label>
+                <label for="practice-regularity-filter" style="font-weight:700; font-size:.9rem;">Tipo:
+                    <select id="practice-regularity-filter" style="margin-left:.35rem; padding:.35rem .5rem; border-radius:.5rem; border:1px solid var(--cosy-line, #d8d1c5); background:var(--cosy-color-surface, #fff); color:inherit;">
+                        <option value="all">Todos</option>
+                        <option value="regular">Regulares</option>
+                        <option value="irregular">Irregulares</option>
+                    </select>
+                </label>
             </div>
             <p id="practice-prompt" class="practice-prompt"></p>
             <div class="practice-controls">
@@ -103,6 +117,8 @@
                 if (item) {
                     let html = `<h2 style="margin-top:0;">${dbKey} <span class="tag">${item.level || 'A1'}</span></h2>`;
                     if (item.definition) html += `<p><strong>Definición:</strong> ${item.definition}</p>`;
+                    if (item.group) html += `<p><strong>Grupo:</strong> ${item.group}</p>`;
+                    if (item.regularity || item.irregular) html += `<p><strong>Tipo:</strong> ${(item.regularity === 'irregular' || item.irregular) ? 'Irregular' : 'Regular'}</p>`;
                     if (item.examples && item.examples.length > 0) html += `<p><strong>Ejemplo:</strong> ${item.examples[0]}</p>`;
 
                     if (tableHtml) {
@@ -132,7 +148,25 @@
                 display.innerHTML = `<p class="table-unavailable" style="color: var(--ink-soft, #666); font-style: italic;">Full conjugation table not available for this verb yet.</p>`;
             }
 
-            const irregular = Object.entries(db).filter(([verb, item]) => item.group === 'Irregular' || verb === 'leer');
+            const practiceGroup = document.getElementById('practice-group-filter');
+            const practiceRegularity = document.getElementById('practice-regularity-filter');
+            [...new Set(Object.values(db).map(item => item.group).filter(Boolean))].sort().forEach(group => {
+                const option = document.createElement('option');
+                option.value = group;
+                option.textContent = group;
+                practiceGroup.appendChild(option);
+            });
+            function practicePool() {
+                return Object.entries(db).filter(([verb, item]) => {
+                    if (!item.tenses || !item.tenses.presente || !item.tenses.pasado) return false;
+                    if (practiceGroup.value !== 'all' && item.group !== practiceGroup.value) return false;
+                    if (practiceRegularity.value !== 'all') {
+                        const irregular = item.regularity === 'irregular' || item.irregular === true;
+                        if ((practiceRegularity.value === 'irregular') !== irregular) return false;
+                    }
+                    return true;
+                });
+            }
             const prompt = document.getElementById('practice-prompt');
             const answer = document.getElementById('practice-answer');
             const feedback = document.getElementById('practice-feedback');
@@ -153,14 +187,15 @@
             };
 
             function newQuestion() {
-                if (!irregular.length) return;
-                const [verb, item] = irregular[Math.floor(Math.random() * irregular.length)];
+                const pool = practicePool();
+                if (!pool.length) { prompt.textContent = 'No hay verbos para este filtro.'; family.textContent = ''; currentQuestion = null; return; }
+                const [verb, item] = pool[Math.floor(Math.random() * pool.length)];
                 const tense = Math.random() < 0.5 ? 'presente' : 'pasado';
                 const personIndex = Math.floor(Math.random() * item.tenses[tense].length);
                 const labels = ['yo', 'tú', 'él/ella', 'nosotros', 'vosotros', 'ellos'];
                 currentQuestion = { verb, item, tense, person: labels[personIndex], expected: item.tenses[tense][personIndex] };
                 prompt.textContent = `${verb} · ${tense} · ${currentQuestion.person}`;
-                family.textContent = families[verb] || 'Forma irregular';
+                family.textContent = families[verb] || ((item.regularity === 'irregular' || item.irregular) ? 'Forma irregular' : 'Forma regular');
                 answer.value = '';
                 feedback.textContent = '';
                 answer.focus();
@@ -177,6 +212,8 @@
 
             document.getElementById('practice-check').addEventListener('click', checkAnswer);
             document.getElementById('practice-next').addEventListener('click', newQuestion);
+            practiceGroup.addEventListener('change', newQuestion);
+            practiceRegularity.addEventListener('change', newQuestion);
             answer.addEventListener('keydown', event => {
                 if (event.key === 'Enter') checkAnswer();
             });

@@ -98,6 +98,8 @@
                     const headingText = item.infinitive ? `${dbKey} (${item.infinitive})` : dbKey;
                     let html = `<h2 style="margin-top:0;">${headingText} <span class="tag">${item.level || 'A1'}</span></h2>`;
                     if (item.definition) html += `<p><strong>Definition:</strong> ${item.definition}</p>`;
+                    if (item.group) html += `<p><strong>Group:</strong> ${item.group}</p>`;
+                    if (item.regularity || item.irregular) html += `<p><strong>Type:</strong> ${(item.regularity === 'irregular' || item.irregular) ? 'Irregular' : 'Regular'}</p>`;
                     if (item.examples && item.examples.length > 0) html += `<p><strong>Example:</strong> ${item.examples[0]}</p>`;
 
                     if (item.tenses && item.tenses.present && item.tenses.present.length > 0) {

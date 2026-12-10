@@ -1,7 +1,7 @@
 {
   "есть": {
-    "group": "разносклоняемое",
-    "aspect": "несовершенный",
+    "group": "Разносклоняемое",
+    "aspect": "НСВ",
     "level": "A1",
     "definition": "Принимать пищу.",
     "antonyms": [
@@ -50,11 +50,14 @@
     "usage_hint": "+ винительный падеж (что?)",
     "grammar_rule": "💡 REMEMBER: Особое архаичное спряжение: ем, ешь, ест, едим, едите, едят.",
     "irregular": true,
-    "pair": "съе́сть"
+    "pair": "съе́сть",
+    "group_label": "Разносклоняемое",
+    "group_id": "heteroclitic",
+    "regularity": "irregular"
   },
   "хотеть": {
-    "group": "разносклоняемое",
-    "aspect": "несовершенный",
+    "group": "Разносклоняемое",
+    "aspect": "НСВ",
     "level": "A1",
     "definition": "Иметь желание.",
     "antonyms": [
@@ -103,11 +106,35 @@
     "usage_hint": "+ винительный падеж (что?)",
     "grammar_rule": "💡 REMEMBER: Разноспрягаемый глагол! В единственном числе спрягается по I спряжению (хочу, хочешь, хочет), во множественном — по II спряжению (хотим, хотите, хотят).",
     "irregular": true,
-    "pair": "захоте́ть"
+    "pair": "захоте́ть",
+    "group_label": "Разносклоняемое",
+    "group_id": "heteroclitic",
+    "regularity": "irregular",
+    "family": {
+      "root": "хотеть",
+      "members": [
+        {
+          "verb": "хотеть",
+          "prefix": null,
+          "gloss": "Иметь желание.",
+          "aspect": "imperfective",
+          "pair": "захоте́ть",
+          "level": "A1"
+        },
+        {
+          "verb": "захотеть",
+          "prefix": "за-",
+          "gloss": "Иметь желание.",
+          "aspect": "perfective",
+          "pair": "хотеть",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "дышать": {
-    "group": "2-е спряжение (искл.)",
-    "aspect": "несовершенный",
+    "group": "II спряжение (искл.)",
+    "aspect": "НСВ",
     "level": "A1",
     "definition": "Вдыхать воздух.",
     "antonyms": [
@@ -155,11 +182,35 @@
     },
     "usage_hint": "+ творительный падеж (чем: воздухом)",
     "irregular": true,
-    "pair": "подыша́ть"
+    "pair": "подыша́ть",
+    "group_label": "II спряжение (искл.)",
+    "group_id": "II-exception",
+    "regularity": "irregular",
+    "family": {
+      "root": "дышать",
+      "members": [
+        {
+          "verb": "дышать",
+          "prefix": null,
+          "gloss": "Вдыхать воздух.",
+          "aspect": "imperfective",
+          "pair": "подыша́ть",
+          "level": "A1"
+        },
+        {
+          "verb": "подышать",
+          "prefix": "по-",
+          "gloss": "Вдыхать воздух.",
+          "aspect": "perfective",
+          "pair": "дышать",
+          "level": "A1"
+        }
+      ]
+    }
   },
   "гнать": {
-    "group": "2-е спряжение (искл.)",
-    "aspect": "несовершенный",
+    "group": "II спряжение (искл.)",
+    "aspect": "НСВ",
     "level": "A2",
     "definition": "Заставлять бежать.",
     "antonyms": [
@@ -207,11 +258,43 @@
     },
     "usage_hint": "+ винительный падеж (кого/что?)",
     "irregular": true,
-    "pair": "погна́ть"
+    "pair": "погна́ть",
+    "group_label": "II спряжение (искл.)",
+    "group_id": "II-exception",
+    "regularity": "irregular",
+    "family": {
+      "root": "гнать",
+      "members": [
+        {
+          "verb": "гнать",
+          "prefix": null,
+          "gloss": "Заставлять бежать.",
+          "aspect": "imperfective",
+          "pair": "погна́ть",
+          "level": "A2"
+        },
+        {
+          "verb": "догнать",
+          "prefix": "до-",
+          "gloss": "Настигать бегущего.",
+          "aspect": "perfective",
+          "pair": "догонять",
+          "level": "A2"
+        },
+        {
+          "verb": "погнать",
+          "prefix": "по-",
+          "gloss": "Заставлять бежать.",
+          "aspect": "perfective",
+          "pair": "гнать",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "стелить": {
-    "group": "1-е спряжение (искл.)",
-    "aspect": "несовершенный",
+    "group": "I спряжение (искл.)",
+    "aspect": "НСВ",
     "level": "A2",
     "definition": "Раскладывать ткань.",
     "antonyms": [
@@ -259,11 +342,35 @@
     },
     "usage_hint": "+ винительный падеж (что?) на + винительный",
     "irregular": true,
-    "pair": "постели́ть"
+    "pair": "постели́ть",
+    "group_label": "I спряжение (искл.)",
+    "group_id": "I-exception",
+    "regularity": "irregular",
+    "family": {
+      "root": "стелить",
+      "members": [
+        {
+          "verb": "стелить",
+          "prefix": null,
+          "gloss": "Раскладывать ткань.",
+          "aspect": "imperfective",
+          "pair": "постели́ть",
+          "level": "A2"
+        },
+        {
+          "verb": "постелить",
+          "prefix": "по-",
+          "gloss": "Раскладывать ткань.",
+          "aspect": "perfective",
+          "pair": "стелить",
+          "level": "A2"
+        }
+      ]
+    }
   },
   "брить": {
-    "group": "1-е спряжение (искл.)",
-    "aspect": "несовершенный",
+    "group": "I спряжение (искл.)",
+    "aspect": "НСВ",
     "level": "A2",
     "definition": "Срезать волосы.",
     "antonyms": [
@@ -311,6 +418,80 @@
     },
     "usage_hint": "+ винительный падеж (кого/что?)",
     "irregular": true,
-    "pair": "побри́ть"
+    "pair": "побри́ть",
+    "group_label": "I спряжение (искл.)",
+    "group_id": "I-exception",
+    "regularity": "irregular",
+    "family": {
+      "root": "брить",
+      "members": [
+        {
+          "verb": "брить",
+          "prefix": null,
+          "gloss": "Срезать волосы.",
+          "aspect": "imperfective",
+          "pair": "побри́ть",
+          "level": "A2"
+        },
+        {
+          "verb": "побрить",
+          "prefix": "по-",
+          "gloss": "Срезать волосы.",
+          "aspect": "perfective",
+          "pair": "брить",
+          "level": "A2"
+        }
+      ]
+    }
+  },
+  "уйти": {
+    "group": "I спряжение",
+    "group_label": "I спряжение",
+    "group_id": "I",
+    "aspect": "СВ",
+    "pair": "уходи́ть",
+    "level": "A1",
+    "definition": "Покинуть место, уехать или удалиться.",
+    "antonyms": [],
+    "tenses": {
+      "pres": [],
+      "past": [
+        "он ушёл",
+        "она́ ушла́",
+        "оно́ ушло́",
+        "они́ ушли́"
+      ],
+      "fut": [
+        "я уйду́",
+        "ты уйдёшь",
+        "он/она́ уйдёт",
+        "мы уйдём",
+        "вы уйдёте",
+        "они́ уйду́т"
+      ],
+      "cond": [
+        "я бы ушёл",
+        "ты бы ушёл",
+        "он бы ушёл / она бы ушла́",
+        "мы бы ушли́",
+        "вы бы ушли́",
+        "они бы ушли́"
+      ],
+      "impv": [
+        "уйди́!",
+        "уйди́те!"
+      ],
+      "part": [
+        "—",
+        "уше́дший"
+      ]
+    },
+    "usage_hint": "уйти из/с + родительный (откуда?) / в/на + винительный (куда?)",
+    "examples": [
+      "Он ушёл домой."
+    ],
+    "en_lemma": "to leave",
+    "irregular": true,
+    "regularity": "irregular"
   }
 }

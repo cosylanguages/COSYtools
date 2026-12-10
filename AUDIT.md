@@ -84,11 +84,13 @@ Below is the folder structure up to depth 3, along with file counts and a primar
       - `tools/el/particles/`: 4 files (4 direct). Greek spatial, temporal, directional preposition datasets.
       - `tools/el/syntaxi/`: 7 files (3 direct). Greek preposition syntax governance engine (`Σύνταξη`).
       - `tools/el/verb-patterns/`: 0 files (0 direct). Placeholder directory for Greek verb patterns.
-    - `tools/en/`: 74 files total (English language reference engines and datasets).
-      - `tools/en/data/`: 32 files (2 direct). English lexicon, morphology, and alphabetical shards.
-      - `tools/en/irregular-verbs/`: 9 files (4 direct). English irregular verb conjugator and pattern tool.
-      - `tools/en/particles/`: 4 files (4 direct). English preposition datasets.
+    - `tools/en/`: 92 files total (English language reference engines and datasets).
+      - `tools/en/data/`: 31 files (1 direct). English lexicon and alphabetical shards.
+      - `tools/en/irregular-verbs/`: 14 files (4 direct). English irregular verb conjugator and pattern tool.
+      - `tools/en/nouns/`: 5 files (3 direct). English noun plurals, articles and countability tool.
+      - `tools/en/particles/`: 8 files (7 direct). English preposition datasets and quick-check page.
       - `tools/en/speaking-bot/`: 5 files (3 direct). Interactive speaking bot drill engine.
+      - `tools/en/syntax/`: 5 files (3 direct). English question, negation and word-order patterns.
       - `tools/en/verb-patterns/`: 15 files (15 direct). English verb pattern classification datasets.
       - `tools/en/verb-prep/`: 9 files (3 direct). English verb + preposition dependency engine.
     - `tools/es/`: 31 files total (Spanish language reference engines and datasets).

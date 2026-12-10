@@ -58,7 +58,7 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
         document.getElementById('empty-state').style.display = 'none';
         document.getElementById('verb-result-container').style.display = 'block';
         document.getElementById('verb-infinitive').textContent = verb;
-        document.getElementById('verb-group-badge').textContent = data.group;
+        document.getElementById('verb-group-badge').textContent = data.aspect ? `${data.group} · ${data.aspect}` : data.group;
         document.getElementById('verb-aspect-badge').textContent = `Пара: ${data.pair || '—'}`;
 
         let levelBadge = document.getElementById('verb-cefr-badge');
@@ -95,7 +95,6 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
             document.getElementById('antonyms-container').style.display = 'flex';
             antonymsBox.innerHTML = data.antonyms.map(a => `<button class="antonym-pill" onclick="appEngine.searchVerb('${a}')">↔ ${a}</button>`).join('');
         } else document.getElementById('antonyms-container').style.display = 'none';
-        this.renderVerbFamily(verb, data);
 
         const pronounsPres = ['я', 'ты', 'он/она́', 'мы', 'вы', 'они́'];
         const listPres = document.getElementById('tense-pres');
@@ -230,8 +229,8 @@ class RussianConjugationEngine extends ConjugatorEngineBase {
     }
 
     irregularFamily(data) {
-        if (data.group === 'разносклоняемое') return `Разносклоняемый · вид: ${data.pair || '—'}`;
-        if (data.group && data.group.includes('искл.')) return `Исключение спряжения · вид: ${data.pair || '—'}`;
+        if (data.group_id === 'heteroclitic' || data.group === 'Разносклоняемое') return `Разносклоняемый · вид: ${data.pair || '—'}`;
+        if (data.group_id === 'I-exception' || data.group_id === 'II-exception' || (data.group && data.group.includes('искл.'))) return `Исключение спряжения · вид: ${data.pair || '—'}`;
         return `Иррегулярный глагол · вид: ${data.pair || '—'}`;
     }
 

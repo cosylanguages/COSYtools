@@ -49,8 +49,9 @@
     </header>
 
     <div class="ref-hero" style="padding-bottom:1rem;">
-        <h1>Verb Conjugation Reference Engine</h1>
-        <p>Type any verb, select a target language, and view complete conjugation tables across all moods and tenses.</p>
+        <h1>Verb Conjugation Quick Reference</h1>
+        <p>One sample verb per language. For full conjugation of any verb, open the dedicated engine.</p>
+        <p id="sample-note" style="font-size:0.95rem; color:var(--ref-text-muted);">This page is a sample, not a live search. <a id="full-conjugation-link" href="../tools/en/irregular-verbs/">Open the full English conjugator →</a></p>
 
         <!-- Controls Bar -->
         <div style="display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; max-width:700px; margin: 0 auto 1.5rem auto;">
@@ -66,14 +67,6 @@
             </select>
         </div>
 
-        <!-- Tense Filters -->
-        <div id="tense-filter-row" style="display:flex; flex-wrap:wrap; gap:0.5rem; justify-content:center; margin-bottom:1.5rem;">
-            <button class="vbtn active" onclick="filterTense('all', this)">All Tenses</button>
-            <button class="vbtn" onclick="filterTense('present', this)">Present</button>
-            <button class="vbtn" onclick="filterTense('past', this)">Past / Preterite</button>
-            <button class="vbtn" onclick="filterTense('future', this)">Future</button>
-            <button class="vbtn" onclick="filterTense('subjunctive', this)">Subjunctive / Conditional</button>
-        </div>
     </div>
 
     <main style="max-width:900px; margin:0 auto; padding:0 1.5rem 3rem 1.5rem;">
@@ -138,7 +131,14 @@
 
     <script>
         let currentLang = 'en';
-        let currentTenseFilter = 'all';
+
+        const canonicalTools = {
+            en: '../tools/en/irregular-verbs/',
+            fr: '../tools/fr/conjugeur/',
+            it: '../tools/it/coniugatore/',
+            ru: '../tools/ru/spryazhenie/',
+            el: '../tools/el/klisi-rimaton/'
+        };
 
         const sampleVerbs = {
             en: {
@@ -264,8 +264,16 @@
 
             let data = sampleVerbs[currentLang] || sampleVerbs.en;
 
-            document.getElementById('verb-title').innerText = verbInput || data.title;
-            document.getElementById('verb-subtitle').innerText = `Meaning: ${data.meaning} | CEFR Level: ${data.level}`;
+            document.getElementById('verb-title').innerText = data.title;
+            document.getElementById('verb-subtitle').innerText = `Sample: ${data.meaning} | CEFR Level: ${data.level}`;
+
+            const fullLink = document.getElementById('full-conjugation-link');
+            if (fullLink) {
+                const target = new URL(canonicalTools[currentLang] || canonicalTools.en, window.location.href);
+                if (verbInput && verbInput !== data.title) target.searchParams.set('verb', verbInput);
+                fullLink.href = target.toString();
+                fullLink.textContent = `Open the full ${currentLang.toUpperCase()} conjugator →`;
+            }
 
             const practiceBtn = document.getElementById('practice-verb-btn');
             practiceBtn.href = COSYReferenceUtils.getEcosystemLink('games', { verb: verbInput || data.title, lang: currentLang });
@@ -296,13 +304,6 @@
         }
 
         function onLangChange() {
-            renderVerbData();
-        }
-
-        function filterTense(tense, btn) {
-            currentTenseFilter = tense;
-            document.querySelectorAll('#tense-filter-row .vbtn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
             renderVerbData();
         }
 

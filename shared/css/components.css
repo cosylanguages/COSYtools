@@ -2876,6 +2876,15 @@ button:active, .btn-primary:active, .btn-secondary:active, .ref-btn:active {
     background: var(--accent-soft, #eff6ff);
     cursor: default;
 }
+.verb-family-pill.is-static {
+    cursor: default;
+    border-style: dashed;
+}
+.verb-family-pill.is-static:hover {
+    border-color: var(--border-color, #e2e8f0);
+    background: var(--bg-soft, #f8fafc);
+    transform: none;
+}
 .verb-family-pill-verb {
     font-weight: 700;
 }
