@@ -127,7 +127,8 @@
                 </div>
                 <div class="la-practice-actions">
                     <a class="la-btn la-btn-primary" href="{{PRACTICE_TOOL_HREF}}">{{UI_PRACTICE_CTA}}</a>
-                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">{{UI_PRACTICE_ALL}}</a>
+                    <a class="la-btn la-btn-ghost" href="https://cosylanguages.github.io/COSYdata/products/word-lab/?lang={{LANG}}">Word Lab</a>
+                    <a class="la-btn la-btn-ghost" href="{{PRACTICE_ALL_HREF}}">{{UI_PRACTICE_ALL}}</a>
                 </div>
             </div>
         </section>

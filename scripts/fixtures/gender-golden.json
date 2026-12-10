@@ -1,1015 +1,4 @@
 {
- "tools/fr/genre": {
-  "log": [
-   {
-    "label": "search:maison",
-    "result": "maison ♀️ Féminin (La / Une)Niveau : A1 Terminaison typiquement féminine✅ Régulier 📖 Définition : Bâtiment servant d'habitation. 📌 Règle Grammaticale : ↔️ Contraires / Opposés : Singulier la maison (une) Pluriel les maisons",
-    "resultShown": "block",
-    "prompt": "Quel est le genre de :",
-    "noun": "soleil",
-    "feedback": "",
-    "feedbackClass": "feedback-card",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 1
-   },
-   {
-    "label": "search:esprit",
-    "result": "esprit ♂️ Masculin (Le / Un)Niveau : A2 Terminaison ambiguë : apprendre avec l’article✅ Régulier 📖 Définition : Activité intellectuelle. 📌 Règle Grammaticale : ↔️ Contraires / Opposés : ↔ matière Singulier l'esprit (un) Pluriel les esprits",
-    "resultShown": "block",
-    "prompt": "Quel est le genre de :",
-    "noun": "soleil",
-    "feedback": "",
-    "feedbackClass": "feedback-card",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 1
-   },
-   {
-    "label": "search:mademoiselle",
-    "result": "mademoiselle ♀️ Féminin (La / Une)Niveau : A1 Exception à mémoriser⚠️ Irrégulier 📖 Définition : Formule de politesse traditionnelle pour une jeune femme. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la mademoiselle (une) Pluriel les mesdemoiselles",
-    "resultShown": "block",
-    "prompt": "Quel est le genre de :",
-    "noun": "soleil",
-    "feedback": "",
-    "feedbackClass": "feedback-card",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 1
-   },
-   {
-    "label": "search:zzmaison",
-    "result": "zzmaison ❓ Genre estimé : Masculin (Le / La)Niveau : ? Terminaison typiquement féminine❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier le zzmaison Pluriel les zzmaisons",
-    "resultShown": "block",
-    "prompt": "Quel est le genre de :",
-    "noun": "soleil",
-    "feedback": "",
-    "feedbackClass": "feedback-card",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 1
-   },
-   {
-    "label": "search:zzcasa",
-    "result": "zzcasa ❓ Genre estimé : Masculin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier le zzcasa Pluriel les zzcasas",
-    "resultShown": "block",
-    "prompt": "Quel est le genre de :",
-    "noun": "soleil",
-    "feedback": "",
-    "feedbackClass": "feedback-card",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 1
-   },
-   {
-    "label": "search:zzvoce",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "block",
-    "prompt": "Quel est le genre de :",
-    "noun": "soleil",
-    "feedback": "",
-    "feedbackClass": "feedback-card",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 1
-   },
-   {
-    "label": "suggestions",
-    "items": [
-     "maison Féminin",
-     "main Féminin",
-     "maladie Féminin",
-     "manteau Masculin",
-     "matin Masculin",
-     "marron Masculin",
-     "mardi Masculin",
-     "magasin Masculin",
-     "marché Masculin",
-     "mars Masculin",
-     "mai Masculin",
-     "match Masculin",
-     "malentendu Masculin",
-     "mathématiques Féminin",
-     "mari Masculin",
-     "madame Féminin",
-     "mademoiselle Féminin"
-    ]
-   },
-   {
-    "label": "toggle-on",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "école",
-    "feedback": "",
-    "feedbackClass": "feedback-card",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 1
-   },
-   {
-    "label": "gender:start",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "ville",
-    "feedback": "",
-    "feedbackClass": "feedback-card",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 1
-   },
-   {
-    "label": "gender:answer0",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "ville",
-    "feedback": "❌ Erreur ! ville est Féminin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 2
-   },
-   {
-    "label": "gender:next0",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "blanc",
-    "feedback": "❌ Erreur ! ville est Féminin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 2
-   },
-   {
-    "label": "gender:answer1",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "blanc",
-    "feedback": "❌ Erreur ! blanc est Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 3
-   },
-   {
-    "label": "gender:next1",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "pluie",
-    "feedback": "❌ Erreur ! blanc est Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 3
-   },
-   {
-    "label": "gender:answer2",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "pluie",
-    "feedback": "❌ Erreur ! pluie est Féminin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 4
-   },
-   {
-    "label": "gender:next2",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "parents",
-    "feedback": "❌ Erreur ! pluie est Féminin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 4
-   },
-   {
-    "label": "gender:answer3",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "parents",
-    "feedback": "✅ Bravo ! parents est bien Masculin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "10",
-    "streak": "1",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 5
-   },
-   {
-    "label": "gender:next3",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "joie",
-    "feedback": "✅ Bravo ! parents est bien Masculin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "10",
-    "streak": "1",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 5
-   },
-   {
-    "label": "gender:answer4",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "joie",
-    "feedback": "✅ Bravo ! joie est bien Féminin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "20",
-    "streak": "2",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 6
-   },
-   {
-    "label": "gender:next4",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "escalier",
-    "feedback": "✅ Bravo ! joie est bien Féminin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "20",
-    "streak": "2",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 6
-   },
-   {
-    "label": "gender:answer5",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "escalier",
-    "feedback": "❌ Erreur ! escalier est Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "20",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 7
-   },
-   {
-    "label": "gender:next5",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quel est le genre de :",
-    "noun": "violet",
-    "feedback": "❌ Erreur ! escalier est Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "20",
-    "streak": "0",
-    "options": [
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 7
-   },
-   {
-    "label": "ending:start",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "samedi",
-    "feedback": "❌ Erreur ! escalier est Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "20",
-    "streak": "0",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 7
-   },
-   {
-    "label": "ending:answer0",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "samedi",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "20",
-    "streak": "0",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 8
-   },
-   {
-    "label": "ending:next0",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "médicament",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "20",
-    "streak": "0",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 8
-   },
-   {
-    "label": "ending:answer1",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "médicament",
-    "feedback": "✅ Correct ! Terminaison typiquement masculine. Genre : Masculin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "30",
-    "streak": "1",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 9
-   },
-   {
-    "label": "ending:next1",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "pomme",
-    "feedback": "✅ Correct ! Terminaison typiquement masculine. Genre : Masculin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "30",
-    "streak": "1",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 9
-   },
-   {
-    "label": "ending:answer2",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "pomme",
-    "feedback": "✅ Correct ! Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "40",
-    "streak": "2",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 10
-   },
-   {
-    "label": "ending:next2",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "octobre",
-    "feedback": "✅ Correct ! Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
-    "feedbackClass": "feedback-card correct",
-    "score": "40",
-    "streak": "2",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 10
-   },
-   {
-    "label": "ending:answer3",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "octobre",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 11
-   },
-   {
-    "label": "ending:next3",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "cochon",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 11
-   },
-   {
-    "label": "ending:answer4",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "cochon",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 12
-   },
-   {
-    "label": "ending:next4",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "main",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Masculin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 12
-   },
-   {
-    "label": "ending:answer5",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "main",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 13
-   },
-   {
-    "label": "ending:next5",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Quelle classe suggère la terminaison ?",
-    "noun": "fierté",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "Terminaison typiquement féminine",
-     "Terminaison typiquement masculine",
-     "Terminaison ambiguë : apprendre avec l’article",
-     "Exception à mémoriser",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 13
-   },
-   {
-    "label": "articles:start",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "à + le (dessin)",
-    "feedback": "❌ Classe attendue : Terminaison ambiguë : apprendre avec l’article. Genre : Féminin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "à l'",
-     "aux",
-     "à la",
-     "au",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 13
-   },
-   {
-    "label": "articles:answer0",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "à + le (dessin)",
-    "feedback": "❌ Oups ! La forme correcte est : au dessin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "à l'",
-     "aux",
-     "à la",
-     "au",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 14
-   },
-   {
-    "label": "articles:next0",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "à + l' (ennemi)",
-    "feedback": "❌ Oups ! La forme correcte est : au dessin.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "à l'",
-     "au",
-     "aux",
-     "à la",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 14
-   },
-   {
-    "label": "articles:answer1",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "à + l' (ennemi)",
-    "feedback": "❌ Oups ! La forme correcte est : à l' ennemi.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "à l'",
-     "au",
-     "aux",
-     "à la",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 15
-   },
-   {
-    "label": "articles:next1",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "à + l' (article)",
-    "feedback": "❌ Oups ! La forme correcte est : à l' ennemi.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "à l'",
-     "aux",
-     "au",
-     "à la",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 15
-   },
-   {
-    "label": "articles:answer2",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "à + l' (article)",
-    "feedback": "❌ Oups ! La forme correcte est : à l' article.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "à l'",
-     "aux",
-     "au",
-     "à la",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 16
-   },
-   {
-    "label": "articles:next2",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "à + la (publicité)",
-    "feedback": "❌ Oups ! La forme correcte est : à l' article.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "aux",
-     "à l'",
-     "à la",
-     "au",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 16
-   },
-   {
-    "label": "articles:answer3",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "à + la (publicité)",
-    "feedback": "❌ Oups ! La forme correcte est : à la publicité.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "aux",
-     "à l'",
-     "à la",
-     "au",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 17
-   },
-   {
-    "label": "articles:next3",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "de + le (poisson)",
-    "feedback": "❌ Oups ! La forme correcte est : à la publicité.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "des",
-     "de la",
-     "de l'",
-     "du",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 17
-   },
-   {
-    "label": "articles:answer4",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "de + le (poisson)",
-    "feedback": "❌ Oups ! La forme correcte est : du poisson.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "des",
-     "de la",
-     "de l'",
-     "du",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 18
-   },
-   {
-    "label": "articles:next4",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "à + la (valise)",
-    "feedback": "❌ Oups ! La forme correcte est : du poisson.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "aux",
-     "à la",
-     "au",
-     "à l'",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 18
-   },
-   {
-    "label": "articles:answer5",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "à + la (valise)",
-    "feedback": "✅ Excellent ! à la valise est la forme correcte (+10 pts).",
-    "feedbackClass": "feedback-card correct",
-    "score": "50",
-    "streak": "1",
-    "options": [
-     "aux",
-     "à la",
-     "au",
-     "à l'",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 19
-   },
-   {
-    "label": "articles:next5",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "de + le (cœur)",
-    "feedback": "✅ Excellent ! à la valise est la forme correcte (+10 pts).",
-    "feedbackClass": "feedback-card correct",
-    "score": "50",
-    "streak": "1",
-    "options": [
-     "de la",
-     "de l'",
-     "des",
-     "du",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 19
-   },
-   {
-    "label": "toggle-off",
-    "result": "zzvoce ❓ Genre estimé : Féminin (Le / La)Niveau : ? Terminaison ambiguë : apprendre avec l’article❔ Non vérifié 📖 Définition : Nom absent de la base. Genre estimé d'après la terminaison ; vérifiez dans un dictionnaire. 📌 Règle Grammaticale : 💡 À RETENIR : Pluriel irrégulier : « une mademoiselle » ➜ « des mesdemoiselles ». ↔️ Contraires / Opposés : ↔ matière Singulier la zzvoce Pluriel les zzvoces",
-    "resultShown": "none",
-    "prompt": "Contractez la préposition :",
-    "noun": "de + le (cœur)",
-    "feedback": "✅ Excellent ! à la valise est la forme correcte (+10 pts).",
-    "feedbackClass": "feedback-card correct",
-    "score": "50",
-    "streak": "1",
-    "options": [
-     "de la",
-     "de l'",
-     "des",
-     "du",
-     "♂️ Masculin (Le)",
-     "♀️ Féminin (La)",
-     "♂️♀️ Les deux"
-    ],
-    "srsCalls": 19
-   }
-  ],
-  "srs": [
-   [
-    "store-key",
-    "cosy-fr-genre"
-   ],
-   [
-    "ville",
-    false
-   ],
-   [
-    "blanc",
-    false
-   ],
-   [
-    "pluie",
-    false
-   ],
-   [
-    "parents",
-    true
-   ],
-   [
-    "joie",
-    true
-   ],
-   [
-    "escalier",
-    false
-   ],
-   [
-    "samedi",
-    false
-   ],
-   [
-    "médicament",
-    true
-   ],
-   [
-    "pomme",
-    true
-   ],
-   [
-    "octobre",
-    false
-   ],
-   [
-    "cochon",
-    false
-   ],
-   [
-    "main",
-    false
-   ],
-   [
-    "dessin",
-    false
-   ],
-   [
-    "ennemi",
-    false
-   ],
-   [
-    "article",
-    false
-   ],
-   [
-    "publicité",
-    false
-   ],
-   [
-    "poisson",
-    false
-   ],
-   [
-    "valise",
-    true
-   ]
-  ]
- },
  "tools/it/genere": {
   "log": [
    {
@@ -1125,236 +114,252 @@
     "label": "toggle-on",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
-    "prompt": "Qual è il genere di:",
+    "prompt": "Quale classe suggerisce la desinenza?",
     "noun": "strada",
     "feedback": "",
     "feedbackClass": "feedback-card",
     "score": "0",
     "streak": "0",
     "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
     "srsCalls": 1
-   },
-   {
-    "label": "gender:start",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "finestra",
-    "feedback": "",
-    "feedbackClass": "feedback-card",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 1
-   },
-   {
-    "label": "gender:answer0",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "finestra",
-    "feedback": "❌ Errore! finestra è Femminile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 2
-   },
-   {
-    "label": "gender:next0",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "festa",
-    "feedback": "❌ Errore! finestra è Femminile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "0",
-    "streak": "0",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 2
-   },
-   {
-    "label": "gender:answer1",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "festa",
-    "feedback": "✅ Bravo! festa è Femminile.",
-    "feedbackClass": "feedback-card correct",
-    "score": "10",
-    "streak": "1",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 3
-   },
-   {
-    "label": "gender:next1",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "giovedì",
-    "feedback": "✅ Bravo! festa è Femminile.",
-    "feedbackClass": "feedback-card correct",
-    "score": "10",
-    "streak": "1",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 3
-   },
-   {
-    "label": "gender:answer2",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "giovedì",
-    "feedback": "✅ Bravo! giovedì è Maschile.",
-    "feedbackClass": "feedback-card correct",
-    "score": "20",
-    "streak": "2",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 4
-   },
-   {
-    "label": "gender:next2",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "età",
-    "feedback": "✅ Bravo! giovedì è Maschile.",
-    "feedbackClass": "feedback-card correct",
-    "score": "20",
-    "streak": "2",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 4
-   },
-   {
-    "label": "gender:answer3",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "età",
-    "feedback": "✅ Bravo! età è Femminile.",
-    "feedbackClass": "feedback-card correct",
-    "score": "30",
-    "streak": "3",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 5
-   },
-   {
-    "label": "gender:next3",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "gioia",
-    "feedback": "✅ Bravo! età è Femminile.",
-    "feedbackClass": "feedback-card correct",
-    "score": "30",
-    "streak": "3",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 5
-   },
-   {
-    "label": "gender:answer4",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "gioia",
-    "feedback": "❌ Errore! gioia è Femminile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "30",
-    "streak": "0",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 6
-   },
-   {
-    "label": "gender:next4",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "vino",
-    "feedback": "❌ Errore! gioia è Femminile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "30",
-    "streak": "0",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 6
-   },
-   {
-    "label": "gender:answer5",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "vino",
-    "feedback": "❌ Errore! vino è Maschile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "30",
-    "streak": "0",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 7
-   },
-   {
-    "label": "gender:next5",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Qual è il genere di:",
-    "noun": "giovane",
-    "feedback": "❌ Errore! vino è Maschile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "30",
-    "streak": "0",
-    "options": [
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 7
    },
    {
     "label": "ending:start",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "arancione",
-    "feedback": "❌ Errore! vino è Maschile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "30",
+    "noun": "finestra",
+    "feedback": "",
+    "feedbackClass": "feedback-card",
+    "score": "0",
     "streak": "0",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 1
+   },
+   {
+    "label": "ending:answer0",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "finestra",
+    "feedback": "✅ Corretto! Finale -a: tipicamente femminile. Genere: Femminile.",
+    "feedbackClass": "feedback-card correct",
+    "score": "10",
+    "streak": "1",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 2
+   },
+   {
+    "label": "ending:next0",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "filosofia",
+    "feedback": "✅ Corretto! Finale -a: tipicamente femminile. Genere: Femminile.",
+    "feedbackClass": "feedback-card correct",
+    "score": "10",
+    "streak": "1",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 2
+   },
+   {
+    "label": "ending:answer1",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "filosofia",
+    "feedback": "❌ Classe attesa: Finale -a: tipicamente femminile. Genere: Femminile.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "10",
+    "streak": "0",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 3
+   },
+   {
+    "label": "ending:next1",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "giovedì",
+    "feedback": "❌ Classe attesa: Finale -a: tipicamente femminile. Genere: Femminile.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "10",
+    "streak": "0",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 3
+   },
+   {
+    "label": "ending:answer2",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "giovedì",
+    "feedback": "❌ Classe attesa: Eccezione da memorizzare. Genere: Maschile.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "10",
+    "streak": "0",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 4
+   },
+   {
+    "label": "ending:next2",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "età",
+    "feedback": "❌ Classe attesa: Eccezione da memorizzare. Genere: Maschile.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "10",
+    "streak": "0",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 4
+   },
+   {
+    "label": "ending:answer3",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "età",
+    "feedback": "✅ Corretto! Eccezione da memorizzare. Genere: Femminile.",
+    "feedbackClass": "feedback-card correct",
+    "score": "20",
+    "streak": "1",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 5
+   },
+   {
+    "label": "ending:next3",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "gioia",
+    "feedback": "✅ Corretto! Eccezione da memorizzare. Genere: Femminile.",
+    "feedbackClass": "feedback-card correct",
+    "score": "20",
+    "streak": "1",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 5
+   },
+   {
+    "label": "ending:answer4",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "gioia",
+    "feedback": "✅ Corretto! Finale -a: tipicamente femminile. Genere: Femminile.",
+    "feedbackClass": "feedback-card correct",
+    "score": "30",
+    "streak": "2",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 6
+   },
+   {
+    "label": "ending:next4",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "vino",
+    "feedback": "✅ Corretto! Finale -a: tipicamente femminile. Genere: Femminile.",
+    "feedbackClass": "feedback-card correct",
+    "score": "30",
+    "streak": "2",
+    "options": [
+     "Desinenza tipicamente femminile",
+     "Desinenza tipicamente maschile",
+     "Desinenza ambigua",
+     "Eccezione da memorizzare",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 6
+   },
+   {
+    "label": "ending:answer5",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Quale classe suggerisce la desinenza?",
+    "noun": "vino",
+    "feedback": "✅ Corretto! Finale -o: tipicamente maschile. Genere: Maschile.",
+    "feedbackClass": "feedback-card correct",
+    "score": "40",
+    "streak": "3",
     "options": [
      "Desinenza tipicamente femminile",
      "Desinenza tipicamente maschile",
@@ -1366,235 +371,15 @@
     "srsCalls": 7
    },
    {
-    "label": "ending:answer0",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "arancione",
-    "feedback": "❌ Classe attesa: Desinenza tipicamente maschile. Genere: Maschile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "30",
-    "streak": "0",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 8
-   },
-   {
-    "label": "ending:next0",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "novembre",
-    "feedback": "❌ Classe attesa: Desinenza tipicamente maschile. Genere: Maschile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "30",
-    "streak": "0",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 8
-   },
-   {
-    "label": "ending:answer1",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "novembre",
-    "feedback": "❌ Classe attesa: Eccezione da memorizzare. Genere: Maschile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "30",
-    "streak": "0",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 9
-   },
-   {
-    "label": "ending:next1",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "chiave",
-    "feedback": "❌ Classe attesa: Eccezione da memorizzare. Genere: Maschile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "30",
-    "streak": "0",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 9
-   },
-   {
-    "label": "ending:answer2",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "chiave",
-    "feedback": "✅ Corretto! Desinenza ambigua: imparare con l’articolo. Genere: Femminile.",
-    "feedbackClass": "feedback-card correct",
-    "score": "40",
-    "streak": "1",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 10
-   },
-   {
-    "label": "ending:next2",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "schermo",
-    "feedback": "✅ Corretto! Desinenza ambigua: imparare con l’articolo. Genere: Femminile.",
-    "feedbackClass": "feedback-card correct",
-    "score": "40",
-    "streak": "1",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 10
-   },
-   {
-    "label": "ending:answer3",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "schermo",
-    "feedback": "❌ Classe attesa: Finale -o: tipicamente maschile. Genere: Maschile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 11
-   },
-   {
-    "label": "ending:next3",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "deontologia",
-    "feedback": "❌ Classe attesa: Finale -o: tipicamente maschile. Genere: Maschile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "40",
-    "streak": "0",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 11
-   },
-   {
-    "label": "ending:answer4",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "deontologia",
-    "feedback": "✅ Corretto! Finale -a: tipicamente femminile. Genere: Femminile.",
-    "feedbackClass": "feedback-card correct",
-    "score": "50",
-    "streak": "1",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 12
-   },
-   {
-    "label": "ending:next4",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "morte",
-    "feedback": "✅ Corretto! Finale -a: tipicamente femminile. Genere: Femminile.",
-    "feedbackClass": "feedback-card correct",
-    "score": "50",
-    "streak": "1",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 12
-   },
-   {
-    "label": "ending:answer5",
-    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
-    "resultShown": "none",
-    "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "morte",
-    "feedback": "❌ Classe attesa: Desinenza ambigua: imparare con l’articolo. Genere: Femminile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "50",
-    "streak": "0",
-    "options": [
-     "Desinenza tipicamente femminile",
-     "Desinenza tipicamente maschile",
-     "Desinenza ambigua",
-     "Eccezione da memorizzare",
-     "♂️ Maschile (Il)",
-     "♀️ Femminile (La)"
-    ],
-    "srsCalls": 13
-   },
-   {
     "label": "ending:next5",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Quale classe suggerisce la desinenza?",
-    "noun": "farmacia",
-    "feedback": "❌ Classe attesa: Desinenza ambigua: imparare con l’articolo. Genere: Femminile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "50",
-    "streak": "0",
+    "noun": "isola",
+    "feedback": "✅ Corretto! Finale -o: tipicamente maschile. Genere: Maschile.",
+    "feedbackClass": "feedback-card correct",
+    "score": "40",
+    "streak": "3",
     "options": [
      "Desinenza tipicamente femminile",
      "Desinenza tipicamente maschile",
@@ -1603,263 +388,523 @@
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 13
+    "srsCalls": 7
    },
    {
     "label": "articles:start",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "a + il (prato)",
-    "feedback": "❌ Classe attesa: Desinenza ambigua: imparare con l’articolo. Genere: Femminile.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "50",
-    "streak": "0",
+    "noun": "di + l' (arancione)",
+    "feedback": "✅ Corretto! Finale -o: tipicamente maschile. Genere: Maschile.",
+    "feedbackClass": "feedback-card correct",
+    "score": "40",
+    "streak": "3",
     "options": [
-     "alla",
-     "all'",
-     "allo",
-     "al",
+     "dell'",
+     "della",
+     "dello",
+     "del",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 13
+    "srsCalls": 7
    },
    {
     "label": "articles:answer0",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "a + il (prato)",
-    "feedback": "❌ Ops! La forma corretta era: al prato.",
-    "feedbackClass": "feedback-card wrong",
+    "noun": "di + l' (arancione)",
+    "feedback": "✅ Eccellente! dell' arancione è la forma corretta (+10 pti).",
+    "feedbackClass": "feedback-card correct",
     "score": "50",
-    "streak": "0",
+    "streak": "4",
     "options": [
-     "alla",
-     "all'",
-     "allo",
-     "al",
+     "dell'",
+     "della",
+     "dello",
+     "del",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 14
+    "srsCalls": 8
    },
    {
     "label": "articles:next0",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "a + lo (zucchero)",
-    "feedback": "❌ Ops! La forma corretta era: al prato.",
-    "feedbackClass": "feedback-card wrong",
+    "noun": "su + il (forno)",
+    "feedback": "✅ Eccellente! dell' arancione è la forma corretta (+10 pti).",
+    "feedbackClass": "feedback-card correct",
     "score": "50",
-    "streak": "0",
+    "streak": "4",
     "options": [
-     "allo",
-     "al",
-     "all'",
-     "alla",
+     "sulla",
+     "sul",
+     "sullo",
+     "sull'",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 14
+    "srsCalls": 8
    },
    {
     "label": "articles:answer1",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "a + lo (zucchero)",
-    "feedback": "❌ Ops! La forma corretta era: allo zucchero.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "50",
-    "streak": "0",
+    "noun": "su + il (forno)",
+    "feedback": "✅ Eccellente! sul forno è la forma corretta (+10 pti).",
+    "feedbackClass": "feedback-card correct",
+    "score": "60",
+    "streak": "5",
     "options": [
-     "allo",
-     "al",
-     "all'",
-     "alla",
+     "sulla",
+     "sul",
+     "sullo",
+     "sull'",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 15
+    "srsCalls": 9
    },
    {
     "label": "articles:next1",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "in + il (bicchiere)",
-    "feedback": "❌ Ops! La forma corretta era: allo zucchero.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "50",
-    "streak": "0",
+    "noun": "da + l' (abito)",
+    "feedback": "✅ Eccellente! sul forno è la forma corretta (+10 pti).",
+    "feedbackClass": "feedback-card correct",
+    "score": "60",
+    "streak": "5",
     "options": [
-     "nel",
-     "nell'",
-     "nello",
-     "nella",
+     "dal",
+     "dalla",
+     "dall'",
+     "dallo",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 15
+    "srsCalls": 9
    },
    {
     "label": "articles:answer2",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "in + il (bicchiere)",
-    "feedback": "❌ Ops! La forma corretta era: nel bicchiere.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "50",
-    "streak": "0",
+    "noun": "da + l' (abito)",
+    "feedback": "✅ Eccellente! dall' abito è la forma corretta (+10 pti).",
+    "feedbackClass": "feedback-card correct",
+    "score": "70",
+    "streak": "6",
     "options": [
-     "nel",
-     "nell'",
-     "nello",
-     "nella",
+     "dal",
+     "dalla",
+     "dall'",
+     "dallo",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 16
+    "srsCalls": 10
    },
    {
     "label": "articles:next2",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "a + l' (ottobre)",
-    "feedback": "❌ Ops! La forma corretta era: nel bicchiere.",
-    "feedbackClass": "feedback-card wrong",
-    "score": "50",
-    "streak": "0",
+    "noun": "da + la (tavola)",
+    "feedback": "✅ Eccellente! dall' abito è la forma corretta (+10 pti).",
+    "feedbackClass": "feedback-card correct",
+    "score": "70",
+    "streak": "6",
     "options": [
-     "alla",
-     "allo",
-     "all'",
-     "al",
+     "dalla",
+     "dall'",
+     "dallo",
+     "dal",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 16
+    "srsCalls": 10
    },
    {
     "label": "articles:answer3",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "a + l' (ottobre)",
-    "feedback": "❌ Ops! La forma corretta era: all' ottobre.",
+    "noun": "da + la (tavola)",
+    "feedback": "❌ Ops! La forma corretta era: dalla tavola.",
     "feedbackClass": "feedback-card wrong",
-    "score": "50",
+    "score": "70",
     "streak": "0",
     "options": [
-     "alla",
-     "allo",
-     "all'",
-     "al",
+     "dalla",
+     "dall'",
+     "dallo",
+     "dal",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 17
+    "srsCalls": 11
    },
    {
     "label": "articles:next3",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "su + l' (albero)",
-    "feedback": "❌ Ops! La forma corretta era: all' ottobre.",
+    "noun": "su + il (braccio)",
+    "feedback": "❌ Ops! La forma corretta era: dalla tavola.",
     "feedbackClass": "feedback-card wrong",
-    "score": "50",
+    "score": "70",
     "streak": "0",
     "options": [
-     "sulla",
-     "sul",
-     "sullo",
      "sull'",
+     "sulla",
+     "sullo",
+     "sul",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 17
+    "srsCalls": 11
    },
    {
     "label": "articles:answer4",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "su + l' (albero)",
-    "feedback": "❌ Ops! La forma corretta era: sull' albero.",
+    "noun": "su + il (braccio)",
+    "feedback": "❌ Ops! La forma corretta era: sul braccio.",
     "feedbackClass": "feedback-card wrong",
-    "score": "50",
+    "score": "70",
     "streak": "0",
     "options": [
-     "sulla",
-     "sul",
-     "sullo",
      "sull'",
+     "sulla",
+     "sullo",
+     "sul",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 18
+    "srsCalls": 12
    },
    {
     "label": "articles:next4",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "da + il (marzo)",
-    "feedback": "❌ Ops! La forma corretta era: sull' albero.",
+    "noun": "in + la (nonna)",
+    "feedback": "❌ Ops! La forma corretta era: sul braccio.",
     "feedbackClass": "feedback-card wrong",
-    "score": "50",
+    "score": "70",
     "streak": "0",
     "options": [
-     "dall'",
-     "dal",
-     "dallo",
-     "dalla",
+     "nello",
+     "nell'",
+     "nel",
+     "nella",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 18
+    "srsCalls": 12
    },
    {
     "label": "articles:answer5",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "da + il (marzo)",
-    "feedback": "✅ Eccellente! dal marzo è la forma corretta (+10 pti).",
-    "feedbackClass": "feedback-card correct",
-    "score": "60",
-    "streak": "1",
+    "noun": "in + la (nonna)",
+    "feedback": "❌ Ops! La forma corretta era: nella nonna.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "70",
+    "streak": "0",
     "options": [
-     "dall'",
-     "dal",
-     "dallo",
-     "dalla",
+     "nello",
+     "nell'",
+     "nel",
+     "nella",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
-    "srsCalls": 19
+    "srsCalls": 13
    },
    {
     "label": "articles:next5",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
     "prompt": "Forma la preposizione articolata:",
-    "noun": "su + il (fiore)",
-    "feedback": "✅ Eccellente! dal marzo è la forma corretta (+10 pti).",
+    "noun": "da + l' (infermiere)",
+    "feedback": "❌ Ops! La forma corretta era: nella nonna.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "70",
+    "streak": "0",
+    "options": [
+     "dal",
+     "dall'",
+     "dalla",
+     "dallo",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 13
+   },
+   {
+    "label": "plural:start",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "bottiglia",
+    "feedback": "❌ Ops! La forma corretta era: nella nonna.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "70",
+    "streak": "0",
+    "options": [
+     "bottiglia",
+     "bottiglii",
+     "bottiglio",
+     "bottiglie",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 13
+   },
+   {
+    "label": "plural:answer0",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "bottiglia",
+    "feedback": "❌ Il plurale corretto di bottiglia è bottiglie.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "70",
+    "streak": "0",
+    "options": [
+     "bottiglia",
+     "bottiglii",
+     "bottiglio",
+     "bottiglie",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 14
+   },
+   {
+    "label": "plural:next0",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "cinema",
+    "feedback": "❌ Il plurale corretto di bottiglia è bottiglie.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "70",
+    "streak": "0",
+    "options": [
+     "cinemo",
+     "cinemi",
+     "cinema",
+     "consigli",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 14
+   },
+   {
+    "label": "plural:answer1",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "cinema",
+    "feedback": "❌ Il plurale corretto di cinema è cinema.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "70",
+    "streak": "0",
+    "options": [
+     "cinemo",
+     "cinemi",
+     "cinema",
+     "consigli",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 15
+   },
+   {
+    "label": "plural:next1",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "armadio",
+    "feedback": "❌ Il plurale corretto di cinema è cinema.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "70",
+    "streak": "0",
+    "options": [
+     "armadie",
+     "armadia",
+     "armadioi",
+     "armadi",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 15
+   },
+   {
+    "label": "plural:answer2",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "armadio",
+    "feedback": "❌ Il plurale corretto di armadio è armadi.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "70",
+    "streak": "0",
+    "options": [
+     "armadie",
+     "armadia",
+     "armadioi",
+     "armadi",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 16
+   },
+   {
+    "label": "plural:next2",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "programma",
+    "feedback": "❌ Il plurale corretto di armadio è armadi.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "70",
+    "streak": "0",
+    "options": [
+     "cuscini",
+     "programmo",
+     "programma",
+     "programmi",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 16
+   },
+   {
+    "label": "plural:answer3",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "programma",
+    "feedback": "✅ Esatto! Il plurale di programma è programmi.",
     "feedbackClass": "feedback-card correct",
-    "score": "60",
+    "score": "80",
     "streak": "1",
     "options": [
-     "sullo",
-     "sulla",
-     "sull'",
-     "sul",
+     "cuscini",
+     "programmo",
+     "programma",
+     "programmi",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 17
+   },
+   {
+    "label": "plural:next3",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "taxi",
+    "feedback": "✅ Esatto! Il plurale di programma è programmi.",
+    "feedbackClass": "feedback-card correct",
+    "score": "80",
+    "streak": "1",
+    "options": [
+     "taxie",
+     "taxii",
+     "mercoledì",
+     "taxi",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 17
+   },
+   {
+    "label": "plural:answer4",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "taxi",
+    "feedback": "❌ Il plurale corretto di taxi è taxi.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "80",
+    "streak": "0",
+    "options": [
+     "taxie",
+     "taxii",
+     "mercoledì",
+     "taxi",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 18
+   },
+   {
+    "label": "plural:next4",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "padre",
+    "feedback": "❌ Il plurale corretto di taxi è taxi.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "80",
+    "streak": "0",
+    "options": [
+     "padro",
+     "padra",
+     "gioie",
+     "padri",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 18
+   },
+   {
+    "label": "plural:answer5",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "padre",
+    "feedback": "❌ Il plurale corretto di padre è padri.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "80",
+    "streak": "0",
+    "options": [
+     "padro",
+     "padra",
+     "gioie",
+     "padri",
+     "♂️ Maschile (Il)",
+     "♀️ Femminile (La)"
+    ],
+    "srsCalls": 19
+   },
+   {
+    "label": "plural:next5",
+    "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
+    "resultShown": "none",
+    "prompt": "Qual è il plurale di:",
+    "noun": "vergogna",
+    "feedback": "❌ Il plurale corretto di padre è padri.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "80",
+    "streak": "0",
+    "options": [
+     "vergogne",
+     "vergogni",
+     "vergogna",
+     "vergogno",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
@@ -1869,17 +914,17 @@
     "label": "toggle-off",
     "result": "zzvoce 🔊 Ascolta ♂️ Maschile (Il / Un)Livello : A1 Desinenza ambigua: imparare con l’articolo Regolare 📖 Definizione: Sostantivo (zzvoce). 💬 Frasi di esempio: 📌 Regola Grammaticale: ↔️ Contrari: Singolare il zzvoce Plurale i zzvoci",
     "resultShown": "none",
-    "prompt": "Forma la preposizione articolata:",
-    "noun": "su + il (fiore)",
-    "feedback": "✅ Eccellente! dal marzo è la forma corretta (+10 pti).",
-    "feedbackClass": "feedback-card correct",
-    "score": "60",
-    "streak": "1",
+    "prompt": "Qual è il plurale di:",
+    "noun": "vergogna",
+    "feedback": "❌ Il plurale corretto di padre è padri.",
+    "feedbackClass": "feedback-card wrong",
+    "score": "80",
+    "streak": "0",
     "options": [
-     "sullo",
-     "sulla",
-     "sull'",
-     "sul",
+     "vergogne",
+     "vergogni",
+     "vergogna",
+     "vergogno",
      "♂️ Maschile (Il)",
      "♀️ Femminile (La)"
     ],
@@ -1892,76 +937,76 @@
     "cosy-it-genere"
    ],
    [
-    "gender:finestra",
-    false
-   ],
-   [
-    "gender:festa",
+    "ending:finestra",
     true
    ],
    [
-    "gender:giovedì",
+    "ending:filosofia",
+    false
+   ],
+   [
+    "ending:giovedì",
+    false
+   ],
+   [
+    "ending:età",
     true
    ],
    [
-    "gender:età",
+    "ending:gioia",
     true
    ],
    [
-    "gender:gioia",
-    false
-   ],
-   [
-    "gender:vino",
-    false
-   ],
-   [
-    "ending:arancione",
-    false
-   ],
-   [
-    "ending:novembre",
-    false
-   ],
-   [
-    "ending:chiave",
+    "ending:vino",
     true
    ],
    [
-    "ending:schermo",
-    false
-   ],
-   [
-    "ending:deontologia",
+    "articles:di:arancione",
     true
    ],
    [
-    "ending:morte",
-    false
-   ],
-   [
-    "articles:a:prato",
-    false
-   ],
-   [
-    "articles:a:zucchero",
-    false
-   ],
-   [
-    "articles:in:bicchiere",
-    false
-   ],
-   [
-    "articles:a:ottobre",
-    false
-   ],
-   [
-    "articles:su:albero",
-    false
-   ],
-   [
-    "articles:da:marzo",
+    "articles:su:forno",
     true
+   ],
+   [
+    "articles:da:abito",
+    true
+   ],
+   [
+    "articles:da:tavola",
+    false
+   ],
+   [
+    "articles:su:braccio",
+    false
+   ],
+   [
+    "articles:in:nonna",
+    false
+   ],
+   [
+    "plural:bottiglia",
+    false
+   ],
+   [
+    "plural:cinema",
+    false
+   ],
+   [
+    "plural:armadio",
+    false
+   ],
+   [
+    "plural:programma",
+    true
+   ],
+   [
+    "plural:taxi",
+    false
+   ],
+   [
+    "plural:padre",
+    false
    ]
   ]
  }

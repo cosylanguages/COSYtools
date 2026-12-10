@@ -277,6 +277,7 @@ function renderPage(langInfo, catalog, count, generated, sourceCommit, ui) {
     const quickChips = (ui.quickWords || []).map((word) => `                <button type="button" class="la-chip" data-la-query="${escapeHtml(word)}">${escapeHtml(word)}</button>`).join('\n');
     const practiceTool = catalog.filter((tool) => tool.language === langInfo.code).find((tool) => tool.type === 'conjugation');
     const practiceHref = practiceTool ? `${path.relative(`tools/${langInfo.code}`, path.dirname(practiceTool.entry_url)).replaceAll(path.sep, '/')}/` : '../../practice/index.html';
+    const practiceAllHref = `https://cosylanguages.github.io/COSYpractice/practice/${langInfo.code}/`;
     const meta = format(ui.meta, {
         count: count.toLocaleString(numberLocale),
         date: generated,
@@ -313,6 +314,7 @@ function renderPage(langInfo, catalog, count, generated, sourceCommit, ui) {
         .replaceAll('{{UI_PRACTICE_CTA}}', escapeHtml(ui.practiceCta))
         .replaceAll('{{UI_PRACTICE_ALL}}', escapeHtml(ui.practiceAll))
         .replaceAll('{{PRACTICE_TOOL_HREF}}', escapeHtml(practiceHref))
+        .replaceAll('{{PRACTICE_ALL_HREF}}', escapeHtml(practiceAllHref))
         .replaceAll('{{UI_META}}', escapeHtml(meta))
         .replaceAll('{{UI_JSON}}', JSON.stringify(ui).replace(/</g, '\\u003c'))
         .replace('{{STRIP}}', renderStrip(langInfo.code, ui))

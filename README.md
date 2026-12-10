@@ -96,7 +96,7 @@ Lexical metadata follows the same ownership rule. COSYdata owns definitions, exa
 
 Form Lab keeps six questions apart: conjugation drills one lexical verb (`parler`, `se lever`) and never a phrase with its own object (`κάνω σκι`); verb + preposition drills one verb and its governed preposition (`dépendre de`, `depend on`); phrasal verbs drills one particle (`give up`) or two (`put up with`); collocations drill verb + noun/adjective + preposition (`avoir besoin de`, `be interested in`); declension drills noun/adjective case forms; case government drills the case a preposition or verb governs. `practice/index.html` links each facet to its live tool, and `tools/en/verb-prep`, `tools/fr/regime`, `tools/it/reggenza` and `tools/de/praepositionen` accept `?type=verbs|nouns|adjectives` for collocation deep links. COSYtools' practice engine filters phrase entries out of conjugation pools, and `npm run test:engine-base` covers the rule.
 
-`tools/fr/genre` is now lookup-only: the in-page quick check was removed because French gender practice belongs to Word Lab. Italian and Russian gender/case tools keep their local games until Word Lab covers those languages.
+The gender tools keep lookup only: `tools/fr/genre`, `tools/it/genere`, `tools/el/genos-ptoseis` and `tools/ru/rod-padezhi` no longer quiz gender because that practice belongs to Word Lab. Their in-page games now practise endings, articles/plurals and cases.
 
 The verb data lives here: `shared/data/verbs-<lang>.json` for paradigms, `tools/<lang>/<tool>/data/verbs.json` for government, transitivity and English phrasal flags, and `tools/<lang>/<tool>/data/nouns.json` / `adjectives.json` for collocations. COSYdata's daily verb cards are content feeds, not the practice item bank.
 

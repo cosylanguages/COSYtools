@@ -23,6 +23,58 @@
       "tools": []
     },
     {
+      "id": "it:obbedienza:noun",
+      "word": "obbedienza",
+      "form": "noun",
+      "level": "B2",
+      "transcription": "/obbeˈdjɛntsa/",
+      "definitions": [
+        "Esecuzione scrupolosa e sottomessa degli ordini della legge."
+      ],
+      "examples": [
+        "L'obbedienza cieca alle direttive del partito.",
+        "Prestare giuramento di obbedienza alla costituzione."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "miscellaneous",
+      "grammar": {
+        "article": "l'",
+        "gender": "feminine",
+        "plural": "obbedienze",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "it:obbedire:verb",
+      "word": "obbedire",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "obbeˈdire",
+      "definitions": [
+        "Attenersi alla disciplina accettando le regole."
+      ],
+      "examples": [
+        "Occorre obbedire alle leggi dello Stato.",
+        "I ragazzi obbediscono al docente in aula."
+      ],
+      "synonyms": [
+        "ubbidire a",
+        "stare ai comandi"
+      ],
+      "antonyms": [
+        "disobbedire a"
+      ],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "common_things",
+      "grammar": null,
+      "tools": []
+    },
+    {
       "id": "it:obbligare:verb",
       "word": "obbligare",
       "form": "verb",
@@ -295,6 +347,33 @@
       ]
     },
     {
+      "id": "it:occuparsi:verb",
+      "word": "occuparsi",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "okkuˈparsi",
+      "definitions": [
+        "Prendere in carico una gestione o prendersi cura di qualcuno."
+      ],
+      "examples": [
+        "Mio fratello si occupa della gestione della contabilità.",
+        "La mamma si occupa dei bambini il pomeriggio."
+      ],
+      "synonyms": [
+        "curare",
+        "badare a"
+      ],
+      "antonyms": [
+        "trascurare",
+        "disinteressarsi di"
+      ],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "common_things",
+      "grammar": null,
+      "tools": []
+    },
+    {
       "id": "it:occupato:adjective",
       "word": "occupato",
       "form": "adjective",
@@ -406,6 +485,46 @@
       "sub_theme": "physical_actions",
       "grammar": null,
       "tools": []
+    },
+    {
+      "id": "it:offendere:verb",
+      "word": "offendere",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "ofˈfɛndere",
+      "definitions": [
+        "Recare offesa."
+      ],
+      "examples": [
+        "Le sue parole offendono i presenti."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "lodare"
+      ],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "common_things",
+      "grammar": {
+        "conjugation": true,
+        "group": "2ª coniugazione (-ere)",
+        "present": [
+          "offendo",
+          "offendi",
+          "offende",
+          "offendiamo",
+          "offendete",
+          "offendono"
+        ],
+        "note": "Recare offesa."
+      },
+      "tools": [
+        {
+          "label": "Apri la coniugazione",
+          "practiceLabel": "Esercita la coniugazione",
+          "href": "coniugatore/?verb=offendere"
+        }
+      ]
     },
     {
       "id": "it:offerta:noun",
@@ -985,6 +1104,32 @@
       "tools": []
     },
     {
+      "id": "it:opposizione:noun",
+      "word": "opposizione",
+      "form": "noun",
+      "level": "B1",
+      "transcription": "[opːozitˈt͡sjoːne]",
+      "definitions": [
+        "Resistenza o contrasto aperto contro un atto o legge."
+      ],
+      "examples": [
+        "La ferma opposizione dei cittadini al progetto autostradale.",
+        "Fare opposizione al governo in carica."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "miscellaneous",
+      "grammar": {
+        "article": "l'",
+        "gender": "feminine",
+        "plural": "opposizioni",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
       "id": "it:ops:interjection",
       "word": "ops",
       "form": "interjection",
@@ -1348,6 +1493,37 @@
       "tools": []
     },
     {
+      "id": "it:orientato-a:adjective",
+      "word": "orientato a",
+      "form": "adjective",
+      "level": "B2",
+      "transcription": "/orjenˈtato a/",
+      "definitions": [
+        "Rivolto ed indirizzato verso un determinato obiettivo."
+      ],
+      "examples": [
+        "Una strategia aziendale fortemente orientata al cliente.",
+        "Un corso di studi orientato al mondo del lavoro."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "general",
+      "grammar": {
+        "preposition": "a, verso",
+        "pattern": "orientato + a/verso + [scopo/mercato]",
+        "note": "Usa « a » o « verso » con relative articolazioni."
+      },
+      "tools": [
+        {
+          "label": "Apri le preposizioni",
+          "practiceLabel": "Esercita le preposizioni",
+          "href": "reggenza/?q=orientato%20a"
+        }
+      ]
+    },
+    {
       "id": "it:originale:adjective",
       "word": "originale",
       "form": "adjective",
@@ -1597,6 +1773,46 @@
       "tools": []
     },
     {
+      "id": "it:osservare:verb",
+      "word": "osservare",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "osserˈvare",
+      "definitions": [
+        "Guardare con molta attenzione per esaminare o studiare."
+      ],
+      "examples": [
+        "Osservo gli uccelli dal balcone."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "ignorare"
+      ],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "common_things",
+      "grammar": {
+        "conjugation": true,
+        "group": "1ª coniugazione (-are)",
+        "present": [
+          "osservo",
+          "osservi",
+          "osserva",
+          "osserviamo",
+          "osservate",
+          "osservano"
+        ],
+        "note": "Guardare con molta attenzione per esaminare o studiare."
+      },
+      "tools": [
+        {
+          "label": "Apri la coniugazione",
+          "practiceLabel": "Esercita la coniugazione",
+          "href": "coniugatore/?verb=osservare"
+        }
+      ]
+    },
+    {
       "id": "it:osservazione:noun",
       "word": "osservazione",
       "form": "noun",
@@ -1617,6 +1833,32 @@
         "article": "l'",
         "gender": "feminine",
         "plural": "osservazioni",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "it:ostacolo:noun",
+      "word": "ostacolo",
+      "form": "noun",
+      "level": "B1",
+      "transcription": "/oˈstakolo/",
+      "definitions": [
+        "Qualsiasi elemento che impedisce il libero svolgimento di un'azione."
+      ],
+      "examples": [
+        "La burocrazia è un grave ostacolo allo sviluppo economico.",
+        "I rami sulla strada creano ostacolo al traffico."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "miscellaneous",
+      "grammar": {
+        "article": "l'",
+        "gender": "masculine",
+        "plural": "ostacoli",
         "countability": "countable"
       },
       "tools": []

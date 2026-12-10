@@ -20,6 +20,7 @@ class NounGenderEngine extends GenderEngineBase {
             articles: "🎮 Jeu d'Entraînement : Articles contractés",
             plural: "🎮 Jeu d'Entraînement : Les pluriels"
         };
+        this.gamePracticeMode = 'ending';
     }
 
     searchNoun(query) {

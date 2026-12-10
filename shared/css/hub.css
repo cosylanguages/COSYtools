@@ -644,9 +644,14 @@ body[data-product] .ref-hero h1 {
 }
 
 .tools-hero-app-link {
-    margin: 0.9rem 0 0;
-    font-size: 0.86rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.35rem 0.9rem;
+    margin: 1rem 0 0;
+    font-size: 0.84rem;
     font-weight: 700;
+    line-height: 1.5;
 }
 
 .tools-hero-app-link a {

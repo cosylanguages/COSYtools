@@ -5,7 +5,7 @@ class RussianGenderCasesEngine {
         this.gameScore = 0;
         this.gameStreak = 0;
         this.currentQuestion = null;
-        this.gamePracticeMode = 'gender';
+        this.gamePracticeMode = 'ending';
         this.gameAnswered = false;
         this.gameQuestionNumber = 0;
         this.gameAnsweredCount = 0;

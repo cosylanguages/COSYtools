@@ -1,6 +1,6 @@
 /**
  * Golden-master test for the noun-gender practice tool (it/genere).
- * Runs a scripted session (search, rule-based fallback, all three practice modes,
+ * Runs a scripted session (search, rule-based fallback, ending, article and plural modes,
  * right and wrong answers) with a seeded Math.random and records everything observable:
  * rendered text, feedback text, score/streak, and every spaced-repetition key written.
  * `node scripts/test-gender-golden.js --write` regenerates the fixture; otherwise it compares.
@@ -69,7 +69,7 @@ async function record(base, tool) {
   log.push({ label: 'suggestions', items: [...d.querySelectorAll('#search-suggestions .suggestion-item')].map((b) => b.textContent.replace(/\s+/g, ' ').trim()) });
 
   eng.toggleGameMode(); snap('toggle-on');
-  for (const mode of ['gender', 'ending', 'articles']) {
+  for (const mode of ['ending', 'articles', 'plural']) {
     eng.setPracticeMode(mode); snap(mode + ':start');
     for (let round = 0; round < 6; round++) {
       const buttons = [...d.querySelectorAll('.game-choice-group button, #game-mc-options button')].filter((b) => b.offsetParent !== null || true);

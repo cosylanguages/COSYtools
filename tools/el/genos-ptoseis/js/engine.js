@@ -9,7 +9,7 @@ class GreekGenderCasesEngine {
         this.gameScore = 0;
         this.gameStreak = 0;
         this.currentQuestion = null;
-        this.gamePracticeMode = 'gender';
+        this.gamePracticeMode = 'ending';
         this.regularityFilter = 'all';
         this.srsStore = typeof SpacedRepetitionStore !== 'undefined' ? new SpacedRepetitionStore('cosy-el-genos-ptoseis') : null;
         this.emptyStateDefaults = null;
@@ -285,10 +285,8 @@ class GreekGenderCasesEngine {
         const gBtn = document.getElementById('mode-gender-btn');
         const eBtn = document.getElementById('mode-ending-btn');
         const cBtn = document.getElementById('mode-cases-btn');
-        if (gBtn && cBtn) {
-            gBtn.className = mode === 'gender' ? 'badge active-mode' : 'badge';
-            cBtn.className = mode === 'cases' ? 'badge active-mode' : 'badge';
-        }
+        if (gBtn) gBtn.className = mode === 'gender' ? 'badge active-mode' : 'badge';
+        if (cBtn) cBtn.className = mode === 'cases' ? 'badge active-mode' : 'badge';
         if (eBtn) eBtn.className = mode === 'ending' ? 'badge active-mode' : 'badge';
         this.nextGameQuestion();
     }

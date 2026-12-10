@@ -155,10 +155,8 @@ class GenderEngineBase {
     const eBtn = document.getElementById('mode-ending-btn');
     const cBtn = document.getElementById('mode-cases-btn');
     const pBtn = document.getElementById('mode-plural-btn');
-    if (gBtn && cBtn) {
-      gBtn.className = mode === 'gender' ? 'badge active-mode' : 'badge';
-      cBtn.className = mode === 'articles' ? 'badge active-mode' : 'badge';
-    }
+    if (gBtn) gBtn.className = mode === 'gender' ? 'badge active-mode' : 'badge';
+    if (cBtn) cBtn.className = mode === 'articles' ? 'badge active-mode' : 'badge';
     if (eBtn) eBtn.className = mode === 'ending' ? 'badge active-mode' : 'badge';
     if (pBtn) pBtn.className = mode === 'plural' ? 'badge active-mode' : 'badge';
     this.nextGameQuestion();

@@ -2511,14 +2511,13 @@
       "id": "fr:enlever:verb",
       "word": "enlever",
       "form": "verb",
-      "level": "A1",
+      "level": "A2",
       "transcription": "/ɑ̃l.ve/",
       "definitions": [
-        "Ôter un vêtement."
+        "Retirer une chose de sa place."
       ],
       "examples": [
-        "Enlève tes chaussures.",
-        "Il a enlevé sa veste."
+        "Il enlève son manteau en entrant."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -2606,6 +2605,44 @@
       "sub_theme": "Sentiments négatifs",
       "grammar": null,
       "tools": []
+    },
+    {
+      "id": "fr:ennuyer:verb",
+      "word": "ennuyer",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/ɑ̃.nɥi.je/",
+      "definitions": [
+        "Provoquer de l'ennui chez quelqu'un."
+      ],
+      "examples": [
+        "Ce film risque de nous ennuyer."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Actions & Verbes",
+      "sub_theme": "Général",
+      "grammar": {
+        "conjugation": true,
+        "group": "1er groupe",
+        "present": [
+          "j'ennuie",
+          "tu ennuies",
+          "il/elle ennuie",
+          "nous ennuyons",
+          "vous ennuyez",
+          "ils/elles ennuient"
+        ],
+        "note": "Provoquer de l'ennui chez quelqu'un."
+      },
+      "tools": [
+        {
+          "label": "Ouvrir la conjugaison",
+          "practiceLabel": "Pratiquer la conjugaison",
+          "href": "conjugeur/?verb=ennuyer"
+        }
+      ]
     },
     {
       "id": "fr:ennuyeux:adjective",
@@ -3537,6 +3574,41 @@
       "sub_theme": "Général",
       "grammar": null,
       "tools": []
+    },
+    {
+      "id": "fr:envie:noun",
+      "word": "envie",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ɑ̃.vi/",
+      "definitions": [
+        "Désir spontané d'avoir ou de faire quelque chose."
+      ],
+      "examples": [
+        "J'ai une grande envie de voyager cet été.",
+        "Elle a envie d'un chocolat chaud."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Vocabulaire général",
+      "sub_theme": "Divers",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "envies",
+        "countability": "countable",
+        "preposition": "de",
+        "pattern": "envie de [nom / verbe]",
+        "note": "Le nom « envie » exige la préposition « de » devant un nom ou un infinitif. Contractions du/des."
+      },
+      "tools": [
+        {
+          "label": "Ouvrir les prépositions",
+          "practiceLabel": "Pratiquer les prépositions",
+          "href": "regime/?q=envie"
+        }
+      ]
     },
     {
       "id": "fr:environnement:noun",
@@ -4651,6 +4723,44 @@
           "label": "Ouvrir la conjugaison",
           "practiceLabel": "Pratiquer la conjugaison",
           "href": "conjugeur/?verb=examiner"
+        }
+      ]
+    },
+    {
+      "id": "fr:exceder:verb",
+      "word": "excéder",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "/ɛk.se.de/",
+      "definitions": [
+        "Dépasser une limite ; agacer fortement."
+      ],
+      "examples": [
+        "Les dépenses excèdent le budget prévu."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "Actions & Verbes",
+      "sub_theme": "Général",
+      "grammar": {
+        "conjugation": true,
+        "group": "1er groupe",
+        "present": [
+          "j'excède",
+          "tu excèdes",
+          "il/elle excède",
+          "nous excédons",
+          "vous excédez",
+          "ils/elles excèdent"
+        ],
+        "note": "Dépasser une limite ; agacer fortement."
+      },
+      "tools": [
+        {
+          "label": "Ouvrir la conjugaison",
+          "practiceLabel": "Pratiquer la conjugaison",
+          "href": "conjugeur/?verb=exc%C3%A9der"
         }
       ]
     },

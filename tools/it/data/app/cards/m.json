@@ -614,6 +614,59 @@
       "tools": []
     },
     {
+      "id": "it:mancante:adjective",
+      "word": "mancante",
+      "form": "adjective",
+      "level": "B1",
+      "transcription": "manˈkante",
+      "definitions": [
+        "Che difetta o è privo di una parte necessaria."
+      ],
+      "examples": [
+        "Il documento consegnato è mancante del timbro ufficiale.",
+        "Un apparecchio mancante di alcune componenti chiave."
+      ],
+      "synonyms": [
+        "privo di",
+        "scarso di"
+      ],
+      "antonyms": [
+        "provvisto di",
+        "completo di"
+      ],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "common_things",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "it:mancanza:noun",
+      "word": "mancanza",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/maŋˈkantsa/",
+      "definitions": [
+        "Condizione di chi è privo o scarso di qualcosa."
+      ],
+      "examples": [
+        "La mancanza di tempo impedisce di fare tutto.",
+        "Si nota una grave mancanza di rispetto per le regole."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "miscellaneous",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "mancanze",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
       "id": "it:mancare:verb",
       "word": "mancare",
       "form": "verb",
@@ -1924,6 +1977,77 @@
         "countability": "invariable"
       },
       "tools": []
+    },
+    {
+      "id": "it:menzionare:verb",
+      "word": "menzionare",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "mentsjoˈnare",
+      "definitions": [
+        "Fare cenno o citare brevemente qualcosa."
+      ],
+      "examples": [
+        "Il professore menziona un autore moderno."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "omettere"
+      ],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "common_things",
+      "grammar": {
+        "conjugation": true,
+        "group": "1ª coniugazione (-are)",
+        "present": [
+          "menziono",
+          "menzioni",
+          "menziona",
+          "menzioniamo",
+          "menzionate",
+          "menzionano"
+        ],
+        "note": "Fare cenno o citare brevemente qualcosa."
+      },
+      "tools": [
+        {
+          "label": "Apri la coniugazione",
+          "practiceLabel": "Esercita la coniugazione",
+          "href": "coniugatore/?verb=menzionare"
+        }
+      ]
+    },
+    {
+      "id": "it:meravigliarsi-di:verb",
+      "word": "meravigliarsi di",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/meraviʎˈʎarsi di/",
+      "definitions": [
+        "Provare stupore per un fatto inaspettato."
+      ],
+      "examples": [
+        "Mi meraviglio della tua reazione così fredda.",
+        "Si è meravigliato di trovarci ancora qui."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "preposition": "di",
+        "pattern": "meravigliarsi + di + [fatto/sorpresa]",
+        "note": "Verbo pronominale che richiede la preposizione « di » (meravigliarsi del risultato, di vedere qualcuno)."
+      },
+      "tools": [
+        {
+          "label": "Apri le preposizioni",
+          "practiceLabel": "Esercita le preposizioni",
+          "href": "reggenza/?q=meravigliarsi%20di"
+        }
+      ]
     },
     {
       "id": "it:meraviglioso:adjective",
@@ -4670,6 +4794,37 @@
       "tools": []
     },
     {
+      "id": "it:misurarsi-con:verb",
+      "word": "misurarsi con",
+      "form": "verb",
+      "level": "B2",
+      "transcription": "/mizuˈrarsi kon/",
+      "definitions": [
+        "Mettere alla prova le proprie forze contro un rivale."
+      ],
+      "examples": [
+        "Gli atleti si misurano con i campioni olimpici.",
+        "Misurarsi con compiti sempre più complessi."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "preposition": "con",
+        "pattern": "misurarsi + con + [avversario/sfida]",
+        "note": "Verbo pronominale che richiede la preposizione « con » (misurarsi con i migliori, con le sfide)."
+      },
+      "tools": [
+        {
+          "label": "Apri le preposizioni",
+          "practiceLabel": "Esercita le preposizioni",
+          "href": "reggenza/?q=misurarsi%20con"
+        }
+      ]
+    },
+    {
       "id": "it:misurazione:noun",
       "word": "misurazione",
       "form": "noun",
@@ -4884,6 +5039,32 @@
       "theme": "descriptors",
       "sub_theme": "physical_appearance",
       "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "it:modo:noun",
+      "word": "modo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈmɔ.do/",
+      "definitions": [
+        "Maniera o stile con cui si compie un'azione."
+      ],
+      "examples": [
+        "Non mi piace per niente il suo modo di parlare aggressivo.",
+        "Ognuno ha il proprio modo di affrontare i problemi."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "miscellaneous",
+      "grammar": {
+        "article": "il",
+        "gender": "masculine",
+        "plural": "modi",
+        "countability": "countable"
+      },
       "tools": []
     },
     {
@@ -5317,6 +5498,32 @@
           "href": "coniugatore/?verb=morire"
         }
       ]
+    },
+    {
+      "id": "it:mosso:adjective",
+      "word": "mosso",
+      "form": "adjective",
+      "level": "B2",
+      "transcription": "ˈmɔsso",
+      "definitions": [
+        "Spinto all'azione da un preciso motivo interno."
+      ],
+      "examples": [
+        "Ha agito mosso da un nobile sentimento di altruismo.",
+        "Un'azione mossa da bassi interessi personali."
+      ],
+      "synonyms": [
+        "spinto da",
+        "animato da"
+      ],
+      "antonyms": [
+        "inerme davanti a"
+      ],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "common_things",
+      "grammar": null,
+      "tools": []
     },
     {
       "id": "it:mostra:noun",
