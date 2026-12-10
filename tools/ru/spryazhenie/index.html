@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="../../../shared/css/cosy-tokens.css">
     <link rel="stylesheet" href="../../../shared/css/tokens.css">
     <link rel="stylesheet" href="../../../shared/css/tool-lookup.css">
-    <link rel="stylesheet" href="style.css?v=20261211">
+    <link rel="stylesheet" href="style.css?v=20261212">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="../../../shared/images/pwa/apple-touch-icon.png">
     <meta name="theme-color" content="#0ABBB5">
@@ -76,7 +76,16 @@
                             <option value="СВ">СВ</option>
                         </select>
                     </label>
+                    <label>Время:
+                        <select id="verb-tense-filter">
+                            <option value="all">Все</option>
+                            <option value="pres">Настоящее</option>
+                            <option value="past">Прошедшее</option>
+                            <option value="fut">Будущее</option>
+                        </select>
+                    </label>
                 </div>
+                <p class="game-help">Введите все формы выбранного времени. Ударения можно не ставить. После проверки тренажёр покажет ошибки и сохранит прогресс.</p>
                 <div id="practice-card-content"></div>
             </section>
 
@@ -155,7 +164,7 @@
     <script src="../../../shared/js/escape.js"></script>
     <script src="../../../shared/engines/conjugator-base.js?v=20261210"></script>
     <script src="../../../shared/js/speech.js"></script>
-    <script src="js/engine.js?v=20261211"></script>
+    <script src="js/engine.js?v=20261212"></script>
     <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
       <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>

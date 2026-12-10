@@ -103,7 +103,7 @@ function familyOf(entries, lang) {
         const entry = entries[verb] || {};
         const group = String(entry.group || '');
         const rawAspect = String(entry.aspect || group);
-        const aspect = /Совершенный|perfective|\bperf\b|\bСВ\b/i.test(rawAspect) && !/НСВ|несоверш|imperfective|impf/i.test(rawAspect)
+        const aspect = /Совершенный|perfective|\bperf\b|СВ/i.test(rawAspect) && !/НСВ|несоверш|imperfective|impf/i.test(rawAspect)
           ? 'perfective'
           : (/НСВ|несоверш|imperfective|impf/i.test(rawAspect) ? 'imperfective' : null);
         return {

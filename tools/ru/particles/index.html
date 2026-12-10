@@ -18,7 +18,7 @@
     <script src="../../../shared/js/cosy-theme.js"></script>
     <link rel="stylesheet" href="../../../shared/css/fonts.css">
     <link rel="stylesheet" href="../../../shared/styles/reference.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261212">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="../../../shared/images/pwa/apple-touch-icon.png">
     <meta name="theme-color" content="#0ABBB5">
@@ -62,9 +62,13 @@
             <button type="button" class="prep-filter-pill" data-filter="dependent" aria-pressed="false">Управление</button>
         </div>
         <p id="prep-result-count" class="prep-result-count" role="status" aria-live="polite"></p>
+        <div style="text-align:center;margin-top:0.75rem;">
+            <button type="button" id="prep-quiz-toggle" class="ref-btn">🎮 Быстрый тренажёр</button>
+        </div>
     </div>
 
     <main style="max-width:1000px;margin:0 auto;padding:0 1.5rem 3rem;">
+        <div id="prep-quiz" class="prep-quiz-box" hidden aria-live="polite"></div>
         <div id="prep-rules-container" class="results-container"></div>
 
         <div class="ref-practice-box" style="text-align:center;">
@@ -85,7 +89,7 @@
   </div>
 </footer>
     <script src="../../../shared/js/speech.js"></script>
-    <script src="js/engine.js"></script>
+    <script src="js/engine.js?v=20261212"></script>
     <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>

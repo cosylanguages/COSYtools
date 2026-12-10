@@ -215,7 +215,7 @@ class PracticeEngine {
             : (this.poolProvider(targetLevel, targetType, isWeakSpotOnly, params) || []);
 
         const hasGroupFilter = params.group && params.group !== 'all';
-        if (pool.length === 0 && !hasGroupFilter && this.srsStore && this.engine) {
+        if (pool.length === 0 && !hasGroupFilter && !this.disableSrsFallback && this.srsStore && this.engine) {
             const dbMap = this.engine.dbMap || this.engine.verbDb;
             pool = this.srsStore.getDueCandidatePool(dbMap, 'all', 'all') || [];
             if (this.engine && typeof this.engine.matchesPracticeFilter === 'function') {
