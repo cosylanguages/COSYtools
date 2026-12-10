@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSY Français — Dictionnaire &amp; grammaire</title>
+    <meta name="description" content="Français: Dictionnaire &amp; grammaire.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/fr/index.html">
+    <meta property="og:title" content="COSY Français — Dictionnaire &amp; grammaire">
+    <meta property="og:description" content="Français: Dictionnaire &amp; grammaire.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/fr/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="COSY Français — Dictionnaire &amp; grammaire">
+    <meta name="twitter:description" content="Français: Dictionnaire &amp; grammaire.">
+    <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+
+    <script src="../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../shared/css/base.css">
+    <link rel="stylesheet" href="../../shared/css/components.css">
+    <link rel="stylesheet" href="../../shared/css/language-app.css">
+    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
+    <script src="../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional" data-language-app="fr">
+    <!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="fr"></div>
+<!-- /Shared Ecosystem Strip -->
+
+    <header class="la-header">
+        <div class="la-header-inner">
+            <a class="la-brand" href="./">
+                <img class="la-brand-mark" src="icons/icon-192.png" alt="" width="38" height="38">
+                <span class="la-brand-text">
+                    <strong>COSY Français</strong>
+                    <small>Français · Dictionnaire &amp; grammaire</small>
+                </span>
+            </a>
+            <nav class="la-header-actions" aria-label="App-Aktionen">
+                <button type="button" class="la-btn la-btn-ghost" id="la-install" hidden>Installer l’application</button>
+                <a class="la-btn la-btn-ghost" href="../../index.html?lang=fr">Tous les outils</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="la-main">
+        <section class="la-hero" aria-labelledby="la-hero-title">
+            <p class="la-kicker">Dictionnaire · Grammaire · Pratique</p>
+            <h1 id="la-hero-title">Tapez un mot.<br>Voyez la fiche complète.</h1>
+            <p class="la-lede">Cherchez un mot, une forme ou un début. La fiche réunit le sens, des exemples et les outils de grammaire adaptés.</p>
+
+            <div class="la-search-wrap">
+                <label class="la-sr-only" for="la-search">Chercher un mot</label>
+                <input id="la-search" class="la-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="maison, maisons, allait …" aria-describedby="la-status" autofocus>
+                <p id="la-status" class="la-status" role="status" aria-live="polite">Chargement du dictionnaire …</p>
+            </div>
+
+            <ul id="la-results" class="la-results" aria-label="Suchergebnisse"></ul>
+
+            <div class="la-shortcuts" aria-label="Schnellzugriff">
+                <span class="la-shortcut-label">Rapide :</span>
+                <button type="button" class="la-chip" data-la-query="maison">maison</button>
+                <button type="button" class="la-chip" data-la-query="parler">parler</button>
+                <button type="button" class="la-chip" data-la-query="être">être</button>
+                <button type="button" class="la-chip" data-la-query="maisons">maisons</button>
+            </div>
+
+            <div class="la-recent" id="la-recent-wrap" hidden>
+                <p class="la-shortcut-label">Vus récemment</p>
+                <ul class="la-results" id="la-recent"></ul>
+            </div>
+        </section>
+
+        <section id="la-card" class="la-card" hidden tabindex="-1" aria-labelledby="la-card-word">
+            <div class="la-card-head">
+                <div>
+                    <p class="la-card-kicker" id="la-card-kicker"></p>
+                    <h2 class="la-card-word" id="la-card-word"></h2>
+                    <p class="la-card-meta" id="la-card-meta"></p>
+                </div>
+                <button type="button" class="la-save" id="la-save" aria-pressed="false" aria-label="Wort merken">☆</button>
+            </div>
+            <p class="la-transcription" id="la-transcription"></p>
+            <div class="la-card-body">
+                <section class="la-card-section" aria-labelledby="la-definitions-title">
+                    <h3 id="la-definitions-title">Sens</h3>
+                    <div id="la-definitions"></div>
+                </section>
+                <section class="la-card-section" aria-labelledby="la-examples-title">
+                    <h3 id="la-examples-title">Exemples</h3>
+                    <div id="la-examples"></div>
+                </section>
+                <section class="la-card-section" id="la-grammar-section" aria-labelledby="la-grammar-title">
+                    <h3 id="la-grammar-title">Grammaire</h3>
+                    <div id="la-grammar"></div>
+                </section>
+                <section class="la-card-section" id="la-related-section" aria-labelledby="la-related-title">
+                    <h3 id="la-related-title">Lié</h3>
+                    <div id="la-related"></div>
+                </section>
+            </div>
+            <div class="la-card-actions" id="la-card-actions"></div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-tools-title">
+            <div class="la-section-head">
+                <div>
+                    <p class="la-kicker">Outils</p>
+                    <h2 id="la-tools-title">Grammaire du français</h2>
+                </div>
+                <a class="la-text-link" href="../../index.html?lang=fr">Voir tous les outils →</a>
+            </div>
+            <div class="la-tool-grid">
+                <a class="la-tool" href="conjugeur/">
+                    <span class="la-tool-kicker">Conjugaison</span>
+                    <h3>Conjugueur de Verbes Français</h3>
+                    <p>Tables de conjugaison des verbes français à tous les temps et modes.</p>
+                    <span class="la-tool-cta">Stable · Ouvrir →</span>
+                </a>
+                <a class="la-tool" href="genre/">
+                    <span class="la-tool-kicker">Genre</span>
+                    <h3>Genre des Noms et Pluriels en Français</h3>
+                    <p>Vérificateur de genre des noms français, terminaisons et règles du pluriel.</p>
+                    <span class="la-tool-cta">Stable · Ouvrir →</span>
+                </a>
+                <a class="la-tool" href="regime/">
+                    <span class="la-tool-kicker">Prépositions</span>
+                    <h3>Régimes Prépositionnels du Français</h3>
+                    <p>Prépositions des verbes et adjectifs français et syntaxe.</p>
+                    <span class="la-tool-cta">Stable · Ouvrir →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="la-section" aria-labelledby="la-practice-title">
+            <div class="la-practice-card">
+                <div>
+                    <p class="la-kicker">Pratique</p>
+                    <h2 id="la-practice-title">Cinq minutes de français</h2>
+                    <p>Ouvrez une fiche et travaillez les formes que vous voyez. Les exercices complets restent dans les outils.</p>
+                </div>
+                <div class="la-practice-actions">
+                    <a class="la-btn la-btn-primary" href="conjugeur/">Pratiquer la conjugaison</a>
+                    <a class="la-btn la-btn-ghost" href="../../practice/index.html">Espace d’exercices</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="la-section la-meta" aria-label="Datenstand">
+            <p>5 993 entrées · Mise à jour 2026-12-09 · Source : COSYdata 63844f66</p>
+        </section>
+    </main>
+
+    <!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Outils de référence linguistique dans 14 langues. 100% côté client & privé.</p>
+    <p><small>© COSYlanguages. Outils de référence linguistique ouverts.</small></p>
+  </div>
+</footer>
+
+    <script type="application/json" id="la-ui">{"tagline":"Dictionnaire & grammaire","kicker":"Dictionnaire · Grammaire · Pratique","heroTitle":"Tapez un mot.\u003cbr>Voyez la fiche complète.","heroLede":"Cherchez un mot, une forme ou un début. La fiche réunit le sens, des exemples et les outils de grammaire adaptés.","searchLabel":"Chercher un mot","searchPlaceholder":"maison, maisons, allait …","loading":"Chargement du dictionnaire …","quick":"Rapide :","quickWords":["maison","parler","être","maisons"],"recent":"Vus récemment","meaning":"Sens","examples":"Exemples","grammar":"Grammaire","related":"Lié","synonyms":"Synonymes","antonyms":"Antonymes","relatedForms":"Formes liées","noExample":"Aucun exemple pour le moment.","toolsKicker":"Outils","toolsTitle":"Grammaire du français","allTools":"Voir tous les outils →","practiceKicker":"Pratique","practiceTitle":"Cinq minutes de français","practiceBody":"Ouvrez une fiche et travaillez les formes que vous voyez. Les exercices complets restent dans les outils.","practiceCta":"Pratiquer la conjugaison","practiceAll":"Espace d’exercices","install":"Installer l’application","allToolsShort":"Tous les outils","meta":"{count} entrées · Mise à jour {date} · Source : COSYdata {commit}","status":{"ready":"{count} entrées prêtes.","noResults":"Aucune entrée trouvée pour « {query} ».","hits":"{count} résultats. Utilisez les flèches pour choisir, Entrée pour ouvrir.","loadingCard":"Chargement de la fiche …","loadError":"La fiche n’a pas pu être chargée. Veuillez réessayer.","offline":"Hors ligne — les fiches enregistrées restent disponibles."},"save":"Mémoriser le mot","unsave":"Ne plus mémoriser le mot","practiceCard":"Pratiquer cette fiche","openConjugation":"Ouvrir la conjugaison","practiceConjugation":"Pratiquer la conjugaison","openGender":"Ouvrir le genre","practiceGender":"Pratiquer le genre","openPrepositions":"Ouvrir les prépositions","practicePrepositions":"Pratiquer les prépositions","present":"Présent","open":"Ouvrir →","formLabels":{"noun":"Nom","verb":"Verbe","adjective":"Adjectif","adverb":"Adverbe","number":"Nombre","pronoun":"Pronom","preposition":"Préposition","conjunction":"Conjonction","interjection":"Interjection","phrase":"Expression","idiom":"Idiotisme","article":"Article"},"grammarLabels":{"article":"Article","gender":"Genre","plural":"Pluriel","countability":"Comptabilité","group":"Groupe","preposition":"Préposition","case":"Cas","pattern":"Construction"},"toolTypes":{"conjugation":"Conjugaison","gender":"Genre","gender-case":"Genre & cas","case":"Cas","nouns":"Noms","prepositions":"Prépositions","syntax":"Syntaxe","speaking":"Expression orale"},"statusLabels":{"stable":"Stable","beta":"Bêta","stub":"En développement"},"manifestShortcuts":[{"name":"Chercher un mot","short_name":"Recherche","url":"./index.html"},{"name":"Conjugaison","short_name":"Verbes","url":"./conjugeur/"},{"name":"Espace d’exercices","short_name":"Exercices","url":"../../practice/index.html"}],"footer":"Outils de référence linguistique dans 14 langues. 100% côté client & privé.","footerSub":"Outils de référence linguistique ouverts.","themeToggle":"Changer de thème","countabilityLabels":{"countable":"Dénombrable","uncountable":"Indénombrable","pluralia_tantum":"Pluralia tantum","invariable":"Invariable","false_plural":"Faux pluriel"}}</script>
+    <script src="../../shared/js/shell.js" defer></script>
+    <script src="../../shared/js/language-app.js" defer></script>
+</body>
+</html>

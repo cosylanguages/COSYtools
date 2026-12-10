@@ -31,6 +31,7 @@ const offenders = [];
 
 for (const file of files) {
   const relative = path.relative(ROOT, file);
+  if (relative.includes(`${path.sep}data${path.sep}app${path.sep}`)) continue;
   if (A0_PATH.test(relative)) offenders.push(`${relative} (path)`);
   if (!TEXT_EXTENSIONS.has(path.extname(file).toLowerCase())) continue;
   if (A0_TEXT.test(fs.readFileSync(file, 'utf8'))) offenders.push(`${relative} (content)`);

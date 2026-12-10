@@ -1,0 +1,625 @@
+/* Per-language app shell: fast word search, lexical card and tool launcher. */
+
+.la-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: color-mix(in srgb, var(--cream, #faf7f2) 94%, transparent);
+    border-bottom: 1px solid var(--border-color, #e5ded2);
+    backdrop-filter: blur(10px);
+}
+
+.la-header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0.7rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.la-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-width: 0;
+}
+
+.la-brand-mark {
+    border-radius: 10px;
+    object-fit: cover;
+    flex: none;
+}
+
+.la-brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+    min-width: 0;
+}
+
+.la-brand-text strong {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    color: var(--sage-dark, #375742);
+    white-space: nowrap;
+}
+
+.la-brand-text small {
+    color: var(--ink-soft, #5b5448);
+    font-size: 0.76rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.la-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: none;
+}
+
+.la-main {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 3rem;
+}
+
+.la-hero {
+    padding: 1.4rem 0 1rem;
+}
+
+.la-kicker {
+    margin: 0 0 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--cosy-ink-teal, #087a80);
+}
+
+.la-hero h1 {
+    margin: 0;
+    max-width: 16ch;
+    font-size: clamp(2rem, 6vw, 3.6rem);
+    line-height: 1.02;
+    color: var(--sage-dark, #375742);
+}
+
+.la-lede {
+    max-width: 58ch;
+    margin: 0.8rem 0 1.2rem;
+    color: var(--ink-soft, #5b5448);
+    font-size: 1rem;
+}
+
+.la-search-wrap {
+    max-width: 720px;
+}
+
+.la-search {
+    width: 100%;
+    padding: 0.95rem 1rem;
+    border: 2px solid var(--sage-primary, #416b49);
+    border-radius: 10px;
+    background: var(--cream-card, #fffdf8);
+    color: var(--ink, #2f2a22);
+    font: inherit;
+    font-size: clamp(1.05rem, 2.6vw, 1.35rem);
+    line-height: 1.3;
+    box-shadow: 0 4px 0 color-mix(in srgb, var(--sage-primary, #416b49) 18%, transparent);
+}
+
+.la-search:focus {
+    outline: 3px solid var(--cosy-focus-ring, #087a80);
+    outline-offset: 2px;
+}
+
+.la-status {
+    min-height: 1.4rem;
+    margin: 0.45rem 0 0;
+    color: var(--ink-soft, #5b5448);
+    font-size: 0.85rem;
+}
+
+.la-results {
+    list-style: none;
+    max-width: 720px;
+    margin: 0.75rem 0 0;
+    padding: 0;
+    display: grid;
+    gap: 0.4rem;
+}
+
+.la-result {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.7rem 0.8rem;
+    border: 1px solid var(--border-color, #e5ded2);
+    border-radius: 8px;
+    background: var(--cream-card, #fffdf8);
+    color: var(--ink, #2f2a22);
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+}
+
+.la-result:hover,
+.la-result:focus-visible {
+    border-color: var(--sage-primary, #416b49);
+    background: var(--sage-light, #e8f0e9);
+    outline: none;
+}
+
+.la-result-main {
+    min-width: 0;
+}
+
+.la-result-word {
+    display: block;
+    font-weight: 800;
+    font-size: 1.05rem;
+    overflow-wrap: anywhere;
+}
+
+.la-result-gloss {
+    display: block;
+    color: var(--ink-soft, #5b5448);
+    font-size: 0.84rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.la-result-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--ink-soft, #5b5448);
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+.la-tag {
+    display: inline-block;
+    padding: 0.1rem 0.4rem;
+    border: 1px solid var(--border-color, #e5ded2);
+    border-radius: 999px;
+    background: var(--sage-mist, #f1f5f1);
+    color: var(--sage-dark, #375742);
+    font-size: 0.7rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.la-shortcuts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.8rem;
+}
+
+.la-shortcut-label {
+    color: var(--ink-soft, #5b5448);
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.la-recent {
+    max-width: 720px;
+    margin-top: 1rem;
+}
+
+.la-chip {
+    padding: 0.3rem 0.65rem;
+    border: 1px solid var(--border-color, #e5ded2);
+    border-radius: 999px;
+    background: var(--cream-card, #fffdf8);
+    color: var(--sage-dark, #375742);
+    font: inherit;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.la-chip:hover,
+.la-chip:focus-visible {
+    border-color: var(--sage-primary, #416b49);
+    background: var(--sage-light, #e8f0e9);
+    outline: none;
+}
+
+.la-card {
+    max-width: 820px;
+    margin: 1.25rem 0 2rem;
+    padding: 1.25rem;
+    border: 2px solid var(--sage-primary, #416b49);
+    border-radius: 12px;
+    background: var(--cream-card, #fffdf8);
+    box-shadow: 0 6px 0 color-mix(in srgb, var(--sage-primary, #416b49) 16%, transparent);
+}
+
+.la-card:focus {
+    outline: none;
+}
+
+.la-card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.la-card-kicker {
+    margin: 0;
+    color: var(--cosy-ink-teal, #087a80);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.la-card-word {
+    margin: 0.1rem 0;
+    font-size: clamp(1.9rem, 6vw, 3rem);
+    line-height: 1.05;
+    color: var(--sage-dark, #375742);
+    overflow-wrap: anywhere;
+}
+
+.la-card-meta {
+    margin: 0;
+    color: var(--ink-soft, #5b5448);
+    font-size: 0.9rem;
+}
+
+.la-save {
+    flex: none;
+    width: 2.6rem;
+    height: 2.6rem;
+    border: 1px solid var(--border-color, #e5ded2);
+    border-radius: 999px;
+    background: var(--cream, #faf7f2);
+    color: var(--sage-dark, #375742);
+    font-size: 1.35rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.la-save[aria-pressed="true"] {
+    background: var(--sage-primary, #416b49);
+    color: var(--cosy-on-sage-dark, #fff);
+    border-color: var(--sage-primary, #416b49);
+}
+
+.la-transcription {
+    margin: 0.5rem 0 0;
+    color: var(--ink-soft, #5b5448);
+    font-family: var(--font-serif);
+    font-size: 1rem;
+}
+
+.la-card-body {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.la-card-section h3 {
+    margin: 0 0 0.35rem;
+    color: var(--sage-dark, #375742);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.la-card-section p,
+.la-card-section li {
+    color: var(--ink, #2f2a22);
+    font-size: 0.98rem;
+}
+
+.la-card-section ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.la-card-section li + li {
+    margin-top: 0.25rem;
+}
+
+.la-definition + .la-definition {
+    margin-top: 0.35rem;
+}
+
+.la-example {
+    font-style: italic;
+}
+
+.la-grammar-list {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 0.25rem 0.8rem;
+    margin: 0;
+}
+
+.la-grammar-list dt {
+    color: var(--ink-soft, #5b5448);
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.la-grammar-list dd {
+    margin: 0;
+    font-size: 0.92rem;
+}
+
+.la-form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: 0.35rem;
+}
+
+.la-form-pill {
+    padding: 0.18rem 0.45rem;
+    border: 1px solid var(--border-color, #e5ded2);
+    border-radius: 5px;
+    background: var(--sage-mist, #f1f5f1);
+    color: var(--ink, #2f2a22);
+    font-size: 0.78rem;
+}
+
+.la-related-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.la-related-list a,
+.la-related-list button,
+.la-related-list span {
+    display: inline-block;
+    padding: 0.2rem 0.5rem;
+    border: 1px solid var(--border-color, #e5ded2);
+    border-radius: 999px;
+    background: var(--cream, #faf7f2);
+    color: var(--sage-dark, #375742);
+    font: inherit;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.la-related-list button:hover,
+.la-related-list button:focus-visible {
+    border-color: var(--sage-primary, #416b49);
+    background: var(--sage-light, #e8f0e9);
+    outline: none;
+}
+
+.la-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color, #e5ded2);
+}
+
+.la-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    min-height: 2.5rem;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font: inherit;
+    font-size: 0.86rem;
+    font-weight: 800;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.la-btn-primary {
+    background: var(--sage-primary, #416b49);
+    color: var(--cosy-on-sage-dark, #fff);
+}
+
+.la-btn-primary:hover,
+.la-btn-primary:focus-visible {
+    background: var(--sage-dark, #375742);
+    outline: 3px solid var(--cosy-focus-ring, #087a80);
+    outline-offset: 2px;
+}
+
+.la-btn-ghost {
+    border-color: var(--border-color, #e5ded2);
+    background: var(--cream-card, #fffdf8);
+    color: var(--sage-dark, #375742);
+}
+
+.la-btn-ghost:hover,
+.la-btn-ghost:focus-visible {
+    border-color: var(--sage-primary, #416b49);
+    background: var(--sage-light, #e8f0e9);
+    outline: none;
+}
+
+.la-section {
+    margin-top: 2rem;
+}
+
+.la-section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+.la-section-head h2,
+.la-practice-card h2 {
+    margin: 0;
+    color: var(--sage-dark, #375742);
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+}
+
+.la-text-link {
+    color: var(--cosy-ink-teal, #087a80);
+    font-size: 0.85rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.la-text-link:hover,
+.la-text-link:focus-visible {
+    text-decoration: underline;
+}
+
+.la-tool-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 0.8rem;
+}
+
+.la-tool {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    min-height: 10rem;
+    padding: 1rem;
+    border: 1px solid var(--border-color, #e5ded2);
+    border-radius: 9px;
+    background: var(--cream-card, #fffdf8);
+    color: var(--ink, #2f2a22);
+}
+
+.la-tool:hover,
+.la-tool:focus-visible {
+    border-color: var(--sage-primary, #416b49);
+    box-shadow: 0 3px 0 color-mix(in srgb, var(--sage-primary, #416b49) 20%, transparent);
+    outline: none;
+}
+
+.la-tool-kicker {
+    color: var(--cosy-ink-teal, #087a80);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.la-tool h3 {
+    margin: 0;
+    color: var(--sage-dark, #375742);
+    font-size: 1.05rem;
+}
+
+.la-tool p {
+    flex: 1;
+    color: var(--ink-soft, #5b5448);
+    font-size: 0.86rem;
+}
+
+.la-tool-cta {
+    color: var(--sage-dark, #375742);
+    font-size: 0.82rem;
+    font-weight: 800;
+}
+
+.la-practice-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem;
+    border: 1px solid var(--border-color, #e5ded2);
+    border-radius: 10px;
+    background: var(--sage-mist, #f1f5f1);
+}
+
+.la-practice-card p:not(.la-kicker) {
+    max-width: 58ch;
+    margin: 0.35rem 0 0;
+    color: var(--ink-soft, #5b5448);
+    font-size: 0.92rem;
+}
+
+.la-practice-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    flex: none;
+}
+
+.la-meta {
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--border-color, #e5ded2);
+    color: var(--ink-soft, #5b5448);
+    font-size: 0.78rem;
+}
+
+.la-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 640px) {
+    .la-header-inner,
+    .la-main {
+        padding-left: 0.9rem;
+        padding-right: 0.9rem;
+    }
+
+    .la-header-actions .la-btn-ghost:not(#la-install) {
+        display: none;
+    }
+
+    .la-hero h1 {
+        max-width: none;
+    }
+
+    .la-card {
+        padding: 1rem;
+    }
+
+    .la-section-head,
+    .la-practice-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .la-practice-actions {
+        width: 100%;
+    }
+
+    .la-practice-actions .la-btn {
+        flex: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .la-card,
+    .la-tool,
+    .la-result {
+        transition: none;
+    }
+}

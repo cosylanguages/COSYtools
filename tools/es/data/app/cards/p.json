@@ -1,0 +1,5599 @@
+{
+  "language": "es",
+  "letter": "p",
+  "cards": [
+    {
+      "id": "es:paciente:adjective",
+      "word": "paciente",
+      "form": "adjective",
+      "level": "A2",
+      "transcription": "/paˈθjente/",
+      "definitions": [
+        "Quien espera sin enfadarse."
+      ],
+      "examples": [
+        "La profesora es paciente."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "quality_condition",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:padre:noun",
+      "word": "padre",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpaðɾe/",
+      "definitions": [
+        "Hombre que tiene hijos."
+      ],
+      "examples": [
+        "Mi padre lee el periódico por la mañana."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "family",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "padres",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:padres:noun",
+      "word": "padres",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpaðɾes/",
+      "definitions": [
+        "El padre y la madre."
+      ],
+      "examples": [
+        "Mis padres viven en Sevilla."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "family",
+      "sub_theme": "immediate_family",
+      "grammar": {
+        "article": "los",
+        "gender": "masculine",
+        "countability": "pluralia_tantum"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:padrino:noun",
+      "word": "padrino",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/paˈðɾino/",
+      "definitions": [
+        "Hombre que acompaña a un niño en su bautizo o boda."
+      ],
+      "examples": [
+        "Mi padrino me regaló un libro."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "family",
+      "sub_theme": "extended_family",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "padrinos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:paella:noun",
+      "word": "paella",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/paeʎa/",
+      "definitions": [
+        "Plato de arroz típico español."
+      ],
+      "examples": [
+        "Comemos una paella deliciosa el domingo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "paellas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pagar:verb",
+      "word": "pagar",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/paˈɣaɾ/",
+      "definitions": [
+        "Dar dinero a cambio de algo."
+      ],
+      "examples": [
+        "Prefiero pagar en efectivo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "conjugation": true,
+        "group": "1er grupo (-ar)",
+        "present": [
+          "pago",
+          "pagas",
+          "paga",
+          "pagamos",
+          "pagáis",
+          "pagan"
+        ],
+        "note": "Dar dinero a cambio de algo."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=pagar"
+        }
+      ]
+    },
+    {
+      "id": "es:pais:noun",
+      "word": "país",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/paˈis/",
+      "definitions": [
+        "Un territorio con gobierno propio."
+      ],
+      "examples": [
+        "España es un país bonito."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "geography",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "países",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:paises-bajos:noun",
+      "word": "Países Bajos",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/paˈises ˈβaxos/",
+      "definitions": [
+        "Un país de Europa occidental cuya capital es Ámsterdam."
+      ],
+      "examples": [
+        "Los Países Bajos forman un país de Europa occidental."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "geography",
+      "sub_theme": "nationalities_languages",
+      "grammar": {
+        "article": "los",
+        "gender": "masculine",
+        "countability": "invariable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pajaro:noun",
+      "word": "pájaro",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpa.xa.ro/",
+      "definitions": [
+        "Animal con plumas que vuela en el aire."
+      ],
+      "examples": [
+        "Tengo un pájaro en casa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "animals",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "Masculino",
+        "plural": "pájaros"
+      },
+      "tools": [
+        {
+          "label": "Abrir el género",
+          "practiceLabel": "Practicar el género",
+          "href": "genre/?noun=p%C3%A1jaro"
+        }
+      ]
+    },
+    {
+      "id": "es:palabra:noun",
+      "word": "palabra",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/paˈlaβɾa/",
+      "definitions": [
+        "Conjunto de sonidos con un significado."
+      ],
+      "examples": [
+        "No entiendo esta palabra."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "education",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "palabras",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pan:noun",
+      "word": "pan",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/pan/",
+      "definitions": [
+        "Comida común de harina y agua."
+      ],
+      "examples": [
+        "Compro pan cada mañana."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "Masculino",
+        "plural": "panes"
+      },
+      "tools": [
+        {
+          "label": "Abrir el género",
+          "practiceLabel": "Practicar el género",
+          "href": "genre/?noun=pan"
+        }
+      ]
+    },
+    {
+      "id": "es:pan-integral:noun",
+      "word": "pan integral",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpan inteˈɣɾal/",
+      "definitions": [
+        "Alimento hecho con harina y cereales completos."
+      ],
+      "examples": [
+        "El pan integral es más sano."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "panes integrales",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:panaderia:noun",
+      "word": "panadería",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/panadeˈɾia/",
+      "definitions": [
+        "La tienda donde se hace y se vende pan."
+      ],
+      "examples": [
+        "El pan de la panadería está recién hecho."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "shopping",
+      "sub_theme": "stores_shops",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "panaderías",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:panico:noun",
+      "word": "pánico",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpaniko/",
+      "definitions": [
+        "El miedo muy fuerte."
+      ],
+      "examples": [
+        "El pánico es peligroso."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "emotions",
+      "sub_theme": "negative_feelings",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pánicos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pantalla:noun",
+      "word": "pantalla",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/panˈtaʝa/",
+      "definitions": [
+        "La superficie donde se ven imágenes y textos."
+      ],
+      "examples": [
+        "La pantalla del móvil está rota."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "technology",
+      "sub_theme": "devices_hardware",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pantallas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pantalon:noun",
+      "word": "pantalón",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/pan.ta.ˈlon/",
+      "definitions": [
+        "Ropa que cubre las piernas."
+      ],
+      "examples": [
+        "Tengo un pantalón en casa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "clothing",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "Masculino",
+        "plural": "pantalones"
+      },
+      "tools": [
+        {
+          "label": "Abrir el género",
+          "practiceLabel": "Practicar el género",
+          "href": "genre/?noun=pantal%C3%B3n"
+        }
+      ]
+    },
+    {
+      "id": "es:pantano:noun",
+      "word": "pantano",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/panˈtano/",
+      "definitions": [
+        "Terreno inundado de agua."
+      ],
+      "examples": [
+        "El pantano abastece la ciudad."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "nature",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pantanos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:papa:noun",
+      "word": "papa",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpa.pa/",
+      "definitions": [
+        "Tubérculo comestible que se cultiva bajo tierra."
+      ],
+      "examples": [
+        "Asamos papas con la carne."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "papas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:papel:noun",
+      "word": "papel",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/paˈpel/",
+      "definitions": [
+        "La hoja delgada para escribir o envolver."
+      ],
+      "examples": [
+        "Escribo mi nombre en el papel."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "education",
+      "sub_theme": "classroom_objects",
+      "grammar": {
+        "article": "el",
+        "gender": "Masculino",
+        "plural": "papeles"
+      },
+      "tools": [
+        {
+          "label": "Abrir el género",
+          "practiceLabel": "Practicar el género",
+          "href": "genre/?noun=papel"
+        }
+      ]
+    },
+    {
+      "id": "es:para:preposition",
+      "word": "para",
+      "form": "preposition",
+      "level": "A2",
+      "transcription": "/ˈpaɾa/",
+      "definitions": [
+        "La finalidad, el destino o el plazo de algo."
+      ],
+      "examples": [
+        "Este regalo es para ti."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "grammar",
+      "sub_theme": "prepositions_spatial",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:paraguas:noun",
+      "word": "paraguas",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/paˈɾaɣwas/",
+      "definitions": [
+        "El objeto para la lluvia."
+      ],
+      "examples": [
+        "El paraguas está en casa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "objects",
+      "sub_theme": "personal_items",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "countability": "invariable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:parar:verb",
+      "word": "parar",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/paˈɾaɾ/",
+      "definitions": [
+        "Terminar una actividad o movimiento."
+      ],
+      "examples": [
+        "El autobús para en la esquina."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "conjugation": true,
+        "group": "1er grupo (-ar)",
+        "present": [
+          "paro",
+          "paras",
+          "para",
+          "paramos",
+          "paráis",
+          "paran"
+        ],
+        "note": "Detener una marcha o movimiento."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=parar"
+        }
+      ]
+    },
+    {
+      "id": "es:parecer:verb",
+      "word": "parecer",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/pareˈθer/",
+      "definitions": [
+        "Aparecer como algo; dar una impresión."
+      ],
+      "examples": [
+        "Parece preocupado por el examen."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "conjugation": true,
+        "group": "Irregular",
+        "present": [
+          "parezco",
+          "pareces",
+          "parece",
+          "parecemos",
+          "parecéis",
+          "parecen"
+        ],
+        "note": "Tener aspecto o causar una opinión."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=parecer"
+        }
+      ]
+    },
+    {
+      "id": "es:parecido:adjective",
+      "word": "parecido",
+      "form": "adjective",
+      "level": "B1",
+      "transcription": "/paɾeˈθiðo/",
+      "definitions": [
+        "Que es semejante a otra cosa."
+      ],
+      "examples": [
+        "El hermano es parecido al padre."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "quality_condition",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pared:noun",
+      "word": "pared",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/paˈɾeð/",
+      "definitions": [
+        "La superficie vertical que cierra una habitación."
+      ],
+      "examples": [
+        "Un cuadro hermoso cuelga en la pared."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "rooms_spaces",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "paredes",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pared-blanca:noun",
+      "word": "pared blanca",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/paˈɾeð ˈblaŋka/",
+      "definitions": [
+        "Muro pintado de color claro."
+      ],
+      "examples": [
+        "La pared blanca refleja la luz."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "home_fixtures",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "paredes blancas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:paredes-en-el-corazon:phrase",
+      "word": "paredes en el corazón",
+      "form": "phrase",
+      "level": "B1",
+      "transcription": "/paɾedes en el koɾason/",
+      "definitions": [
+        "Metáfora de barreras emocionales construidas para protegerse del dolor."
+      ],
+      "examples": [
+        "Derribar las paredes en el corazón requiere confianza y paciencia constante."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "body",
+      "sub_theme": "body_parts",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pareja:noun",
+      "word": "pareja",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/paˈɾexa/",
+      "definitions": [
+        "Dos personas unidas por una relación."
+      ],
+      "examples": [
+        "Mi pareja cocina muy bien."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "family",
+      "sub_theme": "relationships",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "parejas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:parentesco:noun",
+      "word": "parentesco",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/paɾenˈtesko/",
+      "definitions": [
+        "Relación entre familiares."
+      ],
+      "examples": [
+        "El parentesco es cercano."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "family",
+      "sub_theme": "extended_family",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "parentescos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pariente:noun",
+      "word": "pariente",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/paˈɾjente/",
+      "definitions": [
+        "Persona de la misma familia."
+      ],
+      "examples": [
+        "Un pariente vino de visita."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "family",
+      "sub_theme": "extended_family",
+      "grammar": {
+        "article": "el",
+        "gender": "common",
+        "plural": "parientes",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:paro:noun",
+      "word": "paro",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpaɾo/",
+      "definitions": [
+        "Situación de no tener trabajo."
+      ],
+      "examples": [
+        "Está en el paro desde enero."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "countability": "uncountable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:parque:noun",
+      "word": "parque",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpaɾke/",
+      "definitions": [
+        "Un espacio verde de la ciudad."
+      ],
+      "examples": [
+        "Los niños juegan en el parque."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "leisure",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "parques",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:parque-zoologico:noun",
+      "word": "parque zoológico",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpaɾke θooˈloxiko/",
+      "definitions": [
+        "Lugar donde se exhiben animales."
+      ],
+      "examples": [
+        "El parque zoológico abre hoy."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "animals",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "parques zoológicos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:parte:noun",
+      "word": "parte",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpaɾte/",
+      "definitions": [
+        "Porción de un todo."
+      ],
+      "examples": [
+        "La parte superior está rota."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "abstract_concepts",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "partes",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:participar:verb",
+      "word": "participar",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "/paɾtiθiˈpaɾ/",
+      "definitions": [
+        "Tomar parte en algo."
+      ],
+      "examples": [
+        "Quiero participar en el proyecto."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "social_interaction",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:partido:noun",
+      "word": "partido",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/paɾˈtiðo/",
+      "definitions": [
+        "Encuentro deportivo entre dos equipos."
+      ],
+      "examples": [
+        "El partido empieza a las ocho."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "sports",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "partidos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:partido-de-futbol:noun",
+      "word": "partido de fútbol",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/paɾˈtiðo ðe ˈfutβol/",
+      "definitions": [
+        "Encuentro deportivo entre dos equipos."
+      ],
+      "examples": [
+        "El partido de fútbol empieza a las ocho."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "sports",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "partidos de fútbol",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:parto:noun",
+      "word": "parto",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpaɾto/",
+      "definitions": [
+        "Nacimiento de un hijo."
+      ],
+      "examples": [
+        "El parto fue rápido."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "family",
+      "sub_theme": "relationships",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "partos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pasajero:noun",
+      "word": "pasajero",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pasaˈxeɾo/",
+      "definitions": [
+        "Persona que viaja en un medio de transporte."
+      ],
+      "examples": [
+        "El pasajero mostró su billete."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "travel",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pasajeros",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pasantia:noun",
+      "word": "pasantía",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pasanˈtia/",
+      "definitions": [
+        "Periodo de práctica laboral."
+      ],
+      "examples": [
+        "Hice una pasantía en verano."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pasantías",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pasaporte:noun",
+      "word": "pasaporte",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pasapoɾˈte/",
+      "definitions": [
+        "El documento para viajar al extranjero."
+      ],
+      "examples": [
+        "Necesitas el pasaporte para el viaje."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "travel",
+      "sub_theme": "transit_booking",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pasaportes",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pasar:verb",
+      "word": "pasar",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/paˈsaɾ/",
+      "definitions": [
+        "Ir por delante de algo o tener éxito en un examen."
+      ],
+      "examples": [
+        "Pásame la pelota."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "conjugation": true,
+        "group": "1er grupo (-ar)",
+        "present": [
+          "paso",
+          "pasas",
+          "pasa",
+          "pasamos",
+          "pasáis",
+          "pasan"
+        ],
+        "note": "Moverse de un lado a otro o suceder."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=pasar"
+        }
+      ]
+    },
+    {
+      "id": "es:pasarlo-bomba:idiom",
+      "word": "pasarlo bomba",
+      "form": "idiom",
+      "level": "B1",
+      "transcription": "/paˈsaɾlo ˈbomba/",
+      "definitions": [
+        "Divertirse mucho."
+      ],
+      "examples": [
+        "En la fiesta lo pasamos bomba."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "emotions",
+      "sub_theme": "positive_feelings",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pasatiempo:noun",
+      "word": "pasatiempo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pasaˈtjempo/",
+      "definitions": [
+        "Actividad que se hace por diversión."
+      ],
+      "examples": [
+        "La lectura es mi pasatiempo favorito."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "leisure",
+      "sub_theme": "games_hobbies",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pasatiempos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pasillo:noun",
+      "word": "pasillo",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/paˈsiʝo/",
+      "definitions": [
+        "Un espacio estrecho que conecta las habitaciones de una casa."
+      ],
+      "examples": [
+        "Los zapatos están en el pasillo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "rooms_spaces",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pasillos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pasta:noun",
+      "word": "pasta",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpasta/",
+      "definitions": [
+        "Comida hecha de harina y huevos."
+      ],
+      "examples": [
+        "Comemos pasta hoy."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "countability": "uncountable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pasta-de-dientes:noun",
+      "word": "pasta de dientes",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpasta ðe ˈdjentes/",
+      "definitions": [
+        "El producto para limpiar los dientes."
+      ],
+      "examples": [
+        "Pongo pasta de dientes en el cepillo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "health",
+      "sub_theme": "fitness_hygiene",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pastas de dientes",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pastel:noun",
+      "word": "pastel",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pasˈtel/",
+      "definitions": [
+        "Dulce horneado de forma redonda."
+      ],
+      "examples": [
+        "El pastel tiene chocolate."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "snacks_sweets",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pasteles",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pastilla:noun",
+      "word": "pastilla",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pasˈtiʎa/",
+      "definitions": [
+        "Un medicamento pequeño que se traga."
+      ],
+      "examples": [
+        "La pastilla se toma después de comer."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "health",
+      "sub_theme": "medical_care",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pastillas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:patata:noun",
+      "word": "patata",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/paˈtata/",
+      "definitions": [
+        "Un tubérculo para cocinar."
+      ],
+      "examples": [
+        "La patata es para la tortilla."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "patatas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:patinaje:noun",
+      "word": "patinaje",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/patiˈnaxe/",
+      "definitions": [
+        "Deporte sobre patines o hielo."
+      ],
+      "examples": [
+        "El patinaje requiere equilibrio."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "sports",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "countability": "uncountable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:patio:noun",
+      "word": "patio",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpatjo/",
+      "definitions": [
+        "Espacio descubierto dentro de un edificio."
+      ],
+      "examples": [
+        "Los niños juegan en el patio."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "rooms_spaces",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "patios",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:patio-de-recreo:noun",
+      "word": "patio de recreo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpatjo ðe reˈkɾeo/",
+      "definitions": [
+        "Espacio para jugar en la escuela."
+      ],
+      "examples": [
+        "Los niños corren en el patio de recreo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "education",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "patios de recreo",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:patio-interior:noun",
+      "word": "patio interior",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpatjo inteɾˈjoɾ/",
+      "definitions": [
+        "Espacio abierto dentro de un edificio."
+      ],
+      "examples": [
+        "El patio interior tiene plantas."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "building_types",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "patios interiores",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pato:noun",
+      "word": "pato",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpato/",
+      "definitions": [
+        "Un ave que nada en el agua."
+      ],
+      "examples": [
+        "El pato nada en el lago."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "animals",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "patos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pavo:noun",
+      "word": "pavo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpaβo/",
+      "definitions": [
+        "Ave grande de carne apreciada."
+      ],
+      "examples": [
+        "El pavo se sirve en Navidad."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "animals",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pavos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:paz:noun",
+      "word": "paz",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/paθ/",
+      "definitions": [
+        "Estado de tranquilidad sin guerra."
+      ],
+      "examples": [
+        "El país vive en paz."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "society",
+      "sub_theme": "social_structures",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "countability": "uncountable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pecho:noun",
+      "word": "pecho",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpetʃo/",
+      "definitions": [
+        "La parte delantera del cuerpo."
+      ],
+      "examples": [
+        "El pecho es fuerte."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "body",
+      "sub_theme": "body_parts",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pechos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pedido:noun",
+      "word": "pedido",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/peˈðiðo/",
+      "definitions": [
+        "El conjunto de cosas que se piden en un restaurante o en una tienda."
+      ],
+      "examples": [
+        "Nuestro pedido llega en unos minutos."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pedidos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pedir:verb",
+      "word": "pedir",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/peˈðiɾ/",
+      "definitions": [
+        "Solicitar algo formalmente, especialmente comida o bienes."
+      ],
+      "examples": [
+        "Voy a pedir comida."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "conjugation": true,
+        "group": "Irregular",
+        "present": [
+          "pido",
+          "pides",
+          "pide",
+          "pedimos",
+          "pedís",
+          "piden"
+        ],
+        "note": "Rogar a alguien que dé o haga algo."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=pedir"
+        }
+      ]
+    },
+    {
+      "id": "es:pedir-explicacion:phrase",
+      "word": "pedir explicación",
+      "form": "phrase",
+      "level": "B1",
+      "transcription": "/pediɾ eksplikasion/",
+      "definitions": [
+        "Solicitar aclaraciones sobre un comportamiento o hecho doloroso."
+      ],
+      "examples": [
+        "Pedir explicación cara a cara ayudó a aclarar los malentendidos del pasado."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "miscellaneous",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:peine:noun",
+      "word": "peine",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpejne/",
+      "definitions": [
+        "El objeto para ordenar el pelo."
+      ],
+      "examples": [
+        "Me peino el pelo con un peine."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "objects",
+      "sub_theme": "personal_items",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "peines",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pelar:verb",
+      "word": "pelar",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/peˈlaɾ/",
+      "definitions": [
+        "Quitar la piel de algo."
+      ],
+      "examples": [
+        "Hay que pelar las patatas."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "physical_actions",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pelicula:noun",
+      "word": "película",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/peˈlikula/",
+      "definitions": [
+        "La historia que se ve en el cine."
+      ],
+      "examples": [
+        "La película es larga."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "arts",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "películas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pelicula-de-terror:noun",
+      "word": "película de terror",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/peˈlikula ðe teˈroɾ/",
+      "definitions": [
+        "Obra audiovisual que busca causar miedo."
+      ],
+      "examples": [
+        "Vimos una película de terror."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "arts",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "películas de terror",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:peligro:noun",
+      "word": "peligro",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/peˈliɣɾo/",
+      "definitions": [
+        "Situación que puede causar daño."
+      ],
+      "examples": [
+        "Hay peligro en la carretera."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "abstract_concepts",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "peligros",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:peligro-de-extincion:noun",
+      "word": "peligro de extinción",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/peˈliɣɾo ðe estinˈθjon/",
+      "definitions": [
+        "Riesgo de que una especie desaparezca."
+      ],
+      "examples": [
+        "El lince está en peligro de extinción."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "nature",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "peligros de extinción",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:peligroso:adjective",
+      "word": "peligroso",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/peliˈɣɾoso/",
+      "definitions": [
+        "Que puede causar daño."
+      ],
+      "examples": [
+        "Es muy peligroso conducir así."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pelo:noun",
+      "word": "pelo",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpelo/",
+      "definitions": [
+        "Lo que crece en la cabeza."
+      ],
+      "examples": [
+        "Tengo el pelo largo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "health",
+      "sub_theme": "body_parts",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pelos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pelota:noun",
+      "word": "pelota",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/peˈlota/",
+      "definitions": [
+        "Objeto redondo que se usa en juegos."
+      ],
+      "examples": [
+        "El niño lanzó la pelota."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "sports",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pelotas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:peluqueria:noun",
+      "word": "peluquería",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pelukeˈɾia/",
+      "definitions": [
+        "El lugar para cortar el pelo."
+      ],
+      "examples": [
+        "La peluquería está cerrada."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "shopping",
+      "sub_theme": "stores_shops",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "peluquerías",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:peninsula:noun",
+      "word": "península",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/peˈninsula/",
+      "definitions": [
+        "Tierra rodeada de agua salvo por un lado."
+      ],
+      "examples": [
+        "La península tiene muchas playas."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "nature",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "penínsulas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pensar:verb",
+      "word": "pensar",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/penˈsaɾ/",
+      "definitions": [
+        "Tener una creencia u opinión; usar la mente."
+      ],
+      "examples": [
+        "Pienso en ti."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "conjugation": true,
+        "group": "Irregular",
+        "present": [
+          "pienso",
+          "piensas",
+          "piensa",
+          "pensamos",
+          "pensáis",
+          "piensan"
+        ],
+        "note": "Formar o combinar ideas en la mente."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=pensar"
+        }
+      ]
+    },
+    {
+      "id": "es:pequeno:adjective",
+      "word": "pequeño",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/peˈkeɲo/",
+      "definitions": [
+        "De tamaño reducido."
+      ],
+      "examples": [
+        "Tengo un perro pequeño."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "grande"
+      ],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pera:noun",
+      "word": "pera",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpeɾa/",
+      "definitions": [
+        "Fruta de forma alargada y pulpa dulce."
+      ],
+      "examples": [
+        "La pera está madura."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "peras",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:percha:noun",
+      "word": "percha",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpeɾtʃa/",
+      "definitions": [
+        "Objeto para colgar ropa."
+      ],
+      "examples": [
+        "Colgó el abrigo en la percha."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "furniture",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "perchas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:perchero:noun",
+      "word": "perchero",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/peɾˈtʃeɾo/",
+      "definitions": [
+        "Mueble para colgar abrigos."
+      ],
+      "examples": [
+        "El abrigo está en el perchero."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "furniture",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "percheros",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:perder:verb",
+      "word": "perder",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/peɾˈðeɾ/",
+      "definitions": [
+        "Dejar de tener algo; fallar en ganar."
+      ],
+      "examples": [
+        "No quiero perder mi trabajo."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "ganar"
+      ],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "conjugation": true,
+        "group": "Irregular",
+        "present": [
+          "pierdo",
+          "pierdes",
+          "pierde",
+          "perdemos",
+          "perdéis",
+          "pierden"
+        ],
+        "note": "Dejar de tener algo o no ganar un juego."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=perder"
+        }
+      ]
+    },
+    {
+      "id": "es:perdida:noun",
+      "word": "pérdida",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpeɾðiða/",
+      "definitions": [
+        "Falta o disminución de algo."
+      ],
+      "examples": [
+        "La pérdida de tiempo fue grande."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pérdidas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:perdon:interjection",
+      "word": "perdón",
+      "form": "interjection",
+      "level": "A1",
+      "transcription": "/peɾˈðon/",
+      "definitions": [
+        "La palabra que se usa para disculparse."
+      ],
+      "examples": [
+        "Perdón, no escuché lo que dijiste."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "communication",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:perezoso:adjective",
+      "word": "perezoso",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/pereˈθoso/",
+      "definitions": [
+        "No dispuesto a trabajar."
+      ],
+      "examples": [
+        "El gato es muy perezoso."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:perfecto:adjective",
+      "word": "perfecto",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/perˈfekto/",
+      "definitions": [
+        "Sin fallas; completamente correcto."
+      ],
+      "examples": [
+        "Es un día muy perfecto."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:periodico:noun",
+      "word": "periódico",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/peˈɾjoðiko/",
+      "definitions": [
+        "Una publicación diaria de noticias."
+      ],
+      "examples": [
+        "El periódico se lee por la mañana."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "media",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "periódicos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:permitir:verb",
+      "word": "permitir",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "/peɾmiˈtiɾ/",
+      "definitions": [
+        "Dar permiso para algo."
+      ],
+      "examples": [
+        "La ley puede permitir el trabajo desde casa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "social_interaction",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:permitirse:verb",
+      "word": "permitirse",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/peɾmiˈtiɾse/",
+      "definitions": [
+        "Tener suficiente dinero para algo."
+      ],
+      "examples": [
+        "No puedo permitirme una casa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pero:conjunction",
+      "word": "pero",
+      "form": "conjunction",
+      "level": "A1",
+      "transcription": "/ˈpeɾo/",
+      "definitions": [
+        "Indica contraste."
+      ],
+      "examples": [
+        "Quiero ir al cine, pero no puedo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "grammar",
+      "sub_theme": "conjunctions_connectors",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:perro:noun",
+      "word": "perro",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpero/",
+      "definitions": [
+        "El mejor amigo del hombre."
+      ],
+      "examples": [
+        "El perro corre en el parque."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "animals",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "Masculino",
+        "plural": "perros"
+      },
+      "tools": [
+        {
+          "label": "Abrir el género",
+          "practiceLabel": "Practicar el género",
+          "href": "genre/?noun=perro"
+        }
+      ]
+    },
+    {
+      "id": "es:persiana:noun",
+      "word": "persiana",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/peɾˈsjana/",
+      "definitions": [
+        "Cortina rígida que cubre la ventana."
+      ],
+      "examples": [
+        "Bajé la persiana para dormir."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "home_fixtures",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "persianas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:persona:noun",
+      "word": "persona",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/peɾˈsona/",
+      "definitions": [
+        "Ser humano considerado individualmente."
+      ],
+      "examples": [
+        "Cada persona tiene su opinión."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "common_things",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "personas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:personal-sanitario:noun",
+      "word": "personal sanitario",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/peɾsoˈnal saniˈtaɾjo/",
+      "definitions": [
+        "Conjunto de trabajadores de la salud."
+      ],
+      "examples": [
+        "El personal sanitario trabaja por turnos."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "health",
+      "sub_theme": "medical_care",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "countability": "uncountable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pertenecer:verb",
+      "word": "pertenecer",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/perteneˈθer/",
+      "definitions": [
+        "Ser propiedad de alguien; ser un miembro."
+      ],
+      "examples": [
+        "Este libro pertenece a mi hermano."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pesado:adjective",
+      "word": "pesado",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/peˈsaðo/",
+      "definitions": [
+        "De gran peso; difícil de llevar."
+      ],
+      "examples": [
+        "Esta maleta es demasiado pesada para llevarla."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "ligero"
+      ],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pescado:noun",
+      "word": "pescado",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pesˈkaðo/",
+      "definitions": [
+        "El alimento que viene del mar."
+      ],
+      "examples": [
+        "El pescado es fresco."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "Masculino",
+        "plural": "pescados"
+      },
+      "tools": [
+        {
+          "label": "Abrir el género",
+          "practiceLabel": "Practicar el género",
+          "href": "genre/?noun=pescado"
+        }
+      ]
+    },
+    {
+      "id": "es:pesimista:adjective",
+      "word": "pesimista",
+      "form": "adjective",
+      "level": "A2",
+      "transcription": "/pesiˈmista/",
+      "definitions": [
+        "Que espera resultados desfavorables."
+      ],
+      "examples": [
+        "No seas pesimista."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "personality",
+      "sub_theme": "personality_traits",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:peticion:noun",
+      "word": "petición",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/petiˈθjon/",
+      "definitions": [
+        "Solicitud formal de algo."
+      ],
+      "examples": [
+        "Firmé la petición."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "communication",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "peticiones",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pez:noun",
+      "word": "pez",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/peθ/",
+      "definitions": [
+        "Animal acuático que vive en el agua."
+      ],
+      "examples": [
+        "Tengo un pez en casa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "animals",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "peces",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pez-tropical:noun",
+      "word": "pez tropical",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpeθ tɾopiˈkal/",
+      "definitions": [
+        "Animal acuático de aguas cálidas."
+      ],
+      "examples": [
+        "El pez tropical tiene colores vivos."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "animals",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "peces tropicales",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:picante:adjective",
+      "word": "picante",
+      "form": "adjective",
+      "level": "A2",
+      "transcription": "/piˈkante/",
+      "definitions": [
+        "Que una comida tiene un sabor fuerte que quema la boca."
+      ],
+      "examples": [
+        "La salsa es muy picante."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pico:noun",
+      "word": "pico",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpiko/",
+      "definitions": [
+        "Parte dura de la boca de un ave."
+      ],
+      "examples": [
+        "El pájaro usa el pico."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "animals",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "picos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pie:noun",
+      "word": "pie",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpje/",
+      "definitions": [
+        "Parte del cuerpo al final de la pierna."
+      ],
+      "examples": [
+        "Me duele el pie."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "health",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pies",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:piedra:noun",
+      "word": "piedra",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpjeðɾa/",
+      "definitions": [
+        "Un trozo duro de la tierra."
+      ],
+      "examples": [
+        "La piedra es pesada."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "nature",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "piedras",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:piel:noun",
+      "word": "piel",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpjel/",
+      "definitions": [
+        "La capa exterior del cuerpo."
+      ],
+      "examples": [
+        "La piel se quema con el sol."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "body",
+      "sub_theme": "body_parts",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pieles",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pierna:noun",
+      "word": "pierna",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpjeɾna/",
+      "definitions": [
+        "Parte del cuerpo para caminar."
+      ],
+      "examples": [
+        "Ella tiene piernas largas."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "health",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "piernas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pijama:noun",
+      "word": "pijama",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/piˈxama/",
+      "definitions": [
+        "Ropa cómoda para dormir."
+      ],
+      "examples": [
+        "El niño duerme con su pijama favorito."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "clothing",
+      "sub_theme": "everyday_wear",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pijamas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:piloto:noun",
+      "word": "piloto",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/piˈloto/",
+      "definitions": [
+        "Persona que dirige un avión."
+      ],
+      "examples": [
+        "El piloto saludó a los pasajeros."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "travel",
+      "sub_theme": "transport",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pilotos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pimienta:noun",
+      "word": "pimienta",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/piˈmjenta/",
+      "definitions": [
+        "Un condimento picante."
+      ],
+      "examples": [
+        "La pimienta da sabor a la carne."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "countability": "uncountable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pimiento:noun",
+      "word": "pimiento",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/piˈmjento/",
+      "definitions": [
+        "Fruto hueco de color verde o rojo."
+      ],
+      "examples": [
+        "El pimiento añade sabor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pimientos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pina:noun",
+      "word": "piña",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpiɲa/",
+      "definitions": [
+        "Fruta tropical de pulpa amarilla."
+      ],
+      "examples": [
+        "La piña tiene hojas duras."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "piñas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pinguino:noun",
+      "word": "pingüino",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/piŋˈɡwino/",
+      "definitions": [
+        "Ave marina que no vuela."
+      ],
+      "examples": [
+        "El pingüino vive en el frío."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "animals",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pingüinos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pintar:verb",
+      "word": "pintar",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/pinˈtaɾ/",
+      "definitions": [
+        "Hacer dibujos con colores."
+      ],
+      "examples": [
+        "Me gusta pintar en casa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "physical_actions",
+      "grammar": {
+        "conjugation": true,
+        "group": "1er grupo (-ar)",
+        "present": [
+          "pinto",
+          "pintas",
+          "pinta",
+          "pintamos",
+          "pintáis",
+          "pintan"
+        ],
+        "note": "Representar imágenes mediante color."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=pintar"
+        }
+      ]
+    },
+    {
+      "id": "es:pintor:noun",
+      "word": "pintor",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pinˈtoɾ/",
+      "definitions": [
+        "Persona que pinta."
+      ],
+      "examples": [
+        "El pintor terminó el cuadro."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "arts",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pintores",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pintura:noun",
+      "word": "pintura",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/pinˈtuɾa/",
+      "definitions": [
+        "Arte de representar con colores; obra pintada."
+      ],
+      "examples": [
+        "La pintura decora la pared."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "arts",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pinturas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:piraguismo:noun",
+      "word": "piragüismo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/piɾaˈɣwismo/",
+      "definitions": [
+        "Deporte en piragua."
+      ],
+      "examples": [
+        "El piragüismo es popular en el río."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "sports",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "countability": "uncountable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pista:noun",
+      "word": "pista",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpista/",
+      "definitions": [
+        "Zona donde aterrizan los aviones."
+      ],
+      "examples": [
+        "El avión espera en la pista."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "travel",
+      "sub_theme": "transport",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pistas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pizarra:noun",
+      "word": "pizarra",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/piˈθara/",
+      "definitions": [
+        "Superficie donde se escribe para enseñar."
+      ],
+      "examples": [
+        "El profesor escribió en la pizarra."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "education",
+      "sub_theme": "classroom_objects",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pizarras",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pizza:noun",
+      "word": "pizza",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpiθa/",
+      "definitions": [
+        "Pan plano con queso y tomate."
+      ],
+      "examples": [
+        "Me gusta la pizza con queso."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pizzas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:plancha:noun",
+      "word": "plancha",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈplantʃa/",
+      "definitions": [
+        "Aparato que alisa la ropa con calor."
+      ],
+      "examples": [
+        "Plancho la camisa con la plancha."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "furniture",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "planchas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:planchar:verb",
+      "word": "planchar",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/planˈtʃaɾ/",
+      "definitions": [
+        "Alisar la ropa con la plancha."
+      ],
+      "examples": [
+        "Tengo que planchar la camisa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "daily_routines",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:planear:verb",
+      "word": "planear",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "/planeˈaɾ/",
+      "definitions": [
+        "Preparar un plan."
+      ],
+      "examples": [
+        "Tenemos que planear el viaje."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "mental_cognition",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:planeta:noun",
+      "word": "planeta",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/plaˈneta/",
+      "definitions": [
+        "Cuerpo celeste que gira alrededor de una estrella."
+      ],
+      "examples": [
+        "La Tierra es un planeta."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "nature",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "planetas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:planta-alta:noun",
+      "word": "planta alta",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈplanta ˈalta/",
+      "definitions": [
+        "Nivel superior de un edificio."
+      ],
+      "examples": [
+        "La planta alta tiene dos habitaciones."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "building_types",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "plantas altas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:planta-baja:noun",
+      "word": "planta baja",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈplanta ˈβaxa/",
+      "definitions": [
+        "Nivel de un edificio a la altura de la calle."
+      ],
+      "examples": [
+        "Vivo en la planta baja."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "building_types",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "plantas bajas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:planteamiento:noun",
+      "word": "planteamiento",
+      "form": "noun",
+      "level": "B2",
+      "transcription": "/planteaˈmjento/",
+      "definitions": [
+        "La forma de presentar un asunto."
+      ],
+      "examples": [
+        "El planteamiento del problema es claro."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "abstract_concepts",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "planteamientos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:plantear:verb",
+      "word": "plantear",
+      "form": "verb",
+      "level": "B2",
+      "transcription": "/planteˈaɾ/",
+      "definitions": [
+        "Proponer un tema o un problema."
+      ],
+      "examples": [
+        "Vamos a plantear la cuestión."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "social_interaction",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:plastico:noun",
+      "word": "plástico",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈplastiko/",
+      "definitions": [
+        "Material artificial derivado del petróleo."
+      ],
+      "examples": [
+        "La botella es de plástico."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "nature",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "plásticos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:platano:noun",
+      "word": "plátano",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpla.ta.no/",
+      "definitions": [
+        "Fruta larga y amarilla."
+      ],
+      "examples": [
+        "El plátano es amarillo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "plátanos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:plateado:adjective",
+      "word": "plateado",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/plataˈðo/",
+      "definitions": [
+        "De color de plata."
+      ],
+      "examples": [
+        "El coche tiene un brillo plateado."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "colors",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:plato:noun",
+      "word": "plato",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈplato/",
+      "definitions": [
+        "Recipiente bajo y circular para servir comida."
+      ],
+      "examples": [
+        "Pongo la comida en el plato."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "objects",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "platos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:plato-principal:noun",
+      "word": "plato principal",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈplato pɾinθiˈpal/",
+      "definitions": [
+        "El plato más importante de una comida."
+      ],
+      "examples": [
+        "El plato principal es pescado con arroz."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "meals",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "platos principales",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:playa:noun",
+      "word": "playa",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈplaʝa/",
+      "definitions": [
+        "La zona de arena junto al mar."
+      ],
+      "examples": [
+        "Paseamos por la playa en verano."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "nature",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "playas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:plaza:noun",
+      "word": "plaza",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈplaθa/",
+      "definitions": [
+        "Un espacio abierto de la ciudad."
+      ],
+      "examples": [
+        "La plaza está llena."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "society",
+      "sub_theme": "community",
+      "grammar": {
+        "article": "la",
+        "gender": "Femenino",
+        "plural": "plazas"
+      },
+      "tools": [
+        {
+          "label": "Abrir el género",
+          "practiceLabel": "Practicar el género",
+          "href": "genre/?noun=plaza"
+        }
+      ]
+    },
+    {
+      "id": "es:plazo:noun",
+      "word": "plazo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈplaθo/",
+      "definitions": [
+        "El tiempo límite para algo."
+      ],
+      "examples": [
+        "El plazo termina mañana."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "office_business",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "plazos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pluma:noun",
+      "word": "pluma",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpluma/",
+      "definitions": [
+        "Cada una de las piezas que cubren el cuerpo de un ave."
+      ],
+      "examples": [
+        "La pluma es blanca."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "animals",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "plumas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:poblacion:noun",
+      "word": "población",
+      "form": "noun",
+      "level": "B1",
+      "transcription": "/poblaˈθjon/",
+      "definitions": [
+        "El conjunto de habitantes."
+      ],
+      "examples": [
+        "La población de la ciudad creció."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "society",
+      "sub_theme": "demographics",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "poblaciones",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pobreza:noun",
+      "word": "pobreza",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/poˈβɾeθa/",
+      "definitions": [
+        "Falta de recursos."
+      ],
+      "examples": [
+        "La pobreza afecta a muchas familias."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "society",
+      "sub_theme": "social_structures",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "countability": "uncountable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:poder:verb",
+      "word": "poder",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/poˈdeɾ/",
+      "definitions": [
+        "Tener la capacidad o la posibilidad de hacer algo."
+      ],
+      "examples": [
+        "Puedo hablar español."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "daily_routines",
+      "grammar": {
+        "conjugation": true,
+        "group": "Irregular",
+        "present": [
+          "puedo",
+          "puedes",
+          "puede",
+          "podemos",
+          "podéis",
+          "pueden"
+        ],
+        "note": "Tener la capacidad o facultad de hacer algo."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=poder"
+        }
+      ]
+    },
+    {
+      "id": "es:poema:noun",
+      "word": "poema",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/poˈema/",
+      "definitions": [
+        "Composición literaria en verso."
+      ],
+      "examples": [
+        "El poema tiene cuatro estrofas."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "arts",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "poemas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:polaca:noun",
+      "word": "polaca",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/poˈlaka/",
+      "definitions": [
+        "Persona de Polonia."
+      ],
+      "examples": [
+        "La polaca habla español."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "geography",
+      "sub_theme": "nationalities_languages",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "polacas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:polaco:adjective",
+      "word": "polaco",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/poˈlako/",
+      "definitions": [
+        "De Polonia."
+      ],
+      "examples": [
+        "La cocina polaca es variada."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "geography",
+      "sub_theme": "nationalities_languages",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:polaco:noun",
+      "word": "polaco",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/poˈlako/",
+      "definitions": [
+        "Persona de Polonia."
+      ],
+      "examples": [
+        "El polaco vive en Varsovia."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "geography",
+      "sub_theme": "nationalities_languages",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "polacos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:policia:noun",
+      "word": "policía",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/poliˈθia/",
+      "definitions": [
+        "Persona que mantiene el orden público y protege a los ciudadanos."
+      ],
+      "examples": [
+        "La policía llegó rápido al lugar."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "professions_jobs",
+      "grammar": {
+        "article": "el",
+        "gender": "common",
+        "plural": "policías",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:politica:noun",
+      "word": "política",
+      "form": "noun",
+      "level": "B2",
+      "transcription": "/poˈlitika/",
+      "definitions": [
+        "La actividad de gobernar."
+      ],
+      "examples": [
+        "La política social es prioritaria."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "society",
+      "sub_theme": "social_structures",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "políticas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pollo:noun",
+      "word": "pollo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpoʝo/",
+      "definitions": [
+        "Un ave de granja para comer."
+      ],
+      "examples": [
+        "El pollo está en el horno."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pollos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:polonia:noun",
+      "word": "Polonia",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/poˈlonja/",
+      "definitions": [
+        "Un país de Europa central cuya capital es Varsovia."
+      ],
+      "examples": [
+        "Polonia es un país de Europa central."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "geography",
+      "sub_theme": "nationalities_languages",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "countability": "invariable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:poner:verb",
+      "word": "poner",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/poˈneɾ/",
+      "definitions": [
+        "Colocar algo en una posición."
+      ],
+      "examples": [
+        "Pongo los libros encima de la mesa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "conjugation": true,
+        "group": "Irregular",
+        "present": [
+          "pongo",
+          "pones",
+          "pone",
+          "ponemos",
+          "ponéis",
+          "ponen"
+        ],
+        "note": "Colocar a alguien o algo en un sitio."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=poner"
+        }
+      ]
+    },
+    {
+      "id": "es:poner-los-pelos-de-punta:idiom",
+      "word": "poner los pelos de punta",
+      "form": "idiom",
+      "level": "B2",
+      "transcription": "/poˈneɾ los ˈpelos ðe ˈpunta/",
+      "definitions": [
+        "Asustar o impresionar mucho a alguien."
+      ],
+      "examples": [
+        "La película de terror me puso los pelos de punta."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "emotions",
+      "sub_theme": "negative_feelings",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:ponerse-las-botas:idiom",
+      "word": "ponerse las botas",
+      "form": "idiom",
+      "level": "B2",
+      "transcription": "/poˈneɾse las ˈβotas/",
+      "definitions": [
+        "Comer mucho y con gusto."
+      ],
+      "examples": [
+        "En la boda nos pusimos las botas."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:ponerse-las-pilas:idiom",
+      "word": "ponerse las pilas",
+      "form": "idiom",
+      "level": "B1",
+      "transcription": "/poˈneɾse las ˈpilas/",
+      "definitions": [
+        "Empezar a esforzarse en algo que se había descuidado."
+      ],
+      "examples": [
+        "Si quieres aprobar, ponte las pilas esta semana."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:ponerse-manos-a-la-obra:idiom",
+      "word": "ponerse manos a la obra",
+      "form": "idiom",
+      "level": "B1",
+      "transcription": "/poˈneɾse ˈmanos a la ˈoβɾa/",
+      "definitions": [
+        "Empezar a trabajar con decisión en una tarea."
+      ],
+      "examples": [
+        "Ya tenemos el material; ahora hay que ponerse manos a la obra."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:popular:adjective",
+      "word": "popular",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/popuˈlaɾ/",
+      "definitions": [
+        "Que le gusta a mucha gente."
+      ],
+      "examples": [
+        "Es una canción muy popular."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:por:preposition",
+      "word": "por",
+      "form": "preposition",
+      "level": "A2",
+      "transcription": "/poɾ/",
+      "definitions": [
+        "La causa, el medio o el lugar de un movimiento."
+      ],
+      "examples": [
+        "Gracias por tu ayuda."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "grammar",
+      "sub_theme": "prepositions_spatial",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:por-favor:phrase",
+      "word": "por favor",
+      "form": "phrase",
+      "level": "A1",
+      "transcription": "/poɾ faˈβoɾ/",
+      "definitions": [
+        "La expresión que se usa para pedir algo con cortesía."
+      ],
+      "examples": [
+        "Un café, por favor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "communication",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:por-que:phrase",
+      "word": "por qué",
+      "form": "phrase",
+      "level": "A1",
+      "transcription": "/poɾ ˈke/",
+      "definitions": [
+        "Para preguntar la causa de algo."
+      ],
+      "examples": [
+        "¿Por qué estudias español?"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "education",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:por-supuesto:phrase",
+      "word": "por supuesto",
+      "form": "phrase",
+      "level": "A2",
+      "transcription": "/poɾ suˈpwesto/",
+      "definitions": [
+        "Expresa acuerdo o confirma algo con seguridad."
+      ],
+      "examples": [
+        "Por supuesto que te ayudaré."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "communication",
+      "sub_theme": "courtesy",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:portal:noun",
+      "word": "portal",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/poɾˈtal/",
+      "definitions": [
+        "Entrada de un edificio."
+      ],
+      "examples": [
+        "Esperé en el portal."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "home_fixtures",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "portales",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:portatil:noun",
+      "word": "portátil",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/poɾˈtatil/",
+      "definitions": [
+        "Un ordenador pequeño que se puede llevar de un sitio a otro."
+      ],
+      "examples": [
+        "Escribo los deberes en el portátil."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "technology",
+      "sub_theme": "devices_hardware",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "portátiles",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:portugal:noun",
+      "word": "Portugal",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/poɾtuˈɣal/",
+      "definitions": [
+        "País europeo ubicado en la península ibérica junto al océano Atlántico."
+      ],
+      "examples": [
+        "Portugal tiene hermosas playas a lo largo del océano Atlántico."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "geography",
+      "sub_theme": "nationalities_languages",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "countability": "invariable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:portugues:adjective",
+      "word": "portugués",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/poɾtuˈɣes/",
+      "definitions": [
+        "De Portugal."
+      ],
+      "examples": [
+        "El vino portugués es famoso."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "geography",
+      "sub_theme": "nationalities_languages",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:portugues:noun",
+      "word": "portugués",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/poɾtuˈɣes/",
+      "definitions": [
+        "Persona de Portugal."
+      ],
+      "examples": [
+        "El portugués toca la guitarra."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "geography",
+      "sub_theme": "nationalities_languages",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "portugueses",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:portuguesa:noun",
+      "word": "portuguesa",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/poɾtuˈɣesa/",
+      "definitions": [
+        "Persona de Portugal."
+      ],
+      "examples": [
+        "La portuguesa vive en Lisboa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "geography",
+      "sub_theme": "nationalities_languages",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "portuguesas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:posibilidad:noun",
+      "word": "posibilidad",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/posiβiliˈðað/",
+      "definitions": [
+        "Circunstancia de poder ocurrir algo."
+      ],
+      "examples": [
+        "Existe la posibilidad de lluvia."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "abstract_concepts",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "posibilidades",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:posible:adjective",
+      "word": "posible",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/poˈsiβle/",
+      "definitions": [
+        "Capaz de suceder o lograrse."
+      ],
+      "examples": [
+        "Haremos todo lo posible."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "imposible"
+      ],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:postre:noun",
+      "word": "postre",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpostɾe/",
+      "definitions": [
+        "El plato dulce que se come al final de la comida."
+      ],
+      "examples": [
+        "De postre quiero un helado."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "snacks_sweets",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "postres",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:practicar:verb",
+      "word": "practicar",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/pɾaktiˈkaɾ/",
+      "definitions": [
+        "Repetir algo para aprenderlo."
+      ],
+      "examples": [
+        "Voy a practicar el piano."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "daily_routines",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:practicas:noun",
+      "word": "prácticas",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpɾaktikas/",
+      "definitions": [
+        "Periodo de trabajo para aprender una profesión."
+      ],
+      "examples": [
+        "Hice prácticas en una empresa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "las",
+        "gender": "feminine",
+        "plural": "prácticas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:precio:noun",
+      "word": "precio",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpɾeθjo/",
+      "definitions": [
+        "El dinero que cuesta una cosa."
+      ],
+      "examples": [
+        "El precio de este libro es bajo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "shopping",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "precios",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:preciso:adjective",
+      "word": "preciso",
+      "form": "adjective",
+      "level": "B2",
+      "transcription": "/pɾeˈθiso/",
+      "definitions": [
+        "Que es exacto."
+      ],
+      "examples": [
+        "El dato es preciso."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "quality_condition",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:preferir:verb",
+      "word": "preferir",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/pɾefeˈɾiɾ/",
+      "definitions": [
+        "Gustar más una cosa que otra."
+      ],
+      "examples": [
+        "Suelo preferir el té al café."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "mental_cognition",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pregunta:noun",
+      "word": "pregunta",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/pɾeˈɣunta/",
+      "definitions": [
+        "Oración con la que se pide información."
+      ],
+      "examples": [
+        "El alumno hizo una pregunta al profesor."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "communication",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "preguntas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:preguntar:verb",
+      "word": "preguntar",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/pɾeɣunˈtaɾ/",
+      "definitions": [
+        "Hacer una pregunta o realizar una solicitud."
+      ],
+      "examples": [
+        "Voy a preguntar sobre el horario."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": {
+        "conjugation": true,
+        "group": "1er grupo (-ar)",
+        "present": [
+          "pregunto",
+          "preguntas",
+          "pregunta",
+          "preguntamos",
+          "preguntáis",
+          "preguntan"
+        ],
+        "note": "Interrogar a alguien para saber algo."
+      },
+      "tools": [
+        {
+          "label": "Abrir la conjugación",
+          "practiceLabel": "Practicar la conjugación",
+          "href": "conjugeur/?verb=preguntar"
+        }
+      ]
+    },
+    {
+      "id": "es:preocupacion:noun",
+      "word": "preocupación",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾeokupaˈθjon/",
+      "definitions": [
+        "El estado de quien teme algo."
+      ],
+      "examples": [
+        "La preocupación por su hijo era grande."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "emotions",
+      "sub_theme": "negative_feelings",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "preocupaciones",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:preocupado:adjective",
+      "word": "preocupado",
+      "form": "adjective",
+      "level": "A1",
+      "transcription": "/preokupado/",
+      "definitions": [
+        "Que siente ansiedad por algo que podría pasar."
+      ],
+      "examples": [
+        "Él está preocupado por los exámenes."
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "tranquilo"
+      ],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:preparar:verb",
+      "word": "preparar",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/pɾepaˈɾaɾ/",
+      "definitions": [
+        "Dejar algo listo."
+      ],
+      "examples": [
+        "Voy a preparar la cena."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "daily_routines",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:presentar:verb",
+      "word": "presentar",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/pɾesenˈtaɾ/",
+      "definitions": [
+        "Decir el nombre de una persona a otra."
+      ],
+      "examples": [
+        "Voy a presentar a mi amigo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:presidente:noun",
+      "word": "presidente",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾesiˈðente/",
+      "definitions": [
+        "Persona que dirige un país o institución."
+      ],
+      "examples": [
+        "El presidente dio un discurso."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "society",
+      "sub_theme": "social_structures",
+      "grammar": {
+        "article": "el",
+        "gender": "common",
+        "plural": "presidentes",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:presion:noun",
+      "word": "presión",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾeˈsjon/",
+      "definitions": [
+        "Fuerza del aire sobre la superficie."
+      ],
+      "examples": [
+        "La presión atmosférica baja."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "weather",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "presiones",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:presion-arterial:noun",
+      "word": "presión arterial",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾeˈsjon aɾteˈɾjal/",
+      "definitions": [
+        "Medida de la fuerza con que circula la sangre."
+      ],
+      "examples": [
+        "El enfermero midió la presión arterial."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "health",
+      "sub_theme": "medical_care",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "presiones arteriales",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:prestamo:noun",
+      "word": "préstamo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpɾestamo/",
+      "definitions": [
+        "El dinero que se recibe y se devuelve después."
+      ],
+      "examples": [
+        "El préstamo fue aprobado por el banco."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "money",
+      "sub_theme": "banking",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "préstamos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:prestar:verb",
+      "word": "prestar",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/pɾesˈtaɾ/",
+      "definitions": [
+        "Dar algo para uso temporal."
+      ],
+      "examples": [
+        "No puedo prestar el coche."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "social_interaction",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:presupuesto:noun",
+      "word": "presupuesto",
+      "form": "noun",
+      "level": "B2",
+      "transcription": "/pɾesuˈpwesto/",
+      "definitions": [
+        "El dinero previsto."
+      ],
+      "examples": [
+        "El presupuesto del proyecto es alto."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "money",
+      "sub_theme": "finance",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "presupuestos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:prevenir:verb",
+      "word": "prevenir",
+      "form": "verb",
+      "level": "B2",
+      "transcription": "/pɾeβeˈniɾ/",
+      "definitions": [
+        "Evitar un problema antes de que ocurra."
+      ],
+      "examples": [
+        "Hay que prevenir los accidentes."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:prima:noun",
+      "word": "prima",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpɾima/",
+      "definitions": [
+        "La hija del tío o de la tía."
+      ],
+      "examples": [
+        "Mi prima estudia medicina."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "family",
+      "sub_theme": "extended_family",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "primas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:primavera:noun",
+      "word": "primavera",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/pri.maˈβe.ra/",
+      "definitions": [
+        "La estación entre el invierno y el verano."
+      ],
+      "examples": [
+        "En primavera crecen las flores."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "time",
+      "sub_theme": "days_months_seasons",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "primaveras",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:primer-piso:noun",
+      "word": "primer piso",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾiˈmeɾ ˈpiso/",
+      "definitions": [
+        "Nivel situado sobre la planta baja."
+      ],
+      "examples": [
+        "Vivo en el primer piso."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "building_types",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "primeros pisos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:primero:number",
+      "word": "primero",
+      "form": "number",
+      "level": "A1",
+      "transcription": "/pɾiˈmeɾo/",
+      "definitions": [
+        "Que ocupa la posición número 1."
+      ],
+      "examples": [
+        "Es el primer día de la semana."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "numbers",
+      "sub_theme": "ordinal_numbers",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:primeros-auxilios:noun",
+      "word": "primeros auxilios",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾiˈmeɾos awˈsiljos/",
+      "definitions": [
+        "Atención inmediata ante una emergencia."
+      ],
+      "examples": [
+        "Aprendimos primeros auxilios."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "health",
+      "sub_theme": "medical_care",
+      "grammar": {
+        "article": "los",
+        "gender": "masculine",
+        "plural": "primeros auxilios",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:primo:noun",
+      "word": "primo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpɾimo/",
+      "definitions": [
+        "El hijo de un tío o de una tía."
+      ],
+      "examples": [
+        "Mi primo vive en Sevilla."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "family",
+      "sub_theme": "extended_family",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "primos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:privado:adjective",
+      "word": "privado",
+      "form": "adjective",
+      "level": "B1",
+      "transcription": "/pɾiˈβaðo/",
+      "definitions": [
+        "Que no pertenece al Estado o es particular."
+      ],
+      "examples": [
+        "El club es privado."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "quality_condition",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:probar:verb",
+      "word": "probar",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/pɾoˈβaɾ/",
+      "definitions": [
+        "Ponerse una prenda para ver si sienta bien."
+      ],
+      "examples": [
+        "Puedes probar la camisa en el probador."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "shopping",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:problema:noun",
+      "word": "problema",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/pɾoˈβlema/",
+      "definitions": [
+        "Situación difícil que hay que resolver."
+      ],
+      "examples": [
+        "Tenemos un problema con el coche."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "common_things",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "problemas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:proceso:noun",
+      "word": "proceso",
+      "form": "noun",
+      "level": "B1",
+      "transcription": "/pɾoˈθeso/",
+      "definitions": [
+        "El conjunto de pasos."
+      ],
+      "examples": [
+        "El proceso de solicitud es largo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "procesos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:produccion:noun",
+      "word": "producción",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾoðukˈθjon/",
+      "definitions": [
+        "Acción de fabricar algo."
+      ],
+      "examples": [
+        "La producción aumentó."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "producciones",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:producir:verb",
+      "word": "producir",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/pɾo.ðu.ˈθiɾ/",
+      "definitions": [
+        "Crear o fabricar algo."
+      ],
+      "examples": [
+        "La fábrica produce energía."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:producto:noun",
+      "word": "producto",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾoˈðukto/",
+      "definitions": [
+        "Cosa que se produce para vender."
+      ],
+      "examples": [
+        "El producto es de calidad."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "abstract_concepts",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "productos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:profesion:noun",
+      "word": "profesión",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾofeˈsjon/",
+      "definitions": [
+        "Actividad laboral que requiere formación."
+      ],
+      "examples": [
+        "La medicina es una profesión exigente."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "professions_jobs",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "profesiones",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:profesional:adjective",
+      "word": "profesional",
+      "form": "adjective",
+      "level": "A2",
+      "transcription": "/pɾofesjoˈnal/",
+      "definitions": [
+        "Lo que se hace con cuidado en el trabajo."
+      ],
+      "examples": [
+        "La actitud es profesional."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "quality_condition",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:profesor:noun",
+      "word": "profesor",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/pɾofeˈsoɾ/",
+      "definitions": [
+        "Persona que ayuda a aprender."
+      ],
+      "examples": [
+        "El profesor está en el aula."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "profesores",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:profesorado:noun",
+      "word": "profesorado",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾofesoˈɾaðo/",
+      "definitions": [
+        "Conjunto de profesores."
+      ],
+      "examples": [
+        "El profesorado asistió a la reunión."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "education",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "countability": "uncountable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:profundo:adjective",
+      "word": "profundo",
+      "form": "adjective",
+      "level": "B2",
+      "transcription": "/pɾoˈfundo/",
+      "definitions": [
+        "Que va más allá de la superficie."
+      ],
+      "examples": [
+        "El análisis es profundo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "quality_condition",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:programa:noun",
+      "word": "programa",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾoˈɣɾama/",
+      "definitions": [
+        "El espacio de televisión o radio."
+      ],
+      "examples": [
+        "El programa es nuevo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "media",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "programas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:programa-de-radio:noun",
+      "word": "programa de radio",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾoˈɣɾama ðe ˈraðjo/",
+      "definitions": [
+        "Emisión de audio organizada."
+      ],
+      "examples": [
+        "El programa de radio empieza a las ocho."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "arts",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "programas de radio",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:promesa:noun",
+      "word": "promesa",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾoˈmesa/",
+      "definitions": [
+        "Compromiso de hacer algo."
+      ],
+      "examples": [
+        "Cumplió su promesa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "communication",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "promesas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:prometer:verb",
+      "word": "prometer",
+      "form": "verb",
+      "level": "A2",
+      "transcription": "/pɾomeˈteɾ/",
+      "definitions": [
+        "Asegurar que se hará algo."
+      ],
+      "examples": [
+        "No puedo prometer llegar a tiempo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "social_interaction",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:promover:verb",
+      "word": "promover",
+      "form": "verb",
+      "level": "B2",
+      "transcription": "/pɾomoˈβeɾ/",
+      "definitions": [
+        "Apoyar el desarrollo de algo."
+      ],
+      "examples": [
+        "La ley debe promover la igualdad."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "social_interaction",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pronostico:noun",
+      "word": "pronóstico",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾoˈnostiko/",
+      "definitions": [
+        "Predicción del tiempo o de un proceso."
+      ],
+      "examples": [
+        "El pronóstico anuncia lluvia."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "weather",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pronósticos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pronostico-del-tiempo:noun",
+      "word": "pronóstico del tiempo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾoˈnostiko ðel ˈtjempo/",
+      "definitions": [
+        "Predicción meteorológica."
+      ],
+      "examples": [
+        "El pronóstico del tiempo anuncia lluvia."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "weather",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pronósticos del tiempo",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pronto:adverb",
+      "word": "pronto",
+      "form": "adverb",
+      "level": "A2",
+      "transcription": "/ˈpɾonto/",
+      "definitions": [
+        "Dentro de poco tiempo."
+      ],
+      "examples": [
+        "Volveré pronto a casa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "time",
+      "sub_theme": "time_periods",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:propietario:noun",
+      "word": "propietario",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾopjeˈtaɾjo/",
+      "definitions": [
+        "La persona dueña de una vivienda o un local."
+      ],
+      "examples": [
+        "El propietario vive en otra ciudad."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "daily_life",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "propietarios",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:propina:noun",
+      "word": "propina",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾoˈpina/",
+      "definitions": [
+        "El dinero extra que se deja al camarero."
+      ],
+      "examples": [
+        "Dejamos una propina en la mesa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "food",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "propinas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:propuesta:noun",
+      "word": "propuesta",
+      "form": "noun",
+      "level": "B1",
+      "transcription": "/pɾoˈpwesta/",
+      "definitions": [
+        "Una idea que se presenta."
+      ],
+      "examples": [
+        "La propuesta de la empresa fue aceptada."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "propuestas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:proteger:verb",
+      "word": "proteger",
+      "form": "verb",
+      "level": "B1",
+      "transcription": "/pɾoteˈxeɾ/",
+      "definitions": [
+        "Defender de un peligro."
+      ],
+      "examples": [
+        "Debemos proteger la naturaleza."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "social_interaction",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:proveedor:noun",
+      "word": "proveedor",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾoβeeˈðoɾ/",
+      "definitions": [
+        "La empresa que entrega material."
+      ],
+      "examples": [
+        "El proveedor llega a las nueve."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "business",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "proveedores",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:proyectar:verb",
+      "word": "proyectar",
+      "form": "verb",
+      "level": "A1",
+      "transcription": "/pɾo.jek.ˈtaɾ/",
+      "definitions": [
+        "Idear o planear un proyecto."
+      ],
+      "examples": [
+        "Van a proyectar un edificio nuevo."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "actions",
+      "sub_theme": "general",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:proyecto:noun",
+      "word": "proyecto",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pɾoˈʝekto/",
+      "definitions": [
+        "Un plan de trabajo con objetivos."
+      ],
+      "examples": [
+        "El proyecto está casi terminado."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "business",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "proyectos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:prueba-medica:noun",
+      "word": "prueba médica",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpɾweβa ˈmeðika/",
+      "definitions": [
+        "Examen para detectar una enfermedad."
+      ],
+      "examples": [
+        "La prueba médica salió normal."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "health",
+      "sub_theme": "medical_care",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "pruebas médicas",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:publicidad:noun",
+      "word": "publicidad",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/publiθiˈðað/",
+      "definitions": [
+        "El conjunto de mensajes para vender productos."
+      ],
+      "examples": [
+        "La publicidad influye en las compras."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "media",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "countability": "uncountable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:publico:adjective",
+      "word": "público",
+      "form": "adjective",
+      "level": "B1",
+      "transcription": "/ˈpuβliko/",
+      "definitions": [
+        "Que pertenece al Estado o es conocido por todos."
+      ],
+      "examples": [
+        "El hospital es público."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "quality_condition",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:puente:noun",
+      "word": "puente",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpwente/",
+      "definitions": [
+        "La construcción que permite cruzar un río o una carretera."
+      ],
+      "examples": [
+        "El coche cruza el puente."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "travel",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "puentes",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:puerta:noun",
+      "word": "puerta",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/ˈpweɾta/",
+      "definitions": [
+        "Abertura en una pared para entrar o salir."
+      ],
+      "examples": [
+        "Abro la puerta de la casa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "rooms_spaces",
+      "grammar": {
+        "article": "la",
+        "gender": "Femenino",
+        "plural": "puertas"
+      },
+      "tools": [
+        {
+          "label": "Abrir el género",
+          "practiceLabel": "Practicar el género",
+          "href": "genre/?noun=puerta"
+        }
+      ]
+    },
+    {
+      "id": "es:puerta-de-embarque:noun",
+      "word": "puerta de embarque",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpweɾta ðe emˈbaɾke/",
+      "definitions": [
+        "Acceso al avión en el aeropuerto."
+      ],
+      "examples": [
+        "La puerta de embarque cambió."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "travel",
+      "sub_theme": "transport",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "puertas de embarque",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:puerta-principal:noun",
+      "word": "puerta principal",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpweɾta pɾinθiˈpal/",
+      "definitions": [
+        "Entrada más importante de un edificio."
+      ],
+      "examples": [
+        "La puerta principal está abierta."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "housing",
+      "sub_theme": "home_fixtures",
+      "grammar": {
+        "article": "la",
+        "gender": "feminine",
+        "plural": "puertas principales",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:puesto:noun",
+      "word": "puesto",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpwesto/",
+      "definitions": [
+        "El trabajo en una empresa."
+      ],
+      "examples": [
+        "El puesto es de asistente."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "business",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "puestos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:puesto-de-trabajo:noun",
+      "word": "puesto de trabajo",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpwesto ðe tɾaˈβaxo/",
+      "definitions": [
+        "Lugar o empleo asignado."
+      ],
+      "examples": [
+        "El puesto de trabajo está libre."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "work",
+      "sub_theme": "general",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "puestos de trabajo",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pulmon:noun",
+      "word": "pulmón",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/pulˈmon/",
+      "definitions": [
+        "El órgano de la respiración."
+      ],
+      "examples": [
+        "El pulmón está sano."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "body",
+      "sub_theme": "body_parts",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pulmones",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:pulso:noun",
+      "word": "pulso",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpulso/",
+      "definitions": [
+        "Latido que se nota en las arterias."
+      ],
+      "examples": [
+        "El médico me tomó el pulso."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "health",
+      "sub_theme": "medical_care",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pulsos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:punto:noun",
+      "word": "punto",
+      "form": "noun",
+      "level": "A2",
+      "transcription": "/ˈpunto/",
+      "definitions": [
+        "Marca pequeña o lugar determinado."
+      ],
+      "examples": [
+        "El punto está en el mapa."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "general",
+      "sub_theme": "abstract_concepts",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "puntos",
+        "countability": "countable"
+      },
+      "tools": []
+    },
+    {
+      "id": "es:puntual:adjective",
+      "word": "puntual",
+      "form": "adjective",
+      "level": "A2",
+      "transcription": "/punˈtwal/",
+      "definitions": [
+        "Quien llega a la hora."
+      ],
+      "examples": [
+        "El funcionario es puntual."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "descriptors",
+      "sub_theme": "quality_condition",
+      "grammar": null,
+      "tools": []
+    },
+    {
+      "id": "es:pupitre:noun",
+      "word": "pupitre",
+      "form": "noun",
+      "level": "A1",
+      "transcription": "/puˈpitɾe/",
+      "definitions": [
+        "Mueble de escuela con tablero inclinado."
+      ],
+      "examples": [
+        "El alumno guarda el libro en el pupitre."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "related_forms": [],
+      "theme": "education",
+      "sub_theme": "classroom_objects",
+      "grammar": {
+        "article": "el",
+        "gender": "masculine",
+        "plural": "pupitres",
+        "countability": "countable"
+      },
+      "tools": []
+    }
+  ]
+}
