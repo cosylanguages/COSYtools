@@ -97,6 +97,12 @@ async function load(page) {
   assert.equal(conjugation.verbDb.rentrer.tenses.indicatif_present[0], 'je rentre', 'rentrer present is regular');
   assert.equal(conjugation.verbDb.ressortir.tenses.indicatif_present[0], 'je ressors', 'ressortir keeps the doubled s');
   assert.equal(conjugation.verbDb.redescendre.tenses.pc[0], 'je suis redescendu(e)', 'redescendre uses être in the compound past');
+  assert.equal(conjugation.verbDb.rappeler.tenses.indicatif_futur_simple[0], 'je rappellerai', 'rappeler doubles the l before a silent ending');
+  assert.equal(conjugation.verbDb.geler.tenses.indicatif_futur_simple[0], 'je gèlerai', 'geler takes è in the future stem');
+  assert.equal(conjugation.verbDb.ennuyer.tenses.indicatif_futur_simple[0], "j'ennuierai", 'ennuyer changes y to i before a silent ending');
+  assert.equal(conjugation.verbDb['disparaître'].id, 'fr:disparaitre:verb', 'disparaître uses an ASCII COSYdata id');
+  assert.equal(conjugation.verbDb.plaindre.tenses.indicatif_futur_simple[0], 'je plaindrai', 'plaindre keeps the d before r');
+  assert.equal(conjugation.verbDb['élever'].tenses.indicatif_futur_simple[0], "j'élèverai", 'élever takes è in the future stem');
   conjugation.practice.startSession('all', 'all', false);
   const practiceHtml = conjugeur.document.getElementById('practice-card-content').innerHTML;
   assert.match(practiceHtml, /Entraînement|CONJUGAISON|Manche/, 'conjugation practice renders French labels');
