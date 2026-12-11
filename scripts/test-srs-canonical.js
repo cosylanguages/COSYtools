@@ -190,7 +190,8 @@ function cardBlob(storage) {
             lastReviewed: Date.now() - 86400000
         }
     }));
-    storage.set('cosy-fr-regime-streak', JSON.stringify({ streakDays: 4, lastDate: '2026-12-09', todayCount: 3 }));
+    const yesterday = new Date(Date.now() - 86400000).toISOString().split('T')[0];
+    storage.set('cosy-fr-regime-streak', JSON.stringify({ streakDays: 4, lastDate: yesterday, todayCount: 3 }));
     storage.set('cosy-fr-regime-goal', '15');
 
     const srs = new Store('cosy-fr-regime');
