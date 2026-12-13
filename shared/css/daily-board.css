@@ -289,7 +289,7 @@ body.cosy-dark-disabled .daily-board,
     --db-muted: #c4c0b5;
     --db-border: rgba(255, 255, 255, 0.14);
     --db-shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
-    --db-accent-ink: #7fe9e3;
+    --db-accent-ink: var(--cosy-300, #8DD9D4);
     --db-accent-soft: #0b3331;
 }
 
@@ -301,7 +301,7 @@ body.cosy-dark-disabled .daily-board,
         --db-ink: #f4f1e8;
         --db-muted: #c4c0b5;
         --db-border: rgba(255, 255, 255, 0.14);
-        --db-accent-ink: #7fe9e3;
+        --db-accent-ink: var(--cosy-300, #8DD9D4);
         --db-accent-soft: #0b3331;
     }
 }
