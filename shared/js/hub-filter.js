@@ -68,7 +68,7 @@
     const pill = state.lang !== 'all' ? findPill('data-filter-lang', state.lang) : null;
     if (pill && pill.hasAttribute('data-dev-only') && !state.dev) state.dev = true;
 
-    const hasContext = Boolean(state.lang || state.q);
+    const hasContext = Boolean(state.lang || state.q || (state.type && state.type !== 'all'));
     const secondaryLanguage = state.lang && state.lang !== 'all' && !isPrimaryLanguage(state.lang);
     const languageDetails = $('#hub-more-languages');
     if (languageDetails && secondaryLanguage) languageDetails.open = true;
