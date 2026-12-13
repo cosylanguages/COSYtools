@@ -6,7 +6,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const { JSDOM, ResourceLoader } = require('jsdom');
+const { JSDOM, requestInterceptor } = require('jsdom');
 
 const ROOT = path.join(__dirname, '..');
 const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
@@ -23,9 +23,9 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(file).pipe(res);
 });
 
-class LocalOnly extends ResourceLoader {
-  fetch(url, opts) { return url.startsWith('http://127.0.0.1') ? super.fetch(url, opts) : Promise.resolve(Buffer.from('')); }
-}
+const localOnly = requestInterceptor((request) => {
+  if (!request.url.startsWith('http://127.0.0.1')) return new Response('', { status: 404 });
+});
 
 let failures = 0;
 function check(name, cond, detail) {
@@ -35,7 +35,7 @@ function check(name, cond, detail) {
 
 async function load(base, query) {
   const dom = await JSDOM.fromURL(`${base}/index.html${query || ''}`, {
-    runScripts: 'dangerously', resources: new LocalOnly(), pretendToBeVisual: true
+    runScripts: 'dangerously', resources: { interceptors: [localOnly] }, pretendToBeVisual: true
   });
   await new Promise(resolve => dom.window.addEventListener('load', resolve));
   await new Promise(r => setTimeout(r, 30));

@@ -7,7 +7,7 @@ const fs = require('node:fs');
 const http = require('node:http');
 const path = require('node:path');
 const vm = require('node:vm');
-const { JSDOM, ResourceLoader, VirtualConsole } = require('jsdom');
+const { JSDOM, VirtualConsole, requestInterceptor } = require('jsdom');
 
 const ROOT = path.resolve(__dirname, '..');
 const SW_SOURCE = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
@@ -296,12 +296,14 @@ const down = async () => { throw new TypeError('offline'); };
   });
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
   const base = `http://127.0.0.1:${server.address().port}`;
-  class LocalOnly extends ResourceLoader { fetch(url, opts) { return url.startsWith(base) ? super.fetch(url, opts) : Promise.resolve(Buffer.from('')); } }
+  const localOnly = requestInterceptor((request) => {
+    if (!request.url.startsWith(base)) return new Response('', { status: 404 });
+  });
   const pages = ['/index.html', '/practice/index.html', '/practice/top-verbs/index.html', '/prepositions/', '/gender/french/', '/tools/fr/genre/', '/tools/it/genere/index.html'];
   for (const p of pages) {
     const registered = [];
     const dom = await JSDOM.fromURL(base + p, {
-      runScripts: 'dangerously', resources: new LocalOnly(), pretendToBeVisual: true, virtualConsole: new VirtualConsole(),
+      runScripts: 'dangerously', resources: { interceptors: [localOnly] }, pretendToBeVisual: true, virtualConsole: new VirtualConsole(),
       beforeParse(w) {
         Object.defineProperty(w.navigator, 'serviceWorker', { value: { register: (u) => { registered.push(u); return Promise.resolve(); } } });
         w.fetch = (u, o) => fetch(new URL(u, w.location.href), o);

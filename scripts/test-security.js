@@ -13,7 +13,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const { JSDOM, ResourceLoader } = require('jsdom');
+const { JSDOM, requestInterceptor } = require('jsdom');
 
 const ROOT = path.join(__dirname, '..');
 let failures = 0;
@@ -176,17 +176,15 @@ async function ssoResult(href) {
   // The site is served from localhost here but really lives on cosylanguages.github.io; the shared
   // components (ecosystem strip, daily directory) are same-origin there, so treat that host as first-party.
   const OWN_ORIGIN = 'https://cosylanguages.github.io/';
-  class Spy extends ResourceLoader {
-    fetch(url, opts) {
-      if (!url.startsWith(base) && !url.startsWith(OWN_ORIGIN)) { external.push(url); return Promise.resolve(Buffer.from('')); }
-      if (url.startsWith(OWN_ORIGIN)) return Promise.resolve(Buffer.from(''));
-      return super.fetch(url, opts);
-    }
-  }
+  const spy = requestInterceptor((request) => {
+    const url = request.url;
+    if (!url.startsWith(base) && !url.startsWith(OWN_ORIGIN)) { external.push(url); return new Response('', { status: 404 }); }
+    if (url.startsWith(OWN_ORIGIN)) return new Response('', { status: 404 });
+  });
   const pages = ['index.html', 'tools/fr/conjugeur/index.html', 'tools/ru/spryazhenie/index.html', 'tools/el/klisi-rimaton/index.html', 'prepositions/index.html', 'practice/index.html', '404.html'];
   for (const p of pages) {
     external.length = 0;
-    const dom = await JSDOM.fromURL(`${base}/${p}`, { runScripts: 'dangerously', resources: new Spy(), pretendToBeVisual: true });
+    const dom = await JSDOM.fromURL(`${base}/${p}`, { runScripts: 'dangerously', resources: { interceptors: [spy] }, pretendToBeVisual: true });
     await new Promise(r => dom.window.addEventListener('load', r));
     await new Promise(r => setTimeout(r, 150));
     check(`${p} makes no third-party requests`, external.length === 0, external.join(', '));
@@ -195,7 +193,7 @@ async function ssoResult(href) {
   // Opt-in must still work: with a Supabase config present, the SDK + ecosystem scripts are requested.
   external.length = 0;
   const cfgDom = await JSDOM.fromURL(`${base}/index.html`, {
-    runScripts: 'dangerously', resources: new Spy(), pretendToBeVisual: true,
+    runScripts: 'dangerously', resources: { interceptors: [spy] }, pretendToBeVisual: true,
     beforeParse(w) { w.COSY_SUPABASE_URL = 'https://example.supabase.co'; w.COSY_SUPABASE_ANON_KEY = 'anon'; }
   });
   await new Promise(r => cfgDom.window.addEventListener('load', r));
