@@ -13,7 +13,12 @@
       "The vase has broken into pieces."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "choose": {
     "base": "choose",
@@ -29,7 +34,12 @@
       "They have chosen a new leader."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "draw": {
     "base": "draw",
@@ -45,7 +55,33 @@
       "He has drawn a detailed map."
     ],
     "subgroup": "ew_awe_family",
-    "vowel_pattern": "a-e-a"
+    "vowel_pattern": "a-e-a",
+    "family": {
+      "root": "draw",
+      "members": [
+        {
+          "verb": "draw",
+          "prefix": null,
+          "gloss": "To produce a picture using a pen or pencil.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "withdraw",
+          "prefix": "with-",
+          "gloss": "To remove, take back, or retreat.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "drive": {
     "base": "drive",
@@ -61,7 +97,12 @@
       "They have driven across the country."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-o-i"
+    "vowel_pattern": "i-o-i",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "fall": {
     "base": "fall",
@@ -77,7 +118,33 @@
       "The snow has fallen all night."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "a-e-a"
+    "vowel_pattern": "a-e-a",
+    "family": {
+      "root": "fall",
+      "members": [
+        {
+          "verb": "fall",
+          "prefix": null,
+          "gloss": "To move downward quickly by force of gravity.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "befall",
+          "prefix": "be-",
+          "gloss": "To happen to or occur to someone.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "fly": {
     "base": "fly",
@@ -93,7 +160,12 @@
       "The pilot has flown this route many times."
     ],
     "subgroup": "ew_own",
-    "vowel_pattern": "--e-o"
+    "vowel_pattern": "i-e-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "forget": {
     "base": "forget",
@@ -109,12 +181,17 @@
       "I have forgotten my umbrella."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "get": {
     "base": "get",
     "past_simple": "got",
-    "past_participle": "gotten",
+    "past_participle": "got/gotten",
     "third_person_singular": "gets",
     "pattern_group": "add_en_or_n",
     "level": "A1",
@@ -125,7 +202,33 @@
       "They have gotten many presents."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "family": {
+      "root": "get",
+      "members": [
+        {
+          "verb": "get",
+          "prefix": null,
+          "gloss": "To receive, obtain, or become.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "beget",
+          "prefix": "be-",
+          "gloss": "To cause something to happen or exist; to father a child.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "give": {
     "base": "give",
@@ -137,11 +240,16 @@
     "definition": "To present or bestow something to someone.",
     "examples": [
       "She gives flowers to her mother.",
-      "He gave me a useful advice yesterday.",
+      "He gave me useful advice yesterday.",
       "They have given us a warm welcome."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-a-i"
+    "vowel_pattern": "i-a-i",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "grow": {
     "base": "grow",
@@ -157,7 +265,33 @@
       "The city has grown significantly."
     ],
     "subgroup": "ew_own",
-    "vowel_pattern": "o-e-o"
+    "vowel_pattern": "o-e-o",
+    "family": {
+      "root": "grow",
+      "members": [
+        {
+          "verb": "grow",
+          "prefix": null,
+          "gloss": "To increase in size or develop.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "outgrow",
+          "prefix": "out-",
+          "gloss": "To grow too large for something.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "hide": {
     "base": "hide",
@@ -173,7 +307,12 @@
       "She has hidden the surprise present."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "i-i-i",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "know": {
     "base": "know",
@@ -189,7 +328,12 @@
       "I have known her for ten years."
     ],
     "subgroup": "ew_own",
-    "vowel_pattern": "o-e-o"
+    "vowel_pattern": "o-e-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "ride": {
     "base": "ride",
@@ -205,7 +349,33 @@
       "They have ridden camels in Egypt."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-o-i"
+    "vowel_pattern": "i-o-i",
+    "family": {
+      "root": "ride",
+      "members": [
+        {
+          "verb": "ride",
+          "prefix": null,
+          "gloss": "To sit on and control a horse or bike.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "override",
+          "prefix": "over-",
+          "gloss": "To set aside or overrule.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "speak": {
     "base": "speak",
@@ -221,7 +391,12 @@
       "We have spoken about this issue."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "steal": {
     "base": "steal",
@@ -237,7 +412,12 @@
       "The jewels have been stolen."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "take": {
     "base": "take",
@@ -253,7 +433,49 @@
       "They have taken many photos."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "a-o-a"
+    "vowel_pattern": "a-o-a",
+    "family": {
+      "root": "take",
+      "members": [
+        {
+          "verb": "take",
+          "prefix": null,
+          "gloss": "To lay hold of, receive, or transport.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "mistake",
+          "prefix": "mis-",
+          "gloss": "To misunderstand or identify wrongly.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overtake",
+          "prefix": "over-",
+          "gloss": "To catch up with and pass.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "undertake",
+          "prefix": "under-",
+          "gloss": "To commit oneself to task.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "throw": {
     "base": "throw",
@@ -269,7 +491,33 @@
       "He has thrown away old papers."
     ],
     "subgroup": "ew_own",
-    "vowel_pattern": "o-e-o"
+    "vowel_pattern": "o-e-o",
+    "family": {
+      "root": "throw",
+      "members": [
+        {
+          "verb": "throw",
+          "prefix": null,
+          "gloss": "To propel something through air.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "overthrow",
+          "prefix": "over-",
+          "gloss": "To depose or remove from power.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "wake": {
     "base": "wake",
@@ -285,7 +533,12 @@
       "They have woken up refreshed."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "a-o-o"
+    "vowel_pattern": "a-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "wear": {
     "base": "wear",
@@ -301,7 +554,12 @@
       "The coat has been worn out."
     ],
     "subgroup": "ore_orn_family",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "write": {
     "base": "write",
@@ -317,7 +575,33 @@
       "I have written three chapters so far."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-o-i"
+    "vowel_pattern": "i-o-i",
+    "family": {
+      "root": "write",
+      "members": [
+        {
+          "verb": "write",
+          "prefix": null,
+          "gloss": "To form letters or words on a surface.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rewrite",
+          "prefix": "re-",
+          "gloss": "To write again or revise text.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "awake": {
     "base": "awake",
@@ -333,7 +617,12 @@
       "She has awoken from her long sleep."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "a-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "blow": {
     "base": "blow",
@@ -349,7 +638,12 @@
       "The strong gale has blown down trees."
     ],
     "subgroup": "ew_own",
-    "vowel_pattern": "o-e-o"
+    "vowel_pattern": "o-e-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "freeze": {
     "base": "freeze",
@@ -365,7 +659,12 @@
       "The ice cream has frozen hard."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "mistake": {
     "base": "mistake",
@@ -378,10 +677,55 @@
     "examples": [
       "He mistakes kindness for weakness.",
       "She mistook him for her brother.",
-      "I have mistaken the date of meeting."
+      "I have mistaken the date of the meeting."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "a-o-a",
+    "family_prefix": "mis-",
+    "family_meaning": "identify wrongly",
+    "family": {
+      "root": "take",
+      "members": [
+        {
+          "verb": "take",
+          "prefix": null,
+          "gloss": "To lay hold of, receive, or transport.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "mistake",
+          "prefix": "mis-",
+          "gloss": "To misunderstand or identify wrongly.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overtake",
+          "prefix": "over-",
+          "gloss": "To catch up with and pass.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "undertake",
+          "prefix": "under-",
+          "gloss": "To commit oneself to task.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "take",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "rise": {
     "base": "rise",
@@ -397,7 +741,12 @@
       "The river level has risen by two feet."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-o-i"
+    "vowel_pattern": "i-o-i",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "shake": {
     "base": "shake",
@@ -413,7 +762,12 @@
       "An earthquake has shaken the city."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "a-o-a"
+    "vowel_pattern": "a-o-a",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "swear": {
     "base": "swear",
@@ -429,7 +783,12 @@
       "They have sworn to secrecy."
     ],
     "subgroup": "ore_orn_family",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "arise": {
     "base": "arise",
@@ -440,28 +799,17 @@
     "level": "B1",
     "definition": "To emerge or come into existence.",
     "examples": [
-      "New opportunities arise unexpected.",
+      "New opportunities arise unexpectedly.",
       "A problem arose during the meeting.",
       "Complications have arisen unexpectedly."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "a-a-a"
-  },
-  "bear": {
-    "base": "bear",
-    "past_simple": "bore",
-    "past_participle": "borne",
-    "third_person_singular": "bears",
-    "pattern_group": "add_en_or_n",
-    "level": "B1",
-    "definition": "To carry, endure, or give birth to.",
-    "examples": [
-      "She bears the responsibility bravely.",
-      "He bore the pain without complaining.",
-      "She has borne three children."
-    ],
-    "subgroup": "ore_orne",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "i-o-i",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "forbid": {
     "base": "forbid",
@@ -472,12 +820,17 @@
     "level": "B1",
     "definition": "To prohibit or order not to do.",
     "examples": [
-      "Law forbids driving without license.",
+      "The law forbids driving without a license.",
       "My doctor forbade me to drink coffee.",
-      "Entry has been forbidden to public."
+      "Entry has been forbidden to the public."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "i-a-i",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "forgive": {
     "base": "forgive",
@@ -489,11 +842,18 @@
     "definition": "To pardon or stop feeling anger.",
     "examples": [
       "She forgives minor mistakes easily.",
-      "He forgave his friend after apology.",
+      "He forgave his friend after an apology.",
       "We have forgiven their shortcomings."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "i-a-i",
+    "family_prefix": "for-",
+    "family_meaning": "pardon",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "forsake": {
     "base": "forsake",
@@ -509,7 +869,12 @@
       "They have forsaken their old habits."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "a-o-a",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "outgrow": {
     "base": "outgrow",
@@ -521,11 +886,38 @@
     "definition": "To grow too large for something.",
     "examples": [
       "The child outgrows clothes quickly.",
-      "He outgrew his fear of dark.",
+      "He outgrew his fear of the dark.",
       "She has outgrown her childhood toys."
     ],
     "subgroup": "ew_own",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-e-o",
+    "family": {
+      "root": "grow",
+      "members": [
+        {
+          "verb": "grow",
+          "prefix": null,
+          "gloss": "To increase in size or develop.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "outgrow",
+          "prefix": "out-",
+          "gloss": "To grow too large for something.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "grow",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "overtake": {
     "base": "overtake",
@@ -536,12 +928,55 @@
     "level": "B1",
     "definition": "To catch up with and pass.",
     "examples": [
-      "A fast car overtakes slow truck.",
-      "She overtook her rival near finish line.",
+      "A fast car overtakes a slow truck.",
+      "She overtook her rival near the finish line.",
       "Inflation has overtaken wage growth."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "a-o-a",
+    "family": {
+      "root": "take",
+      "members": [
+        {
+          "verb": "take",
+          "prefix": null,
+          "gloss": "To lay hold of, receive, or transport.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "mistake",
+          "prefix": "mis-",
+          "gloss": "To misunderstand or identify wrongly.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overtake",
+          "prefix": "over-",
+          "gloss": "To catch up with and pass.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "undertake",
+          "prefix": "under-",
+          "gloss": "To commit oneself to task.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "take",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "overthrow": {
     "base": "overthrow",
@@ -552,44 +987,81 @@
     "level": "B1",
     "definition": "To depose or remove from power.",
     "examples": [
-      "Rebels overthrow oppressive regime.",
-      "The army overthrew government in coup.",
+      "Rebels overthrow an oppressive regime.",
+      "The army overthrew the government in a coup.",
       "Dictators have been overthrown."
     ],
     "subgroup": "ew_own",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-e-o",
+    "family": {
+      "root": "throw",
+      "members": [
+        {
+          "verb": "throw",
+          "prefix": null,
+          "gloss": "To propel something through air.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "overthrow",
+          "prefix": "over-",
+          "gloss": "To depose or remove from power.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "throw",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "prove": {
     "base": "prove",
     "past_simple": "proved",
-    "past_participle": "proven",
+    "past_participle": "proved/proven",
     "third_person_singular": "proves",
     "pattern_group": "add_en_or_n",
     "level": "B1",
     "definition": "To demonstrate truth by evidence.",
     "examples": [
       "The experiment proves the hypothesis.",
-      "The theory proved correct in lab.",
+      "The theory proved correct in the lab.",
       "His loyalty has been proven."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "saw": {
     "base": "saw",
     "past_simple": "sawed",
-    "past_participle": "sawn",
+    "past_participle": "sawed/sawn",
     "third_person_singular": "saws",
     "pattern_group": "add_en_or_n",
     "level": "B1",
     "definition": "To cut wood with a saw tool.",
     "examples": [
       "The carpenter saws wooden planks.",
-      "He sawed log into firewood logs.",
+      "He sawed the log into firewood.",
       "The fallen tree has been sawn."
     ],
     "subgroup": "regular_past_n_participle",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "a-a-a",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "sew": {
     "base": "sew",
@@ -601,31 +1073,20 @@
     "definition": "To join or repair with needle/thread.",
     "examples": [
       "She sews custom dresses at home.",
-      "He sewed button back onto shirt.",
+      "He sewed a button back onto the shirt.",
       "The quilt has been sewn by hand."
     ],
     "subgroup": "regular_past_n_participle",
-    "vowel_pattern": "e-e-e"
-  },
-  "shave": {
-    "base": "shave",
-    "past_simple": "shaved",
-    "past_participle": "shaven",
-    "third_person_singular": "shaves",
-    "pattern_group": "add_en_or_n",
-    "level": "B1",
-    "definition": "To cut hair off skin with razor.",
-    "examples": [
-      "He shaves every morning before work.",
-      "She shaved her legs for summer.",
-      "He has shaved off his beard."
-    ],
-    "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "e-e-e",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "shear": {
     "base": "shear",
-    "past_simple": "shore",
+    "past_simple": "sheared",
     "past_participle": "shorn",
     "third_person_singular": "shears",
     "pattern_group": "add_en_or_n",
@@ -633,11 +1094,16 @@
     "definition": "To cut wool from sheep.",
     "examples": [
       "The farmer shears sheep in spring.",
-      "They shorn flock in record time.",
-      "All sheep have been shorn clean."
+      "They sheared the flock in record time.",
+      "All the sheep have been shorn."
     ],
-    "subgroup": "ore_orn_family",
-    "vowel_pattern": "e-o-o"
+    "subgroup": "regular_past_n_participle",
+    "vowel_pattern": "e-e-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "sow": {
     "base": "sow",
@@ -649,11 +1115,16 @@
     "definition": "To plant seed in ground.",
     "examples": [
       "Farmers sow seeds in springtime.",
-      "She sowed wildflower seeds in field.",
-      "Generosity has sown good goodwill."
+      "She sowed wildflower seeds in the field.",
+      "Generosity has sown goodwill."
     ],
     "subgroup": "regular_past_n_participle",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "stride": {
     "base": "stride",
@@ -664,12 +1135,17 @@
     "level": "B1",
     "definition": "To walk with long decisive steps.",
     "examples": [
-      "He strides confidently onto stage.",
-      "She strode across room to speak.",
+      "He strides confidently onto the stage.",
+      "She strode across the room to speak.",
       "He has stridden into the room."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-o-i"
+    "vowel_pattern": "i-o-i",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "strive": {
     "base": "strive",
@@ -685,7 +1161,12 @@
       "They have striven for equality."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-o-i"
+    "vowel_pattern": "i-o-i",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "swell": {
     "base": "swell",
@@ -697,27 +1178,37 @@
     "definition": "To expand or increase in size.",
     "examples": [
       "An ankle swells after an injury.",
-      "Her eye swelled after bee sting.",
+      "Her eye swelled after a bee sting.",
       "His ankle has swollen noticeably."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-e-o"
+    "vowel_pattern": "e-e-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "tread": {
     "base": "tread",
     "past_simple": "trod",
-    "past_participle": "trodden",
+    "past_participle": "trod/trodden",
     "third_person_singular": "treads",
     "pattern_group": "add_en_or_n",
     "level": "B2+",
     "definition": "To crush underfoot or walk on.",
     "examples": [
       "Protesters tread on unjust laws.",
-      "Marchers trod path through snow.",
+      "Marchers trod a path through the snow.",
       "Grass has been trodden down."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "withdraw": {
     "base": "withdraw",
@@ -728,12 +1219,39 @@
     "level": "B1",
     "definition": "To remove, take back, or retreat.",
     "examples": [
-      "He withdraws cash from ATM machine.",
+      "He withdraws cash from the ATM.",
       "Troops withdrew from border town.",
       "She has withdrawn her candidacy."
     ],
     "subgroup": "ew_awe_family",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "a-e-a",
+    "family": {
+      "root": "draw",
+      "members": [
+        {
+          "verb": "draw",
+          "prefix": null,
+          "gloss": "To produce a picture using a pen or pencil.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "withdraw",
+          "prefix": "with-",
+          "gloss": "To remove, take back, or retreat.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "draw",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "befall": {
     "base": "befall",
@@ -749,7 +1267,34 @@
       "Great luck has befallen them."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "a-e-a",
+    "family": {
+      "root": "fall",
+      "members": [
+        {
+          "verb": "fall",
+          "prefix": null,
+          "gloss": "To move downward quickly by force of gravity.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "befall",
+          "prefix": "be-",
+          "gloss": "To happen to or occur to someone.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "fall",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "bestrew": {
     "base": "bestrew",
@@ -760,12 +1305,39 @@
     "level": "B2",
     "definition": "To scatter over a surface.",
     "examples": [
-      "Wind bestrews autumn leaves ground.",
-      "Petals bestrewed path before bride.",
-      "Flowers have bestrewn the hall."
+      "The wind bestrews the ground with autumn leaves.",
+      "Petals bestrewed the path before the bride.",
+      "The hall has been bestrewn with flowers."
     ],
     "subgroup": "regular_past_n_participle",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "strew",
+      "members": [
+        {
+          "verb": "strew",
+          "prefix": null,
+          "gloss": "To scatter or spread untidily.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "bestrew",
+          "prefix": "be-",
+          "gloss": "To scatter over a surface.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "strew",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "browbeat": {
     "base": "browbeat",
@@ -777,27 +1349,37 @@
     "definition": "To intimidate with stern words.",
     "examples": [
       "He browbeats junior staff members.",
-      "Lawyer browbeat witness into confession.",
+      "The lawyer browbeat the witness into a confession.",
       "Witnesses were browbeaten in court."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "e-e-e",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "hew": {
     "base": "hew",
     "past_simple": "hewed",
-    "past_participle": "hewn",
+    "past_participle": "hewed/hewn",
     "third_person_singular": "hews",
     "pattern_group": "add_en_or_n",
     "level": "B2",
     "definition": "To chop or cut with axe.",
     "examples": [
       "Lumberjacks hew timber in forest.",
-      "He hewed statue from granite block.",
-      "Columns were hewn from marble quarry."
+      "He hewed a statue from a granite block.",
+      "The columns were hewn from a marble quarry."
     ],
     "subgroup": "regular_past_n_participle",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "override": {
     "base": "override",
@@ -809,11 +1391,38 @@
     "definition": "To set aside or overrule.",
     "examples": [
       "Captain overrides automatic controls.",
-      "Manager overrode previous decision.",
-      "Veto has been overridden by board."
+      "The manager overrode the previous decision.",
+      "The veto has been overridden by the board."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "family": {
+      "root": "ride",
+      "members": [
+        {
+          "verb": "ride",
+          "prefix": null,
+          "gloss": "To sit on and control a horse or bike.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "override",
+          "prefix": "over-",
+          "gloss": "To set aside or overrule.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "ride",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "rewrite": {
     "base": "rewrite",
@@ -824,12 +1433,41 @@
     "level": "B2",
     "definition": "To write again or revise text.",
     "examples": [
-      "Author rewrites draft story chapter.",
-      "She rewrote essay to improve flow.",
-      "Article has been rewritten cleanly."
+      "The author rewrites a chapter of the draft.",
+      "She rewrote the essay to improve its flow.",
+      "The article has been rewritten completely."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "i-o-i",
+    "family_prefix": "re-",
+    "family_meaning": "write again",
+    "family": {
+      "root": "write",
+      "members": [
+        {
+          "verb": "write",
+          "prefix": null,
+          "gloss": "To form letters or words on a surface.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rewrite",
+          "prefix": "re-",
+          "gloss": "To write again or revise text.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "write",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "slay": {
     "base": "slay",
@@ -840,12 +1478,17 @@
     "level": "B2",
     "definition": "To kill in violent manner.",
     "examples": [
-      "Hero slays mythical dragon beast.",
-      "David slew Goliath with sling.",
+      "The hero slays a mythical dragon.",
+      "David slew Goliath with a sling.",
       "Monster has been slain by hero."
     ],
     "subgroup": "other",
-    "vowel_pattern": "a-e-a"
+    "vowel_pattern": "a-e-a",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "strew": {
     "base": "strew",
@@ -856,12 +1499,38 @@
     "level": "B2",
     "definition": "To scatter or spread untidily.",
     "examples": [
-      "Wind strews autumn leaves lawn.",
-      "Children strewed toys across room floor.",
+      "The wind strews autumn leaves across the lawn.",
+      "Children strewed toys across the floor.",
       "Papers have been strewn everywhere."
     ],
     "subgroup": "regular_past_n_participle",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "strew",
+      "members": [
+        {
+          "verb": "strew",
+          "prefix": null,
+          "gloss": "To scatter or spread untidily.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "bestrew",
+          "prefix": "be-",
+          "gloss": "To scatter over a surface.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "undertake": {
     "base": "undertake",
@@ -872,12 +1541,55 @@
     "level": "B2",
     "definition": "To commit oneself to task.",
     "examples": [
-      "Scientist undertakes complex study.",
-      "Company undertook major expansion.",
-      "We have undertaken new project."
+      "A scientist undertakes a complex study.",
+      "The company undertook a major expansion.",
+      "We have undertaken a new project."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "a-o-a",
+    "family": {
+      "root": "take",
+      "members": [
+        {
+          "verb": "take",
+          "prefix": null,
+          "gloss": "To lay hold of, receive, or transport.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "mistake",
+          "prefix": "mis-",
+          "gloss": "To misunderstand or identify wrongly.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overtake",
+          "prefix": "over-",
+          "gloss": "To catch up with and pass.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "undertake",
+          "prefix": "under-",
+          "gloss": "To commit oneself to task.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "take",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "weave": {
     "base": "weave",
@@ -888,12 +1600,17 @@
     "level": "B2",
     "definition": "To form fabric by interlacing.",
     "examples": [
-      "Weaver weaves tapestry on loom.",
-      "She wove colorful carpet pattern.",
+      "The weaver weaves a tapestry on a loom.",
+      "She wove a colorful carpet pattern.",
       "Stories have been woven into myth."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "forswear": {
     "base": "forswear",
@@ -909,23 +1626,12 @@
       "Monks have forsworn luxury items."
     ],
     "subgroup": "ore_orn_family",
-    "vowel_pattern": "o-o-o"
-  },
-  "overbear": {
-    "base": "overbear",
-    "past_simple": "overbore",
-    "past_participle": "overborne",
-    "third_person_singular": "overbears",
-    "pattern_group": "add_en_or_n",
-    "level": "B2+",
-    "definition": "To overpower or dominate.",
-    "examples": [
-      "His forceful personality overbears dissent.",
-      "Evidence overbore defense arguments.",
-      "Objections were overborne completely."
-    ],
-    "subgroup": "ore_orne",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   },
   "smite": {
     "base": "smite",
@@ -937,10 +1643,375 @@
     "definition": "To strike down or afflict severely.",
     "examples": [
       "Disaster smites the prideful king.",
-      "Plague smote ancient empire city.",
+      "Plague smote an ancient imperial city.",
       "He was smitten with sudden illness."
     ],
     "subgroup": "ablaut_plus_en",
-    "vowel_pattern": "i-o-i"
+    "vowel_pattern": "i-o-i",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "eat": {
+    "base": "eat",
+    "past_simple": "ate",
+    "past_participle": "eaten",
+    "third_person_singular": "eats",
+    "pattern_group": "add_en_or_n",
+    "level": "A1",
+    "definition": "To consume food through the mouth.",
+    "examples": [
+      "She eats fruit for breakfast daily.",
+      "He ate dinner at a restaurant last night.",
+      "They have eaten all the cake."
+    ],
+    "subgroup": "ablaut_plus_en",
+    "vowel_pattern": "e-a-e",
+    "family": {
+      "root": "eat",
+      "members": [
+        {
+          "verb": "eat",
+          "prefix": null,
+          "gloss": "To consume food through the mouth.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "overeat",
+          "prefix": "over-",
+          "gloss": "To eat excessively.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "see": {
+    "base": "see",
+    "past_simple": "saw",
+    "past_participle": "seen",
+    "third_person_singular": "sees",
+    "pattern_group": "add_en_or_n",
+    "level": "A1",
+    "definition": "To perceive with the eyes.",
+    "examples": [
+      "He sees birds outside his window.",
+      "She saw a great film last night.",
+      "We have seen that movie already."
+    ],
+    "subgroup": "ablaut_plus_en",
+    "vowel_pattern": "e-a-e",
+    "family": {
+      "root": "see",
+      "members": [
+        {
+          "verb": "see",
+          "prefix": null,
+          "gloss": "To perceive with the eyes.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "foresee",
+          "prefix": "fore-",
+          "gloss": "To predict or know something before it happens.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "beat": {
+    "base": "beat",
+    "past_simple": "beat",
+    "past_participle": "beaten",
+    "third_person_singular": "beats",
+    "pattern_group": "add_en_or_n",
+    "level": "A2",
+    "definition": "To strike repeatedly or defeat someone in a contest.",
+    "examples": [
+      "The drummer beats the drum rhythmically.",
+      "Our team beat the champions last night.",
+      "He has beaten his opponent in the final."
+    ],
+    "subgroup": "ablaut_plus_en",
+    "vowel_pattern": "e-e-e",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "bite": {
+    "base": "bite",
+    "past_simple": "bit",
+    "past_participle": "bitten",
+    "third_person_singular": "bites",
+    "pattern_group": "add_en_or_n",
+    "level": "A2",
+    "definition": "To cut or pierce with the teeth.",
+    "examples": [
+      "The dog bites the postman every morning.",
+      "She bit into a ripe apple.",
+      "The child has been bitten by a mosquito."
+    ],
+    "subgroup": "ablaut_plus_en",
+    "vowel_pattern": "i-i-i",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "show": {
+    "base": "show",
+    "past_simple": "showed",
+    "past_participle": "shown",
+    "third_person_singular": "shows",
+    "pattern_group": "add_en_or_n",
+    "level": "A1",
+    "definition": "To present or display something to someone.",
+    "examples": [
+      "She shows her paintings at the local gallery.",
+      "He showed me the new office yesterday.",
+      "They have shown great courage."
+    ],
+    "subgroup": "regular_past_n_participle",
+    "vowel_pattern": "o-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "foresee": {
+    "base": "foresee",
+    "past_simple": "foresaw",
+    "past_participle": "foreseen",
+    "third_person_singular": "foresees",
+    "pattern_group": "add_en_or_n",
+    "level": "B1",
+    "definition": "To predict or know something before it happens.",
+    "examples": [
+      "Nobody could foresee the consequences.",
+      "She foresaw problems with the new schedule.",
+      "They have foreseen the need for more staff."
+    ],
+    "subgroup": "ablaut_plus_en",
+    "vowel_pattern": "e-a-e",
+    "family": {
+      "root": "see",
+      "members": [
+        {
+          "verb": "see",
+          "prefix": null,
+          "gloss": "To perceive with the eyes.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "foresee",
+          "prefix": "fore-",
+          "gloss": "To predict or know something before it happens.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "see",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "mow": {
+    "base": "mow",
+    "past_simple": "mowed",
+    "past_participle": "mown",
+    "third_person_singular": "mows",
+    "pattern_group": "add_en_or_n",
+    "level": "B1",
+    "definition": "To cut grass or grain with a blade or machine.",
+    "examples": [
+      "He mows the lawn every Saturday.",
+      "The farmer mowed the field before the rain.",
+      "She has mown the grass already."
+    ],
+    "subgroup": "regular_past_n_participle",
+    "vowel_pattern": "o-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "beget": {
+    "base": "beget",
+    "past_simple": "begot",
+    "past_participle": "begotten",
+    "third_person_singular": "begets",
+    "pattern_group": "add_en_or_n",
+    "level": "B2",
+    "definition": "To cause something to happen or exist; to father a child.",
+    "examples": [
+      "Poverty begets crime.",
+      "He begot three sons.",
+      "The policy has begotten widespread distrust."
+    ],
+    "subgroup": "ablaut_plus_en",
+    "vowel_pattern": "e-o-o",
+    "family": {
+      "root": "get",
+      "members": [
+        {
+          "verb": "get",
+          "prefix": null,
+          "gloss": "To receive, obtain, or become.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "beget",
+          "prefix": "be-",
+          "gloss": "To cause something to happen or exist; to father a child.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "get",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "overeat": {
+    "base": "overeat",
+    "past_simple": "overate",
+    "past_participle": "overeaten",
+    "third_person_singular": "overeats",
+    "pattern_group": "add_en_or_n",
+    "level": "B1",
+    "definition": "To eat excessively.",
+    "examples": [
+      "He overeats when stressed out.",
+      "She overate at the holiday buffet.",
+      "We have overeaten at the dinner party."
+    ],
+    "subgroup": "ablaut_plus_en",
+    "vowel_pattern": "e-a-e",
+    "family": {
+      "root": "eat",
+      "members": [
+        {
+          "verb": "eat",
+          "prefix": null,
+          "gloss": "To consume food through the mouth.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "overeat",
+          "prefix": "over-",
+          "gloss": "To eat excessively.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "eat",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "lie": {
+    "base": "lie",
+    "past_simple": "lay",
+    "past_participle": "lain",
+    "third_person_singular": "lies",
+    "pattern_group": "add_en_or_n",
+    "level": "A2",
+    "definition": "To recline or rest in horizontal position.",
+    "examples": [
+      "He lies on the sofa to rest.",
+      "She lay in the sun for an hour.",
+      "The cat has lain on the rug all day."
+    ],
+    "subgroup": "other",
+    "vowel_pattern": "i-a-a",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "begin": {
+    "base": "begin",
+    "past_simple": "began",
+    "past_participle": "begun",
+    "third_person_singular": "begins",
+    "pattern_group": "add_en_or_n",
+    "level": "A1",
+    "definition": "To start or initiate an action.",
+    "examples": [
+      "The class begins at nine o'clock every morning.",
+      "It began to rain heavily an hour ago.",
+      "We have begun our new project."
+    ],
+    "subgroup": "i_a_u_ablaut",
+    "vowel_pattern": "i-a-u",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "tear": {
+    "base": "tear",
+    "past_simple": "tore",
+    "past_participle": "torn",
+    "third_person_singular": "tears",
+    "pattern_group": "add_en_or_n",
+    "level": "A2",
+    "definition": "To pull something apart or into pieces by force.",
+    "examples": [
+      "She tore the letter in half.",
+      "The dog tore my new shoes.",
+      "He has torn a page from the book."
+    ],
+    "subgroup": "ore_orn_family",
+    "vowel_pattern": "e-o-o",
+    "group": "add_en_or_n",
+    "group_label": "Add -en / -n",
+    "group_id": "add_en_or_n",
+    "regularity": "irregular",
+    "irregular": true
   }
 }

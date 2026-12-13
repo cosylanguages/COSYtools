@@ -2,8 +2,8 @@
   {
     "id": "ba-cases",
     "language": "ba",
-    "type": "gender-case",
-    "status": "stub",
+    "type": "case",
+    "status": "beta",
     "title": "Башҡорт килештәре",
     "description": "Башҡорт теле исемдәренең килеш ялғауҙары таблицаһы.",
     "entry_url": "tools/ba/cases/index.html",
@@ -11,9 +11,9 @@
       "tools/ba/cases/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 5,
+      "total": 41,
       "by_file": {
-        "tools/ba/cases/data/nouns.json": 5
+        "tools/ba/cases/data/nouns.json": 41
       }
     }
   },
@@ -21,7 +21,7 @@
     "id": "ba-conjugeur",
     "language": "ba",
     "type": "conjugation",
-    "status": "stub",
+    "status": "beta",
     "title": "Башҡорт ҡалыплары",
     "description": "Башҡорт теле ҡалыплары һәм фиғелдәр төҙөлөшө.",
     "entry_url": "tools/ba/conjugeur/index.html",
@@ -29,9 +29,9 @@
       "tools/ba/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 53,
+      "total": 55,
       "by_file": {
-        "tools/ba/conjugeur/data/verbs.json": 53
+        "tools/ba/conjugeur/data/verbs.json": 55
       }
     }
   },
@@ -39,7 +39,7 @@
     "id": "br-conjugeur",
     "language": "br",
     "type": "conjugation",
-    "status": "stub",
+    "status": "beta",
     "title": "Anvlazh ar Verboù Brezhonek",
     "description": "Taolennoù anvlazh ar verboù brezhonek e pep amzer.",
     "entry_url": "tools/br/conjugeur/index.html",
@@ -47,17 +47,17 @@
       "tools/br/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 58,
+      "total": 51,
       "by_file": {
-        "tools/br/conjugeur/data/verbs.json": 58
+        "tools/br/conjugeur/data/verbs.json": 51
       }
     }
   },
   {
     "id": "br-genre",
     "language": "br",
-    "type": "gender-case",
-    "status": "stub",
+    "type": "gender",
+    "status": "beta",
     "title": "Rizh an Anvioù Brezhonek",
     "description": "Reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg.",
     "entry_url": "tools/br/genre/index.html",
@@ -65,17 +65,17 @@
       "tools/br/genre/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 4,
+      "total": 42,
       "by_file": {
-        "tools/br/genre/data/nouns.json": 4
+        "tools/br/genre/data/nouns.json": 42
       }
     }
   },
   {
     "id": "cv-cases",
     "language": "cv",
-    "type": "gender-case",
-    "status": "stub",
+    "type": "case",
+    "status": "beta",
     "title": "Чӑваш ятсен падежĕсем",
     "description": "Чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем.",
     "entry_url": "tools/cv/cases/index.html",
@@ -83,9 +83,9 @@
       "tools/cv/cases/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 4,
+      "total": 74,
       "by_file": {
-        "tools/cv/cases/data/nouns.json": 4
+        "tools/cv/cases/data/nouns.json": 74
       }
     }
   },
@@ -93,7 +93,7 @@
     "id": "cv-conjugeur",
     "language": "cv",
     "type": "conjugation",
-    "status": "stub",
+    "status": "beta",
     "title": "Чӑваш глаголĕсен сăпăрланăвĕ",
     "description": "Чӑваш глаголĕсен сăпăрлану таблицисем тата вăхăт хушăмĕсем.",
     "entry_url": "tools/cv/conjugeur/index.html",
@@ -101,16 +101,16 @@
       "tools/cv/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 53,
+      "total": 52,
       "by_file": {
-        "tools/cv/conjugeur/data/verbs.json": 53
+        "tools/cv/conjugeur/data/verbs.json": 52
       }
     }
   },
   {
     "id": "de-genus",
     "language": "de",
-    "type": "gender-case",
+    "type": "gender",
     "status": "beta",
     "title": "Genus der Substantive & Artikel",
     "description": "Regeln für der, die, das und Genusbestimmung deutscher Nomen.",
@@ -137,9 +137,9 @@
       "tools/de/konjugation/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 164,
+      "total": 165,
       "by_file": {
-        "tools/de/konjugation/data/verbs.json": 164
+        "tools/de/konjugation/data/verbs.json": 165
       }
     }
   },
@@ -158,12 +158,12 @@
       "tools/de/praepositionen/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 130,
+      "total": 137,
       "by_file": {
         "tools/de/praepositionen/data/adjectives.json": 20,
         "tools/de/praepositionen/data/nouns.json": 12,
         "tools/de/praepositionen/data/two_way_prepositions.json": 9,
-        "tools/de/praepositionen/data/verbs.json": 89
+        "tools/de/praepositionen/data/verbs.json": 96
       }
     }
   },
@@ -180,9 +180,9 @@
       "tools/el/genos-ptoseis/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 269,
+      "total": 276,
       "by_file": {
-        "tools/el/genos-ptoseis/data/nouns.json": 269
+        "tools/el/genos-ptoseis/data/nouns.json": 276
       }
     }
   },
@@ -199,9 +199,9 @@
       "tools/el/klisi-rimaton/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 143,
+      "total": 158,
       "by_file": {
-        "tools/el/klisi-rimaton/data/verbs.json": 143
+        "tools/el/klisi-rimaton/data/verbs.json": 158
       }
     }
   },
@@ -218,10 +218,10 @@
       "tools/el/syntaxi/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 352,
+      "total": 429,
       "by_file": {
         "tools/el/syntaxi/data/nouns.json": 141,
-        "tools/el/syntaxi/data/verbs.json": 211
+        "tools/el/syntaxi/data/verbs.json": 288
       }
     }
   },
@@ -230,17 +230,17 @@
     "language": "en",
     "type": "conjugation",
     "status": "stable",
-    "title": "English Irregular Verbs Engine",
-    "description": "English irregular verb forms, vowel patterns, and practice drills.",
-    "keywords": "english en irregular verbs principal parts base past simple past participle pattern groups conjugation",
+    "title": "English Verb Conjugator",
+    "description": "English verb conjugation for irregular and regular verbs: principal parts, full tense tables, questions, negatives and practice.",
+    "keywords": "english en verbs irregular regular conjugation principal parts base past simple past participle present perfect continuous tenses pattern groups",
     "entry_url": "tools/en/irregular-verbs/index.html",
     "data_file_paths": [
       "tools/en/irregular-verbs/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 215,
+      "total": 221,
       "by_file": {
-        "tools/en/irregular-verbs/data/verbs.json": 215
+        "tools/en/irregular-verbs/data/verbs.json": 221
       }
     }
   },
@@ -256,9 +256,9 @@
       "tools/en/speaking-bot/data/scenarios.json"
     ],
     "entry_counts": {
-      "total": 3,
+      "total": 9,
       "by_file": {
-        "tools/en/speaking-bot/data/scenarios.json": 3
+        "tools/en/speaking-bot/data/scenarios.json": 9
       }
     }
   },
@@ -277,11 +277,11 @@
       "tools/en/verb-prep/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 554,
+      "total": 1007,
       "by_file": {
         "tools/en/verb-prep/data/adjectives.json": 161,
-        "tools/en/verb-prep/data/nouns.json": 144,
-        "tools/en/verb-prep/data/verbs.json": 249
+        "tools/en/verb-prep/data/nouns.json": 148,
+        "tools/en/verb-prep/data/verbs.json": 698
       }
     }
   },
@@ -306,7 +306,7 @@
   {
     "id": "es-genre",
     "language": "es",
-    "type": "gender-case",
+    "type": "gender",
     "status": "beta",
     "title": "Género de Sustantivos en Español",
     "description": "Reglas de género masculino y femenino para sustantivos en español.",
@@ -318,6 +318,29 @@
       "total": 62,
       "by_file": {
         "tools/es/genre/data/nouns.json": 62
+      }
+    }
+  },
+  {
+    "id": "es-regimen",
+    "language": "es",
+    "type": "prepositions",
+    "status": "stable",
+    "title": "Régimen Preposicional del Español",
+    "description": "Preposiciones que rigen los verbos, nombres y adjetivos del español, con reglas, ejemplos y práctica.",
+    "keywords": "spanish es espanol regimen prepositions verb prepositions",
+    "entry_url": "tools/es/regimen/index.html",
+    "data_file_paths": [
+      "tools/es/regimen/data/verbs.json",
+      "tools/es/regimen/data/nouns.json",
+      "tools/es/regimen/data/adjectives.json"
+    ],
+    "entry_counts": {
+      "total": 109,
+      "by_file": {
+        "tools/es/regimen/data/verbs.json": 69,
+        "tools/es/regimen/data/nouns.json": 18,
+        "tools/es/regimen/data/adjectives.json": 22
       }
     }
   },
@@ -334,16 +357,16 @@
       "tools/fr/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 237,
+      "total": 749,
       "by_file": {
-        "tools/fr/conjugeur/data/verbs.json": 237
+        "tools/fr/conjugeur/data/verbs.json": 749
       }
     }
   },
   {
     "id": "fr-genre",
     "language": "fr",
-    "type": "gender-case",
+    "type": "gender",
     "status": "stable",
     "title": "Genre des Noms et Pluriels en Français",
     "description": "Vérificateur de genre des noms français, terminaisons et règles du pluriel.",
@@ -353,9 +376,9 @@
       "tools/fr/genre/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 357,
+      "total": 396,
       "by_file": {
-        "tools/fr/genre/data/nouns.json": 357
+        "tools/fr/genre/data/nouns.json": 396
       }
     }
   },
@@ -374,19 +397,19 @@
       "tools/fr/regime/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 244,
+      "total": 299,
       "by_file": {
         "tools/fr/regime/data/adjectives.json": 16,
         "tools/fr/regime/data/nouns.json": 18,
-        "tools/fr/regime/data/verbs.json": 210
+        "tools/fr/regime/data/verbs.json": 265
       }
     }
   },
   {
     "id": "hy-cases",
     "language": "hy",
-    "type": "gender-case",
-    "status": "stub",
+    "type": "case",
+    "status": "beta",
     "title": "Հայերեն հոլովումներ",
     "description": "Գոյականների հոլովման աղյուսակներ և վերջավորություններ:",
     "entry_url": "tools/hy/cases/index.html",
@@ -394,9 +417,9 @@
       "tools/hy/cases/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 4,
+      "total": 40,
       "by_file": {
-        "tools/hy/cases/data/nouns.json": 4
+        "tools/hy/cases/data/nouns.json": 40
       }
     }
   },
@@ -404,7 +427,7 @@
     "id": "hy-conjugeur",
     "language": "hy",
     "type": "conjugation",
-    "status": "stub",
+    "status": "beta",
     "title": "Հայերեն բայերի խոնարհում",
     "description": "Հայերեն բայերի խոնարհման աղյուսակներ և ժամանակաձևեր:",
     "entry_url": "tools/hy/conjugeur/index.html",
@@ -412,9 +435,9 @@
       "tools/hy/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 54,
+      "total": 52,
       "by_file": {
-        "tools/hy/conjugeur/data/verbs.json": 54
+        "tools/hy/conjugeur/data/verbs.json": 52
       }
     }
   },
@@ -431,16 +454,16 @@
       "tools/it/coniugatore/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 195,
+      "total": 220,
       "by_file": {
-        "tools/it/coniugatore/data/verbs.json": 195
+        "tools/it/coniugatore/data/verbs.json": 220
       }
     }
   },
   {
     "id": "it-genere",
     "language": "it",
-    "type": "gender-case",
+    "type": "gender",
     "status": "stable",
     "title": "Genere dei Nomi e Articoli Italiani",
     "description": "Guida al genere dei nomi italiani, regole ed eccezioni.",
@@ -450,9 +473,9 @@
       "tools/it/genere/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 331,
+      "total": 354,
       "by_file": {
-        "tools/it/genere/data/nouns.json": 331
+        "tools/it/genere/data/nouns.json": 354
       }
     }
   },
@@ -471,19 +494,19 @@
       "tools/it/reggenza/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 518,
+      "total": 519,
       "by_file": {
-        "tools/it/reggenza/data/adjectives.json": 163,
+        "tools/it/reggenza/data/adjectives.json": 160,
         "tools/it/reggenza/data/nouns.json": 145,
-        "tools/it/reggenza/data/verbs.json": 210
+        "tools/it/reggenza/data/verbs.json": 214
       }
     }
   },
   {
     "id": "ka-cases",
     "language": "ka",
-    "type": "gender-case",
-    "status": "stub",
+    "type": "case",
+    "status": "beta",
     "title": "ქართული ბრუნება",
     "description": "არსებითი სახელების ბრუნების ცხრილები და ნიშნები.",
     "entry_url": "tools/ka/cases/index.html",
@@ -491,9 +514,9 @@
       "tools/ka/cases/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 4,
+      "total": 41,
       "by_file": {
-        "tools/ka/cases/data/nouns.json": 4
+        "tools/ka/cases/data/nouns.json": 41
       }
     }
   },
@@ -501,7 +524,7 @@
     "id": "ka-conjugeur",
     "language": "ka",
     "type": "conjugation",
-    "status": "stub",
+    "status": "beta",
     "title": "ქართული ზმნების უღვლილება",
     "description": "ქართული ზმნების უღვლილების ცხრილები და მწკრივები.",
     "entry_url": "tools/ka/conjugeur/index.html",
@@ -509,9 +532,9 @@
       "tools/ka/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 75,
+      "total": 38,
       "by_file": {
-        "tools/ka/conjugeur/data/verbs.json": 75
+        "tools/ka/conjugeur/data/verbs.json": 38
       }
     }
   },
@@ -527,16 +550,16 @@
       "tools/pt/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 112,
+      "total": 114,
       "by_file": {
-        "tools/pt/conjugeur/data/verbs.json": 112
+        "tools/pt/conjugeur/data/verbs.json": 114
       }
     }
   },
   {
     "id": "pt-genre",
     "language": "pt",
-    "type": "gender-case",
+    "type": "gender",
     "status": "beta",
     "title": "Gênero dos Substantivos em Português",
     "description": "Regras de gênero gramatical e uso de artigos em português.",
@@ -564,9 +587,53 @@
       "tools/ru/rod-padezhi/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 283,
+      "total": 808,
       "by_file": {
-        "tools/ru/rod-padezhi/data/nouns.json": 283
+        "tools/ru/rod-padezhi/data/nouns.json": 808
+      }
+    }
+  },
+  {
+    "id": "ru-sklonenie",
+    "language": "ru",
+    "type": "gender-case",
+    "status": "stable",
+    "title": "Склонение прилагательных и местоимений",
+    "description": "Падежные формы русских прилагательных, местоимений и правила для числительных.",
+    "keywords": "russian ru русский склонение прилагательные местоимения числительные adjectives pronouns declension",
+    "entry_url": "tools/ru/sklonenie/index.html",
+    "data_file_paths": [
+      "tools/ru/sklonenie/data/declensions.json"
+    ],
+    "entry_counts": {
+      "total": 3,
+      "by_file": {
+        "tools/ru/sklonenie/data/declensions.json": 3
+      }
+    }
+  },
+  {
+    "id": "ru-particles",
+    "language": "ru",
+    "type": "prepositions",
+    "status": "stable",
+    "title": "Предлоги и падежное управление русского языка",
+    "description": "Русские предлоги места, времени и направления, а также предложное управление глаголов с падежами и примерами.",
+    "keywords": "russian ru русский предлоги падежи управление prepositions cases",
+    "entry_url": "tools/ru/particles/index.html",
+    "data_file_paths": [
+      "tools/ru/particles/prepositions_place.json",
+      "tools/ru/particles/prepositions_time.json",
+      "tools/ru/particles/prepositions_direction.json",
+      "tools/ru/particles/dependent_prepositions.json"
+    ],
+    "entry_counts": {
+      "total": 46,
+      "by_file": {
+        "tools/ru/particles/prepositions_place.json": 10,
+        "tools/ru/particles/prepositions_time.json": 10,
+        "tools/ru/particles/prepositions_direction.json": 9,
+        "tools/ru/particles/dependent_prepositions.json": 17
       }
     }
   },
@@ -583,17 +650,17 @@
       "tools/ru/spryazhenie/data/verbs.json"
     ],
     "entry_counts": {
-      "total": 404,
+      "total": 600,
       "by_file": {
-        "tools/ru/spryazhenie/data/verbs.json": 404
+        "tools/ru/spryazhenie/data/verbs.json": 600
       }
     }
   },
   {
     "id": "tt-cases",
     "language": "tt",
-    "type": "gender-case",
-    "status": "stub",
+    "type": "case",
+    "status": "beta",
     "title": "Татар килешләре",
     "description": "Татар теле исемнәренең килеш аффикслары таблицасы.",
     "entry_url": "tools/tt/cases/index.html",
@@ -601,9 +668,9 @@
       "tools/tt/cases/data/nouns.json"
     ],
     "entry_counts": {
-      "total": 5,
+      "total": 29,
       "by_file": {
-        "tools/tt/cases/data/nouns.json": 5
+        "tools/tt/cases/data/nouns.json": 29
       }
     }
   },
@@ -611,7 +678,7 @@
     "id": "tt-conjugeur",
     "language": "tt",
     "type": "conjugation",
-    "status": "stub",
+    "status": "beta",
     "title": "Татар фигыльләренең затланышы",
     "description": "Татар фигыльләренең затланыш таблицалары һәм заман аффикслары.",
     "entry_url": "tools/tt/conjugeur/index.html",
@@ -619,9 +686,72 @@
       "tools/tt/conjugeur/data/verbs.json"
     ],
     "entry_counts": {
+      "total": 55,
+      "by_file": {
+        "tools/tt/conjugeur/data/verbs.json": 55
+      }
+    }
+  },
+  {
+    "id": "en-core-prepositions",
+    "language": "en",
+    "type": "prepositions",
+    "status": "stable",
+    "title": "English Core Prepositions",
+    "description": "English prepositions of place, time and movement, plus dependent patterns, with examples and a quick quiz.",
+    "keywords": "english en prepositions place time movement direction dependent in on at since through quiz",
+    "entry_url": "tools/en/particles/index.html",
+    "data_file_paths": [
+      "tools/en/particles/prepositions_place.json",
+      "tools/en/particles/prepositions_time.json",
+      "tools/en/particles/prepositions_direction.json",
+      "tools/en/particles/dependent_prepositions.json"
+    ],
+    "entry_counts": {
       "total": 53,
       "by_file": {
-        "tools/tt/conjugeur/data/verbs.json": 53
+        "tools/en/particles/prepositions_place.json": 13,
+        "tools/en/particles/prepositions_time.json": 13,
+        "tools/en/particles/prepositions_direction.json": 13,
+        "tools/en/particles/dependent_prepositions.json": 14
+      }
+    }
+  },
+  {
+    "id": "en-nouns",
+    "language": "en",
+    "type": "nouns",
+    "status": "stable",
+    "title": "English Nouns & Articles",
+    "description": "English noun plurals, countable and uncountable nouns, a/an/the and quantifiers, with examples and a quick quiz.",
+    "keywords": "english en nouns plurals countable uncountable articles a an the quantifiers irregular plural",
+    "entry_url": "tools/en/nouns/index.html",
+    "data_file_paths": [
+      "tools/en/nouns/data/nouns.json"
+    ],
+    "entry_counts": {
+      "total": 57,
+      "by_file": {
+        "tools/en/nouns/data/nouns.json": 57
+      }
+    }
+  },
+  {
+    "id": "en-syntax",
+    "language": "en",
+    "type": "syntax",
+    "status": "stable",
+    "title": "English Syntax & Word Order",
+    "description": "English questions, negatives, word order, relative clauses, conditionals and reported speech, with examples and a quick quiz.",
+    "keywords": "english en syntax word order questions negation relative clauses conditionals reported speech passive",
+    "entry_url": "tools/en/syntax/index.html",
+    "data_file_paths": [
+      "tools/en/syntax/data/patterns.json"
+    ],
+    "entry_counts": {
+      "total": 24,
+      "by_file": {
+        "tools/en/syntax/data/patterns.json": 24
       }
     }
   }

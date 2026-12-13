@@ -25,7 +25,7 @@ SUBGROUPS = {
     "regular_past_n_participle": "Regular -ed past + -wn participle (saw/sawed/sawn, sow/sowed/sown, hew/hewed/hewn).",
     "ought_aught": "Past & participle end in -ought/-aught (think/thought, buy/bought).",
     "ablaut_plus_en": "Vowel change + -en participle (speak/spoke/spoken, write/wrote/written, break/broke/broken).",
-    "a_ou_a_come_family": "a->ou->a, base==participle (come/came/come, become/became/become).",
+    "o_a_o_come_family": "o->a->o, base==participle (come/came/come, become/became/become).",
     "base_past_base": "A-B-A: participle == base (run/ran/run, sit/sat/sat, win/won/won).",
     "base_past_past": "A-B-B: past == participle (find/found/found, hold/held/held, bind/bound/bound).",
     "no_change": "All three forms identical (put/put/put, cut/cut/cut).",
@@ -88,7 +88,7 @@ def classify(base, past, participle):
         return "did_done_family"
 
     # regular -ed past + -wn participle (saw/sawed/sawn, sow/sowed/sown, hew/hewed/hewn)
-    if p.endswith("ed") and pp.endswith("wn") and p != pp:
+    if p.endswith("ed") and (pp.endswith("wn") or pp.endswith("orn")) and p != pp:
         return "regular_past_n_participle"
 
     # Vowel change + -en participle, all three distinct
@@ -97,7 +97,7 @@ def classify(base, past, participle):
 
     # come-family: base ends -ome, participle == base, past ends -ame
     if b.endswith("ome") and pp == b and p.endswith("ame"):
-        return "a_ou_a_come_family"
+        return "o_a_o_come_family"
 
     # A-B-A: participle == base, past differs
     if pp == b and p != b:

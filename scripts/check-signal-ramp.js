@@ -116,6 +116,7 @@ const darkTokens = {
   ...declarations(lastBlock(canonical, 'html\\[data-theme="dark"\\],\\s*body\\.theme-dark')),
 };
 const localRoot = declarations(firstBlock(local, ':root'));
+const hasDarkTheme = Boolean(lastBlock(canonical, 'html\\[data-theme="dark"\\],\\s*body\\.theme-dark'));
 
 const WHITE = [255, 255, 255];
 const cream = parseHex(resolveVar(lightTokens['--cosy-color-cream'], lightTokens));
@@ -196,16 +197,18 @@ for (const step of [800, 900]) {
   const onStep = ramp.get(step) ? contrast(WHITE, ramp.get(step)) : NaN;
   check(`step ${step} carries white text (>= 4.5:1)`, onStep >= 4.5, `${onStep.toFixed(2)}:1`);
 }
-check(
-  'step 500 is legible on a dark surface (>= 4.5:1)',
-  ratio(500, darkSurface) >= 4.5,
-  `${ratio(500, darkSurface).toFixed(2)}:1`
-);
-check(
-  'step 300 clears 3:1 on dark for the focus ring',
-  ratio(300, darkSurface) >= 3,
-  `${ratio(300, darkSurface).toFixed(2)}:1`
-);
+if (hasDarkTheme) {
+  check(
+    'step 500 is legible on a dark surface (>= 4.5:1)',
+    ratio(500, darkSurface) >= 4.5,
+    `${ratio(500, darkSurface).toFixed(2)}:1`
+  );
+  check(
+    'step 300 clears 3:1 on dark for the focus ring',
+    ratio(300, darkSurface) >= 3,
+    `${ratio(300, darkSurface).toFixed(2)}:1`
+  );
+}
 for (const step of [50, 100, 200]) {
   check(
     `step ${step} stays a wash on cream (< 1.5:1)`,
@@ -217,7 +220,7 @@ for (const step of [50, 100, 200]) {
 // The dark theme reuses a light step as its focus ring; if the ramp moves, that
 // ring can drop below the 3:1 floor without any other check noticing.
 const darkFocus = /--cosy-focus-ring:\s*var\((--cosy-\d00)\)/.exec(local);
-if (darkFocus) {
+if (hasDarkTheme && darkFocus) {
   const step = Number(darkFocus[1].replace('--cosy-', ''));
   const ringContrast = ratio(step, darkSurface);
   check(

@@ -121,12 +121,13 @@ Below is the folder structure up to depth 3, along with file counts and a primar
       - `tools/pt/conjugeur/`: 3 files (2 direct). Portuguese verb conjugation engine.
       - `tools/pt/data/`: 26 files (2 direct). Portuguese lexicon, morphology, and alphabetical shards.
       - `tools/pt/genre/`: 2 files (1 direct). Portuguese noun gender engine.
-    - `tools/ru/`: 45 files total (Russian language reference engines and datasets).
-      - `tools/ru/data/`: 31 files (2 direct). Russian lexicon, morphology, and alphabetical shards.
-      - `tools/ru/particles/`: 4 files (4 direct). Russian preposition datasets.
+    - `tools/ru/`: 65 files total (Russian language reference engines and datasets).
+      - `tools/ru/data/`: 29 files (1 direct). Russian lexicon, morphology, and alphabetical shards.
+      - `tools/ru/particles/`: 8 files (7 direct). Russian preposition datasets.
       - `tools/ru/rod-padezhi/`: 5 files (3 direct). Russian noun gender and case declension engine.
-      - `tools/ru/spryazhenie/`: 5 files (3 direct). Russian verb conjugation engine (`Спряжение`).
-      - `tools/ru/verb-patterns/`: 0 files (0 direct). Placeholder directory for Russian verb patterns.
+      - `tools/ru/sklonenie/`: 5 files (3 direct). Russian adjective, pronoun and numeral declension engine.
+      - `tools/ru/spryazhenie/`: 16 files (3 direct). Russian verb conjugation engine (`Спряжение`).
+      - `tools/ru/verb-patterns/`: 2 files (2 direct). Russian verb-pattern data.
     - `tools/tt/`: 45 files total (Tatar language reference engines and datasets).
       - `tools/tt/cases/`: 2 files (1 direct). Tatar case declension engine.
       - `tools/tt/conjugeur/`: 2 files (1 direct). Tatar verb conjugation engine.
@@ -168,7 +169,7 @@ The following table lists content held in `COSYtools` that overlaps with canonic
 | **Lexicon & Morphology Datasets** | `shared/data/*.json`<br>`tools/*/data/*.json` | 448 files | `2026-10-14 16:33:51 +0200` | **COSYdata** (Vocabulary authority) |
 | **Interactive Practice Engines** | `practice/index.html`<br>`practice/quick-drills/index.html`<br>`practice/weak-spots/index.html`<br>`shared/engines/practice-engine.js`<br>`shared/engines/srs-store.js` | 5 files | `2026-10-14 16:33:51 +0200` | **COSYgames** (Interactive practice authority) |
 | **Grammar Reference Docs** | `verb-patterns/index.html`<br>`noun-declensions/index.html` | 2 files | `2026-10-14 16:33:51 +0200` | **COSYmanuals** (Manual & reference authority) |
-| **Staged Verb Lists & Audits** | `docs/staging/a0-a1-master-verb-list-raw.md`<br>`docs/staging/verb-coverage-audit.md` | 2 files | `2026-10-14 16:33:51 +0200` | **COSYdata** / **COSYlanguages** |
+| **Staged Verb Lists & Audits** | `docs/staging/a1-master-verb-list-raw.md`<br>`docs/staging/verb-coverage-audit.md` | 2 files | `2026-10-14 16:33:51 +0200` | **COSYdata** / **COSYlanguages** |
 
 ---
 
@@ -219,7 +220,7 @@ The following files represent non-production utility scripts, staging files, and
 | :--- | :--- | :--- |
 | **Archived Audit Docs** | `docs/archive/AUDIT.md` | Stale legacy audit document. |
 | **Archived Policy Docs** | `docs/archive/CANON_SOURCE_OF_TRUTH.md` | Archived governance document. |
-| **Raw Staging Data** | `docs/staging/a0-a1-master-verb-list-raw.md` | Unparsed raw master verb import text file. |
+| **Raw Staging Data** | `docs/staging/a1-master-verb-list-raw.md` | Unparsed raw master verb import text file. |
 | **Raw Audit Data** | `docs/staging/verb-coverage-audit.md` | Static staging coverage audit markdown document. |
 | **One-Off / Maintenance Scripts** | `scripts/assert_tenses.js`<br>`scripts/build_language_lexicons.js`<br>`scripts/cleanup_it_verbs.js`<br>`scripts/generate_data_manifest.js`<br>`scripts/generate_el_verb_tenses.js`<br>`scripts/generate_es_verb_tenses.js`<br>`scripts/generate_ru_perfective_verbs.js`<br>`scripts/generate_verbs.py`<br>`scripts/import_kaikki.js`<br>`scripts/import_unimorph.js`<br>`scripts/report_language_coverage.js`<br>`scripts/shard-data.js`<br>`scripts/sync-shell.js`<br>`scripts/update_pt_verbs.js`<br>`scripts/verify-shard-results.js` | One-time data generation, extraction, sharding, and cleanup scripts. |
 

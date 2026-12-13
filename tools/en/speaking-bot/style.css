@@ -34,6 +34,8 @@ body { background: var(--cream, #fdfcf8); color: var(--ink); min-height: 100vh; 
 .sb-feedback { font-size:.85rem; padding:6px 12px; border-radius:8px; align-self:flex-start; max-width:90%; }
 .sb-feedback.ok { background: var(--sage-mist, #f0f5f1); color: var(--sage-dark, #375742); }
 .sb-feedback.no { background: var(--cosy-semantic-error-light, #fcebeb); color: var(--cosy-semantic-error, #a32d2d); }
+.sb-speak { flex:0 0 28px; width:28px; height:28px; padding:0; border:1px solid var(--border, rgba(74, 107, 80, 0.18)); border-radius:50%; background: var(--surface-color, #ffffff); color: var(--sage-dark, #375742); cursor:pointer; font-size:.8rem; line-height:1; }
+.sb-speak:hover, .sb-speak:focus-visible { background: var(--sage-mist, #f0f5f1); border-color: var(--sage, #416b49); }
 
 .sb-hint { margin:8px 0; padding:9px 13px; background: var(--honey-pale, #fff8e7); border:1px solid var(--honey-mid, #fef0c7); border-radius:10px; font-size:.88rem; color: var(--honey-dark, #7d4d03); }
 .sb-input-row { display:flex; gap:8px; margin-top:12px; }

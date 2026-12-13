@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rizh an Anvioù Brezhonek | COSYtools</title>
+    <link rel="icon" href="../../../shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
     <meta name="description" content="Reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg.">
     <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/br/genre/index.html">
     <meta property="og:title" content="Rizh an Anvioù Brezhonek | COSYtools">
@@ -21,7 +22,7 @@
     <link rel="stylesheet" href="../../../shared/css/base.css">
     <link rel="stylesheet" href="../../../shared/css/tool-lookup.css">
     <link rel="stylesheet" href="../../../shared/css/components.css">
-      <link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip.css">
+      <link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip.css?v=20261202-3">
     <script src="../../../shared/js/sw-register.js" defer></script>
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="../../../shared/images/pwa/apple-touch-icon.png">
@@ -29,7 +30,7 @@
 </head>
 <body data-product="professional">
     <!-- Shared Ecosystem Strip -->
-<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="en"><button id="cosy-theme-toggle" class="cosy-theme-toggle-btn" aria-label="Switch theme" style="background:none; cursor:pointer;">Dark</button></div>
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="en"></div>
 <!-- /Shared Ecosystem Strip -->
     <header class="app-header" data-icon="🏴" data-title="Brezhoneg" data-tagline="Breton Noun Gender Engine"><h1>Rizh an Anvioù</h1></header>
     <main class="tool-container">
@@ -54,7 +55,12 @@
             function render(v) {
                 const item = db[v];
                 if (!item) return;
-                display.innerHTML = `<h2>${v} <span class="tag">${item.level || 'A1'}</span></h2><p><strong>Definition:</strong> ${item.definition || ''}</p><p><strong>Example:</strong> ${item.examples ? item.examples[0] : ''}</p>`;
+                display.innerHTML = `<h2>${v} <span class="tag">${item.level || 'A1'}</span></h2>
+                    <p><strong>Rizh:</strong> ${item.gender || '-'}</p>
+                    <p><strong>Artikl:</strong> ${item.article || '-'}</p>
+                    <p><strong>Liester:</strong> ${item.plural || '-'}</p>
+                    <p><strong>Definition:</strong> ${item.definition || ''}</p>
+                    <p><strong>Example:</strong> ${item.examples ? item.examples[0] : ''}</p>`;
             }
             const firstKey = Object.keys(db)[0];
             if (firstKey) render(firstKey);
@@ -77,6 +83,6 @@
     <p><small>© COSYlanguages. Open language reference tools.</small></p>
   </div>
 </footer>
-  <script src="../../../shared/vendor/ecosystem-strip.js" defer></script>
+  <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>

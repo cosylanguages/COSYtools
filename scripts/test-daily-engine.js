@@ -4,6 +4,7 @@
  * Unit tests for shared/js/daily-engine.js and integrity checks for daily-manifest.json.
  */
 const assert = require('assert');
+const fs = require('fs');
 const path = require('path');
 
 const engine = require('../shared/js/daily-engine.js');
@@ -32,13 +33,13 @@ test('day index is stable and consecutive', () => {
 
 console.log('Test 2: Band mapping');
 test('single levels map to their band', () => {
-    assert.strictEqual(engine.bandOfLevel('A0'), 'a0-a1');
+    assert.strictEqual(engine.bandOfLevel('A1'), 'a1');
     assert.strictEqual(engine.bandOfLevel('A2'), 'a2');
     assert.strictEqual(engine.bandOfLevel('B2'), 'b1-b2');
     assert.strictEqual(engine.bandOfLevel('C2'), 'c1-c2');
 });
 test('ranged prompt labels map by their lower bound', () => {
-    assert.strictEqual(engine.bandOfLevel('A1-A2'), 'a0-a1');
+    assert.strictEqual(engine.bandOfLevel('A1-A2'), 'a1');
     assert.strictEqual(engine.bandOfLevel('A2-B1'), 'a2');
     assert.strictEqual(engine.bandOfLevel('B2-C1'), 'b1-b2');
     assert.strictEqual(engine.bandOfLevel('C1-C2'), 'c1-c2');
@@ -88,6 +89,80 @@ test('every live element is reachable from a directory host', () => {
         assert(listed.has(e.id), `${e.id} is not listed in any directory host`);
     }
 });
+
+console.log('Test 3b: Completion and preference state');
+const memory = new Map();
+global.localStorage = {
+    getItem: (k) => memory.has(k) ? memory.get(k) : null,
+    setItem: (k, v) => memory.set(k, String(v)),
+    removeItem: (k) => memory.delete(k)
+};
+test('marking a card done is idempotent per day', () => {
+    engine.markDone('word', '2026-12-02', true);
+    engine.markDone('word', '2026-12-02', true);
+    assert.deepStrictEqual(engine.doneIds('2026-12-02'), ['word']);
+    assert.strictEqual(engine.isDone('word', '2026-12-02'), true);
+});
+test('unmarking removes only that card', () => {
+    engine.markDone('idiom', '2026-12-02', true);
+    engine.markDone('word', '2026-12-02', false);
+    assert.deepStrictEqual(engine.doneIds('2026-12-02'), ['idiom']);
+});
+test('progress counts the requested element ids', () => {
+    const p = engine.progress(['word', 'idiom', 'verb'], '2026-12-02');
+    assert.strictEqual(p.done, 1);
+    assert.strictEqual(p.total, 3);
+    assert.strictEqual(p.percent, 33);
+});
+test('preferences round-trip', () => {
+    engine.setPrefs({ lang: 'fr', band: 'b1-b2' });
+    assert.deepStrictEqual(engine.getPrefs(), { lang: 'fr', band: 'b1-b2' });
+});
+test('tongue twister is a live platform element', () => {
+    const e = manifest.elements.find((x) => x.id === 'tongue-twister');
+    assert(e, 'tongue-twister element exists');
+    assert.strictEqual(e.owner, 'COSYplatform');
+    assert.strictEqual(e.mode, 'pool');
+    assert(e.languages.includes('en'));
+});
+
+console.log('Test 3c: Daily board grouping');
+const board = require('../shared/js/daily-board.js');
+test('a custom element list uses its configured group title', () => {
+    const groups = board.groupsFor([{ element: 'speaking' }], {
+        customElements: true,
+        lang: 'en',
+        title: 'Today on COSYtools',
+        groupTitle: 'Daily cards'
+    });
+    assert.strictEqual(groups.length, 1);
+    assert.strictEqual(groups[0].title, 'Daily cards');
+});
+test('a custom element list falls back to a readable group title', () => {
+    const groups = board.groupsFor([{ element: 'speaking' }], { customElements: true, lang: 'en' });
+    assert.strictEqual(groups[0].title, 'Daily cards');
+});
+test('the default board groups cards by kind', () => {
+    const groups = board.groupsFor([
+        { element: 'speaking' },
+        { element: 'word' },
+        { element: 'fact' }
+    ], { customElements: false, lang: 'en' });
+    assert.deepStrictEqual(groups.map((g) => g.id), ['speak', 'words', 'culture']);
+});
+test('the hub asks only for the three COSYtools daily exercises', () => {
+    const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+    const match = html.match(/data-elements="([^"]+)"/);
+    assert(match, 'hub daily element declares data-elements');
+    const elements = match[1].split(',').map((s) => s.trim());
+    assert.deepStrictEqual(elements, ['verb', 'verb-prep', 'phrasal-verb']);
+    for (const id of ['speaking', 'writing', 'fact', 'word', 'idiom', 'tongue-twister']) {
+        assert(!elements.includes(id), `${id} is not a COSYtools daily exercise`);
+    }
+    assert(html.includes('data-daily-tools'), 'hub mounts the self-contained daily element');
+    assert(!html.includes('practice/daily/'), 'hub has no separate daily page link');
+});
+
 
 console.log('Test 4: Resolvers (stubbed fetch)');
 const realFetch = global.fetch;

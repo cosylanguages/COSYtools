@@ -2,7 +2,58 @@
  * COSYlanguages Shared SRS Store & Progress Persistence Engine
  * Unified spaced-repetition manager handling Leitner box tracking (levels 0-5),
  * due dates, daily streaks, goals, candidate pools, and dashboard statistics.
+ *
+ * The canonical cross-repository store is cosy_study_v1, owned by COSYpractice
+ * (_engine/study/store.js) and vendored here as shared/vendor/practice-kit-*.js.
+ * This class keeps the form drills' existing API and reads/writes that store when
+ * the practice kit is loaded; it falls back to the old per-tool keys otherwise.
  */
+
+let sharedCanonicalLocal = null;
+
+function canonicalRoot() {
+    if (typeof window !== 'undefined') return window;
+    if (typeof global !== 'undefined') return global;
+    return null;
+}
+
+function slugifyFormPart(value) {
+    return String(value || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/[’']/g, '-')
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+}
+
+function canonicalEntryId(context) {
+    const entry = context && (context.entry || context.data || context);
+    if (!entry || typeof entry !== 'object') return null;
+    const candidates = [entry.cosydata_id, entry.vocabulary_id, entry.entry_id, entry.id];
+    for (const candidate of candidates) {
+        if (typeof candidate === 'string' && /^[a-z]{2,3}:[^#]+:[a-z_]+$/.test(candidate)) return candidate;
+    }
+    return null;
+}
+
+const FORM_PREPOSITIONS = new Set([
+    'a', 'à', 'about', 'after', 'against', 'at', 'au', 'aux', 'avec', 'by', 'con', 'da', 'de',
+    'del', 'della', 'di', 'du', 'en', 'for', 'from', 'in', 'of', 'on', 'per', 'por', 'su',
+    'to', 'upon', 'with', 'without'
+]);
+
+function splitFormHead(key, entry) {
+    const text = String(key || '').trim();
+    const parts = text.split(/\s+/);
+    const rawPrep = entry && Array.isArray(entry.prepositions) ? String(entry.prepositions[0] || '') : '';
+    const entryPrep = /^(?:none|direct|sans)$/i.test(rawPrep) ? '' : rawPrep;
+    const last = parts[parts.length - 1] || '';
+    const lastLower = last.toLowerCase();
+    const hasPrep = parts.length > 1 && (FORM_PREPOSITIONS.has(lastLower) || (entryPrep && lastLower === entryPrep.toLowerCase()));
+    if (hasPrep) return { head: parts.slice(0, -1).join(' '), prep: last };
+    return { head: text, prep: entryPrep || null };
+}
 
 class SpacedRepetitionStore {
     constructor(storagePrefix = 'cosy-srs') {
@@ -13,20 +64,264 @@ class SpacedRepetitionStore {
 
         this.INTERVALS = [0, 1, 3, 7, 14, 30]; // Level 0-5 in days
 
+        this.canonical = this.createCanonicalBridge();
         this.progress = this.loadProgress();
         this.streakData = this.loadStreak();
-        const storedGoal = typeof localStorage !== 'undefined' ? localStorage.getItem(this.goalKey) : null;
-        this.dailyGoal = parseInt(storedGoal || '10', 10);
+        this.dailyGoal = this.loadDailyGoal();
 
         this.checkStreak();
     }
 
-    getTodayStr() {
-        return new Date().toISOString().split('T')[0];
+    createCanonicalBridge() {
+        const root = canonicalRoot();
+        const ns = root && root.COSYStudy;
+        if (!ns || !ns.store || !ns.scheduler) return null;
+        if (!sharedCanonicalLocal) {
+            sharedCanonicalLocal = ns.store.createLocalStore({ key: 'cosy_study_v1', debounceMs: 0 });
+        }
+        return { local: sharedCanonicalLocal, sched: ns.scheduler };
+    }
+
+    canonicalId(id) {
+        return `${this.prefix}:${id}`;
+    }
+
+    languageCode() {
+        const match = /^cosy-([a-z]{2,3})-/.exec(this.prefix) || /^cosy-top10-([a-z]{2,3})$/.exec(this.prefix);
+        return match ? match[1] : null;
+    }
+
+    lookupFormEntryId(legacyId) {
+        const root = canonicalRoot();
+        const map = root && root.COSY_FORM_ENTRY_IDS;
+        if (!map) return null;
+        const normalized = String(legacyId).toLowerCase();
+        const direct = map[`${this.prefix}:${normalized}`];
+        if (direct) return direct;
+        const parsed = this.parseLegacyId(normalized);
+        if (parsed.type === 'conjugate' && parsed.key.includes(':')) {
+            const verb = parsed.key.split(':')[0];
+            return map[`${this.prefix}:conjugate:${verb}`] || null;
+        }
+        return null;
+    }
+
+    canonicalItemId(type, key, context) {
+        const legacyId = type ? `${type}:${key}` : String(key);
+        const entry = context && (context.entry || context.data || context);
+        const contextEntryId = canonicalEntryId(context);
+        const mappedId = this.lookupFormEntryId(legacyId);
+        if (!contextEntryId && mappedId && mappedId.includes('#')) return mappedId;
+        const entryId = contextEntryId || mappedId;
+        const lang = this.languageCode();
+        const fallback = (head, pos) => {
+            const slug = slugifyFormPart(head);
+            return lang && slug && pos ? `${lang}:${slug}:${pos}` : null;
+        };
+
+        if (type === 'conjugate' || /(?:conjugeur|coniugatore|spryazhenie|klisi-rimaton|irregular-verbs)/.test(this.prefix)) {
+            const [verb, ...tenseParts] = String(key).split(':');
+            const base = entryId || fallback(verb, 'verb');
+            if (!base) return null;
+            const tense = tenseParts.join(':');
+            return `${base}#conjugation${tense ? `:${slugifyFormPart(tense)}` : ''}`;
+        }
+
+        if (type === 'ending' || /^ending:/.test(String(key))) {
+            const head = String(key).replace(/^ending:/, '');
+            const base = entryId || fallback(head, 'noun');
+            return base ? `${base}#declension` : null;
+        }
+
+        if (/^cases:/.test(String(key))) {
+            const parts = String(key).split(':');
+            const caseName = parts[1] || '';
+            const head = parts.slice(2).join(':');
+            const base = entryId || fallback(head, 'noun');
+            const detail = slugifyFormPart(caseName);
+            return base ? `${base}#declension${detail ? `:${detail}` : ''}` : null;
+        }
+
+        if (type === 'gender' || /^gender:/.test(String(key)) || /(?:genre|genere|genus)/.test(this.prefix)) {
+            const head = String(key).replace(/^gender:/, '');
+            const base = entryId || fallback(head, 'noun');
+            return base ? `${base}#gender` : null;
+        }
+
+        if (/syntaxi/.test(this.prefix) || /case-government/.test(this.prefix)) {
+            const pos = type === 'nouns' ? 'noun' : type === 'verbs' ? 'verb' : null;
+            const base = entryId || fallback(key, pos);
+            if (!base) return null;
+            const governed = entry && Array.isArray(entry.government) && entry.government[0]
+                ? entry.government[0].case
+                : null;
+            const detail = slugifyFormPart(governed);
+            return `${base}#case-government${detail ? `:${detail}` : ''}`;
+        }
+
+        if (type === 'verbs' || type === 'nouns' || type === 'adjectives') {
+            const pos = type === 'verbs' ? 'verb' : type === 'nouns' ? 'noun' : 'adjective';
+            const text = String(key).replace(/\s*\([^)]*\)\s*/g, ' ').trim();
+            const hasSpace = /\s/.test(text);
+            const isPhrasal = Boolean(entry && entry.is_phrasal);
+
+            if (type === 'verbs' && hasSpace && isPhrasal) {
+                const base = entryId || fallback(text, 'verb');
+                return base ? `${base}#phrasal-verb` : null;
+            }
+
+            const { head, prep } = splitFormHead(text, entry);
+            if (type === 'verbs' && hasSpace && !entryId && (!prep || /\s/.test(head))) {
+                const base = fallback(head, 'phrase');
+                return base ? `${base}#collocation${prep ? `:${slugifyFormPart(prep)}` : ''}` : null;
+            }
+
+            const base = entryId || fallback(head, pos);
+            if (!base) return null;
+            const entryPos = entryId ? entryId.split(':').pop() : null;
+            const facet = type === 'verbs' && entryPos !== 'phrase' ? 'verb-preposition' : 'collocation';
+            return `${base}#${facet}${prep ? `:${slugifyFormPart(prep)}` : ''}`;
+        }
+
+        return null;
+    }
+
+    parseLegacyId(id) {
+        if (id.includes(':')) {
+            const parts = id.split(':');
+            return { type: parts[0], key: parts.slice(1).join(':') };
+        }
+        return { type: '', key: id };
+    }
+
+    stateToLegacy(state, id) {
+        const level = Math.max(0, Math.min(5, Number(state.box) || 0));
+        const due = Number(state.due) || 0;
+        const last = Number(state.last) || 0;
+        const parsed = this.parseLegacyId(id);
+        return {
+            id: id,
+            type: parsed.type,
+            key: parsed.key,
+            masteryLevel: level,
+            level: level,
+            dueDate: due ? new Date(due).toISOString() : null,
+            nextDue: due,
+            intervalDays: Number(state.interval) || 0,
+            timesCorrect: Number(state.correct) || 0,
+            correctCount: Number(state.correct) || 0,
+            timesWrong: Number(state.wrong) || 0,
+            totalReviews: Number(state.seen) || 0,
+            streak: Number(state.reps) || 0,
+            lastSeen: last ? new Date(last).toISOString() : null,
+            lastReviewed: last
+        };
+    }
+
+    importLegacyProgress() {
+        if (typeof localStorage === 'undefined' || !this.canonical) return;
+        const markerKey = `${this.prefix}:legacy-imported`;
+
+        let parsed = null;
+        try {
+            parsed = JSON.parse(localStorage.getItem(this.progressKey) || 'null');
+        } catch (e) {
+            parsed = null;
+        }
+        const items = parsed && typeof parsed === 'object' && parsed.items && !parsed.masteryLevel
+            ? parsed.items
+            : parsed;
+
+        let imported = false;
+        if (items && typeof items === 'object') {
+            Object.keys(items).forEach((id) => {
+                const parsedId = this.parseLegacyId(id);
+                const cid = this.canonicalItemId(parsedId.type, parsedId.key) || this.canonicalId(id);
+                const p = items[id] || {};
+                const legacyLast = Number(p.lastReviewed) || Date.parse(p.lastSeen) || 0;
+                const existing = this.canonical.local.getCard(cid);
+                // A stale page can still write the old key after migration. Merge only
+                // when the legacy record is newer than the canonical card.
+                if (existing && (!legacyLast || legacyLast <= (existing.updated || 0))) return;
+                const s = existing ? { ...existing } : this.canonical.sched.newState(cid);
+                s.box = Math.max(0, Math.min(5, Number(p.masteryLevel ?? p.level) || 0));
+                s.due = Number(p.nextDue) || Date.parse(p.dueDate) || 0;
+                s.interval = Number(p.intervalDays) || 0;
+                s.correct = Math.max(Number(s.correct) || 0, Number(p.timesCorrect ?? p.correctCount) || 0);
+                s.wrong = Math.max(Number(s.wrong) || 0, Number(p.timesWrong) || 0);
+                s.seen = Math.max(Number(s.seen) || 0, Number(p.totalReviews) || (s.correct + s.wrong));
+                s.reps = Number(p.streak) || 0;
+                s.last = legacyLast || Number(s.last) || 0;
+                s.updated = legacyLast || Date.now();
+                s.legacyId = this.canonicalId(id);
+                this.canonical.local.putCard(s);
+                imported = true;
+            });
+        }
+
+        const streakKey = `${this.prefix}:streak`;
+        if (!this.canonical.local.getRecord(streakKey)) {
+            if (parsed && parsed.items && parsed.streak !== undefined) {
+                this.canonical.local.putRecord(streakKey, {
+                    streakDays: parsed.streak || 0,
+                    lastDate: parsed.lastActiveDate || null,
+                    todayCount: parsed.dailyCompletedToday || 0
+                }, Date.now());
+                imported = true;
+            } else {
+                try {
+                    const raw = localStorage.getItem(this.streakKey);
+                    if (raw) {
+                        this.canonical.local.putRecord(streakKey, JSON.parse(raw), Date.now());
+                        imported = true;
+                    }
+                } catch (e) { /* ignore malformed legacy streak */ }
+            }
+        }
+
+        const goalKey = `${this.prefix}:goal`;
+        if (!this.canonical.local.getRecord(goalKey)) {
+            const rawGoal = localStorage.getItem(this.goalKey);
+            if (rawGoal) {
+                this.canonical.local.putRecord(goalKey, parseInt(rawGoal, 10) || 10, Date.now());
+                imported = true;
+            }
+        }
+
+        if (imported) this.canonical.local.putRecord(markerKey, true, Date.now());
     }
 
     loadProgress() {
         if (typeof localStorage === 'undefined') return {};
+        if (this.canonical) {
+            this.importLegacyProgress();
+            const out = {};
+            const cards = this.canonical.local.allCards();
+            const prefix = `${this.prefix}:`;
+            Object.keys(cards).forEach((cid) => {
+                const card = cards[cid];
+                let id = null;
+                if (cid.startsWith(prefix)) id = cid.slice(prefix.length);
+                else if (typeof card.legacyId === 'string' && card.legacyId.startsWith(prefix)) {
+                    id = card.legacyId.slice(prefix.length);
+                }
+                if (!id) return;
+
+                const parsed = this.parseLegacyId(id);
+                const target = this.canonicalItemId(parsed.type, parsed.key);
+                if (!target) {
+                    out[id] = this.stateToLegacy(card, id);
+                    return;
+                }
+                let canonicalCard = cards[target];
+                if (!canonicalCard) {
+                    canonicalCard = { ...card, id: target, legacyId: this.canonicalId(id) };
+                    this.canonical.local.putCard(canonicalCard);
+                }
+                out[id] = this.stateToLegacy(canonicalCard, id);
+            });
+            return out;
+        }
         try {
             const raw = localStorage.getItem(this.progressKey);
             if (!raw) return {};
@@ -51,7 +346,7 @@ class SpacedRepetitionStore {
     }
 
     saveProgress() {
-        if (typeof localStorage === 'undefined') return;
+        if (typeof localStorage === 'undefined' || this.canonical) return;
         try {
             localStorage.setItem(this.progressKey, JSON.stringify(this.progress));
         } catch (e) {
@@ -61,6 +356,11 @@ class SpacedRepetitionStore {
 
     loadStreak() {
         if (typeof localStorage === 'undefined') return { streakDays: 0, lastDate: null, todayCount: 0 };
+        if (this.canonical) {
+            const rec = this.canonical.local.getRecord(`${this.prefix}:streak`);
+            if (rec && rec.value) return { streakDays: 0, lastDate: null, todayCount: 0, ...rec.value };
+            return { streakDays: 0, lastDate: null, todayCount: 0 };
+        }
         try {
             const raw = localStorage.getItem(this.streakKey);
             return raw ? JSON.parse(raw) : { streakDays: 0, lastDate: null, todayCount: 0 };
@@ -71,11 +371,28 @@ class SpacedRepetitionStore {
 
     saveStreak() {
         if (typeof localStorage === 'undefined') return;
+        if (this.canonical) {
+            this.canonical.local.putRecord(`${this.prefix}:streak`, this.streakData, Date.now());
+            return;
+        }
         try {
             localStorage.setItem(this.streakKey, JSON.stringify(this.streakData));
         } catch (e) {
             console.error('Failed to save streak for prefix', this.prefix, e);
         }
+    }
+
+    loadDailyGoal() {
+        if (this.canonical) {
+            const rec = this.canonical.local.getRecord(`${this.prefix}:goal`);
+            if (rec && rec.value) return parseInt(rec.value, 10) || 10;
+        }
+        const storedGoal = typeof localStorage !== 'undefined' ? localStorage.getItem(this.goalKey) : null;
+        return parseInt(storedGoal || '10', 10);
+    }
+
+    getTodayStr() {
+        return new Date().toISOString().split('T')[0];
     }
 
     checkStreak() {
@@ -164,7 +481,7 @@ class SpacedRepetitionStore {
         return this.getWordProgress(typeOrKey, wordKey);
     }
 
-    recordAnswer(typeOrKey, keyOrIsCorrect, isCorrectArg) {
+    recordAnswer(typeOrKey, keyOrIsCorrect, isCorrectArg, contextArg) {
         let type = '';
         let key = '';
         let isCorrect = false;
@@ -184,39 +501,57 @@ class SpacedRepetitionStore {
         const nowMs = now.getTime();
         const oldLevel = current.masteryLevel;
 
+        let updatedState;
         let newLevel = oldLevel;
-        let daysToAdd = 1;
 
-        if (isCorrect) {
-            newLevel = Math.min(5, oldLevel + 1);
-            daysToAdd = this.INTERVALS[newLevel] || 30;
+        if (this.canonical) {
+            const cid = this.canonicalItemId(type, key, contextArg) || this.canonicalId(id);
+            const legacyCard = this.canonical.local.getCard(this.canonicalId(id));
+            const prev = this.canonical.local.getCard(cid) || legacyCard || this.canonical.sched.newState(cid);
+            const next = this.canonical.sched.review(prev, isCorrect ? 'good' : 'again', nowMs);
+            next.id = cid;
+            next.legacyId = this.canonicalId(id);
+            next.lang = next.lang || this.languageCode();
+            next.kind = next.kind || current.type || type || null;
+            this.canonical.local.putCard(next);
+
+            updatedState = this.stateToLegacy(next, id);
+            updatedState.type = current.type || type;
+            updatedState.key = current.key || key;
+            newLevel = updatedState.masteryLevel;
         } else {
-            newLevel = Math.max(0, oldLevel - 1);
-            daysToAdd = this.INTERVALS[newLevel] || 1;
+            let daysToAdd = 1;
+            if (isCorrect) {
+                newLevel = Math.min(5, oldLevel + 1);
+                daysToAdd = this.INTERVALS[newLevel] || 30;
+            } else {
+                newLevel = Math.max(0, oldLevel - 1);
+                daysToAdd = this.INTERVALS[newLevel] || 1;
+            }
+
+            const dueDateObj = new Date(nowMs + daysToAdd * 24 * 60 * 60 * 1000);
+
+            updatedState = {
+                id: id,
+                type: current.type || type,
+                key: current.key || key,
+                masteryLevel: newLevel,
+                level: newLevel,
+                intervalDays: daysToAdd,
+                dueDate: dueDateObj.toISOString(),
+                nextDue: dueDateObj.getTime(),
+                timesCorrect: current.timesCorrect + (isCorrect ? 1 : 0),
+                correctCount: current.timesCorrect + (isCorrect ? 1 : 0),
+                timesWrong: current.timesWrong + (isCorrect ? 0 : 1),
+                totalReviews: current.totalReviews + 1,
+                streak: isCorrect ? (current.streak + 1) : 0,
+                lastSeen: now.toISOString(),
+                lastReviewed: nowMs
+            };
         }
 
-        const dueDateObj = new Date(nowMs + daysToAdd * 24 * 60 * 60 * 1000);
-
-        const updatedState = {
-            id: id,
-            type: current.type || type,
-            key: current.key || key,
-            masteryLevel: newLevel,
-            level: newLevel,
-            intervalDays: daysToAdd,
-            dueDate: dueDateObj.toISOString(),
-            nextDue: dueDateObj.getTime(),
-            timesCorrect: current.timesCorrect + (isCorrect ? 1 : 0),
-            correctCount: current.timesCorrect + (isCorrect ? 1 : 0),
-            timesWrong: current.timesWrong + (isCorrect ? 0 : 1),
-            totalReviews: current.totalReviews + 1,
-            streak: isCorrect ? (current.streak + 1) : 0,
-            lastSeen: now.toISOString(),
-            lastReviewed: nowMs
-        };
-
         this.progress[id] = updatedState;
-        this.saveProgress();
+        if (!this.canonical) this.saveProgress();
 
         // Update daily activity streak
         const today = this.getTodayStr();
@@ -272,6 +607,10 @@ class SpacedRepetitionStore {
 
     setDailyGoal(goal) {
         this.dailyGoal = goal;
+        if (this.canonical) {
+            this.canonical.local.putRecord(`${this.prefix}:goal`, goal, Date.now());
+            return;
+        }
         localStorage.setItem(this.goalKey, goal.toString());
     }
 

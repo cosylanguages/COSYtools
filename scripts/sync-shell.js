@@ -13,48 +13,7 @@ const STRIP_JS = 'shared/vendor/ecosystem-strip.js';
 const THEME_COLOUR = /--cosy-signal:\s*(#[0-9A-Fa-f]{3,8})/.exec(tokenCss)[1].toUpperCase();
 const THEME_COLOUR_META = `<meta name="theme-color" content="${THEME_COLOUR}">`;
 
-const TRANSLATIONS = {
-  en: {
-    themeLabel: 'Switch theme',
-    footerText: 'Language reference tools across 14 languages. 100% client-side & private.',
-    footerSubtext: 'Open language reference tools.'
-  },
-  fr: {
-    themeLabel: 'Changer de thème',
-    footerText: 'Outils de référence linguistique dans 14 langues. 100% côté client & privé.',
-    footerSubtext: 'Outils de référence linguistique ouverts.'
-  },
-  it: {
-    themeLabel: 'Cambia tema',
-    footerText: 'Strumenti di consultazione linguistica in 14 lingue. 100% lato client e privato.',
-    footerSubtext: 'Strumenti di consultazione linguistica aperti.'
-  },
-  ru: {
-    themeLabel: 'Переключить тему',
-    footerText: 'Языковые справочные инструменты для 14 языков. 100% на стороне клиента и конфиденциально.',
-    footerSubtext: 'Открытые языковые справочные инструменты.'
-  },
-  el: {
-    themeLabel: 'Αλλαγή θέματος',
-    footerText: 'Εργαλεία γλωσσικής αναφοράς σε 14 γλώσσες. 100% client-side & ιδιωτικά.',
-    footerSubtext: 'Ανοιχτά εργαλεία γλωσσικής αναφοράς.'
-  },
-  de: {
-    themeLabel: 'Design wechseln',
-    footerText: 'Sprachnachschlagewerke für 14 Sprachen. 100% clientseitig & privat.',
-    footerSubtext: 'Offene Sprachnachschlagewerke.'
-  },
-  es: {
-    themeLabel: 'Cambiar tema',
-    footerText: 'Herramientas de consulta lingüística en 14 idiomas. 100% en el cliente y privado.',
-    footerSubtext: 'Herramientas de consulta lingüística abiertas.'
-  },
-  pt: {
-    themeLabel: 'Alternar tema',
-    footerText: 'Ferramentas de referência linguística em 14 idiomas. 100% no cliente e privado.',
-    footerSubtext: 'Ferramentas de referência linguística abertas.'
-  }
-};
+const TRANSLATIONS = require(path.join(__dirname, '..', 'shared', 'data', 'shell-translations.json'));
 
 function getFiles(dir) {
   let res = [];
@@ -92,7 +51,8 @@ function renderStrip(fromFile, lang) {
   const trans = TRANSLATIONS[lang] || TRANSLATIONS.en;
   return stripTemplate
     .replace('{{LANG}}', lang)
-    .replace('{{THEME_TOGGLE_LABEL}}', trans.themeLabel);
+    .replace('{{THEME_TOGGLE_LABEL}}', trans.themeLabel)
+    .replace('{{THEME_BUTTON}}', trans.themeButton);
 }
 
 function renderFooter(lang) {

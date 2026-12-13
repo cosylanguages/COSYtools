@@ -2,7 +2,7 @@
     'use strict';
 
     /**
-     * COSY Ecosystem Cross-Domain Single Sign-On (SSO) Handler
+     * COSYlanguages ecosystem Cross-Domain Single Sign-On (SSO) Handler
      * Restores user session from URL hash parameters (#access_token=...&refresh_token=...)
      * and appends token transfers when navigating ecosystem subdomains.
      */

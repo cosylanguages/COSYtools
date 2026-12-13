@@ -90,7 +90,11 @@ for (const f of ['conjugator-base.js', 'gender-base.js']) assert.ok(read('sw.js'
   {
     const gd = new JSDOM('<input id="noun-search-input"><div id="search-suggestions"></div>', { runScripts: 'outside-only', url: 'http://localhost/tools/xx/g/' });
     const gw = gd.window;
-    gw.fetch = async () => ({ json: async () => ({ '<img id=pwned src=x>': { gender: '"><b id=pwned2>' } }) });
+    gw.fetch = async () => ({ json: async () => ({
+      '<img id=pwned src=x>': { gender: '"><b id=pwned2>' },
+      'maison': { gender: 'Féminin', regularity: 'regular' },
+      'ciel': { gender: 'Masculin', irregular: true }
+    }) });
     gw.eval(read('shared', 'js', 'escape.js'));
     gw.eval(read('shared', 'engines', 'gender-base.js'));
     gw.eval("window.G = class G extends GenderEngineBase { constructor() { super({ storeKey: 'g', strings: {} }); } searchNoun(q) { window.__q = q; } }");
@@ -102,7 +106,32 @@ for (const f of ['conjugator-base.js', 'gender-base.js']) assert.ok(read('sw.js'
     gw.document.querySelector('#search-suggestions .suggestion-item').click();
     assert.equal(gw.__q, '<img id=pwned src=x>');
     assert.equal(ge.srsKey('gender', { noun: 'maison' }), 'maison', 'default SRS key is the bare noun');
+    assert.deepEqual([...ge.getPracticeNouns()].sort(), ['<img id=pwned src=x>', 'ciel', 'maison'].sort());
+    ge.setRegularityFilter('irregular');
+    assert.deepEqual([...ge.getPracticeNouns()], ['ciel'], 'irregular filter uses the explicit flag');
+    ge.setRegularityFilter('regular');
+    assert.deepEqual([...ge.getPracticeNouns()].sort(), ['<img id=pwned src=x>', 'maison'].sort());
+    ge.setRegularityFilter('all');
+    assert.equal(ge.getPracticeNouns().length, 3);
     console.log('gender base: all assertions passed');
   }
+  // conjugation pool: phrase entries never become conjugation items
+  {
+    const pd = new JSDOM('', { runScripts: 'outside-only', url: 'http://localhost/tools/xx/c/' });
+    const pw = pd.window;
+    pw.eval(read('shared', 'engines', 'practice-engine.js') + '\nwindow.PracticeEngine = PracticeEngine;');
+    const dbMap = {
+      'parler': { level: 'A1', tenses: { present: ['parle'] } },
+      'se lever': { level: 'A1', tenses: { present: ['me lève'] } },
+      'κάνω σκι': { level: 'A1', tenses: { present: ['κάνω σκι'] } },
+      'look up': { level: 'A1', tenses: { present: ['look up'] } }
+    };
+    const store = { getWordProgress: () => ({ masteryLevel: 0, dueDate: null }) };
+    const pe = new pw.PracticeEngine({ engine: { dbMap }, srsStore: store, conjugateTenses: ['present'] });
+    const pool = pe.poolProvider('all', 'all', false, {});
+    assert.deepEqual(Array.from(pool, (item) => item.verbKey).sort(), ['parler', 'se lever'], 'only lexical verbs are drilled');
+    console.log('practice engine: phrase verbs are not conjugation items');
+  }
+
   process.exit(0);
 })().catch((e) => { console.error(e); process.exit(1); });

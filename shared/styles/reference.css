@@ -436,3 +436,23 @@ body.theme-projector .ref-table td {
   .ref-nav-links a { flex-shrink: 0; }
   table { max-width: 100%; }
 }
+
+/* Pronunciation buttons */
+.speak-btn {
+  border: 1px solid var(--ref-border);
+  background: var(--ref-surface);
+  color: var(--ref-primary-dark);
+  border-radius: 999px;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.95rem;
+  line-height: 1;
+  flex: 0 0 auto;
+}
+.speak-btn:hover { border-color: var(--ref-primary); background: var(--sage-mist); }
+.speak-btn:focus-visible { outline: 3px solid var(--sage, #416b49); outline-offset: 2px; }

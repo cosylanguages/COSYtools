@@ -21,7 +21,8 @@
     "antonyms": [
       "détester",
       "haïr"
-    ]
+    ],
+    "cosydata_id": "fr:aimer:verb"
   },
   "aller": {
     "prepositions": [
@@ -45,17 +46,19 @@
     "antonyms": [
       "venir",
       "rester"
-    ]
+    ],
+    "cosydata_id": "fr:aller:verb"
   },
   "apprendre": {
     "prepositions": [
+      "none",
       "à"
     ],
     "pronominal": false,
-    "pattern": "apprendre à [faire quelque chose]",
+    "pattern": "apprendre [quelque chose] / apprendre à [faire quelque chose]",
     "level": "A1",
     "definition": "Acquérir la connaissance ou le savoir-faire d'une activité.",
-    "grammar_rule": "Demande la préposition « à » devant un infinitif. Devant un nom, contraction obligatoire : à + le = au, à + les = aux (s'entraîner au français).",
+    "grammar_rule": "Demande la préposition « à » devant un infinitif : apprendre à conduire. Le nom de la chose apprise est COD direct : apprendre une leçon.",
     "noun_parallel": "⚡ Verbe : 'Apprendre à conduire' ➜ Nom : 'L'apprentissage DE la conduite'",
     "examples": [
       "Mon fils apprend à nager à la piscine.",
@@ -69,7 +72,8 @@
     "antonyms": [
       "enseigner",
       "oublier"
-    ]
+    ],
+    "cosydata_id": "fr:apprendre:verb"
   },
   "attendre": {
     "prepositions": [
@@ -79,7 +83,7 @@
     "pattern": "attendre [quelqu'un / quelque chose]",
     "level": "A1",
     "definition": "Rester dans un lieu jusqu'à ce que quelqu'un ou quelque chose arrive.",
-    "grammar_rule": "Piège transitif direct ! Contrairement à l'anglais 'wait for', attendre ne prend JAMAIS de préposition ('pour' ou 'à').",
+    "grammar_rule": "Piège transitif direct ! « Attendre » ne prend jamais de préposition : on dit « attendre le bus », jamais « attendre pour le bus ».",
     "noun_parallel": "⚡ Verbe : 'J'attends le bus' ➜ Nom : 'L'attente DU bus'",
     "examples": [
       "J'attends le bus depuis dix minutes.",
@@ -92,7 +96,8 @@
     "antonyms": [
       "partir",
       "se précipiter"
-    ]
+    ],
+    "cosydata_id": "fr:attendre:verb"
   },
   "avoir besoin": {
     "prepositions": [
@@ -103,7 +108,7 @@
     "level": "A1",
     "definition": "Éprouver la nécessité ou le manque de quelque chose.",
     "grammar_rule": "Régime obligatoire « de ». Devant un nom défini, contraction systématique : de + le = du, de + les = des.",
-    "noun_parallel": "⚡ Verbe : 'Avoir besoin d'aide' ➜ Nom : 'Le besoin D'aide'",
+    "noun_parallel": "⚡ Verbe : 'Avoir besoin d'aide' ➜ Nom : 'Le besoin d'aide'",
     "examples": [
       "J'ai besoin du dossier médical d'urgence.",
       "Nous avons besoin de prendre des vacances."
@@ -115,7 +120,8 @@
     ],
     "antonyms": [
       "se passer de"
-    ]
+    ],
+    "cosydata_id": "fr:avoir-besoin-de:phrase"
   },
   "avoir envie": {
     "prepositions": [
@@ -139,7 +145,8 @@
     "antonyms": [
       "refuser",
       "détester"
-    ]
+    ],
+    "cosydata_id": "fr:avoir-envie-de:phrase"
   },
   "avoir peur": {
     "prepositions": [
@@ -163,7 +170,8 @@
     "antonyms": [
       "affronter",
       "braver"
-    ]
+    ],
+    "cosydata_id": "fr:avoir-peur:phrase"
   },
   "chercher": {
     "prepositions": [
@@ -173,8 +181,8 @@
     "pattern": "chercher [quelqu'un / quelque chose]",
     "level": "A1",
     "definition": "Tenter de trouver une personne, un objet ou une solution.",
-    "grammar_rule": "Piège transitif direct ! Contrairement à l'anglais 'look for', chercher ne prend AUCUNE préposition ('pour' ou 'après').",
-    "noun_parallel": "⚡ Verbe : 'Chercher un emploi' ➜ Nom : 'La recherche D'un emploi'",
+    "grammar_rule": "Piège transitif direct ! « Chercher » ne prend aucune préposition : on dit « chercher ses clés », jamais « chercher pour ses clés ».",
+    "noun_parallel": "⚡ Verbe : 'Chercher un emploi' ➜ Nom : 'La recherche d'un emploi'",
     "examples": [
       "Je cherche mes clés de voiture partout.",
       "Elle cherche un nouvel appartement en ville."
@@ -187,7 +195,8 @@
     "antonyms": [
       "trouver",
       "abandonner"
-    ]
+    ],
+    "cosydata_id": "fr:chercher:verb"
   },
   "commencer": {
     "prepositions": [
@@ -196,7 +205,7 @@
     "pronominal": false,
     "pattern": "commencer à [faire quelque chose]",
     "level": "A1",
-    "definition": "Debuter une action ou un processus.",
+    "definition": "Débuter une action ou un processus.",
     "grammar_rule": "Demande la préposition « à » devant un verbe à l'infinitif. Devant un nom, contraction obligatoire : à + le = au, à + les = aux.",
     "noun_parallel": "⚡ Verbe : 'Commencer à lire' ➜ Nom : 'Le commencement DU livre'",
     "examples": [
@@ -211,21 +220,23 @@
     "antonyms": [
       "finir",
       "terminer"
-    ]
+    ],
+    "cosydata_id": "fr:commencer:verb"
   },
   "demander": {
     "prepositions": [
-      "none"
+      "none",
+      "à"
     ],
     "pronominal": false,
     "pattern": "demander [quelque chose] à [quelqu'un]",
     "level": "A1",
     "definition": "Solliciter un objet, une information ou un service auprès de quelqu'un.",
-    "grammar_rule": "Piège de double construction : la chose demandée est COD direct (SANS préposition), tandis que la personne est COI avec « à » (contractions au/aux).",
-    "noun_parallel": "⚡ Verbe : 'Demander de l'aide à son voisin' ➜ Nom : 'La demande D'aide'",
+    "grammar_rule": "Verbe transitif direct : on demande quelque chose (sans préposition). La personne à qui l'on demande est introduite par « à » (demander quelque chose à quelqu'un).",
+    "noun_parallel": "⚡ Verbe : 'Demander de l'aide à son voisin' ➜ Nom : 'La demande d'aide'",
     "examples": [
       "Il demande l'heure au passant.",
-      "Je demande à mon frère de m'aider."
+      "Je demande une faveur."
     ],
     "common_mistake": "❌ Je demande pour une question à le professeur. ➜ ✅ Je pose une question au professeur. (ou : Je demande de l'aide au professeur.)",
     "synonyms": [
@@ -235,7 +246,8 @@
     "antonyms": [
       "donner",
       "répondre"
-    ]
+    ],
+    "cosydata_id": "fr:demander:verb"
   },
   "écouter": {
     "prepositions": [
@@ -245,7 +257,7 @@
     "pattern": "écouter [quelqu'un / quelque chose]",
     "level": "A1",
     "definition": "Prêter l'oreille pour entendre un son, de la musique ou une personne.",
-    "grammar_rule": "Piège transitif direct ! Ne dites pas 'écouter à' (calque de l'anglais 'listen to'). Aucun emploi de préposition.",
+    "grammar_rule": "Piège transitif direct ! On dit « écouter la radio », jamais « écouter à la radio ».",
     "noun_parallel": "⚡ Verbe : 'Écouter la radio' ➜ Nom : 'L'écoute DE la radio'",
     "examples": [
       "J'écoute de la musique classique pour réviser.",
@@ -258,16 +270,19 @@
     ],
     "antonyms": [
       "ignorer"
-    ]
+    ],
+    "cosydata_id": "fr:ecouter:verb"
   },
   "habiter": {
     "prepositions": [
-      "à"
+      "à",
+      "en",
+      "dans"
     ],
     "pronominal": false,
     "pattern": "habiter à / en / dans [lieu]",
     "level": "A1",
-    "definition": "Resider ou avoir son domicile dans une ville ou un pays.",
+    "definition": "Résider ou avoir son domicile dans une ville ou un pays.",
     "grammar_rule": "Utilise « à » devant les villes (habiter à Paris) et « en/dans » devant les pays/régions. Devant un nom avec article, contraction : à + le = au (au Japon).",
     "noun_parallel": "",
     "examples": [
@@ -282,11 +297,13 @@
     "antonyms": [
       "déménager",
       "quitter"
-    ]
+    ],
+    "cosydata_id": "fr:habiter:verb"
   },
   "jouer": {
     "prepositions": [
-      "à"
+      "à",
+      "de"
     ],
     "pronominal": false,
     "pattern": "jouer à [jeu / sport] vs jouer de [instrument]",
@@ -305,7 +322,8 @@
     ],
     "antonyms": [
       "arrêter"
-    ]
+    ],
+    "cosydata_id": "fr:jouer:verb"
   },
   "manger": {
     "prepositions": [
@@ -321,14 +339,15 @@
       "Nous mangeons de la soupe chaude à midi.",
       "Il aime manger des fruits frais."
     ],
-    "common_mistake": "❌ Je mange de la pomme à le matin. ➜ ✅ Je mange une pomme le matin.",
+    "common_mistake": "❌ Je mange une pomme à le matin. ➜ ✅ Je mange une pomme le matin.",
     "synonyms": [
       "consommer",
       "dévorer"
     ],
     "antonyms": [
       "jeûner"
-    ]
+    ],
+    "cosydata_id": "fr:manger:verb"
   },
   "obéir": {
     "prepositions": [
@@ -352,34 +371,39 @@
     "antonyms": [
       "désobéir",
       "enfreindre"
-    ]
+    ],
+    "cosydata_id": "fr:obeir:verb"
   },
   "parler": {
     "prepositions": [
-      "à"
+      "none",
+      "à",
+      "de"
     ],
     "pronominal": false,
-    "pattern": "parler à [quelqu'un] / parler de [sujet]",
+    "pattern": "parler [langue] / parler à [quelqu'un] / parler de [sujet]",
     "level": "A1",
     "definition": "S'adresser à une personne (parler à) ou aborder un sujet/lieu (parler de).",
-    "grammar_rule": "Double régime : « à » indique le destinataire (parler au voisin ; contractions au/aux), « de » indique le thème/sujet (parler du projet ; contractions du/des).",
+    "grammar_rule": "Double régime : « à » indique le destinataire (parler au voisin), « de » indique le thème (parler du projet). La langue est COD direct : parler français.",
     "noun_parallel": "⚡ Verbe : 'Parler au directeur de la crise' ➜ Nom : 'La parole / La discussion'",
     "examples": [
       "Je parle au médecin de mon mal de dos.",
       "Elle parle de ses vacances à ses collègues."
     ],
-    "common_mistake": "❌ Je parle de mon ami au téléphone. ➜ ✅ Je parle à mon ami au téléphone.",
+    "common_mistake": "❌ Je parle mon ami. ➜ ✅ Je parle à mon ami.",
     "synonyms": [
       "discuter",
       "s'adresser à"
     ],
     "antonyms": [
       "se taire"
-    ]
+    ],
+    "cosydata_id": "fr:parler:verb"
   },
   "penser": {
     "prepositions": [
-      "à"
+      "à",
+      "de"
     ],
     "pronominal": false,
     "pattern": "penser à [quelqu'un / verbe] vs penser de [avis]",
@@ -398,10 +422,12 @@
     ],
     "antonyms": [
       "oublier"
-    ]
+    ],
+    "cosydata_id": "fr:penser:verb"
   },
   "préférer": {
     "prepositions": [
+      "à",
       "none"
     ],
     "pronominal": false,
@@ -411,7 +437,7 @@
     "grammar_rule": "Le premier élément est COD direct (SANS préposition). La comparaison utilise « à » (préférer le thé au café ; contraction au/aux).",
     "noun_parallel": "",
     "examples": [
-      "Je préfère le thé chaud au café amertume.",
+      "Je préfère le thé chaud au café amer.",
       "Elle préfère lire plutôt que regarder la télé."
     ],
     "common_mistake": "❌ Je préfère le thé que le café. ➜ ✅ Je préfère le thé au café.",
@@ -421,7 +447,8 @@
     ],
     "antonyms": [
       "détester"
-    ]
+    ],
+    "cosydata_id": "fr:preferer:verb"
   },
   "regarder": {
     "prepositions": [
@@ -431,7 +458,7 @@
     "pattern": "regarder [quelqu'un / quelque chose]",
     "level": "A1",
     "definition": "Porter ses yeux sur quelqu'un ou quelque chose.",
-    "grammar_rule": "Piège transitif direct ! Ne dites jamais 'regarder à' (calque de l'anglais 'look at'). Aucun emploi de préposition.",
+    "grammar_rule": "Piège transitif direct ! On dit « regarder la télévision », jamais « regarder à la télévision ».",
     "noun_parallel": "⚡ Verbe : 'Regarder un film' ➜ Nom : 'Le regard'",
     "examples": [
       "Nous regardons un film intéressant ce soir.",
@@ -444,7 +471,8 @@
     ],
     "antonyms": [
       "ignorer"
-    ]
+    ],
+    "cosydata_id": "fr:regarder:verb"
   },
   "répondre": {
     "prepositions": [
@@ -468,7 +496,8 @@
     "antonyms": [
       "questionner",
       "demander"
-    ]
+    ],
+    "cosydata_id": "fr:repondre:verb"
   },
   "s'appeler": {
     "prepositions": [
@@ -479,7 +508,7 @@
     "level": "A1",
     "definition": "Avoir pour nom ou prénom.",
     "grammar_rule": "Verbe pronominal transitif direct : aucun emploi de préposition.",
-    "noun_parallel": "",
+    "noun_parallel": "⚡ Verbe : 'Je m'appelle Thomas' ➜ Nom : 'Mon nom / Mon prénom'",
     "examples": [
       "Je m'appelle Thomas et je suis étudiant.",
       "Comment s'appelle votre nouveau collègue ?"
@@ -488,9 +517,8 @@
     "synonyms": [
       "se nommer"
     ],
-    "antonyms": [
-      ""
-    ]
+    "antonyms": [],
+    "cosydata_id": "fr:s-appeler:verb"
   },
   "s'intéresser": {
     "prepositions": [
@@ -513,7 +541,8 @@
     ],
     "antonyms": [
       "se désintéresser de"
-    ]
+    ],
+    "cosydata_id": "fr:s-interesser:verb"
   },
   "se laver": {
     "prepositions": [
@@ -536,11 +565,13 @@
     ],
     "antonyms": [
       "se salir"
-    ]
+    ],
+    "cosydata_id": "fr:se-laver:verb"
   },
   "se lever": {
     "prepositions": [
-      "none"
+      "none",
+      "à"
     ],
     "pronominal": true,
     "pattern": "se lever (à [heure])",
@@ -560,11 +591,13 @@
     "antonyms": [
       "se coucher",
       "s'asseoir"
-    ]
+    ],
+    "cosydata_id": "fr:se-lever:verb"
   },
   "se promener": {
     "prepositions": [
-      "dans"
+      "dans",
+      "à"
     ],
     "pronominal": true,
     "pattern": "se promener dans / à [lieu]",
@@ -583,7 +616,8 @@
     ],
     "antonyms": [
       "rester enfermé"
-    ]
+    ],
+    "cosydata_id": "fr:se-promener:verb"
   },
   "téléphoner": {
     "prepositions": [
@@ -604,9 +638,8 @@
       "appeler",
       "joindre"
     ],
-    "antonyms": [
-      ""
-    ]
+    "antonyms": [],
+    "cosydata_id": "fr:telephoner:verb"
   },
   "venir": {
     "prepositions": [
@@ -630,7 +663,8 @@
     "antonyms": [
       "partir de",
       "s'éloigner de"
-    ]
+    ],
+    "cosydata_id": "fr:venir:verb"
   },
   "voir": {
     "prepositions": [
@@ -654,7 +688,8 @@
     "antonyms": [
       "aveugler",
       "ignorer"
-    ]
+    ],
+    "cosydata_id": "fr:voir:verb"
   },
   "vouloir": {
     "prepositions": [
@@ -678,11 +713,13 @@
     "antonyms": [
       "refuser",
       "rejeter"
-    ]
+    ],
+    "cosydata_id": "fr:vouloir:verb"
   },
   "acheter": {
     "prepositions": [
-      "none"
+      "none",
+      "à"
     ],
     "pronominal": false,
     "pattern": "acheter [quelque chose] à [quelqu'un]",
@@ -701,7 +738,8 @@
     ],
     "antonyms": [
       "vendre"
-    ]
+    ],
+    "cosydata_id": "fr:acheter:verb"
   },
   "aider": {
     "prepositions": [
@@ -725,7 +763,8 @@
     "antonyms": [
       "nuire à",
       "entraver"
-    ]
+    ],
+    "cosydata_id": "fr:aider:verb"
   },
   "adorer": {
     "prepositions": [
@@ -749,7 +788,8 @@
     "antonyms": [
       "détester",
       "abhorrer"
-    ]
+    ],
+    "cosydata_id": "fr:adorer:verb"
   },
   "détester": {
     "prepositions": [
@@ -773,7 +813,8 @@
     "antonyms": [
       "adorer",
       "aimer"
-    ]
+    ],
+    "cosydata_id": "fr:detester:verb"
   },
   "inviter": {
     "prepositions": [
@@ -797,34 +838,40 @@
     "antonyms": [
       "exclure",
       "chasser"
-    ]
+    ],
+    "cosydata_id": "fr:inviter:verb"
   },
   "payer": {
     "prepositions": [
-      "none"
+      "none",
+      "à",
+      "pour"
     ],
     "pronominal": false,
-    "pattern": "payer [quelque chose / quelqu'un]",
+    "pattern": "payer [quelque chose] / payer [quelque chose] à [quelqu'un] / payer pour [quelqu'un]",
     "level": "A1",
     "definition": "Donner une somme d'argent en échange d'un bien ou d'un service.",
-    "grammar_rule": "Piège transitif direct ! On dit 'payer l'addition', 'payer le café' (pas de 'pour' comme en anglais 'pay for').",
+    "grammar_rule": "Le plus souvent transitif direct : on dit « payer l'addition » ou « payer le café ». « Payer pour » s'emploie quand on paie à la place de quelqu'un.",
     "noun_parallel": "⚡ Verbe : 'Payer le café' ➜ Nom : 'Le paiement DU café'",
     "examples": [
-      "Je paye l'addition par carte bancaire.",
-      "Il paye le boulanger en espèces."
+      "Je paie l'addition par carte bancaire.",
+      "Il paie le boulanger en espèces."
     ],
-    "common_mistake": "❌ Je paye pour le café. ➜ ✅ Je paye le café.",
+    "common_mistake": "❌ Je paie à le café. ➜ ✅ Je paie le café.",
     "synonyms": [
       "régler",
       "acquitter"
     ],
     "antonyms": [
       "encaisser"
-    ]
+    ],
+    "cosydata_id": "fr:payer:verb"
   },
   "travailler": {
     "prepositions": [
-      "à"
+      "à",
+      "dans",
+      "pour"
     ],
     "pronominal": false,
     "pattern": "travailler à / dans / pour [lieu / entreprise]",
@@ -833,10 +880,11 @@
     "grammar_rule": "Intransitif. Utilise « dans » pour les secteurs, « pour » pour les employeurs, et « à » pour les villes/lieux (avec contraction au/aux).",
     "noun_parallel": "",
     "examples": [
+      "Il travaille au ministère des Finances.",
       "Elle travaille dans une grande banque.",
-      "Il travaille au ministère des Finances."
+      "Il travaille pour une ONG internationale."
     ],
-    "common_mistake": "❌ Il travaille pour le hôpital. ➜ ✅ Il travaille à l'hôpital.",
+    "common_mistake": "❌ Il travaille à le ministère. ➜ ✅ Il travaille au ministère.",
     "synonyms": [
       "œuvrer",
       "bosser"
@@ -844,7 +892,8 @@
     "antonyms": [
       "chômer",
       "se reposer"
-    ]
+    ],
+    "cosydata_id": "fr:travailler:verb"
   },
   "visiter": {
     "prepositions": [
@@ -865,13 +914,13 @@
       "explorer",
       "parcourir"
     ],
-    "antonyms": [
-      ""
-    ]
+    "antonyms": [],
+    "cosydata_id": "fr:visiter:verb"
   },
   "poser": {
     "prepositions": [
-      "none"
+      "none",
+      "à"
     ],
     "pronominal": false,
     "pattern": "poser [une question] à [quelqu'un]",
@@ -890,7 +939,8 @@
     ],
     "antonyms": [
       "répondre"
-    ]
+    ],
+    "cosydata_id": "fr:poser:verb"
   },
   "contacter": {
     "prepositions": [
@@ -913,7 +963,8 @@
     ],
     "antonyms": [
       "ignorer"
-    ]
+    ],
+    "cosydata_id": "fr:contacter:verb"
   },
   "arrêter": {
     "prepositions": [
@@ -937,7 +988,8 @@
     "antonyms": [
       "continuer",
       "poursuivre"
-    ]
+    ],
+    "cosydata_id": "fr:arreter:verb"
   },
   "changer": {
     "prepositions": [
@@ -953,7 +1005,7 @@
       "Nous devons changer de train à la prochaine gare.",
       "Elle a changé d'avis au dernier moment."
     ],
-    "common_mistake": "❌ J'ai changé ma voiture pour une neuve (quand on veut dire modifier sa voiture). ➜ ✅ J'ai changé de voiture.",
+    "common_mistake": "❌ J'ai changé de ma voiture. ➜ ✅ J'ai changé de voiture.",
     "synonyms": [
       "modifier",
       "remplacer"
@@ -961,11 +1013,13 @@
     "antonyms": [
       "conserver",
       "garder"
-    ]
+    ],
+    "cosydata_id": "fr:changer:verb"
   },
   "continuer": {
     "prepositions": [
-      "à"
+      "à",
+      "de"
     ],
     "pronominal": false,
     "pattern": "continuer à / de [faire quelque chose]",
@@ -975,7 +1029,8 @@
     "noun_parallel": "⚡ Verbe : 'Continuer à travailler' ➜ Nom : 'La continuation DU travail'",
     "examples": [
       "Le vent continue à souffler fort sur la côte.",
-      "Elle continue à étudier malgré la fatigue."
+      "Elle continue à étudier malgré la fatigue.",
+      "Elle continue de travailler malgré la fatigue."
     ],
     "common_mistake": "❌ Continuez pour lire. ➜ ✅ Continuez à lire.",
     "synonyms": [
@@ -985,7 +1040,8 @@
     "antonyms": [
       "arrêter",
       "interrompre"
-    ]
+    ],
+    "cosydata_id": "fr:continuer:verb"
   },
   "décider": {
     "prepositions": [
@@ -1009,30 +1065,8 @@
     "antonyms": [
       "hésiter",
       "différer"
-    ]
-  },
-  "demander de": {
-    "prepositions": [
-      "de"
     ],
-    "pronominal": false,
-    "pattern": "demander à [qqn] de [verbe]",
-    "level": "A2",
-    "definition": "Prier quelqu'un de faire une action.",
-    "grammar_rule": "Construction : demander à QUELQU'UN (COI avec contractions au/aux) de FAIRE quelque chose (préposition « de » devant l'infinitif).",
-    "noun_parallel": "",
-    "examples": [
-      "Le médecin demande au patient de faire des exercices.",
-      "Je demande à mon ami de venir."
-    ],
-    "common_mistake": "❌ Le prof demande aux élèves à lire. ➜ ✅ Le prof demande aux élèves de lire.",
-    "synonyms": [
-      "exiger",
-      "prier"
-    ],
-    "antonyms": [
-      "interdire"
-    ]
+    "cosydata_id": "fr:decider:verb"
   },
   "essayer": {
     "prepositions": [
@@ -1056,7 +1090,8 @@
     "antonyms": [
       "abandonner",
       "renoncer"
-    ]
+    ],
+    "cosydata_id": "fr:essayer:verb"
   },
   "finir": {
     "prepositions": [
@@ -1080,21 +1115,24 @@
     "antonyms": [
       "commencer",
       "débuter"
-    ]
+    ],
+    "cosydata_id": "fr:finir:verb"
   },
   "manquer": {
     "prepositions": [
-      "de"
+      "de",
+      "à"
     ],
     "pronominal": false,
-    "pattern": "manquer de [quelque chose]",
+    "pattern": "manquer de [quelque chose] / manquer à [quelqu’un]",
     "level": "A2",
     "definition": "Avoir une insuffisance ou une privation de quelque chose.",
-    "grammar_rule": "Régime « de » pour exprimer l'absence/pénurie. Contractions obligatoires devant l'article défini : de + le = du, de + les = des.",
+    "grammar_rule": "« manquer de » exprime l'insuffisance (manquer de temps) ; « manquer à » exprime l'absence ressentie par quelqu'un (Tu me manques).",
     "noun_parallel": "⚡ Verbe : 'Manquer de temps' ➜ Nom : 'Le manque DE temps'",
     "examples": [
       "Cette ville manque de transports en commun modernes.",
-      "Nous manquons du matériel nécessaire."
+      "Nous manquons de matériel nécessaire.",
+      "Tu me manques beaucoup."
     ],
     "common_mistake": "❌ Il manque à courage pour réussir. ➜ ✅ Il manque de courage pour réussir.",
     "synonyms": [
@@ -1104,7 +1142,8 @@
     "antonyms": [
       "déborder de",
       "regorger de"
-    ]
+    ],
+    "cosydata_id": "fr:manquer:verb"
   },
   "oublier": {
     "prepositions": [
@@ -1127,7 +1166,8 @@
     "antonyms": [
       "se souvenir de",
       "se rappeler"
-    ]
+    ],
+    "cosydata_id": "fr:oublier:verb"
   },
   "se rappeler": {
     "prepositions": [
@@ -1150,7 +1190,8 @@
     ],
     "antonyms": [
       "oublier"
-    ]
+    ],
+    "cosydata_id": "fr:se-rappeler:verb"
   },
   "se souvenir": {
     "prepositions": [
@@ -1173,7 +1214,8 @@
     ],
     "antonyms": [
       "oublier"
-    ]
+    ],
+    "cosydata_id": "fr:se-souvenir:verb"
   },
   "s'occuper": {
     "prepositions": [
@@ -1197,7 +1239,8 @@
     "antonyms": [
       "délaisser",
       "abandonner"
-    ]
+    ],
+    "cosydata_id": "fr:s-occuper:verb"
   },
   "se plaindre": {
     "prepositions": [
@@ -1221,7 +1264,8 @@
     "antonyms": [
       "se réjouir de",
       "supporter"
-    ]
+    ],
+    "cosydata_id": "fr:se-plaindre:verb"
   },
   "se tromper": {
     "prepositions": [
@@ -1237,14 +1281,15 @@
       "Désolé, je me suis trompé de numéro de téléphone.",
       "Attention à ne pas vous tromper de route."
     ],
-    "common_mistake": "❌ Je me suis trompé sur le numéro. ➜ ✅ Je me suis trompé de numéro.",
+    "common_mistake": "❌ Je me suis trompé à le numéro. ➜ ✅ Je me suis trompé de numéro.",
     "synonyms": [
       "s'égarer",
       "faire une erreur"
     ],
     "antonyms": [
       "avoir raison"
-    ]
+    ],
+    "cosydata_id": "fr:se-tromper:idiom"
   },
   "s'habituer": {
     "prepositions": [
@@ -1267,11 +1312,13 @@
     ],
     "antonyms": [
       "se déshabituer de"
-    ]
+    ],
+    "cosydata_id": "fr:s-habituer:verb"
   },
   "féliciter": {
     "prepositions": [
-      "de"
+      "de",
+      "pour"
     ],
     "pronominal": false,
     "pattern": "féliciter [quelqu'un] de / pour [réussite]",
@@ -1291,11 +1338,13 @@
     "antonyms": [
       "blâmer",
       "critiquer"
-    ]
+    ],
+    "cosydata_id": "fr:feliciter:verb"
   },
   "remercier": {
     "prepositions": [
-      "de"
+      "de",
+      "pour"
     ],
     "pronominal": false,
     "pattern": "remercier [quelqu'un] de / pour [quelque chose]",
@@ -1313,8 +1362,9 @@
       "exprimer sa gratitude"
     ],
     "antonyms": [
-      "médire"
-    ]
+      "reprocher"
+    ],
+    "cosydata_id": "fr:remercier:verb"
   },
   "profiter": {
     "prepositions": [
@@ -1338,10 +1388,13 @@
     "antonyms": [
       "gaspiller",
       "perdre"
-    ]
+    ],
+    "cosydata_id": "fr:profiter:verb"
   },
   "promettre": {
     "prepositions": [
+      "none",
+      "à",
       "de"
     ],
     "pronominal": false,
@@ -1362,10 +1415,12 @@
     "antonyms": [
       "trahir",
       "nier"
-    ]
+    ],
+    "cosydata_id": "fr:promettre:verb"
   },
   "proposer": {
     "prepositions": [
+      "à",
       "de"
     ],
     "pronominal": false,
@@ -1386,7 +1441,8 @@
     "antonyms": [
       "imposer",
       "refuser"
-    ]
+    ],
+    "cosydata_id": "fr:proposer:verb"
   },
   "refuser": {
     "prepositions": [
@@ -1410,7 +1466,8 @@
     "antonyms": [
       "accepter",
       "consentir à"
-    ]
+    ],
+    "cosydata_id": "fr:refuser:verb"
   },
   "réussir": {
     "prepositions": [
@@ -1434,7 +1491,8 @@
     "antonyms": [
       "échouer",
       "rater"
-    ]
+    ],
+    "cosydata_id": "fr:reussir:verb"
   },
   "souhaiter": {
     "prepositions": [
@@ -1457,11 +1515,13 @@
     ],
     "antonyms": [
       "redouter"
-    ]
+    ],
+    "cosydata_id": "fr:souhaiter:verb"
   },
   "servir": {
     "prepositions": [
-      "à"
+      "à",
+      "de"
     ],
     "pronominal": false,
     "pattern": "servir à [fonction] / se servir de [outil]",
@@ -1479,8 +1539,9 @@
       "employer"
     ],
     "antonyms": [
-      "invalider"
-    ]
+      "desservir"
+    ],
+    "cosydata_id": "fr:servir:verb"
   },
   "s'arrêter": {
     "prepositions": [
@@ -1493,7 +1554,7 @@
     "grammar_rule": "Verbe pronominal exigeant « de » devant l'infinitif. Devant un lieu, utilise « à » ou « devant ».",
     "noun_parallel": "",
     "examples": [
-      "Le train s'arrête en gare de Lyon.",
+      "Elle s'arrête de travailler à midi.",
       "Elle s'est arrêtée de courir à cause de la douleur."
     ],
     "common_mistake": "❌ Il s'arrête à travailler à cinq heures. ➜ ✅ Il s'arrête de travailler à cinq heures.",
@@ -1504,7 +1565,8 @@
     "antonyms": [
       "reprendre",
       "poursuivre"
-    ]
+    ],
+    "cosydata_id": "fr:s-arreter:verb"
   },
   "s'étonner": {
     "prepositions": [
@@ -1527,11 +1589,13 @@
     ],
     "antonyms": [
       "s'attendre à"
-    ]
+    ],
+    "cosydata_id": "fr:s-etonner:verb"
   },
   "s'inquiéter": {
     "prepositions": [
-      "de"
+      "de",
+      "pour"
     ],
     "pronominal": true,
     "pattern": "s'inquiéter de / pour [quelqu'un / qqch]",
@@ -1550,18 +1614,20 @@
     ],
     "antonyms": [
       "se rassurer"
-    ]
+    ],
+    "cosydata_id": "fr:s-inquieter:verb"
   },
   "s'excuser": {
     "prepositions": [
-      "de"
+      "de",
+      "pour"
     ],
     "pronominal": true,
     "pattern": "s'excuser de / pour [quelque chose]",
     "level": "A2",
     "definition": "Demander pardon pour une faute ou un retard.",
     "grammar_rule": "Verbe pronominal exigeant « de » (devant verbe/nom) ou « pour » (devant un nom concret). Contractions du/des.",
-    "noun_parallel": "",
+    "noun_parallel": "⚡ Verbe : 'S'excuser de son retard' ➜ Nom : 'Des excuses pour le retard'",
     "examples": [
       "Je m'excuse de mon retard ce matin.",
       "Il s'excuse pour le dérangement occasionné."
@@ -1572,8 +1638,9 @@
       "exprimer ses regrets"
     ],
     "antonyms": [
-      "s'enfler"
-    ]
+      "accuser"
+    ],
+    "cosydata_id": "fr:s-excuser:verb"
   },
   "se préparer": {
     "prepositions": [
@@ -1596,7 +1663,8 @@
     ],
     "antonyms": [
       "délaisser"
-    ]
+    ],
+    "cosydata_id": "fr:se-preparer:verb"
   },
   "se réjouir": {
     "prepositions": [
@@ -1620,7 +1688,8 @@
     "antonyms": [
       "se plaindre de",
       "s'affliger de"
-    ]
+    ],
+    "cosydata_id": "fr:se-rejouir:verb"
   },
   "s'obliger": {
     "prepositions": [
@@ -1643,7 +1712,8 @@
     ],
     "antonyms": [
       "se relâcher"
-    ]
+    ],
+    "cosydata_id": "fr:s-obliger:verb"
   },
   "tenir": {
     "prepositions": [
@@ -1652,7 +1722,7 @@
     "pronominal": false,
     "pattern": "tenir à [quelqu'un / qqch / verbe]",
     "level": "A2",
-    "definition": "Atteindre un grand attachement (tenir à) OU exiger fermement une action.",
+    "definition": "Éprouver un grand attachement (tenir à) OU exiger fermement une action.",
     "grammar_rule": "Régime prépositionnel « à ». Contractions obligatoires devant les noms masculins et pluriels : à + le = au, à + les = aux.",
     "noun_parallel": "⚡ Verbe : 'Tenir au projet' ➜ Nom : 'L'attachement AU projet'",
     "examples": [
@@ -1667,10 +1737,13 @@
     "antonyms": [
       "se moquer de",
       "renoncer à"
-    ]
+    ],
+    "cosydata_id": "fr:tenir:verb"
   },
   "interdire": {
     "prepositions": [
+      "none",
+      "à",
       "de"
     ],
     "pronominal": false,
@@ -1691,10 +1764,13 @@
     "antonyms": [
       "autoriser",
       "permettre"
-    ]
+    ],
+    "cosydata_id": "fr:interdire:verb"
   },
   "permettre": {
     "prepositions": [
+      "none",
+      "à",
       "de"
     ],
     "pronominal": false,
@@ -1715,7 +1791,8 @@
     "antonyms": [
       "interdire",
       "empêcher"
-    ]
+    ],
+    "cosydata_id": "fr:permettre:verb"
   },
   "prier": {
     "prepositions": [
@@ -1728,7 +1805,7 @@
     "grammar_rule": "La personne est COD direct. L'action demandée est introduite par la préposition « de » devant l'infinitif.",
     "noun_parallel": "",
     "examples": [
-      "Nous vous prions de agréer nos salutations distinguées.",
+      "Nous vous prions d'agréer nos salutations distinguées.",
       "Le gardien prie les visiteurs de sortir."
     ],
     "common_mistake": "❌ Je prie à vous de patienter. ➜ ✅ Je vous prie de patienter.",
@@ -1738,14 +1815,17 @@
     ],
     "antonyms": [
       "exiger"
-    ]
+    ],
+    "cosydata_id": "fr:prier:verb"
   },
   "rappeler": {
     "prepositions": [
+      "none",
+      "à",
       "de"
     ],
     "pronominal": false,
-    "pattern": "rappeler [qqch] à [qqn] / de [verbe]",
+    "pattern": "rappeler [qqch] à [qqn] / rappeler à [qqn] de [verbe]",
     "level": "A2",
     "definition": "Faire revenir dans la mémoire de quelqu'un.",
     "grammar_rule": "Rappel à QUELQU'UN (au/aux) de FAIRE quelque chose. Attention : se rappeler quelque chose (sans 'de').",
@@ -1754,14 +1834,15 @@
       "Rappelle à ton frère d'acheter du pain.",
       "Le secrétaire me rappelle l'heure du rendez-vous."
     ],
-    "common_mistake": "❌ Je rappelle à mon ami le rendez-vous (si infinitif) ➜ ✅ Je rappelle à mon ami de venir.",
+    "common_mistake": "❌ Je rappelle mon ami de venir. ➜ ✅ Je rappelle à mon ami de venir.",
     "synonyms": [
       "remémorer",
       "rafraîchir la mémoire"
     ],
     "antonyms": [
       "oublier"
-    ]
+    ],
+    "cosydata_id": "fr:rappeler:verb"
   },
   "rencontrer": {
     "prepositions": [
@@ -1784,7 +1865,8 @@
     ],
     "antonyms": [
       "quitter"
-    ]
+    ],
+    "cosydata_id": "fr:rencontrer:verb"
   },
   "souffrir": {
     "prepositions": [
@@ -1808,7 +1890,8 @@
     "antonyms": [
       "jouir de",
       "bénéficier de"
-    ]
+    ],
+    "cosydata_id": "fr:souffrir:verb"
   },
   "tenter": {
     "prepositions": [
@@ -1831,7 +1914,8 @@
     ],
     "antonyms": [
       "renoncer à"
-    ]
+    ],
+    "cosydata_id": "fr:tenter:verb"
   },
   "espérer": {
     "prepositions": [
@@ -1854,7 +1938,8 @@
     ],
     "antonyms": [
       "désespérer de"
-    ]
+    ],
+    "cosydata_id": "fr:esperer:verb"
   },
   "compter": {
     "prepositions": [
@@ -1877,11 +1962,13 @@
     ],
     "antonyms": [
       "se méfier de"
-    ]
+    ],
+    "cosydata_id": "fr:compter:verb"
   },
   "consister": {
     "prepositions": [
-      "à"
+      "à",
+      "en"
     ],
     "pronominal": false,
     "pattern": "consister à [action] vs consister en [composition]",
@@ -1898,9 +1985,8 @@
       "résider dans",
       "se composer de"
     ],
-    "antonyms": [
-      ""
-    ]
+    "antonyms": [],
+    "cosydata_id": "fr:consister:verb"
   },
   "contribuer": {
     "prepositions": [
@@ -1924,7 +2010,8 @@
     "antonyms": [
       "nuire à",
       "entraver"
-    ]
+    ],
+    "cosydata_id": "fr:contribuer:verb"
   },
   "douter": {
     "prepositions": [
@@ -1948,7 +2035,8 @@
     "antonyms": [
       "croire en",
       "être sûr de"
-    ]
+    ],
+    "cosydata_id": "fr:douter:verb"
   },
   "insister": {
     "prepositions": [
@@ -1972,11 +2060,13 @@
     "antonyms": [
       "omettre",
       "passer sous silence"
-    ]
+    ],
+    "cosydata_id": "fr:insister:verb"
   },
   "manquer de": {
     "prepositions": [
-      "de"
+      "de",
+      "à"
     ],
     "pronominal": false,
     "pattern": "manquer de [qualité / temps] vs manquer à [personne]",
@@ -1988,14 +2078,15 @@
       "Ce projet manque de financement.",
       "Mes enfants me manquent énormément."
     ],
-    "common_mistake": "❌ Il manque à l'expérience nécessaire. ➜ ✅ Il manque d'expérience nécessaire.",
+    "common_mistake": "❌ Il manque à l'expérience nécessaire. ➜ ✅ Il manque d'expérience.",
     "synonyms": [
       "faire défaut",
       "pâtir de"
     ],
     "antonyms": [
       "déborder de"
-    ]
+    ],
+    "cosydata_id": "fr:manquer-de:verb"
   },
   "nuire": {
     "prepositions": [
@@ -2013,14 +2104,15 @@
     ],
     "common_mistake": "❌ Le stress nuit la santé. ➜ ✅ Le stress nuit à la santé.",
     "synonyms": [
-      "égaler",
+      "desservir",
       "léser",
       "compromettre"
     ],
     "antonyms": [
       "servir",
       "favoriser"
-    ]
+    ],
+    "cosydata_id": "fr:nuire:verb"
   },
   "renoncer": {
     "prepositions": [
@@ -2044,7 +2136,8 @@
     "antonyms": [
       "persister dans",
       "maintenir"
-    ]
+    ],
+    "cosydata_id": "fr:renoncer:verb"
   },
   "ressembler": {
     "prepositions": [
@@ -2067,7 +2160,8 @@
     ],
     "antonyms": [
       "différer de"
-    ]
+    ],
+    "cosydata_id": "fr:ressembler:verb"
   },
   "résister": {
     "prepositions": [
@@ -2091,7 +2185,8 @@
     "antonyms": [
       "céder à",
       "succomber à"
-    ]
+    ],
+    "cosydata_id": "fr:resister:verb"
   },
   "se baser": {
     "prepositions": [
@@ -2115,7 +2210,8 @@
     "antonyms": [
       "inventer",
       "falsifier"
-    ]
+    ],
+    "cosydata_id": "fr:se-baser:verb"
   },
   "se débarrasser": {
     "prepositions": [
@@ -2139,7 +2235,8 @@
     "antonyms": [
       "s'encombrer de",
       "conserver"
-    ]
+    ],
+    "cosydata_id": "fr:se-debarrasser:verb"
   },
   "se méfier": {
     "prepositions": [
@@ -2161,7 +2258,8 @@
     ],
     "antonyms": [
       "faire confiance à"
-    ]
+    ],
+    "cosydata_id": "fr:se-mefier:verb"
   },
   "se moquer": {
     "prepositions": [
@@ -2185,7 +2283,8 @@
     "antonyms": [
       "respecter",
       "admirer"
-    ]
+    ],
+    "cosydata_id": "fr:se-moquer-de:idiom"
   },
   "se rendre compte": {
     "prepositions": [
@@ -2209,7 +2308,8 @@
     "antonyms": [
       "ignorer",
       "méconnaître"
-    ]
+    ],
+    "cosydata_id": "fr:se-rendre-compte:idiom"
   },
   "se soucier": {
     "prepositions": [
@@ -2233,7 +2333,8 @@
     "antonyms": [
       "se moquer de",
       "négliger"
-    ]
+    ],
+    "cosydata_id": "fr:se-soucier:verb"
   },
   "s'attendre": {
     "prepositions": [
@@ -2256,11 +2357,13 @@
     ],
     "antonyms": [
       "être surpris par"
-    ]
+    ],
+    "cosydata_id": "fr:s-attendre-a:idiom"
   },
   "veiller": {
     "prepositions": [
-      "à"
+      "à",
+      "sur"
     ],
     "pronominal": false,
     "pattern": "veiller à [faire qqch] / veiller sur [garder]",
@@ -2279,7 +2382,8 @@
     ],
     "antonyms": [
       "négliger"
-    ]
+    ],
+    "cosydata_id": "fr:veiller:verb"
   },
   "avoir marre": {
     "prepositions": [
@@ -2302,7 +2406,8 @@
     ],
     "antonyms": [
       "s'enthousiasmer pour"
-    ]
+    ],
+    "cosydata_id": "fr:en-avoir-marre-de:idiom"
   },
   "s'abstenir": {
     "prepositions": [
@@ -2325,7 +2430,8 @@
     ],
     "antonyms": [
       "s'engager dans"
-    ]
+    ],
+    "cosydata_id": "fr:s-abstenir:verb"
   },
   "s'adapter": {
     "prepositions": [
@@ -2348,7 +2454,8 @@
     ],
     "antonyms": [
       "résister à"
-    ]
+    ],
+    "cosydata_id": "fr:s-adapter:verb"
   },
   "s'associer": {
     "prepositions": [
@@ -2371,7 +2478,8 @@
     ],
     "antonyms": [
       "se séparer de"
-    ]
+    ],
+    "cosydata_id": "fr:s-associer:verb"
   },
   "s'attacher": {
     "prepositions": [
@@ -2394,7 +2502,8 @@
     ],
     "antonyms": [
       "se détacher de"
-    ]
+    ],
+    "cosydata_id": "fr:s-attacher:verb"
   },
   "s'opposer": {
     "prepositions": [
@@ -2418,7 +2527,8 @@
     "antonyms": [
       "approuver",
       "soutenir"
-    ]
+    ],
+    "cosydata_id": "fr:s-opposer:verb"
   },
   "se fier": {
     "prepositions": [
@@ -2441,7 +2551,8 @@
     ],
     "antonyms": [
       "se méfier de"
-    ]
+    ],
+    "cosydata_id": "fr:se-fier:verb"
   },
   "se joindre": {
     "prepositions": [
@@ -2465,7 +2576,8 @@
     "antonyms": [
       "quitter",
       "se désolidariser de"
-    ]
+    ],
+    "cosydata_id": "fr:se-joindre:verb"
   },
   "s'étonner de": {
     "prepositions": [
@@ -2487,7 +2599,8 @@
     ],
     "antonyms": [
       "s'attendre à"
-    ]
+    ],
+    "cosydata_id": "fr:s-etonner-de:idiom"
   },
   "épouser": {
     "prepositions": [
@@ -2510,11 +2623,13 @@
     ],
     "antonyms": [
       "divorcer de"
-    ]
+    ],
+    "cosydata_id": "fr:epouser:verb"
   },
   "accorder": {
     "prepositions": [
-      "none"
+      "none",
+      "à"
     ],
     "pronominal": false,
     "pattern": "accorder [quelque chose] à [quelqu'un]",
@@ -2534,7 +2649,8 @@
     "antonyms": [
       "refuser",
       "retirer"
-    ]
+    ],
+    "cosydata_id": "fr:accorder:verb"
   },
   "s'adresser": {
     "prepositions": [
@@ -2557,7 +2673,8 @@
     ],
     "antonyms": [
       "ignorer"
-    ]
+    ],
+    "cosydata_id": "fr:s-adresser:verb"
   },
   "remédier": {
     "prepositions": [
@@ -2581,7 +2698,8 @@
     ],
     "antonyms": [
       "aggraver"
-    ]
+    ],
+    "cosydata_id": "fr:remedier:verb"
   },
   "s'engager": {
     "prepositions": [
@@ -2604,7 +2722,8 @@
     ],
     "antonyms": [
       "se dédire de"
-    ]
+    ],
+    "cosydata_id": "fr:s-engager:verb"
   },
   "s'exposer": {
     "prepositions": [
@@ -2628,11 +2747,13 @@
     "antonyms": [
       "se protéger de",
       "se mettre à l'abri"
-    ]
+    ],
+    "cosydata_id": "fr:s-exposer:verb"
   },
   "s'informer": {
     "prepositions": [
-      "de"
+      "de",
+      "sur"
     ],
     "pronominal": true,
     "pattern": "s'informer de / sur [un sujet]",
@@ -2651,7 +2772,8 @@
     ],
     "antonyms": [
       "ignorer"
-    ]
+    ],
+    "cosydata_id": "fr:s-informer:verb"
   },
   "s'intéresser à": {
     "prepositions": [
@@ -2673,7 +2795,8 @@
     ],
     "antonyms": [
       "se désintéresser de"
-    ]
+    ],
+    "cosydata_id": "fr:s-interesser-a:idiom"
   },
   "participer": {
     "prepositions": [
@@ -2696,29 +2819,8 @@
     ],
     "antonyms": [
       "s'abstenir de"
-    ]
-  },
-  "compter de": {
-    "prepositions": [
-      "sur"
     ],
-    "pronominal": false,
-    "pattern": "compter sur [son intuition]",
-    "level": "B1",
-    "definition": "Prendre pour appui une intuition ou une assurance.",
-    "grammar_rule": "Régime prépositionnel « sur ».",
-    "noun_parallel": "",
-    "examples": [
-      "Il compte sur son expérience pour réussir l'entretien.",
-      "Nous comptons sur des résultats positifs."
-    ],
-    "common_mistake": "❌ Je compte à mes amis. ➜ ✅ Je compte sur mes amis.",
-    "synonyms": [
-      "se reposer sur"
-    ],
-    "antonyms": [
-      "se méfier de"
-    ]
+    "cosydata_id": "fr:participer:verb"
   },
   "assister": {
     "prepositions": [
@@ -2742,7 +2844,8 @@
     "antonyms": [
       "manquer",
       "sécher"
-    ]
+    ],
+    "cosydata_id": "fr:assister:verb"
   },
   "s'amuser": {
     "prepositions": [
@@ -2764,8 +2867,9 @@
       "jouer à"
     ],
     "antonyms": [
-      "s'ennuyer de"
-    ]
+      "s'ennuyer"
+    ],
+    "cosydata_id": "fr:s-amuser:verb"
   },
   "se concentrer": {
     "prepositions": [
@@ -2789,7 +2893,8 @@
     "antonyms": [
       "se disperser",
       "se distraire"
-    ]
+    ],
+    "cosydata_id": "fr:se-concentrer:verb"
   },
   "s'abstenir de": {
     "prepositions": [
@@ -2813,7 +2918,8 @@
     "antonyms": [
       "s'immiscer dans",
       "intervenir dans"
-    ]
+    ],
+    "cosydata_id": "fr:s-abstenir-de:verb"
   },
   "se féliciter": {
     "prepositions": [
@@ -2837,7 +2943,8 @@
     "antonyms": [
       "se repentir de",
       "déplorer"
-    ]
+    ],
+    "cosydata_id": "fr:se-feliciter:verb"
   },
   "s'en prendre": {
     "prepositions": [
@@ -2861,7 +2968,8 @@
     "antonyms": [
       "épargner",
       "défendre"
-    ]
+    ],
+    "cosydata_id": "fr:s-en-prendre:verb"
   },
   "se passer": {
     "prepositions": [
@@ -2885,7 +2993,8 @@
     "antonyms": [
       "exiger",
       "nécessiter"
-    ]
+    ],
+    "cosydata_id": "fr:se-passer:verb"
   },
   "consister en": {
     "prepositions": [
@@ -2906,13 +3015,13 @@
       "se composer de",
       "comprendre"
     ],
-    "antonyms": [
-      ""
-    ]
+    "antonyms": [],
+    "cosydata_id": "fr:consister-en:verb"
   },
   "incomber": {
     "prepositions": [
-      "à"
+      "à",
+      "de"
     ],
     "pronominal": false,
     "pattern": "incomber à [quelqu'un] de [faire qqch]",
@@ -2931,7 +3040,8 @@
     ],
     "antonyms": [
       "décharger"
-    ]
+    ],
+    "cosydata_id": "fr:incomber:verb"
   },
   "imposer": {
     "prepositions": [
@@ -2955,7 +3065,8 @@
     "antonyms": [
       "dispenser",
       "exempter"
-    ]
+    ],
+    "cosydata_id": "fr:imposer:verb"
   },
   "imputer": {
     "prepositions": [
@@ -2979,7 +3090,8 @@
     "antonyms": [
       "disculper",
       "blanchir"
-    ]
+    ],
+    "cosydata_id": "fr:imputer:verb"
   },
   "s'adonner": {
     "prepositions": [
@@ -3003,7 +3115,8 @@
     "antonyms": [
       "renoncer à",
       "délaisser"
-    ]
+    ],
+    "cosydata_id": "fr:s-adonner:verb"
   },
   "s'en remettre": {
     "prepositions": [
@@ -3026,7 +3139,8 @@
     ],
     "antonyms": [
       "prendre en main"
-    ]
+    ],
+    "cosydata_id": "fr:s-en-remettre:verb"
   },
   "s'offenser": {
     "prepositions": [
@@ -3050,7 +3164,8 @@
     "antonyms": [
       "passer outre",
       "pardonner"
-    ]
+    ],
+    "cosydata_id": "fr:s-offenser:verb"
   },
   "inciter": {
     "prepositions": [
@@ -3074,7 +3189,8 @@
     "antonyms": [
       "dissuader de",
       "décourager de"
-    ]
+    ],
+    "cosydata_id": "fr:inciter:verb"
   },
   "s'enclencher": {
     "prepositions": [
@@ -3088,7 +3204,7 @@
     "noun_parallel": "",
     "examples": [
       "Le système de sécurité s'enclenche automatiquement en cas d'urgence.",
-      "La alarme s'est enclenchée."
+      "L'alarme s'est enclenchée."
     ],
     "common_mistake": "❌ L'alarme s'enclenche à la nuit. ➜ ✅ L'alarme s'enclenche la nuit.",
     "synonyms": [
@@ -3098,7 +3214,8 @@
     "antonyms": [
       "s'arrêter",
       "bloquer"
-    ]
+    ],
+    "cosydata_id": "fr:s-enclencher:verb"
   },
   "succomber": {
     "prepositions": [
@@ -3122,7 +3239,8 @@
     "antonyms": [
       "résister à",
       "surmonter"
-    ]
+    ],
+    "cosydata_id": "fr:succomber:verb"
   },
   "surmonter": {
     "prepositions": [
@@ -3147,7 +3265,8 @@
     "antonyms": [
       "succomber à",
       "échouer"
-    ]
+    ],
+    "cosydata_id": "fr:surmonter:verb"
   },
   "tendre": {
     "prepositions": [
@@ -3170,7 +3289,8 @@
     ],
     "antonyms": [
       "s'éloigner de"
-    ]
+    ],
+    "cosydata_id": "fr:tendre:verb"
   },
   "veiller à": {
     "prepositions": [
@@ -3192,7 +3312,8 @@
     ],
     "antonyms": [
       "négliger"
-    ]
+    ],
+    "cosydata_id": "fr:veiller-a:verb"
   },
   "s'enquérir": {
     "prepositions": [
@@ -3215,7 +3336,8 @@
     ],
     "antonyms": [
       "délaisser"
-    ]
+    ],
+    "cosydata_id": "fr:s-enquerir:verb"
   },
   "s'imposer": {
     "prepositions": [
@@ -3238,7 +3360,8 @@
     ],
     "antonyms": [
       "s'effacer"
-    ]
+    ],
+    "cosydata_id": "fr:s-imposer:verb"
   },
   "s'ingérer": {
     "prepositions": [
@@ -3261,7 +3384,8 @@
     ],
     "antonyms": [
       "se tenir à l'écart de"
-    ]
+    ],
+    "cosydata_id": "fr:s-ingerer:verb"
   },
   "s'insurger": {
     "prepositions": [
@@ -3285,7 +3409,8 @@
     "antonyms": [
       "se soumettre à",
       "accepter"
-    ]
+    ],
+    "cosydata_id": "fr:s-insurger:verb"
   },
   "se raviser": {
     "prepositions": [
@@ -3309,7 +3434,8 @@
     "antonyms": [
       "persister",
       "s'entêter"
-    ]
+    ],
+    "cosydata_id": "fr:se-raviser:verb"
   },
   "s'appuyer": {
     "prepositions": [
@@ -3332,7 +3458,8 @@
     ],
     "antonyms": [
       "rejeter"
-    ]
+    ],
+    "cosydata_id": "fr:s-appuyer:verb"
   },
   "prévaloir": {
     "prepositions": [
@@ -3356,10 +3483,13 @@
     "antonyms": [
       "céder à",
       "s'incliner devant"
-    ]
+    ],
+    "cosydata_id": "fr:prevaloir:verb"
   },
   "reprocher": {
     "prepositions": [
+      "none",
+      "à",
       "de"
     ],
     "pronominal": false,
@@ -3372,7 +3502,7 @@
       "Elle reproche à son frère de ne jamais téléphoner.",
       "On lui reproche sa négligence."
     ],
-    "common_mistake": "❌ Il lui reproche pour son retard. ➜ ✅ Il lui reproche son retard (ou de être en retard).",
+    "common_mistake": "❌ Il lui reproche pour son retard. ➜ ✅ Il lui reproche son retard (ou : d'être en retard).",
     "synonyms": [
       "blâmer pour",
       "incriminer"
@@ -3380,7 +3510,8 @@
     "antonyms": [
       "féliciter de",
       "louer pour"
-    ]
+    ],
+    "cosydata_id": "fr:reprocher:verb"
   },
   "subsister": {
     "prepositions": [
@@ -3396,7 +3527,6 @@
       "Des doutes subsistent encore quant à l'origine du sinistre.",
       "Cette tradition subsiste dans les villages."
     ],
-    "common_mistake": "❌ Des doutes subsistent sur le cas (subsister est intransitif). ➜ ✅ Des doutes subsistent quant au cas.",
     "synonyms": [
       "demeurer",
       "persister",
@@ -3405,10 +3535,13 @@
     "antonyms": [
       "disparaître",
       "s'éteindre"
-    ]
+    ],
+    "common_mistake": "❌ Les doutes subsistent à l'origine du sinistre. ➜ ✅ Les doutes subsistent quant à l'origine du sinistre.",
+    "cosydata_id": "fr:subsister:verb"
   },
   "suppléer": {
     "prepositions": [
+      "none",
       "à"
     ],
     "pronominal": false,
@@ -3421,14 +3554,13 @@
       "L'expérience peut parfois suppléer aux diplômes.",
       "L'adjoint supplée le maire pendant son absence."
     ],
-    "common_mistake": "❌ Cet outil supplée au directeur (pour remplacer une personne = suppléer le directeur). ➜ ✅ Cet outil supplée le directeur.",
+    "common_mistake": "❌ Cet outil supplée le manque de personnel. ➜ ✅ Cet outil supplée au manque de personnel.",
     "synonyms": [
       "remplacer",
       "pallier"
     ],
-    "antonyms": [
-      ""
-    ]
+    "antonyms": [],
+    "cosydata_id": "fr:suppleer:verb"
   },
   "témoigner": {
     "prepositions": [
@@ -3437,7 +3569,7 @@
     "pronominal": false,
     "pattern": "témoigner de [quelque chose] / témoigner en faveur de",
     "level": "B2",
-    "definition": "Atteindre la preuve manifeste d'une qualité ou déposer en justice.",
+    "definition": "Attester ou révéler une qualité, ou déposer en justice.",
     "grammar_rule": "Régime prépositionnel « de » pour signifier prouver/révéler (témoigner de son attachement ; contractions du/des).",
     "noun_parallel": "⚡ Verbe : 'Témoigner du respect' ➜ Nom : 'Le témoignage DU témoin'",
     "examples": [
@@ -3452,7 +3584,8 @@
     "antonyms": [
       "démentir",
       "masquer"
-    ]
+    ],
+    "cosydata_id": "fr:temoigner:verb"
   },
   "aspirer": {
     "prepositions": [
@@ -3475,7 +3608,8 @@
     ],
     "antonyms": [
       "renoncer à"
-    ]
+    ],
+    "cosydata_id": "fr:aspirer:verb"
   },
   "s'enfuir": {
     "prepositions": [
@@ -3499,7 +3633,8 @@
     "antonyms": [
       "rester",
       "se rendre"
-    ]
+    ],
+    "cosydata_id": "fr:s-enfuir:verb"
   },
   "s'estimer": {
     "prepositions": [
@@ -3521,10 +3656,12 @@
     ],
     "antonyms": [
       "se déprécier"
-    ]
+    ],
+    "cosydata_id": "fr:s-estimer:verb"
   },
   "s'offrir": {
     "prepositions": [
+      "none",
       "à"
     ],
     "pronominal": true,
@@ -3535,7 +3672,7 @@
     "noun_parallel": "",
     "examples": [
       "Un spectacle magnifique s'offre aux yeux des visiteurs.",
-      "Pour son anniversaire, elle s'est offerte un voyage."
+      "Pour son anniversaire, elle s'est offert un voyage."
     ],
     "common_mistake": "❌ Un panorama s'offre pour nous. ➜ ✅ Un panorama s'offre à nous.",
     "synonyms": [
@@ -3544,7 +3681,8 @@
     ],
     "antonyms": [
       "se refuser"
-    ]
+    ],
+    "cosydata_id": "fr:s-offrir:verb"
   },
   "s'écarter": {
     "prepositions": [
@@ -3568,7 +3706,8 @@
     "antonyms": [
       "s'en tenir à",
       "suivre"
-    ]
+    ],
+    "cosydata_id": "fr:s-ecarter:verb"
   },
   "s'interroger": {
     "prepositions": [
@@ -3592,29 +3731,8 @@
     "antonyms": [
       "trancher",
       "ignorer"
-    ]
-  },
-  "se raviser de": {
-    "prepositions": [
-      "none"
     ],
-    "pronominal": true,
-    "pattern": "se raviser au dernier moment",
-    "level": "B2",
-    "definition": "Changer opportunément de projet après réflexion.",
-    "grammar_rule": "Pronominal intransitif.",
-    "noun_parallel": "",
-    "examples": [
-      "Le client allait annuler mais il s'est ravisé au dernier moment.",
-      "Elle s'est ravissée à temps."
-    ],
-    "common_mistake": "❌ Il s'est ravisé de sortir. ➜ ✅ Il s'est ravisé.",
-    "synonyms": [
-      "changer d'idée"
-    ],
-    "antonyms": [
-      "s'obstiner"
-    ]
+    "cosydata_id": "fr:s-interroger:verb"
   },
   "sommer": {
     "prepositions": [
@@ -3638,7 +3756,8 @@
     "antonyms": [
       "prier de",
       "solliciter"
-    ]
+    ],
+    "cosydata_id": "fr:sommer:verb"
   },
   "soumettre": {
     "prepositions": [
@@ -3661,8 +3780,9 @@
     ],
     "antonyms": [
       "s'affranchir de",
-      "rebeller"
-    ]
+      "se rebeller"
+    ],
+    "cosydata_id": "fr:soumettre:verb"
   },
   "suspendre": {
     "prepositions": [
@@ -3678,7 +3798,7 @@
       "Il a suspendu son manteau au porte-manteau.",
       "La lampe est suspendue au plafond du salon."
     ],
-    "common_mistake": "❌ Il suspend son manteau sur le porte-manteau (avec à). ➜ ✅ Il suspend son manteau au porte-manteau.",
+    "common_mistake": "❌ Il suspend son manteau à le porte-manteau. ➜ ✅ Il suspend son manteau au porte-manteau.",
     "synonyms": [
       "accrocher à",
       "pendre à"
@@ -3686,7 +3806,8 @@
     "antonyms": [
       "décrocher de",
       "déposer"
-    ]
+    ],
+    "cosydata_id": "fr:suspendre:verb"
   },
   "avoir honte": {
     "prepositions": [
@@ -3710,7 +3831,8 @@
     "antonyms": [
       "être fier de",
       "s'enorgueillir de"
-    ]
+    ],
+    "cosydata_id": "fr:avoir-honte:verb"
   },
   "dépendre": {
     "prepositions": [
@@ -3733,14 +3855,15 @@
     ],
     "antonyms": [
       "s'affranchir de"
-    ]
+    ],
+    "cosydata_id": "fr:dependre:verb"
   },
   "penser de": {
     "prepositions": [
       "de"
     ],
     "pronominal": false,
-    "pattern": "penser de [opinion sur quelqu'un / qqch]",
+    "pattern": "penser de [quelqu'un / quelque chose] (donner son avis)",
     "level": "B1",
     "definition": "Avoir ou demander un avis, un jugement ou une opinion.",
     "grammar_rule": "Utilisé pour demander une opinion : 'Que pensez-vous DE ce projet ?' (contractions du/des). Ne pas confondre avec 'penser à' = avoir en tête.",
@@ -3757,7 +3880,8 @@
     "antonyms": [
       "ignorer",
       "se moquer de"
-    ]
+    ],
+    "cosydata_id": "fr:penser-de:verb"
   },
   "être": {
     "prepositions": [
@@ -3776,7 +3900,8 @@
     ],
     "common_mistake": "❌ Je suis en la maison. ➜ ✅ Je suis à la maison.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:etre:verb"
   },
   "avoir": {
     "prepositions": [
@@ -3794,7 +3919,8 @@
     ],
     "common_mistake": "❌ J'ai de une voiture. ➜ ✅ J'ai une voiture.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:avoir:verb"
   },
   "exister": {
     "prepositions": [
@@ -3812,7 +3938,8 @@
     ],
     "common_mistake": "❌ Ce problème existe sur tous les pays. ➜ ✅ Ce problème existe dans tous les pays.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:exister:verb"
   },
   "devenir": {
     "prepositions": [
@@ -3830,7 +3957,8 @@
     ],
     "common_mistake": "❌ Il est devenu à médecin. ➜ ✅ Il est devenu médecin.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:devenir:verb"
   },
   "mourir": {
     "prepositions": [
@@ -3848,7 +3976,8 @@
     ],
     "common_mistake": "❌ Il est mort par vieillesse. ➜ ✅ Il est mort de vieillesse.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:mourir:verb"
   },
   "rester": {
     "prepositions": [
@@ -3867,7 +3996,8 @@
     ],
     "common_mistake": "❌ Je reste sur la maison. ➜ ✅ Je reste à la maison.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:rester:verb"
   },
   "demeurer": {
     "prepositions": [
@@ -3882,11 +4012,13 @@
     "noun_parallel": "",
     "examples": [
       "Il demeure à Paris.",
+      "Il demeure dans un petit appartement.",
       "Seul le souvenir demeure."
     ],
     "common_mistake": "❌ Il demeure sur Paris. ➜ ✅ Il demeure à Paris.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:demeurer:verb"
   },
   "appartenir à": {
     "prepositions": [
@@ -3897,14 +4029,18 @@
     "level": "A1",
     "definition": "Être la propriété de quelqu'un.",
     "grammar_rule": "Régime prépositionnel 'à' obligatoire.",
-    "noun_parallel": "",
+    "noun_parallel": "⚡ Verbe : 'Appartenir à la famille' ➜ Nom : 'L'appartenance à la famille'",
     "examples": [
       "Ce livre appartient à Pierre.",
       "La maison appartient à la famille."
     ],
     "common_mistake": "❌ Ce livre appartient Pierre. ➜ ✅ Ce livre appartient à Pierre.",
-    "synonyms": [],
-    "antonyms": []
+    "synonyms": [
+      "être à",
+      "relever de"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:appartenir:verb"
   },
   "sembler": {
     "prepositions": [
@@ -3920,9 +4056,10 @@
       "Il semble fatigué.",
       "Cela semble fonctionner."
     ],
-    "common_mistake": "Usage incorrect ➜ Il semble fatigué.",
+    "common_mistake": "❌ Il semble d'être fatigué. ➜ ✅ Il semble fatigué.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:sembler:verb"
   },
   "vouloir dire": {
     "prepositions": [
@@ -3940,25 +4077,8 @@
     ],
     "common_mistake": "❌ Que veut dire de ce mot ? ➜ ✅ Que veut dire ce mot ?",
     "synonyms": [],
-    "antonyms": []
-  },
-  "avoir besoin de": {
-    "prepositions": [
-      "de"
-    ],
-    "pronominal": false,
-    "pattern": "avoir besoin de [quelque chose / verbe]",
-    "level": "A1",
-    "definition": "Manquer de quelque chose d'essentiel.",
-    "grammar_rule": "Régime prépositionnel 'de' obligatoire.",
-    "noun_parallel": "",
-    "examples": [
-      "J'ai besoin d'eau.",
-      "Nous avons besoin de partir."
-    ],
-    "common_mistake": "❌ J'ai besoin eau. ➜ ✅ J'ai besoin d'eau.",
-    "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:vouloir-dire:verb"
   },
   "aimer bien": {
     "prepositions": [
@@ -3976,25 +4096,28 @@
     ],
     "common_mistake": "❌ J'aime bien de ce film. ➜ ✅ J'aime bien ce film.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:aimer-bien:verb"
   },
   "savoir": {
     "prepositions": [
+      "none",
       "sur"
     ],
     "pronominal": false,
-    "pattern": "savoir / savoir sur [sujet]",
+    "pattern": "savoir [quelque chose] / en savoir plus sur [sujet]",
     "level": "A1",
     "definition": "Avoir la connaissance de quelque chose.",
-    "grammar_rule": "Directement suivi du fait ou 'sur' pour le sujet.",
+    "grammar_rule": "Verbe transitif direct : on sait quelque chose (sans préposition). « sur » n'introduit qu'un complément d'information (en savoir plus sur un sujet).",
     "noun_parallel": "",
     "examples": [
       "Je sais la vérité.",
-      "Il sait tout sur l'histoire."
+      "Il en sait beaucoup sur l’histoire."
     ],
     "common_mistake": "❌ Je sais de la vérité. ➜ ✅ Je sais la vérité.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:savoir:verb"
   },
   "comprendre": {
     "prepositions": [
@@ -4012,25 +4135,8 @@
     ],
     "common_mistake": "❌ Je comprends à la question. ➜ ✅ Je comprends la question.",
     "synonyms": [],
-    "antonyms": []
-  },
-  "se souvenir de": {
-    "prepositions": [
-      "de"
-    ],
-    "pronominal": true,
-    "pattern": "se souvenir de [quelqu'un / quelque chose]",
-    "level": "A1",
-    "definition": "Garder en mémoire.",
-    "grammar_rule": "Régime prépositionnel 'de' obligatoire.",
-    "noun_parallel": "",
-    "examples": [
-      "Je me souviens de ce jour.",
-      "Elle se souvient de toi."
-    ],
-    "common_mistake": "❌ Je me souviens ce jour. ➜ ✅ Je me souviens de ce jour.",
-    "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:comprendre:verb"
   },
   "reconnaître": {
     "prepositions": [
@@ -4048,7 +4154,8 @@
     ],
     "common_mistake": "❌ Je l'ai reconnu à tout de suite. ➜ ✅ Je l'ai reconnu tout de suite.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:reconnaitre:verb"
   },
   "penser à": {
     "prepositions": [
@@ -4067,7 +4174,8 @@
     ],
     "common_mistake": "❌ Je pense de mes vacances. ➜ ✅ Je pense à mes vacances.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:penser-a:verb"
   },
   "croire en": {
     "prepositions": [
@@ -4086,7 +4194,8 @@
     ],
     "common_mistake": "❌ Je crois à toi. ➜ ✅ Je crois en toi.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:croire-en:verb"
   },
   "se sentir": {
     "prepositions": [
@@ -4104,7 +4213,8 @@
     ],
     "common_mistake": "❌ Je me sens de bien. ➜ ✅ Je me sens bien.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:se-sentir:verb"
   },
   "imaginer": {
     "prepositions": [
@@ -4122,25 +4232,29 @@
     ],
     "common_mistake": "❌ J'imagine de la scène. ➜ ✅ J'imagine la scène.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:imaginer:verb"
   },
   "choisir": {
     "prepositions": [
-      "entre"
+      "entre",
+      "de"
     ],
     "pronominal": false,
-    "pattern": "choisir entre [options]",
+    "pattern": "choisir entre [options] / choisir de [faire quelque chose]",
     "level": "A1",
     "definition": "Sélectionner parmi plusieurs possibilités.",
-    "grammar_rule": "S'utilise avec 'entre' pour désigner les options.",
+    "grammar_rule": "« choisir entre » présente les options ; « choisir de » introduit un infinitif (choisir de partir).",
     "noun_parallel": "",
     "examples": [
-      "Choisir entre deux options.",
-      "Elle a choisi ce livre."
+      "Je dois choisir entre deux options.",
+      "Elle a choisi ce livre.",
+      "Il a choisi de partir tôt."
     ],
     "common_mistake": "❌ Choisir entre de deux options. ➜ ✅ Choisir entre deux options.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:choisir:verb"
   },
   "décider de": {
     "prepositions": [
@@ -4158,7 +4272,8 @@
     ],
     "common_mistake": "❌ Il a décidé pour partir. ➜ ✅ Il a décidé de partir.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:decider-de:verb"
   },
   "s'identifier à": {
     "prepositions": [
@@ -4176,7 +4291,8 @@
     ],
     "common_mistake": "❌ Je m'identifie de ce personnage. ➜ ✅ Je m'identifie à ce personnage.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:s-identifier-a:verb"
   },
   "se réveiller": {
     "prepositions": [
@@ -4194,17 +4310,18 @@
     ],
     "common_mistake": "❌ Je me réveille dans sept heures. ➜ ✅ Je me réveille à sept heures.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:se-reveiller:verb"
   },
   "brosser": {
     "prepositions": [
-      "avec"
+      "none"
     ],
     "pronominal": false,
-    "pattern": "se brosser [les dents/les cheveux]",
+    "pattern": "brosser / se brosser [les dents / les cheveux]",
     "level": "A1",
     "definition": "Nettoyer ou coiffer avec une brosse.",
-    "grammar_rule": "Régime prépositionnel usuel.",
+    "grammar_rule": "Verbe transitif direct (souvent pronominal) : aucune préposition devant la partie du corps (se brosser les dents).",
     "noun_parallel": "",
     "examples": [
       "Je me brosse les dents.",
@@ -4212,17 +4329,19 @@
     ],
     "common_mistake": "❌ Je me brosse de les dents. ➜ ✅ Je me brosse les dents.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:brosser:verb"
   },
   "se raser": {
     "prepositions": [
+      "none",
       "avec"
     ],
     "pronominal": true,
-    "pattern": "se raser [le visage]",
+    "pattern": "se raser [le visage] (avec [instrument])",
     "level": "A1",
     "definition": "Couper le poil au ras de la peau.",
-    "grammar_rule": "Régime prépositionnel usuel.",
+    "grammar_rule": "Verbe pronominal transitif direct ; l'instrument éventuel est introduit par « avec » (se raser avec un rasoir).",
     "noun_parallel": "",
     "examples": [
       "Il se rase tous les matins.",
@@ -4230,25 +4349,28 @@
     ],
     "common_mistake": "❌ Il se rase de tous les matins. ➜ ✅ Il se rase tous les matins.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:se-raser:verb"
   },
   "s'habiller": {
     "prepositions": [
+      "en",
       "de"
     ],
     "pronominal": true,
-    "pattern": "s'habiller [de/en vêtements]",
+    "pattern": "s'habiller [en / de vêtements]",
     "level": "A1",
     "definition": "Mettre des vêtements.",
-    "grammar_rule": "Régime prépositionnel usuel.",
+    "grammar_rule": "Verbe pronominal : « en » indique la tenue (s'habiller en uniforme), « de » le vêtement (s'habiller de vêtements chauds).",
     "noun_parallel": "",
     "examples": [
-      "Je m'habille pour sortir.",
-      "Elle s'habille toujours bien."
+      "Je m'habille en uniforme pour sortir.",
+      "Elle s'habille de vêtements chauds en hiver."
     ],
-    "common_mistake": "❌ Je m'habille de pour sortir. ➜ ✅ Je m'habille pour sortir.",
+    "common_mistake": "❌ Je m'habille de un uniforme. ➜ ✅ Je m'habille en uniforme.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:s-habiller:verb"
   },
   "mettre": {
     "prepositions": [
@@ -4258,7 +4380,7 @@
     "pattern": "mettre [un vêtement]",
     "level": "A1",
     "definition": "Placer un vêtement sur soi.",
-    "grammar_rule": "Régime prépositionnel usuel.",
+    "grammar_rule": "Verbe transitif direct : on met un vêtement, sans préposition.",
     "noun_parallel": "",
     "examples": [
       "Je mets mon manteau.",
@@ -4266,7 +4388,8 @@
     ],
     "common_mistake": "❌ Je mets à mon manteau. ➜ ✅ Je mets mon manteau.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:mettre:verb"
   },
   "enlever": {
     "prepositions": [
@@ -4276,7 +4399,7 @@
     "pattern": "enlever [un vêtement]",
     "level": "A1",
     "definition": "Ôter un vêtement.",
-    "grammar_rule": "Régime prépositionnel usuel.",
+    "grammar_rule": "Verbe transitif direct : on enlève un vêtement, sans préposition.",
     "noun_parallel": "",
     "examples": [
       "Enlève tes chaussures.",
@@ -4284,7 +4407,8 @@
     ],
     "common_mistake": "❌ Enlève de tes chaussures. ➜ ✅ Enlève tes chaussures.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:enlever:verb"
   },
   "s'asseoir": {
     "prepositions": [
@@ -4294,7 +4418,7 @@
     "pattern": "s'asseoir [sur une chaise]",
     "level": "A1",
     "definition": "Se placer sur un siège.",
-    "grammar_rule": "Régime prépositionnel usuel.",
+    "grammar_rule": "Verbe pronominal ; le siège est introduit par « sur » (s'asseoir sur une chaise).",
     "noun_parallel": "",
     "examples": [
       "Asseyez-vous sur cette chaise.",
@@ -4302,7 +4426,8 @@
     ],
     "common_mistake": "❌ Asseyez-vous à cette chaise. ➜ ✅ Asseyez-vous sur cette chaise.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:s-asseoir:verb"
   },
   "ouvrir": {
     "prepositions": [
@@ -4320,7 +4445,8 @@
     ],
     "common_mistake": "❌ J'ouvre à la porte. ➜ ✅ J'ouvre la porte.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:ouvrir:verb"
   },
   "fermer": {
     "prepositions": [
@@ -4338,7 +4464,8 @@
     ],
     "common_mistake": "❌ Ferme à la porte. ➜ ✅ Ferme la porte.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:fermer:verb"
   },
   "faire": {
     "prepositions": [
@@ -4356,17 +4483,18 @@
     ],
     "common_mistake": "❌ Je fais de mes devoirs. ➜ ✅ Je fais mes devoirs.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:faire:verb"
   },
   "nettoyer": {
     "prepositions": [
-      "avec"
+      "none"
     ],
     "pronominal": false,
-    "pattern": "nettoyer [lieu/objet]",
+    "pattern": "nettoyer [lieu / objet]",
     "level": "A1",
     "definition": "Rendre propre.",
-    "grammar_rule": "Verbe transitif direct.",
+    "grammar_rule": "Verbe transitif direct : le complément se construit sans préposition (nettoyer la table). Un instrument éventuel s'introduit avec « avec » (nettoyer avec un chiffon).",
     "noun_parallel": "",
     "examples": [
       "Je nettoie ma chambre.",
@@ -4374,7 +4502,8 @@
     ],
     "common_mistake": "❌ Je nettoie de ma chambre. ➜ ✅ Je nettoie ma chambre.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:nettoyer:verb"
   },
   "réparer": {
     "prepositions": [
@@ -4392,7 +4521,8 @@
     ],
     "common_mistake": "❌ Il répare de sa voiture. ➜ ✅ Il répare sa voiture.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:reparer:verb"
   },
   "changer de": {
     "prepositions": [
@@ -4410,7 +4540,8 @@
     ],
     "common_mistake": "❌ Je change les vêtements. ➜ ✅ Je change de vêtements.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:changer-de:verb"
   },
   "aller à": {
     "prepositions": [
@@ -4428,7 +4559,8 @@
     ],
     "common_mistake": "❌ Je vais en le cinéma. ➜ ✅ Je vais au cinéma.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:aller-a:verb"
   },
   "venir de": {
     "prepositions": [
@@ -4446,7 +4578,8 @@
     ],
     "common_mistake": "❌ Je viens de le Canada. ➜ ✅ Je viens du Canada.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:venir-de:verb"
   },
   "arriver à": {
     "prepositions": [
@@ -4463,9 +4596,10 @@
       "J'arrive à la gare.",
       "Nous arrivons en France."
     ],
-    "common_mistake": "❌ Arriver dans la gare. ➜ ✅ Arriver à la gare.",
+    "common_mistake": "❌ Arriver à le garage. ➜ ✅ Arriver au garage.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:arriver-a:idiom"
   },
   "parler à": {
     "prepositions": [
@@ -4473,18 +4607,24 @@
       "avec"
     ],
     "pronominal": false,
-    "pattern": "parler à [quelqu'un]",
+    "pattern": "parler à [quelqu'un] / parler avec [quelqu'un]",
     "level": "A1",
     "definition": "S'exprimer par la parole.",
     "grammar_rule": "Régime prépositionnel à.",
     "noun_parallel": "",
     "examples": [
       "Je parle à mon ami.",
-      "Elle parle français."
+      "Elle parle à son professeur.",
+      "Nous parlons à nos voisins."
     ],
     "common_mistake": "❌ Je parle avec à mon ami. ➜ ✅ Je parle à mon ami.",
-    "synonyms": [],
-    "antonyms": []
+    "synonyms": [
+      "s'adresser à"
+    ],
+    "antonyms": [
+      "se taire"
+    ],
+    "cosydata_id": "fr:parler-a:verb"
   },
   "travailler sur": {
     "prepositions": [
@@ -4503,25 +4643,30 @@
     ],
     "common_mistake": "❌ Travailler dans un projet. ➜ ✅ Travailler sur un projet.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:travailler-sur:verb"
   },
   "voyager à": {
     "prepositions": [
       "à",
+      "en",
       "vers"
     ],
     "pronominal": false,
-    "pattern": "voyager à / vers + [lieu]",
+    "pattern": "voyager à / en / vers [lieu]",
     "level": "A1",
     "definition": "Effectuer un voyage.",
-    "grammar_rule": "Utiliser à ou vers pour la destination.",
+    "grammar_rule": "Utiliser « à » pour une ville, « en » pour un pays ou une région, « vers » pour une direction.",
     "noun_parallel": "",
     "examples": [
-      "Je voyage en France."
+      "Je voyage à Paris chaque été.",
+      "Nous voyageons à Lyon en train.",
+      "Ils voyagent à l'étranger."
     ],
     "common_mistake": "❌ Voyager dans France. ➜ ✅ Voyager en France.",
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "cosydata_id": "fr:voyager:verb"
   },
   "connaître": {
     "prepositions": [
@@ -4536,14 +4681,15 @@
       "Je connais cette chanson par cœur.",
       "Connaissez-vous le docteur Martin ?"
     ],
-    "common_mistake": "❌ Je connais à Paris. ➔ ✅ Je connais Paris.",
+    "common_mistake": "❌ Je connais à Paris. ➜ ✅ Je connais Paris.",
     "synonyms": [
       "savoir",
       "s’y connaître"
     ],
     "antonyms": [
       "ignorer"
-    ]
+    ],
+    "cosydata_id": "fr:connaitre:verb"
   },
   "boire": {
     "prepositions": [
@@ -4558,14 +4704,15 @@
       "Elle boit un verre d’eau fraîche.",
       "Nous buvons du thé le matin."
     ],
-    "common_mistake": "❌ Boire à du thé. ➔ ✅ Boire du thé.",
+    "common_mistake": "❌ Boire à du thé. ➜ ✅ Boire du thé.",
     "synonyms": [
       "s’abreuver",
       "déguster"
     ],
     "antonyms": [
       "manger"
-    ]
+    ],
+    "cosydata_id": "fr:boire:verb"
   },
   "dire": {
     "prepositions": [
@@ -4582,14 +4729,15 @@
       "Il dit la vérité à ses parents.",
       "Le médecin lui a dit de se reposer."
     ],
-    "common_mistake": "❌ Il a dit moi. ➔ ✅ Il m’a dit / Il a dit à Pierre.",
+    "common_mistake": "❌ Il a dit moi. ➜ ✅ Il m’a dit / Il a dit à Pierre.",
     "synonyms": [
       "exprimer",
       "déclarer"
     ],
     "antonyms": [
       "taire"
-    ]
+    ],
+    "cosydata_id": "fr:dire:verb"
   },
   "prendre": {
     "prepositions": [
@@ -4604,7 +4752,7 @@
       "Je prends le bus tous les matins.",
       "Il a pris un café au comptoir."
     ],
-    "common_mistake": "❌ Je prends à l’autobus. ➔ ✅ Je prends l’autobus.",
+    "common_mistake": "❌ Je prends à l’autobus. ➜ ✅ Je prends l’autobus.",
     "synonyms": [
       "saisir",
       "attraper"
@@ -4612,7 +4760,8 @@
     "antonyms": [
       "donner",
       "lâcher"
-    ]
+    ],
+    "cosydata_id": "fr:prendre:verb"
   },
   "donner": {
     "prepositions": [
@@ -4628,7 +4777,7 @@
       "Elle donne un cadeau à son ami.",
       "Donnez-moi votre passeport."
     ],
-    "common_mistake": "❌ Donner pour quelqu’un. ➔ ✅ Donner à quelqu’un.",
+    "common_mistake": "❌ Donner quelque chose à le voisin. ➜ ✅ Donner quelque chose au voisin.",
     "synonyms": [
       "offrir",
       "remettre"
@@ -4636,7 +4785,8 @@
     "antonyms": [
       "prendre",
       "recevoir"
-    ]
+    ],
+    "cosydata_id": "fr:donner:verb"
   },
   "recevoir": {
     "prepositions": [
@@ -4652,7 +4802,7 @@
       "J’ai reçu une lettre de ma sœur.",
       "Elle reçoit ses invités avec le sourire."
     ],
-    "common_mistake": "❌ Recevoir par mon ami. ➔ ✅ Recevoir de mon ami.",
+    "common_mistake": "❌ Recevoir par mon ami. ➜ ✅ Recevoir de mon ami.",
     "synonyms": [
       "obtenir",
       "accueillir"
@@ -4660,7 +4810,8 @@
     "antonyms": [
       "donner",
       "envoyer"
-    ]
+    ],
+    "cosydata_id": "fr:recevoir:verb"
   },
   "devoir": {
     "prepositions": [
@@ -4668,7 +4819,7 @@
       "à"
     ],
     "pronominal": false,
-    "pattern": "devoir [verbe à l’infinitif] / devoir [somme/chose] à [quelqu’un]",
+    "pattern": "devoir + infinitif / devoir [somme / chose] à [quelqu’un]",
     "level": "A1",
     "definition": "Avoir l’obligation morale ou légale de faire quelque chose.",
     "grammar_rule": "Suivi directement d’un infinitif sans préposition (devoir faire) ou d’un objet direct avec attribution par « à » (devoir de l’argent à quelqu’un).",
@@ -4676,22 +4827,23 @@
       "Je dois partir maintenant.",
       "Combien vous dois-je ?"
     ],
-    "common_mistake": "❌ Je dois de partir. ➔ ✅ Je dois partir.",
+    "common_mistake": "❌ Je dois de partir. ➜ ✅ Je dois partir.",
     "synonyms": [
       "être obligé",
       "falloir"
     ],
     "antonyms": [
       "pouvoir"
-    ]
+    ],
+    "cosydata_id": "fr:devoir:verb"
   },
   "entendre": {
     "prepositions": [
       "none",
-      "parler de"
+      "de"
     ],
     "pronominal": false,
-    "pattern": "entendre [un bruit/quelqu’un] / entendre parler de [quelque chose]",
+    "pattern": "entendre [un bruit / quelqu’un] / entendre parler de [quelque chose]",
     "level": "A1",
     "definition": "Percevoir par le sens de l’ouïe.",
     "grammar_rule": "Verbe transitif direct. S’emploie avec « parler de » pour signifier avoir connaissance de quelque chose.",
@@ -4699,13 +4851,1447 @@
       "J’entends des oiseaux chanter.",
       "Avez-vous entendu parler de cette histoire ?"
     ],
-    "common_mistake": "❌ J’entends à la musique. ➔ ✅ J’entends la musique.",
+    "common_mistake": "❌ J’entends à la musique. ➜ ✅ J’entends la musique.",
     "synonyms": [
       "écouter",
       "ouïr"
     ],
     "antonyms": [
       "ignorer"
-    ]
+    ],
+    "cosydata_id": "fr:entendre:verb"
+  },
+  "demander à": {
+    "prepositions": [
+      "à",
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "demander à [qqn] de [verbe]",
+    "level": "A2",
+    "definition": "Prier quelqu'un de faire une action.",
+    "grammar_rule": "Construction : demander à QUELQU'UN (COI avec contractions au/aux) de FAIRE quelque chose (préposition « de » devant l'infinitif).",
+    "noun_parallel": "",
+    "examples": [
+      "Le médecin demande au patient de faire des exercices.",
+      "Je demande à mon ami de venir."
+    ],
+    "common_mistake": "❌ Le prof demande aux élèves à lire. ➜ ✅ Le prof demande aux élèves de lire.",
+    "synonyms": [
+      "exiger",
+      "prier"
+    ],
+    "antonyms": [
+      "interdire"
+    ],
+    "cosydata_id": "fr:demander-a:verb"
+  },
+  "partir": {
+    "prepositions": [
+      "de",
+      "pour"
+    ],
+    "pronominal": false,
+    "pattern": "partir de [lieu] / partir pour [destination]",
+    "level": "A1",
+    "definition": "Quitter un lieu pour aller ailleurs.",
+    "grammar_rule": "« Partir de » indique le lieu d’origine ; « partir pour » indique la destination. Avec un infinitif, on emploie « partir » sans préposition : « Je pars travailler ».",
+    "noun_parallel": "⚡ Verbe : 'Le train part de Paris' ➜ Nom : 'Le départ de Paris'",
+    "examples": [
+      "Nous partons de Paris demain matin.",
+      "Elle est partie pour Lyon."
+    ],
+    "common_mistake": "❌ Le train part de Paris à Lyon. ➜ ✅ Le train part de Paris pour Lyon.",
+    "synonyms": [
+      "quitter",
+      "s’en aller"
+    ],
+    "antonyms": [
+      "arriver",
+      "rester"
+    ],
+    "cosydata_id": "fr:partir:verb"
+  },
+  "arriver": {
+    "prepositions": [
+      "à",
+      "en",
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "arriver à / en [lieu] / arriver de [origine]",
+    "level": "A1",
+    "definition": "Parvenir à un lieu ou atteindre un moment.",
+    "grammar_rule": "« Arriver à » devant un lieu précis ou un infinitif ; « arriver en » devant un pays féminin ou une région ; « arriver de » indique l’origine.",
+    "noun_parallel": "⚡ Verbe : 'J’arrive à la gare' ➜ Nom : 'L’arrivée à la gare'",
+    "examples": [
+      "J’arrive à la gare dans dix minutes.",
+      "Elle arrive de Madrid."
+    ],
+    "common_mistake": "❌ J’arrive en Paris. ➜ ✅ J’arrive à Paris.",
+    "synonyms": [
+      "parvenir",
+      "atteindre"
+    ],
+    "antonyms": [
+      "partir"
+    ],
+    "cosydata_id": "fr:arriver:verb"
+  },
+  "écrire": {
+    "prepositions": [
+      "none",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "écrire [quelque chose] à [quelqu'un] / écrire à [quelqu'un]",
+    "level": "A1",
+    "definition": "Tracer des signes ; communiquer par écrit.",
+    "grammar_rule": "On écrit « à » devant le destinataire : écrire à un ami. On peut aussi écrire quelque chose (COD direct) : écrire une lettre.",
+    "noun_parallel": "⚡ Verbe : 'J’écris à ma sœur' ➜ Nom : 'Une lettre à ma sœur'",
+    "examples": [
+      "J’écris à ma sœur chaque semaine.",
+      "Elle a écrit une lettre à son professeur."
+    ],
+    "common_mistake": "❌ J’écris ma sœur. ➜ ✅ J’écris à ma sœur.",
+    "synonyms": [
+      "rédiger",
+      "correspondre"
+    ],
+    "antonyms": [
+      "effacer"
+    ],
+    "cosydata_id": "fr:ecrire:verb"
+  },
+  "croire": {
+    "prepositions": [
+      "à",
+      "en"
+    ],
+    "pronominal": false,
+    "pattern": "croire à [chose] / croire en [personne / idéal] / croire que",
+    "level": "A1",
+    "definition": "Tenir pour vrai ; avoir confiance en quelqu’un ou en quelque chose.",
+    "grammar_rule": "« Croire à » s’emploie pour une idée ou une chose ; « croire en » pour une personne, une valeur ou un idéal. Devant une proposition, on emploie « que ».",
+    "noun_parallel": "⚡ Verbe : 'Je crois en toi' ➜ Nom : 'La confiance en toi'",
+    "examples": [
+      "Je crois à cette solution.",
+      "Elle croit en ses amis."
+    ],
+    "common_mistake": "❌ Je crois en que tu vas réussir. ➜ ✅ Je crois que tu vas réussir.",
+    "synonyms": [
+      "penser",
+      "estimer"
+    ],
+    "antonyms": [
+      "douter"
+    ],
+    "cosydata_id": "fr:croire:verb"
+  },
+  "hésiter": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "hésiter à [infinitif]",
+    "level": "A2",
+    "definition": "Être incertain avant d’agir ou de choisir.",
+    "grammar_rule": "Le verbe « hésiter » se construit avec « à » devant un infinitif : hésiter à répondre.",
+    "noun_parallel": "⚡ Verbe : 'J’hésite à partir' ➜ Nom : 'Une hésitation à partir'",
+    "examples": [
+      "J’hésite à accepter cette offre.",
+      "N’hésitez pas à me poser des questions."
+    ],
+    "common_mistake": "❌ J’hésite de partir. ➜ ✅ J’hésite à partir.",
+    "synonyms": [
+      "douter",
+      "tergiverser"
+    ],
+    "antonyms": [
+      "oser",
+      "décider"
+    ],
+    "cosydata_id": "fr:hesiter:verb"
+  },
+  "éviter": {
+    "prepositions": [
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "éviter de [infinitif] / éviter [nom]",
+    "level": "A2",
+    "definition": "Faire en sorte de ne pas rencontrer, subir ou faire quelque chose.",
+    "grammar_rule": "Devant un infinitif, « éviter » exige « de » : éviter de fumer. Devant un nom, il est transitif direct : éviter un obstacle.",
+    "noun_parallel": "⚡ Verbe : 'J’évite de fumer' ➜ Nom : 'L’évitement du tabac'",
+    "examples": [
+      "J’évite de fumer dans la maison.",
+      "Elle a évité le sujet toute la soirée."
+    ],
+    "common_mistake": "❌ J’évite fumer. ➜ ✅ J’évite de fumer.",
+    "synonyms": [
+      "contourner",
+      "esquiver"
+    ],
+    "antonyms": [
+      "affronter",
+      "rechercher"
+    ],
+    "cosydata_id": "fr:eviter:verb"
+  },
+  "oser": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "oser [infinitif]",
+    "level": "A2",
+    "definition": "Avoir le courage de faire quelque chose.",
+    "grammar_rule": "« Oser » se construit directement avec un infinitif, sans préposition : oser demander.",
+    "noun_parallel": "⚡ Verbe : 'J’ose demander' ➜ Nom : 'L’audace de demander'",
+    "examples": [
+      "J’ose enfin poser la question.",
+      "Elle n’ose pas dire non."
+    ],
+    "common_mistake": "❌ J’ose à demander. ➜ ✅ J’ose demander.",
+    "synonyms": [
+      "risquer",
+      "tenter"
+    ],
+    "antonyms": [
+      "hésiter",
+      "craindre"
+    ],
+    "cosydata_id": "fr:oser:verb"
+  },
+  "conseiller": {
+    "prepositions": [
+      "none",
+      "à",
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "conseiller [quelque chose] à [quelqu'un] / conseiller à [quelqu'un] de [infinitif]",
+    "level": "B1",
+    "definition": "Donner un conseil à quelqu’un.",
+    "grammar_rule": "On conseille quelque chose à quelqu'un (COD + « à ») ou on conseille à quelqu'un de faire quelque chose (« à » + « de » + infinitif).",
+    "noun_parallel": "⚡ Verbe : 'Je conseille à Paul de partir' ➜ Nom : 'Un conseil à Paul'",
+    "examples": [
+      "Je conseille à Paul de partir plus tôt.",
+      "Le médecin lui a conseillé de se reposer."
+    ],
+    "common_mistake": "❌ Je conseille Paul de partir. ➜ ✅ Je conseille à Paul de partir.",
+    "synonyms": [
+      "recommander",
+      "suggérer"
+    ],
+    "antonyms": [
+      "déconseiller"
+    ],
+    "cosydata_id": "fr:conseiller:verb"
+  },
+  "empêcher": {
+    "prepositions": [
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "empêcher [quelqu’un] de [infinitif]",
+    "level": "B1",
+    "definition": "Faire obstacle à une action ou à quelqu’un.",
+    "grammar_rule": "La construction est « empêcher quelqu’un de + infinitif ». Le complément de personne est direct.",
+    "noun_parallel": "⚡ Verbe : 'La pluie m’empêche de sortir' ➜ Nom : 'Un empêchement de sortir'",
+    "examples": [
+      "La pluie m’empêche de sortir.",
+      "Il a empêché son frère de mentir."
+    ],
+    "common_mistake": "❌ La pluie m’empêche sortir. ➜ ✅ La pluie m’empêche de sortir.",
+    "synonyms": [
+      "bloquer",
+      "interdire"
+    ],
+    "antonyms": [
+      "permettre",
+      "autoriser"
+    ],
+    "cosydata_id": "fr:empecher:verb"
+  },
+  "enseigner": {
+    "prepositions": [
+      "none",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "enseigner [quelque chose] à [quelqu’un]",
+    "level": "A2",
+    "definition": "Transmettre un savoir ou une compétence.",
+    "grammar_rule": "La matière est le complément direct ; la personne est introduite par « à » : enseigner le français à des adultes.",
+    "noun_parallel": "⚡ Verbe : 'Elle enseigne le français aux enfants' ➜ Nom : 'L’enseignement du français'",
+    "examples": [
+      "Elle enseigne le français à des adultes.",
+      "Mon grand-père m’a enseigné la patience."
+    ],
+    "common_mistake": "❌ Elle enseigne le français des adultes. ➜ ✅ Elle enseigne le français à des adultes.",
+    "synonyms": [
+      "transmettre",
+      "former",
+      "instruire"
+    ],
+    "antonyms": [
+      "apprendre"
+    ],
+    "cosydata_id": "fr:enseigner:verb"
+  },
+  "montrer": {
+    "prepositions": [
+      "none",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "montrer [quelque chose] à [quelqu’un]",
+    "level": "A1",
+    "definition": "Faire voir quelque chose à quelqu’un.",
+    "grammar_rule": "La chose montrée est le complément direct ; la personne est introduite par « à » : montrer la photo à un ami.",
+    "noun_parallel": "⚡ Verbe : 'Je montre la photo à Marie' ➜ Nom : 'Une démonstration à Marie'",
+    "examples": [
+      "Je montre la photo à Marie.",
+      "Montrez-moi votre billet, s’il vous plaît."
+    ],
+    "common_mistake": "❌ Je montre Marie la photo. ➜ ✅ Je montre la photo à Marie.",
+    "synonyms": [
+      "présenter",
+      "indiquer"
+    ],
+    "antonyms": [
+      "cacher"
+    ],
+    "cosydata_id": "fr:montrer:verb"
+  },
+  "expliquer": {
+    "prepositions": [
+      "none",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "expliquer [quelque chose] à [quelqu’un]",
+    "level": "A1",
+    "definition": "Rendre quelque chose clair en le détaillant.",
+    "grammar_rule": "La chose expliquée est le complément direct ; la personne est introduite par « à » : expliquer la règle aux élèves.",
+    "noun_parallel": "⚡ Verbe : 'J’explique la règle aux élèves' ➜ Nom : 'Une explication aux élèves'",
+    "examples": [
+      "J’explique la règle aux élèves.",
+      "Peux-tu m’expliquer ce mot ?"
+    ],
+    "common_mistake": "❌ J’explique les élèves la règle. ➜ ✅ J’explique la règle aux élèves.",
+    "synonyms": [
+      "clarifier",
+      "détailler"
+    ],
+    "antonyms": [
+      "embrouiller"
+    ],
+    "cosydata_id": "fr:expliquer:verb"
+  },
+  "s'agir": {
+    "prepositions": [
+      "de"
+    ],
+    "pronominal": true,
+    "pattern": "s'agir de [nom / infinitif]",
+    "level": "A2",
+    "definition": "Être question de ; concerner.",
+    "grammar_rule": "Le verbe impersonnel « il s'agit de » est suivi de « de » : il s'agit d'un problème. Il ne s'emploie qu'à la troisième personne du singulier.",
+    "noun_parallel": "⚡ Verbe : 'Il s’agit d’un problème' ➜ Nom : 'Le problème en question'",
+    "examples": [
+      "Il s'agit d'un problème important.",
+      "Il s'agit de comprendre la règle."
+    ],
+    "common_mistake": "❌ Il s'agit un problème. ➜ ✅ Il s'agit d'un problème.",
+    "synonyms": [
+      "concerner",
+      "porter sur"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:s-agir:verb"
+  },
+  "agir": {
+    "prepositions": [
+      "sur"
+    ],
+    "pronominal": false,
+    "pattern": "agir sur [quelque chose]",
+    "level": "A2",
+    "definition": "Avoir un effet sur quelque chose ; faire quelque chose.",
+    "grammar_rule": "« Agir sur » introduit ce qui subit l’action. Sans complément, « agir » signifie simplement faire quelque chose.",
+    "noun_parallel": "⚡ Verbe : 'Ce médicament agit sur la douleur' ➜ Nom : 'Une action sur la douleur'",
+    "examples": [
+      "Ce médicament agit sur la douleur.",
+      "Il faut agir sur les causes du problème."
+    ],
+    "common_mistake": "❌ Ce médicament agit à la douleur. ➜ ✅ Ce médicament agit sur la douleur.",
+    "synonyms": [
+      "influer",
+      "intervenir"
+    ],
+    "antonyms": [
+      "réagir"
+    ],
+    "cosydata_id": "fr:agir:verb"
+  },
+  "sortir": {
+    "prepositions": [
+      "de",
+      "avec"
+    ],
+    "pronominal": false,
+    "pattern": "sortir de [lieu] / sortir avec [personne]",
+    "level": "A1",
+    "definition": "Quitter un lieu ; fréquenter quelqu’un.",
+    "grammar_rule": "« Sortir de » indique le lieu que l’on quitte ; « sortir avec » indique la personne que l’on fréquente.",
+    "noun_parallel": "⚡ Verbe : 'Je sors de la maison' ➜ Nom : 'La sortie de la maison'",
+    "examples": [
+      "Je sors de la maison à huit heures.",
+      "Elle sort avec ses amis ce soir."
+    ],
+    "common_mistake": "❌ Je sors la maison. ➜ ✅ Je sors de la maison.",
+    "synonyms": [
+      "quitter",
+      "partir"
+    ],
+    "antonyms": [
+      "entrer"
+    ],
+    "cosydata_id": "fr:sortir:verb"
+  },
+  "entrer": {
+    "prepositions": [
+      "dans",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "entrer dans [lieu] / entrer à [école, institution]",
+    "level": "A1",
+    "definition": "Pénétrer dans un lieu.",
+    "grammar_rule": "On entre « dans » un lieu fermé ; on entre « à » une école, une université ou une institution.",
+    "noun_parallel": "⚡ Verbe : 'Il entre dans la salle' ➜ Nom : 'L’entrée dans la salle'",
+    "examples": [
+      "Il entre dans la salle sans frapper.",
+      "Elle est entrée à l’université."
+    ],
+    "common_mistake": "❌ Il entre la salle. ➜ ✅ Il entre dans la salle.",
+    "synonyms": [
+      "pénétrer",
+      "accéder"
+    ],
+    "antonyms": [
+      "sortir"
+    ],
+    "cosydata_id": "fr:entrer:verb"
+  },
+  "descendre": {
+    "prepositions": [
+      "de",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "descendre de [véhicule] / descendre à [étage]",
+    "level": "A1",
+    "definition": "Aller vers le bas ; quitter un véhicule.",
+    "grammar_rule": "« Descendre de » s’emploie pour un véhicule ; « descendre à » indique l’étage ou le lieu d’arrivée.",
+    "noun_parallel": "⚡ Verbe : 'Il descend du train' ➜ Nom : 'La descente du train'",
+    "examples": [
+      "Il descend du train à Lyon.",
+      "Nous descendons à la troisième station."
+    ],
+    "common_mistake": "❌ Il descend le train. ➜ ✅ Il descend du train.",
+    "synonyms": [
+      "chuter",
+      "sortir"
+    ],
+    "antonyms": [
+      "monter"
+    ],
+    "cosydata_id": "fr:descendre:verb"
+  },
+  "tomber": {
+    "prepositions": [
+      "de",
+      "dans"
+    ],
+    "pronominal": false,
+    "pattern": "tomber de [lieu] / tomber dans [piège]",
+    "level": "A1",
+    "definition": "Chuter ; se retrouver dans une situation.",
+    "grammar_rule": "« Tomber de » indique l’origine de la chute ; « tomber dans » indique le lieu ou la situation où l’on tombe.",
+    "noun_parallel": "⚡ Verbe : 'Elle tombe de l’échelle' ➜ Nom : 'La chute de l’échelle'",
+    "examples": [
+      "Elle est tombée de l’échelle.",
+      "Il est tombé dans le piège."
+    ],
+    "common_mistake": "❌ Elle est tombée l’échelle. ➜ ✅ Elle est tombée de l’échelle.",
+    "synonyms": [
+      "chuter",
+      "basculer"
+    ],
+    "antonyms": [
+      "se relever"
+    ],
+    "cosydata_id": "fr:tomber:verb"
+  },
+  "naître": {
+    "prepositions": [
+      "à",
+      "en"
+    ],
+    "pronominal": false,
+    "pattern": "naître à [ville] / naître en [année, pays féminin]",
+    "level": "A1",
+    "definition": "Venir au monde.",
+    "grammar_rule": "On naît « à » une ville ou un village ; « en » un pays féminin, une région ou une année.",
+    "noun_parallel": "⚡ Verbe : 'Elle est née à Paris' ➜ Nom : 'La naissance à Paris'",
+    "examples": [
+      "Elle est née à Paris en 1990.",
+      "Il est né en France."
+    ],
+    "common_mistake": "❌ Elle est née en Paris. ➜ ✅ Elle est née à Paris.",
+    "synonyms": [
+      "venir au monde"
+    ],
+    "antonyms": [
+      "mourir"
+    ],
+    "cosydata_id": "fr:naitre:verb"
+  },
+  "s'approcher": {
+    "prepositions": [
+      "de"
+    ],
+    "pronominal": true,
+    "pattern": "s'approcher de [quelqu’un / quelque chose]",
+    "level": "A2",
+    "definition": "Se rapprocher de quelqu’un ou de quelque chose.",
+    "grammar_rule": "Le verbe pronominal « s’approcher » exige « de » : s’approcher de la fenêtre.",
+    "noun_parallel": "⚡ Verbe : 'Elle s’approche de la fenêtre' ➜ Nom : 'Un rapprochement de la fenêtre'",
+    "examples": [
+      "Elle s’approche de la fenêtre.",
+      "Approche-toi de moi."
+    ],
+    "common_mistake": "❌ Elle s’approche la fenêtre. ➜ ✅ Elle s’approche de la fenêtre.",
+    "synonyms": [
+      "se rapprocher"
+    ],
+    "antonyms": [
+      "s’éloigner"
+    ],
+    "cosydata_id": "fr:s-approcher:verb"
+  },
+  "monter": {
+    "prepositions": [
+      "dans",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "monter dans [véhicule] / monter à [étage]",
+    "level": "A1",
+    "definition": "Aller vers le haut ; se placer dans un véhicule.",
+    "grammar_rule": "« Monter dans » s’emploie pour un véhicule ; « monter à » indique l’étage ou le niveau atteint. Devant un nom d’escalier, « monter » peut être transitif direct.",
+    "noun_parallel": "⚡ Verbe : 'Elle monte dans le train' ➜ Nom : 'La montée dans le train'",
+    "examples": [
+      "Elle monte dans le train.",
+      "Il monte au troisième étage."
+    ],
+    "common_mistake": "❌ Elle monte le train. ➜ ✅ Elle monte dans le train.",
+    "synonyms": [
+      "s’élever",
+      "grimper"
+    ],
+    "antonyms": [
+      "descendre"
+    ],
+    "cosydata_id": "fr:monter:verb"
+  },
+  "mentir": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "mentir à [quelqu'un]",
+    "level": "B1",
+    "definition": "Dire une chose fausse à quelqu'un.",
+    "grammar_rule": "Régime indirect obligatoire avec « à ». Le verbe n'admet pas de COD : on ment à quelqu'un, on ne ment pas quelqu'un.",
+    "noun_parallel": "⚡ Verbe : 'Mentir à un ami' ➜ Nom : 'Le mensonge'",
+    "examples": [
+      "Il a menti à ses parents.",
+      "Elle refuse de mentir au juge."
+    ],
+    "common_mistake": "❌ Il a menti son ami. ➜ ✅ Il a menti à son ami.",
+    "synonyms": [
+      "tromper",
+      "raconter des mensonges"
+    ],
+    "antonyms": [
+      "dire la vérité"
+    ],
+    "cosydata_id": "fr:mentir:verb"
+  },
+  "paraître": {
+    "prepositions": [
+      "none",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "paraître [adjectif] / paraître à [quelqu'un]",
+    "level": "B1",
+    "definition": "Sembler, avoir l'apparence de ; se montrer.",
+    "grammar_rule": "L'attribut se construit sans préposition (paraître fatigué). « à » introduit le point de vue : cela me paraît juste.",
+    "noun_parallel": "⚡ Verbe : 'Paraître fatigué' ➜ Nom : 'L'apparence'",
+    "examples": [
+      "Ce projet paraît simple.",
+      "Cette solution me paraît juste."
+    ],
+    "common_mistake": "❌ Elle paraît d'être fatiguée. ➜ ✅ Elle paraît fatiguée.",
+    "synonyms": [
+      "sembler",
+      "avoir l'air"
+    ],
+    "antonyms": [
+      "disparaître"
+    ],
+    "cosydata_id": "fr:paraitre:verb"
+  },
+  "craindre": {
+    "prepositions": [
+      "none",
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "craindre [quelque chose] / craindre de + infinitif",
+    "level": "B1",
+    "definition": "Redouter quelqu'un ou quelque chose.",
+    "grammar_rule": "COD direct pour un nom (craindre l'orage) ; « de » devant un infinitif (craindre de tomber).",
+    "noun_parallel": "⚡ Verbe : 'Craindre le danger' ➜ Nom : 'La crainte'",
+    "examples": [
+      "Je crains les orages violents.",
+      "Elle craint de rater son train."
+    ],
+    "common_mistake": "❌ Je crains à rater le train. ➜ ✅ Je crains de rater le train.",
+    "synonyms": [
+      "redouter",
+      "avoir peur de"
+    ],
+    "antonyms": [
+      "oser",
+      "affronter"
+    ],
+    "cosydata_id": "fr:craindre:verb"
+  },
+  "joindre": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "joindre [quelqu'un / quelque chose]",
+    "level": "B1",
+    "definition": "Mettre en contact ou réunir ; atteindre quelqu'un.",
+    "grammar_rule": "Construction directe, sans préposition : joindre un ami, joindre deux fichiers.",
+    "noun_parallel": "⚡ Verbe : 'Joindre un document' ➜ Nom : 'La jointure'",
+    "examples": [
+      "Je n'arrive pas à joindre le médecin.",
+      "Joignez les deux fichiers."
+    ],
+    "common_mistake": "❌ Je vais joindre à Marie. ➜ ✅ Je vais joindre Marie.",
+    "synonyms": [
+      "contacter",
+      "réunir"
+    ],
+    "antonyms": [
+      "séparer"
+    ],
+    "cosydata_id": "fr:joindre:verb"
+  },
+  "conclure": {
+    "prepositions": [
+      "none",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "conclure [quelque chose] / conclure à [quelque chose]",
+    "level": "B1",
+    "definition": "Terminer une réflexion ou un accord par une décision.",
+    "grammar_rule": "COD direct pour un accord ou un discours (conclure un accord) ; « à » introduit la conclusion d'un raisonnement (conclure à une erreur).",
+    "noun_parallel": "⚡ Verbe : 'Conclure un accord' ➜ Nom : 'La conclusion'",
+    "examples": [
+      "Nous avons conclu un accord.",
+      "Le juge a conclu à une erreur."
+    ],
+    "common_mistake": "❌ Ils ont conclu à un accord. ➜ ✅ Ils ont conclu un accord.",
+    "synonyms": [
+      "terminer",
+      "achever"
+    ],
+    "antonyms": [
+      "commencer"
+    ],
+    "cosydata_id": "fr:conclure:verb"
+  },
+  "traduire": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "traduire [quelque chose] (en [langue])",
+    "level": "B1",
+    "definition": "Faire passer un texte d'une langue dans une autre.",
+    "grammar_rule": "COD direct : traduire un texte. La langue cible est introduite par « en » (traduire en français), la langue source par « de » (traduire de l'anglais).",
+    "noun_parallel": "⚡ Verbe : 'Traduire un roman' ➜ Nom : 'La traduction'",
+    "examples": [
+      "Elle traduit des romans.",
+      "Ce texte est difficile à traduire."
+    ],
+    "common_mistake": "❌ Traduire un texte au français. ➜ ✅ Traduire un texte en français.",
+    "synonyms": [
+      "transposer",
+      "interpréter"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:traduire:verb"
+  },
+  "remettre": {
+    "prepositions": [
+      "none",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "remettre [quelque chose] à [quelqu'un]",
+    "level": "B1",
+    "definition": "Donner de nouveau ou replacer quelque chose à sa place.",
+    "grammar_rule": "COD direct pour la chose ; « à » introduit le destinataire (remettre le dossier au directeur).",
+    "noun_parallel": "⚡ Verbe : 'Remettre un document' ➜ Nom : 'La remise'",
+    "examples": [
+      "Il a remis le livre à sa place.",
+      "Elle remet le dossier au directeur."
+    ],
+    "common_mistake": "❌ Il a remis à le dossier. ➜ ✅ Il a remis le dossier.",
+    "synonyms": [
+      "rendre",
+      "replacer"
+    ],
+    "antonyms": [
+      "garder"
+    ],
+    "cosydata_id": "fr:remettre:verb"
+  },
+  "combattre": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "combattre [quelque chose / quelqu'un]",
+    "level": "B2",
+    "definition": "Lutter contre quelqu'un ou quelque chose.",
+    "grammar_rule": "Construction directe : combattre les préjugés. On évite « combattre contre », redondant avec le sens du verbe.",
+    "noun_parallel": "⚡ Verbe : 'Combattre une maladie' ➜ Nom : 'Le combat'",
+    "examples": [
+      "Les pompiers combattent l'incendie.",
+      "Il faut combattre les préjugés."
+    ],
+    "common_mistake": "❌ Combattre contre les préjugés. ➜ ✅ Combattre les préjugés.",
+    "synonyms": [
+      "lutter contre",
+      "affronter"
+    ],
+    "antonyms": [
+      "soutenir"
+    ],
+    "cosydata_id": "fr:combattre:verb"
+  },
+  "rompre": {
+    "prepositions": [
+      "none",
+      "avec"
+    ],
+    "pronominal": false,
+    "pattern": "rompre [quelque chose] / rompre avec [quelqu'un]",
+    "level": "B1",
+    "definition": "Mettre fin à une relation ou à un engagement.",
+    "grammar_rule": "COD direct pour un engagement ou un silence (rompre un contrat) ; « avec » pour une personne ou une habitude (rompre avec un ami).",
+    "noun_parallel": "⚡ Verbe : 'Rompre avec quelqu'un' ➜ Nom : 'La rupture'",
+    "examples": [
+      "Elle a rompu avec son partenaire.",
+      "Le candidat a rompu le silence."
+    ],
+    "common_mistake": "❌ Elle a rompu son partenaire. ➜ ✅ Elle a rompu avec son partenaire.",
+    "synonyms": [
+      "briser",
+      "cesser"
+    ],
+    "antonyms": [
+      "renouer"
+    ],
+    "cosydata_id": "fr:rompre:verb"
+  },
+  "survivre": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "survivre à [quelque chose]",
+    "level": "B2",
+    "definition": "Continuer à vivre après un événement dangereux.",
+    "grammar_rule": "Régime indirect avec « à » : survivre à un accident. Le verbe ne prend pas de COD.",
+    "noun_parallel": "⚡ Verbe : 'Survivre à un accident' ➜ Nom : 'La survie'",
+    "examples": [
+      "Il a survécu à un grave accident.",
+      "Peu d'animaux survivent à ce froid."
+    ],
+    "common_mistake": "❌ Il a survécu un accident. ➜ ✅ Il a survécu à un accident.",
+    "synonyms": [
+      "réchapper"
+    ],
+    "antonyms": [
+      "mourir"
+    ],
+    "cosydata_id": "fr:survivre:verb"
+  },
+  "inscrire": {
+    "prepositions": [
+      "none",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "inscrire [quelqu'un / quelque chose] à [quelque chose]",
+    "level": "B1",
+    "definition": "Écrire ou enregistrer sur une liste.",
+    "grammar_rule": "COD direct pour la personne ou la chose ; « à » introduit le cours, le registre ou la compétition (inscrire un élève à un cours).",
+    "noun_parallel": "⚡ Verbe : 'Inscrire un nom' ➜ Nom : 'L'inscription'",
+    "examples": [
+      "Le professeur inscrit les élèves au cours.",
+      "J'ai inscrit mon nom sur la liste."
+    ],
+    "common_mistake": "❌ Inscrire à le cours. ➜ ✅ Inscrire au cours.",
+    "synonyms": [
+      "enregistrer",
+      "noter"
+    ],
+    "antonyms": [
+      "effacer"
+    ],
+    "cosydata_id": "fr:inscrire:verb"
+  },
+  "relire": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "relire [quelque chose]",
+    "level": "B1",
+    "definition": "Lire de nouveau un texte pour le vérifier.",
+    "grammar_rule": "Construction directe : relire un contrat. Aucune préposition après le verbe.",
+    "noun_parallel": "⚡ Verbe : 'Relire un texte' ➜ Nom : 'La relecture'",
+    "examples": [
+      "Relis ton texte avant de l'envoyer.",
+      "J'ai relu le contrat."
+    ],
+    "common_mistake": "❌ Relire à un texte. ➜ ✅ Relire un texte.",
+    "synonyms": [
+      "vérifier",
+      "revoir"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:relire:verb"
+  },
+  "déplaire": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "déplaire à [quelqu'un]",
+    "level": "B2",
+    "definition": "Être désagréable à quelqu'un.",
+    "grammar_rule": "Régime indirect obligatoire avec « à » : déplaire à quelqu'un. Le verbe ne prend pas de COD.",
+    "noun_parallel": "⚡ Verbe : 'Déplaire au public' ➜ Nom : 'Le déplaisir'",
+    "examples": [
+      "Son attitude déplaît à ses collègues.",
+      "Ce choix risque de déplaire au public."
+    ],
+    "common_mistake": "❌ Son attitude déplaît ses collègues. ➜ ✅ Son attitude déplaît à ses collègues.",
+    "synonyms": [
+      "ennuyer",
+      "irriter"
+    ],
+    "antonyms": [
+      "plaire"
+    ],
+    "cosydata_id": "fr:deplaire:verb"
+  },
+  "taire": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "taire [quelque chose]",
+    "level": "B1",
+    "definition": "Garder le silence sur quelque chose.",
+    "grammar_rule": "Construction directe : taire la vérité. Le pronominal « se taire » est intransitif et signifie cesser de parler.",
+    "noun_parallel": "⚡ Verbe : 'Taire une information' ➜ Nom : 'Le silence'",
+    "examples": [
+      "Elle a tu les raisons de son départ.",
+      "Il vaut mieux taire cette information."
+    ],
+    "common_mistake": "❌ Taire à la vérité. ➜ ✅ Taire la vérité.",
+    "synonyms": [
+      "cacher",
+      "passer sous silence"
+    ],
+    "antonyms": [
+      "révéler"
+    ],
+    "cosydata_id": "fr:taire:verb"
+  },
+  "satisfaire": {
+    "prepositions": [
+      "none",
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "satisfaire [quelqu'un] / satisfaire à [quelque chose]",
+    "level": "B2",
+    "definition": "Répondre à un besoin ou à une attente.",
+    "grammar_rule": "COD direct pour une personne (satisfaire un client) ; « à » pour une exigence ou une obligation (satisfaire aux normes).",
+    "noun_parallel": "⚡ Verbe : 'Satisfaire un client' ➜ Nom : 'La satisfaction'",
+    "examples": [
+      "Ce résultat satisfait les clients.",
+      "Il faut satisfaire aux exigences du règlement."
+    ],
+    "common_mistake": "❌ Satisfaire aux clients. ➜ ✅ Satisfaire les clients.",
+    "synonyms": [
+      "contenter",
+      "combler"
+    ],
+    "antonyms": [
+      "mécontenter"
+    ],
+    "cosydata_id": "fr:satisfaire:verb"
+  },
+  "suffire": {
+    "prepositions": [
+      "à",
+      "de"
+    ],
+    "pronominal": false,
+    "pattern": "suffire à [quelque chose] / il suffit de + infinitif",
+    "level": "B1",
+    "definition": "Être assez pour un besoin.",
+    "grammar_rule": "« suffire à » + nom (suffire à ses besoins) ; « il suffit de » + infinitif (il suffit de cliquer).",
+    "noun_parallel": "⚡ Verbe : 'Suffire à un besoin' ➜ Nom : 'La suffisance'",
+    "examples": [
+      "Une heure suffit pour ce trajet.",
+      "Il suffit de cliquer sur le bouton."
+    ],
+    "common_mistake": "❌ Il suffit à cliquer. ➜ ✅ Il suffit de cliquer.",
+    "synonyms": [
+      "être assez"
+    ],
+    "antonyms": [
+      "manquer"
+    ],
+    "cosydata_id": "fr:suffire:verb"
+  },
+  "fuir": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "fuir [quelque chose / quelqu'un]",
+    "level": "B1",
+    "definition": "S'éloigner rapidement pour échapper à un danger.",
+    "grammar_rule": "Construction directe : fuir la ville, fuir les responsabilités. On ne dit pas « fuir de la ville ».",
+    "noun_parallel": "⚡ Verbe : 'Fuir le danger' ➜ Nom : 'La fuite'",
+    "examples": [
+      "Les habitants ont fui la ville.",
+      "Il fuit les responsabilités."
+    ],
+    "common_mistake": "❌ Fuir de la ville. ➜ ✅ Fuir la ville.",
+    "synonyms": [
+      "s'échapper",
+      "éviter"
+    ],
+    "antonyms": [
+      "affronter"
+    ],
+    "cosydata_id": "fr:fuir:verb"
+  },
+  "acquérir": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "acquérir [quelque chose]",
+    "level": "B1",
+    "definition": "Obtenir quelque chose par l'achat ou l'effort.",
+    "grammar_rule": "Construction directe : acquérir une compétence. Aucune préposition après le verbe.",
+    "noun_parallel": "⚡ Verbe : 'Acquérir une compétence' ➜ Nom : 'L'acquisition'",
+    "examples": [
+      "Elle a acquis une solide expérience.",
+      "Nous souhaitons acquérir de nouvelles compétences."
+    ],
+    "common_mistake": "❌ Acquérir à une compétence. ➜ ✅ Acquérir une compétence.",
+    "synonyms": [
+      "obtenir",
+      "acheter"
+    ],
+    "antonyms": [
+      "perdre"
+    ],
+    "cosydata_id": "fr:acquerir:verb"
+  },
+  "conquérir": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "conquérir [quelque chose / quelqu'un]",
+    "level": "B2",
+    "definition": "Prendre possession de quelque chose par la force ou l'effort.",
+    "grammar_rule": "Construction directe : conquérir un marché, conquérir le public. Aucune préposition après le verbe.",
+    "noun_parallel": "⚡ Verbe : 'Conquérir un marché' ➜ Nom : 'La conquête'",
+    "examples": [
+      "L'entreprise cherche à conquérir de nouveaux marchés.",
+      "Il a conquis le cœur du public."
+    ],
+    "common_mistake": "❌ Conquérir à un marché. ➜ ✅ Conquérir un marché.",
+    "synonyms": [
+      "gagner",
+      "s'emparer de"
+    ],
+    "antonyms": [
+      "perdre"
+    ],
+    "cosydata_id": "fr:conquerir:verb"
+  },
+  "maudire": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": false,
+    "pattern": "maudire [quelqu'un / quelque chose]",
+    "level": "B2",
+    "definition": "Exprimer une malédiction contre quelqu'un.",
+    "grammar_rule": "Construction directe : maudire son ennemi. Aucune préposition après le verbe.",
+    "noun_parallel": "⚡ Verbe : 'Maudire quelqu'un' ➜ Nom : 'La malédiction'",
+    "examples": [
+      "Le vieil homme a maudit ses ennemis.",
+      "Elle maudit le jour de son départ."
+    ],
+    "common_mistake": "❌ Maudire à quelqu'un. ➜ ✅ Maudire quelqu'un.",
+    "synonyms": [
+      "condamner",
+      "exécrer"
+    ],
+    "antonyms": [
+      "bénir"
+    ],
+    "cosydata_id": "fr:maudire:verb"
+  },
+  "s'exercer": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": true,
+    "pattern": "s'exercer à [quelque chose]",
+    "level": "A2",
+    "definition": "Pratiquer une activité pour progresser.",
+    "grammar_rule": "Le verbe pronominal se construit avec « à » devant l'activité : s'exercer au piano, s'exercer à la traduction.",
+    "noun_parallel": "⚡ Verbe : 'S'exercer à la dictée' ➜ Nom : 'L'exercice'",
+    "examples": [
+      "Elle s'exerce au piano tous les jours.",
+      "Il s'exerce à parler français."
+    ],
+    "common_mistake": "❌ Elle s'exerce le piano. ➜ ✅ Elle s'exerce au piano.",
+    "synonyms": [
+      "s'entraîner",
+      "pratiquer"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:s-exercer:verb"
+  },
+  "s'étirer": {
+    "prepositions": [
+      "none"
+    ],
+    "pronominal": true,
+    "pattern": "s'étirer (les [parties du corps])",
+    "level": "A2",
+    "definition": "Allonger son corps ou ses membres.",
+    "grammar_rule": "Construction directe, sans préposition : s'étirer les bras, s'étirer le dos. Le verbe est pronominal.",
+    "noun_parallel": "⚡ Verbe : 'S'étirer le matin' ➜ Nom : 'L'étirement'",
+    "examples": [
+      "Elle s'étire les bras au réveil.",
+      "Il s'étire après une longue séance."
+    ],
+    "common_mistake": "❌ Elle s'étire à les bras. ➜ ✅ Elle s'étire les bras.",
+    "synonyms": [
+      "s'allonger"
+    ],
+    "antonyms": [
+      "se contracter"
+    ],
+    "cosydata_id": "fr:s-etirer:verb"
+  },
+  "se battre": {
+    "prepositions": [
+      "contre",
+      "pour",
+      "none"
+    ],
+    "pronominal": true,
+    "pattern": "se battre (contre [qqn]) / se battre pour [qqch]",
+    "level": "A1",
+    "definition": "Lutter contre un adversaire ou pour une cause.",
+    "grammar_rule": "Verbe pronominal : « contre » désigne l’adversaire, « pour » la cause défendue. Sans complément, « se battre » signifie lutter.",
+    "noun_parallel": "⚡ Verbe : « Se battre pour la liberté » ➜ Nom : « Le combat pour la liberté »",
+    "examples": [
+      "Les deux équipes se battent contre la montre.",
+      "Elle se bat pour ses droits."
+    ],
+    "common_mistake": "❌ Elle se bat à ses droits. ➜ ✅ Elle se bat pour ses droits.",
+    "synonyms": [
+      "lutter",
+      "combattre"
+    ],
+    "antonyms": [
+      "se rendre",
+      "céder"
+    ],
+    "cosydata_id": "fr:se-battre:verb"
+  },
+  "se rétablir": {
+    "prepositions": [
+      "de"
+    ],
+    "pronominal": true,
+    "pattern": "se rétablir de [qqch]",
+    "level": "A1",
+    "definition": "Retrouver la santé après une maladie ou une épreuve.",
+    "grammar_rule": "La préposition « de » introduit la maladie ou l’épreuve dont on guérit.",
+    "noun_parallel": "⚡ Verbe : « Se rétablir d’une grippe » ➜ Nom : « Le rétablissement après la grippe »",
+    "examples": [
+      "Il se rétablit d’une grippe.",
+      "Elle se rétablit lentement de sa blessure."
+    ],
+    "common_mistake": "❌ Il se rétablit à une grippe. ➜ ✅ Il se rétablit d’une grippe.",
+    "synonyms": [
+      "guérir",
+      "recouvrer la santé"
+    ],
+    "antonyms": [
+      "tomber malade"
+    ],
+    "cosydata_id": "fr:se-retablir:verb"
+  },
+  "se tenir": {
+    "prepositions": [
+      "à",
+      "none"
+    ],
+    "pronominal": true,
+    "pattern": "se tenir à [qqch] / se tenir debout",
+    "level": "A1",
+    "definition": "Rester dans une position ou s’appuyer sur quelque chose.",
+    "grammar_rule": "« à » indique l’appui ou la position ; « debout » est un adverbe et ne prend pas de préposition.",
+    "noun_parallel": "⚡ Verbe : « Se tenir à la rampe » ➜ Nom : « Le maintien à la rampe »",
+    "examples": [
+      "Tiens-toi à la rampe.",
+      "Elle se tient debout devant la porte."
+    ],
+    "common_mistake": "❌ Elle se tient à debout. ➜ ✅ Elle se tient debout.",
+    "synonyms": [
+      "rester",
+      "se maintenir"
+    ],
+    "antonyms": [
+      "tomber"
+    ],
+    "cosydata_id": "fr:se-tenir:verb"
+  },
+  "se débattre": {
+    "prepositions": [
+      "avec",
+      "contre"
+    ],
+    "pronominal": true,
+    "pattern": "se débattre avec / contre [qqch]",
+    "level": "B2",
+    "definition": "Lutter en résistant ou faire face à une difficulté.",
+    "grammar_rule": "« avec » insiste sur la difficulté à surmonter ; « contre » désigne l’adversaire ou l’obstacle.",
+    "noun_parallel": "⚡ Verbe : « Se débattre contre une difficulté » ➜ Nom : « La lutte contre la difficulté »",
+    "examples": [
+      "L’enfant se débat contre son adversaire.",
+      "Elle se débat avec un dossier complexe."
+    ],
+    "common_mistake": "❌ Il se débat à un problème. ➜ ✅ Il se débat avec un problème.",
+    "synonyms": [
+      "lutter",
+      "résister"
+    ],
+    "antonyms": [
+      "céder",
+      "abandonner"
+    ],
+    "cosydata_id": "fr:se-debattre:verb"
+  },
+  "se fonder": {
+    "prepositions": [
+      "sur"
+    ],
+    "pronominal": true,
+    "pattern": "se fonder sur [qqch]",
+    "level": "B2",
+    "definition": "Reposer sur une base ou un principe.",
+    "grammar_rule": "La préposition « sur » introduit la base ou le principe sur lequel repose le jugement.",
+    "noun_parallel": "⚡ Verbe : « Se fonder sur des faits » ➜ Nom : « Le fondement sur des faits »",
+    "examples": [
+      "Sa décision se fonde sur des faits.",
+      "L’argument se fonde sur une hypothèse."
+    ],
+    "common_mistake": "❌ Il se fonde à des faits. ➜ ✅ Il se fonde sur des faits.",
+    "synonyms": [
+      "reposer sur",
+      "s’appuyer sur"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:se-fonder:verb"
+  },
+  "plaire": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "plaire à [quelqu'un]",
+    "level": "A2",
+    "definition": "Être agréable à quelqu'un, lui convenir.",
+    "grammar_rule": "Régime indirect obligatoire avec « à » : plaire à quelqu'un. Le verbe ne prend pas de COD ; le sujet est la chose ou la personne qui plaît.",
+    "noun_parallel": "⚡ Verbe : 'Le film plaît au public' ➜ Nom : 'Le plaisir DU public'",
+    "examples": [
+      "Ce film plaît beaucoup aux enfants.",
+      "Elle plaît à ses collègues par sa gentillesse."
+    ],
+    "common_mistake": "❌ Ce film plaît les enfants. ➜ ✅ Ce film plaît aux enfants.",
+    "synonyms": [
+      "séduire",
+      "convenir à"
+    ],
+    "antonyms": [
+      "déplaire"
+    ],
+    "cosydata_id": "fr:plaire:verb"
+  },
+  "désobéir": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "désobéir à [quelqu'un / une règle]",
+    "level": "A2",
+    "definition": "Ne pas obéir à un ordre, à une personne ou à une règle.",
+    "grammar_rule": "Régime prépositionnel obligatoire « à ». Contractions : à + le = au, à + les = aux.",
+    "noun_parallel": "⚡ Verbe : 'Désobéir aux règles' ➜ Nom : 'La désobéissance AUX règles'",
+    "examples": [
+      "Il a désobéi à ses parents.",
+      "Refuser d'obéir, c'est désobéir à la loi."
+    ],
+    "common_mistake": "❌ Elle a désobéi ses parents. ➜ ✅ Elle a désobéi à ses parents.",
+    "synonyms": [
+      "enfreindre",
+      "transgresser"
+    ],
+    "antonyms": [
+      "obéir"
+    ],
+    "cosydata_id": "fr:desobeir:verb"
+  },
+  "équivaloir": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "équivaloir à [quelque chose]",
+    "level": "C2",
+    "definition": "Avoir la même valeur.",
+    "grammar_rule": "« à » (équivaloir à un refus) ; contraction : au silence.",
+    "noun_parallel": "⚡ Verbe : 'équivaloir à un refus' ➜ Nom : 'l’équivalent d’un refus'",
+    "examples": [
+      "Ce silence équivaut à un refus."
+    ],
+    "common_mistake": "❌ Ce silence équivaut un refus. ➜ ✅ Ce silence équivaut à un refus.",
+    "synonyms": [
+      "correspondre à"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:equivaloir:verb"
+  },
+  "attenter": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "attenter à [quelque chose]",
+    "level": "C2",
+    "definition": "Tenter de porter atteinte à.",
+    "grammar_rule": "« à » (attenter à la liberté de la presse) ; contractions : à la, aux droits.",
+    "noun_parallel": "⚡ Verbe : 'attenter à la liberté' ➜ Nom : 'l’attentat contre la liberté'",
+    "examples": [
+      "Le groupe attente à la liberté de la presse."
+    ],
+    "common_mistake": "❌ Le groupe attente la liberté de la presse. ➜ ✅ Le groupe attente à la liberté de la presse.",
+    "synonyms": [
+      "porter atteinte à"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:attenter:verb"
+  },
+  "se fonder sur": {
+    "prepositions": [
+      "sur"
+    ],
+    "pronominal": true,
+    "pattern": "se fonder sur [quelque chose]",
+    "level": "C2",
+    "definition": "Baser une déclaration ou une action sur une condition particulière ; affirmer.",
+    "grammar_rule": "« sur » (se fonder sur un principe) ; la variante non pronominale est « fonder quelque chose sur ».",
+    "noun_parallel": "⚡ Verbe : 'se fonder sur un principe' ➜ Nom : 'le fondement sur un principe'",
+    "examples": [
+      "Son argument se fonde sur un niveau de confiance institutionnelle qui n'existe plus."
+    ],
+    "common_mistake": "❌ L'argument se fonde d'une hypothèse. ➜ ✅ L'argument se fonde sur une hypothèse.",
+    "synonyms": [
+      "s’appuyer sur"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:se-fonder-sur:verb"
+  },
+  "militer": {
+    "prepositions": [
+      "pour",
+      "contre"
+    ],
+    "pronominal": false,
+    "pattern": "militer pour / contre [quelque chose]",
+    "level": "C2",
+    "definition": "Être un facteur puissant agissant contre quelque chose.",
+    "grammar_rule": "« pour » pour soutenir, « contre » pour combattre : militer pour une cause, militer contre une réforme.",
+    "noun_parallel": "⚡ Verbe : 'militer contre une réforme' ➜ Nom : 'le militantisme contre une réforme'",
+    "examples": [
+      "La complexité du système milite contre une réforme efficace."
+    ],
+    "common_mistake": "❌ Le système milite à une réforme. ➜ ✅ Le système milite contre une réforme.",
+    "synonyms": [
+      "peser contre"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:militer:verb"
+  },
+  "contrevenir": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "contrevenir à [quelque chose]",
+    "level": "C2",
+    "definition": "Agir contre une règle, une loi ou un accord.",
+    "grammar_rule": "« à » (contrevenir au droit, aux règles) ; contractions : au, aux.",
+    "noun_parallel": "⚡ Verbe : 'contrevenir au droit' ➜ Nom : 'la contravention au droit'",
+    "examples": [
+      "La décision a été jugée contrevenir au droit de la concurrence de l'UE."
+    ],
+    "common_mistake": "❌ contrevenir le droit ➜ ✅ contrevenir au droit",
+    "synonyms": [
+      "enfreindre"
+    ],
+    "antonyms": [
+      "respecter"
+    ],
+    "cosydata_id": "fr:contrevenir:verb"
+  },
+  "acquiescer": {
+    "prepositions": [
+      "à"
+    ],
+    "pronominal": false,
+    "pattern": "acquiescer à [quelque chose]",
+    "level": "C2",
+    "definition": "Accepter quelque chose sans s'y opposer.",
+    "grammar_rule": "« à » (acquiescer à une décision, à une demande) ; contractions : au, aux.",
+    "noun_parallel": "⚡ Verbe : 'acquiescer à une décision' ➜ Nom : 'l’acquiescement à une décision'",
+    "examples": [
+      "Il a acquiescé à la décision du conseil malgré de fortes réserves."
+    ],
+    "common_mistake": "❌ Il a acquiescé la décision. ➜ ✅ Il a acquiescé à la décision.",
+    "synonyms": [
+      "consentir à"
+    ],
+    "antonyms": [
+      "s'opposer à"
+    ],
+    "cosydata_id": "fr:acquiescer:verb"
+  },
+  "reposer sur": {
+    "prepositions": [
+      "sur"
+    ],
+    "pronominal": false,
+    "pattern": "reposer sur [quelque chose]",
+    "level": "C2",
+    "definition": "Dépendre entièrement d'un facteur particulier.",
+    "grammar_rule": "« sur » (reposer sur un accord) ; contractions : sur le, sur les.",
+    "noun_parallel": "⚡ Verbe : 'reposer sur un accord' ➜ Nom : 'le repos sur un accord'",
+    "examples": [
+      "Le succès total du projet repose sur l'approbation du client."
+    ],
+    "common_mistake": "❌ Le projet repose d'un accord. ➜ ✅ Le projet repose sur un accord.",
+    "synonyms": [
+      "dépendre de"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:reposer-sur:verb"
+  },
+  "se débattre avec": {
+    "prepositions": [
+      "avec"
+    ],
+    "pronominal": true,
+    "pattern": "se débattre avec [quelque chose]",
+    "level": "C2",
+    "definition": "Lutter pour comprendre ou faire face à quelque chose.",
+    "grammar_rule": "« avec » (se débattre avec un problème) ; « contre » est possible pour un adversaire physique.",
+    "noun_parallel": "⚡ Verbe : 'se débattre avec un problème' ➜ Nom : 'le débat avec un problème'",
+    "examples": [
+      "Les décideurs politiques se débattent encore avec les implications de l'IA."
+    ],
+    "common_mistake": "❌ Ils se débattent d'un problème. ➜ ✅ Ils se débattent avec un problème.",
+    "synonyms": [
+      "lutter contre"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:se-debattre-avec:verb"
+  },
+  "délibérer": {
+    "prepositions": [
+      "de",
+      "sur"
+    ],
+    "pronominal": false,
+    "pattern": "délibérer de / sur [quelque chose]",
+    "level": "C2",
+    "definition": "Examiner une question avant de décider.",
+    "grammar_rule": "« de » ou « sur » (délibérer d'une question, délibérer sur le verdict) ; « de » se contracte en du/des.",
+    "noun_parallel": "⚡ Verbe : 'délibérer sur le verdict' ➜ Nom : 'la délibération sur le verdict'",
+    "examples": [
+      "Le jury délibère sur le verdict."
+    ],
+    "common_mistake": "❌ Le jury délibère à une question. ➜ ✅ Le jury délibère d’une question.",
+    "synonyms": [
+      "examiner"
+    ],
+    "antonyms": [],
+    "cosydata_id": "fr:deliberer:verb"
   }
 }

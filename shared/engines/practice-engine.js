@@ -18,12 +18,24 @@ function cosyEsc(v) {
 }
 const COSY_SR_ONLY = 'position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;';
 
+/**
+ * A conjugation drill needs a lexical verb, not a phrase with its own object or
+ * adverbial. French pronominal verbs (se lever) are still one lexical verb.
+ */
+function isConjugationVerb(key) {
+    const parts = String(key || '').trim().split(/\s+/).filter(Boolean);
+    if (parts.length === 1) return true;
+    return parts.length === 2 && /^(se|s['’])$/i.test(parts[0]);
+}
+
 class PracticeEngine {
     constructor(options = {}) {
         this.engine = options.engine || null;
         this.srsStore = options.srsStore || null;
         this.containerId = options.containerId || 'practice-card-content';
         this.practiceModes = options.practiceModes || null;
+        this.labels = options.labels || {};
+        this.conjugateTenses = options.conjugateTenses || null;
 
         // Default session length for "conjugate" mode is 5 verb+tense rounds (instead of 10-item sessions used elsewhere)
         // because each round requires 6 input responses (30 total inputs per session).
@@ -35,7 +47,8 @@ class PracticeEngine {
         this.scorePerCorrect = options.scorePerCorrect || 10;
 
         // Custom pool provider function (targetLevel, targetType, isWeakSpot, extraParams)
-        this.poolProvider = options.poolProvider || ((targetLevel = 'all', targetType = 'all', isWeakSpot = false) => {
+        this.defaultExtraParams = options.defaultExtraParams || {};
+        this.poolProvider = options.poolProvider || ((targetLevel = 'all', targetType = 'all', isWeakSpot = false, extraParams = {}) => {
             if (!this.srsStore || !this.engine) return [];
             const dbMap = this.engine.dbMap || this.engine.verbDb;
             if (!dbMap) return [];
@@ -48,11 +61,19 @@ class PracticeEngine {
             if (isConjugateEngine) {
                 const candidates = [];
                 const nowIso = new Date().toISOString();
+                const groupFilter = extraParams.group || 'all';
+                const engineFilter = this.engine && typeof this.engine.matchesPracticeFilter === 'function'
+                    ? this.engine.matchesPracticeFilter.bind(this.engine)
+                    : null;
                 for (const [verbKey, entry] of Object.entries(dbMap)) {
+                    if (!isConjugationVerb(verbKey)) continue;
                     if (targetLevel !== 'all' && entry.level !== targetLevel) continue;
+                    if (groupFilter !== 'all' && String(entry.group_id || '') !== String(groupFilter)) continue;
+                    if (engineFilter && !engineFilter(entry)) continue;
                     if (!entry.tenses) continue;
                     for (const [tenseName, forms] of Object.entries(entry.tenses)) {
                         if (!forms || forms.length === 0) continue;
+                        if (this.conjugateTenses && !this.conjugateTenses.includes(tenseName)) continue;
                         const itemKey = `${verbKey}:${tenseName}`;
                         const prog = this.srsStore.getWordProgress('conjugate', itemKey);
                         const isDue = !prog.dueDate || prog.dueDate <= nowIso;
@@ -164,7 +185,7 @@ class PracticeEngine {
         const normExpectedFull = stripAccents(cleanExpected);
         const normExpectedStripped = stripAccents(strippedExpected);
 
-        const expectedOptions = cleanExpected.split('/').map(s => s.trim());
+        const expectedOptions = cleanExpected.replace(/он\/она́?/g, 'он').split('/').map(s => s.trim());
         for (const opt of expectedOptions) {
             const optStripped = opt.replace(prefixRegex, '').trim();
             const normOptFull = stripAccents(opt);
@@ -194,12 +215,31 @@ class PracticeEngine {
         return document.getElementById(this.containerId);
     }
 
-    startSession(targetLevel = 'all', targetType = 'all', isWeakSpotOnly = false, extraParams = {}) {
-        let pool = this.poolProvider(targetLevel, targetType, isWeakSpotOnly, extraParams) || [];
+    label(key, fallback) {
+        return this.labels[key] || fallback;
+    }
 
-        if (pool.length === 0 && this.srsStore && this.engine) {
+    startSession(targetLevel = 'all', targetType = 'all', isWeakSpotOnly = false, extraParams = {}) {
+        const params = { ...(this.defaultExtraParams || {}), ...(extraParams || {}) };
+        let pool = Array.isArray(params.presetPool) && params.presetPool.length
+            ? params.presetPool.slice()
+            : (this.poolProvider(targetLevel, targetType, isWeakSpotOnly, params) || []);
+
+        const hasGroupFilter = params.group && params.group !== 'all';
+        if (pool.length === 0 && !hasGroupFilter && !this.disableSrsFallback && this.srsStore && this.engine) {
             const dbMap = this.engine.dbMap || this.engine.verbDb;
             pool = this.srsStore.getDueCandidatePool(dbMap, 'all', 'all') || [];
+            if (this.engine && typeof this.engine.matchesPracticeFilter === 'function') {
+                pool = pool.filter((item) => this.engine.matchesPracticeFilter(item.entry || item.data || item));
+            }
+        }
+
+        if (pool.length === 0) {
+            const container = this.getContainer();
+            if (container) {
+                container.innerHTML = `<div class="empty-state-box"><p>${cosyEsc((this.engine && this.engine.emptyFilterMessage) || 'No practice items match the selected filter.')}</p></div>`;
+            }
+            return;
         }
 
         this.currentSession = pool.slice(0, this.sessionLength);
@@ -270,7 +310,7 @@ class PracticeEngine {
         }
 
         // Give the question's h3 headings a parent heading (hidden visually, available to screen readers)
-        container.insertAdjacentHTML('afterbegin', `<h2 style="${COSY_SR_ONLY}">Practice</h2>`);
+        container.insertAdjacentHTML('afterbegin', `<h2 style="${COSY_SR_ONLY}">${this.label('practiceTitle', 'Practice')}</h2>`);
 
         // `autofocus` is ignored for dynamically inserted content, so focus explicitly
         const first = container.querySelector('input:not([disabled]), .choice-btn, .match-left');
@@ -593,13 +633,14 @@ class PracticeEngine {
         let forms = item.tenseForms;
 
         if (!tenseName || !forms) {
-            const availableTenses = Object.keys(data.tenses || {});
+            const availableTenses = this.conjugateTenses || Object.keys(data.tenses || {});
             tenseName = availableTenses[Math.floor(Math.random() * availableTenses.length)];
             forms = data.tenses?.[tenseName] || [];
         }
 
         const tenseMap = PracticeEngine.TENSE_NAMES || {};
-        const tenseDisplay = tenseMap[tenseName] ||
+        const tenseDisplay = (this.labels.tenseNames && this.labels.tenseNames[tenseName]) ||
+            tenseMap[tenseName] ||
             tenseName.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 
         const defaultPronounMap = {
@@ -616,13 +657,16 @@ class PracticeEngine {
             const match = rawForm.match(prefixRegex);
             let label = match ? match[0].trim() : null;
             if (!label) {
-                const defaults = defaultPronounMap[forms.length] || defaultPronounMap[6];
+                const tensePronouns = tenseName === 'imperatif' ? this.labels.imperativePronouns : null;
+                const defaults = (tensePronouns && tensePronouns[forms.length]) ||
+                    (this.labels.pronouns && this.labels.pronouns[forms.length]) ||
+                    defaultPronounMap[forms.length] || defaultPronounMap[6];
                 label = defaults[idx] || `Form ${idx + 1}`;
             }
             return {
                 index: idx,
                 label: label,
-                expected: rawForm
+                expected: match ? rawForm.slice(match[0].length).trim() : rawForm
             };
         });
 
@@ -640,7 +684,7 @@ class PracticeEngine {
         const rowsHtml = rowItems.map(row => `
             <div class="conjugate-row" id="conj-row-${row.index}">
                 <label class="conj-label" for="conj-input-${row.index}">${row.label}</label>
-                <input type="text" id="conj-input-${row.index}" class="conj-input" autocomplete="off" ${row.index === 0 ? 'autofocus' : ''} placeholder="Type conjugated form..." aria-label="${row.label} form">
+                <input type="text" id="conj-input-${row.index}" class="conj-input" autocomplete="off" ${row.index === 0 ? 'autofocus' : ''} placeholder="${this.label('placeholder', 'Type conjugated form...')}" aria-label="${row.label} ${this.label('form', 'form')}">
                 <span class="conj-feedback-text" id="conj-feedback-${row.index}"></span>
             </div>
         `).join('');
@@ -648,16 +692,16 @@ class PracticeEngine {
         container.innerHTML = `
             <div class="question-header">
                 <div class="meta-info">
-                    <span class="badge type-badge">CONJUGAISON</span>
-                    ${data.level ? `<span class="badge cefr-badge">Level: ${data.level}</span>` : ''}
-                    <span class="progress-count">Round ${this.currentIndex + 1} of ${this.currentSession.length}</span>
+                    <span class="badge type-badge">${this.label('typeBadge', 'CONJUGAISON')}</span>
+                    ${data.level ? `<span class="badge cefr-badge">${this.label('level', 'Level')}: ${data.level}</span>` : ''}
+                    <span class="progress-count">${this.label('round', 'Round')} ${this.currentIndex + 1} ${this.label('of', 'of')} ${this.currentSession.length}</span>
                 </div>
             </div>
 
             <div class="blank-prompt">
-                <span class="prompt-badge blank-badge">✍️ Conjugate Verb</span>
+                <span class="prompt-badge blank-badge">${this.label('conjugatePrompt', '✍️ Conjugate Verb')}</span>
                 <h3 style="margin-bottom: 0.25rem;">${verbKey}</h3>
-                <p class="definition-hint" style="margin-bottom: 0.5rem;">Tense: <strong style="color: var(--sage, #416b49);">${tenseDisplay}</strong></p>
+                <p class="definition-hint" style="margin-bottom: 0.5rem;">${this.label('tense', 'Tense')}: <strong style="color: var(--sage, #416b49);">${tenseDisplay}</strong></p>
                 ${data.definition ? `<p class="definition-hint"><em>${data.definition}</em></p>` : ''}
             </div>
 
@@ -665,11 +709,11 @@ class PracticeEngine {
                 <div class="conjugate-grid">
                     ${rowsHtml}
                 </div>
-                <button type="submit" id="conjugate-submit-btn" class="game-btn" style="margin-top: 1.25rem;">Valider / Check All Forms ➔</button>
+                <button type="submit" id="conjugate-submit-btn" class="game-btn" style="margin-top: 1.25rem;">${this.label('submit', 'Valider / Check All Forms ➔')}</button>
             </form>
 
             <div id="practice-feedback-box" role="status" aria-live="polite" class="inline-feedback-card" style="display: none; margin-top: 1rem;"></div>
-            <button id="practice-next-btn" class="game-btn" style="display: none; margin-top: 1rem;" onclick="appEngine.practice.nextQuestion()">Continue ➔</button>
+            <button id="practice-next-btn" class="game-btn" style="display: none; margin-top: 1rem;" onclick="appEngine.practice.nextQuestion()">${this.label('continue', 'Continue ➔')}</button>
         `;
     }
 
@@ -695,11 +739,11 @@ class PracticeEngine {
             if (isCorrect) {
                 correctCount += 1;
                 rowEl.classList.add('correct-row');
-                if (fbEl) fbEl.innerHTML = `<span aria-hidden="true" style="color: var(--cosy-semantic-success); font-weight: bold;">✅</span><span style="${COSY_SR_ONLY}">Correct</span>`;
+                if (fbEl) fbEl.innerHTML = `<span aria-hidden="true" style="color: var(--cosy-semantic-success); font-weight: bold;">✅</span><span style="${COSY_SR_ONLY}">${this.label('correct', 'Correct')}</span>`;
             } else {
                 rowEl.classList.add('wrong-row');
-                const cleanExpected = row.expected.replace(/^[!.,;]+|[!.,;]+$/g, '').trim();
-                if (fbEl) fbEl.innerHTML = `<span style="color: var(--cosy-semantic-error); font-size: 0.88rem;"><span aria-hidden="true">❌</span><span style="${COSY_SR_ONLY}">Incorrect, expected:</span> ${cosyEsc(cleanExpected)}</span>`;
+                const cleanExpected = `${row.label} ${row.expected}`.replace(/^[!.,;]+|[!.,;]+$/g, '').trim();
+                if (fbEl) fbEl.innerHTML = `<span style="color: var(--cosy-semantic-error); font-size: 0.88rem;"><span aria-hidden="true">❌</span><span style="${COSY_SR_ONLY}">${this.label('incorrectExpected', 'Incorrect, expected:')}</span> ${cosyEsc(cleanExpected)}</span>`;
             }
         });
 
@@ -708,7 +752,7 @@ class PracticeEngine {
 
         let newProg = null;
         if (this.srsStore) {
-            newProg = this.srsStore.recordAnswer('conjugate', itemKey, overallCorrect);
+            newProg = this.srsStore.recordAnswer('conjugate', itemKey, overallCorrect, q.item.entry || q.item.data || q.item);
         } else {
             newProg = { masteryLevel: 0 };
         }
@@ -732,10 +776,12 @@ class PracticeEngine {
         if (submitBtn) submitBtn.style.display = 'none';
 
         if (feedbackBox) {
+            const tenseDisplay = (this.labels.tenseNames && this.labels.tenseNames[q.tenseName]) ||
+                PracticeEngine.TENSE_NAMES[q.tenseName] || q.tenseName;
             feedbackBox.className = overallCorrect ? 'inline-feedback-card feedback-correct' : 'inline-feedback-card feedback-wrong';
             feedbackBox.innerHTML = `
-                <div class="feedback-title">${overallCorrect ? '🎉 Perfect Conjugation!' : '📊 Round Results: ' + correctCount + ' / ' + totalForms + ' forms correct'}</div>
-                <div class="feedback-srs-info" style="margin: 0.25rem 0; font-weight: 600; font-size: 0.9rem;">⭐ SRS Mastery (${q.verbKey} - ${q.tenseName}): Level ${newProg.masteryLevel}/5</div>
+                <div class="feedback-title">${overallCorrect ? this.label('perfect', '🎉 Perfect Conjugation!') : `${this.label('roundResults', '📊 Round Results:')} ${correctCount} / ${totalForms} ${this.label('formsCorrect', 'forms correct')}`}</div>
+                <div class="feedback-srs-info" style="margin: 0.25rem 0; font-weight: 600; font-size: 0.9rem;">${this.label('mastery', '⭐ SRS Mastery')} (${q.verbKey} - ${tenseDisplay}): ${this.label('masteryLevel', 'Level')} ${newProg.masteryLevel}/5</div>
             `;
             feedbackBox.style.display = 'block';
         }
@@ -1024,9 +1070,10 @@ class PracticeEngine {
 
             let type = item.type;
             let key = item.key;
+            const entry = item.entry || item.data || item;
             let newProg = null;
             if (this.srsStore) {
-                newProg = type ? this.srsStore.recordAnswer(type, key, isMatch) : this.srsStore.recordAnswer(key, isMatch);
+                newProg = type ? this.srsStore.recordAnswer(type, key, isMatch, entry) : this.srsStore.recordAnswer(key, isMatch, null, entry);
             } else {
                 newProg = { masteryLevel: 0 };
             }
@@ -1137,13 +1184,14 @@ class PracticeEngine {
 
         let type = item.type;
         let key = item.key;
+        const entry = item.entry || item.data || item;
         let newProg = null;
 
         if (this.srsStore) {
             if (type) {
-                newProg = this.srsStore.recordAnswer(type, key, isCorrect);
+                newProg = this.srsStore.recordAnswer(type, key, isCorrect, entry);
             } else {
-                newProg = this.srsStore.recordAnswer(key, isCorrect);
+                newProg = this.srsStore.recordAnswer(key, isCorrect, null, entry);
             }
         } else {
             newProg = { masteryLevel: 0, level: 0 };
@@ -1252,30 +1300,30 @@ class PracticeEngine {
         container.innerHTML = `
             <div class="session-summary-box">
                 <span class="summary-icon">🎉</span>
-                <h2 style="font-size: 1.17em;">Practice Round Complete!</h2>
-                <p>Great job! You answered ${this.sessionCorrectItems.length} out of ${this.currentSession.length} correctly.</p>
+                <h2 style="font-size: 1.17em;">${this.label('completeTitle', 'Practice Round Complete!')}</h2>
+                <p>${this.label('completeText', 'Great job! You answered')} ${this.sessionCorrectItems.length} ${this.label('outOf', 'out of')} ${this.currentSession.length} ${this.label('correctly', 'correctly.')}</p>
 
                 <div class="summary-stats-grid">
                     <div class="stat-box">
                         <span class="stat-num">${this.sessionScore}</span>
-                        <span class="stat-lbl">Points Earned</span>
+                        <span class="stat-lbl">${this.label('points', 'Points Earned')}</span>
                     </div>
                     <div class="stat-box">
                         <span class="stat-num">${this.masteredThisSession.length}</span>
-                        <span class="stat-lbl">Items Mastered</span>
+                        <span class="stat-lbl">${this.label('mastered', 'Items Mastered')}</span>
                     </div>
                     <div class="stat-box">
                         <span class="stat-num">${streakInfo.streakDays}🔥</span>
-                        <span class="stat-lbl">Daily Streak</span>
+                        <span class="stat-lbl">${this.label('streak', 'Daily Streak')}</span>
                     </div>
                 </div>
 
                 <div class="summary-actions">
                     <button class="game-btn secondary-btn" onclick="appEngine.practice.startSession('all', 'all', true)">
-                        🔁 Review Weak Spots Now
+                        ${this.label('reviewWeak', '🔁 Review Weak Spots Now')}
                     </button>
-                    <button class="game-btn" onclick="appEngine.setAppMode('practice')">
-                        ✅ Done for Today
+                    <button class="game-btn" onclick="appEngine.exitPractice ? appEngine.exitPractice() : appEngine.setAppMode('practice')">
+                        ${this.label('done', '✅ Done for Today')}
                     </button>
                 </div>
             </div>
@@ -1306,6 +1354,9 @@ PracticeEngine.TENSE_NAMES = {
     'subj': 'Subjunctive / Congiuntivo / Υποτακτική',
     'subj_imp': 'Congiuntivo imperfetto',
     'trap_pass': 'Trapassato prossimo',
+    'pass_rem': 'Passato remoto / Preterite',
+    'trap_rem': 'Trapassato remoto',
+    'subj_trap': 'Congiuntivo trapassato',
     'past': 'Past / Прошедшее время',
     'aor': 'Aorist / Αόριστος',
     'perf': 'Perfect / Παρακείμενος',

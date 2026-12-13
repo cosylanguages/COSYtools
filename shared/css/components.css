@@ -26,6 +26,13 @@
                            : Contextual layout and state utility modifiers
    ───────────────────────────────────────────────────────────────────────────── */
 
+/* Visibility utility used by tool markup (the base stylesheet is not loaded everywhere). */
+.hidden { display: none; }
+
+.tool-filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin: 0 0 1rem; }
+.tool-filter-row label { font-weight: 600; color: var(--ink-soft, #5b5448); }
+.tool-filter-row select { padding: 0.4rem 0.6rem; border: 1px solid var(--border-color, #e5ded2); border-radius: 8px; background: var(--cream-card, #fffdf8); color: var(--ink, #2f2a22); font: inherit; }
+
 :root {
     /* Button System Variables */
     --btn-font-sans: var(--font-sans, 'COSY Sans', sans-serif);
@@ -85,7 +92,7 @@
     --cefr-c2-color: #0369a1;
 }
 
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
     /* CEFR Level Tag Dark Overrides */
     --cefr-a1-bg: #1b3823;
     --cefr-a1-color: #81c995;
@@ -135,8 +142,8 @@ html[data-theme="dark"], body.theme-dark {
   gap: 1rem;
 }
 
-html[data-theme="dark"] #cosy-nav,
-body.theme-dark #cosy-nav {
+html[data-theme="cosy-dark-disabled"] #cosy-nav,
+body.cosy-dark-disabled #cosy-nav {
   background: rgba(22, 26, 23, 0.95) !important;
   border-color: #323A34 !important;
 }
@@ -1927,32 +1934,32 @@ body.theme-projector .btn-projector-toggle {
 }
 
 /* Dark Mode Support for In-Page Jump Navigation */
-html[data-theme="dark"] .session-mini-nav,
-body.theme-dark .session-mini-nav {
+html[data-theme="cosy-dark-disabled"] .session-mini-nav,
+body.cosy-dark-disabled .session-mini-nav {
   background: rgba(30, 36, 32, 0.95) !important;
   border-color: #38423b !important;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4) !important;
 }
 
-html[data-theme="dark"] .sd-jump-link,
-body.theme-dark .sd-jump-link,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link,
-body.theme-dark .session-mini-nav .sd-jump-link {
+html[data-theme="cosy-dark-disabled"] .sd-jump-link,
+body.cosy-dark-disabled .sd-jump-link,
+html[data-theme="cosy-dark-disabled"] .session-mini-nav .sd-jump-link,
+body.cosy-dark-disabled .session-mini-nav .sd-jump-link {
   color: #c2cfc5 !important;
 }
 
-html[data-theme="dark"] .sd-jump-link:hover,
-body.theme-dark .sd-jump-link:hover,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link:hover,
-body.theme-dark .session-mini-nav .sd-jump-link:hover {
+html[data-theme="cosy-dark-disabled"] .sd-jump-link:hover,
+body.cosy-dark-disabled .sd-jump-link:hover,
+html[data-theme="cosy-dark-disabled"] .session-mini-nav .sd-jump-link:hover,
+body.cosy-dark-disabled .session-mini-nav .sd-jump-link:hover {
   color: #ffffff !important;
   background: rgba(255, 255, 255, 0.1) !important;
 }
 
-html[data-theme="dark"] .sd-jump-link.active,
-body.theme-dark .sd-jump-link.active,
-html[data-theme="dark"] .session-mini-nav .sd-jump-link.active,
-body.theme-dark .session-mini-nav .sd-jump-link.active {
+html[data-theme="cosy-dark-disabled"] .sd-jump-link.active,
+body.cosy-dark-disabled .sd-jump-link.active,
+html[data-theme="cosy-dark-disabled"] .session-mini-nav .sd-jump-link.active,
+body.cosy-dark-disabled .session-mini-nav .sd-jump-link.active {
   color: #ffffff !important;
   background: var(--indigo, #4F46E5) !important;
   box-shadow: 0 2px 8px rgba(79, 70, 229, 0.4);
@@ -2258,7 +2265,7 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
   color: white;
 }
 .course-card-relocation {
-  background: linear-gradient(135deg, #d66161, #8a2a2a);
+  background: linear-gradient(135deg, #0CA2B0, #087A80);
   color: white;
 }
 .course-card-upcoming {
@@ -2279,7 +2286,7 @@ body.theme-dark .session-mini-nav .sd-jump-link.active {
 .btn-card-white[data-accent="plum"] { --btn-accent-color: var(--plum); }
 .btn-card-white[data-accent="green"] { --btn-accent-color: var(--green); }
 .btn-card-white[data-accent="navy"] { --btn-accent-color: var(--navy); }
-.btn-card-white[data-accent="relocation"] { --btn-accent-color: #d66161; }
+.btn-card-white[data-accent="relocation"] { --btn-accent-color: #0CA2B0; }
 
 /* Coming Soon Clean CSS Classes */
 .coming-soon-cta-sec {
@@ -2799,3 +2806,98 @@ button:active, .btn-primary:active, .btn-secondary:active, .ref-btn:active {
 @media (max-width: 600px) {
   div:has(> select.daily-lang-select) { flex-wrap: wrap !important; }
 }
+
+/* COSY card language (canonical, mirrors COSYlanguages .info-card) */
+.lang-card {
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(46, 74, 51, 0.08);
+  border: 1px solid rgba(74, 107, 80, 0.12);
+}
+
+/* COSY badge sub-type language (canonical) */
+.badge-tag-uppercase {
+  border-radius: 100px;
+  padding: 4px 12px;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
+
+/* Verb family / prefixed derivatives */
+.verb-family-block {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color, #e2e8f0);
+}
+.verb-family-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+}
+.verb-family-kicker {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft, #64748b);
+}
+.verb-family-base {
+    font-size: 0.85rem;
+    color: var(--ink-soft, #64748b);
+}
+.verb-family-intro {
+    margin: 0 0 0.75rem;
+    font-size: 0.9rem;
+    color: var(--ink-soft, #64748b);
+}
+.verb-family-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.verb-family-pill {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.1rem;
+    padding: 0.45rem 0.7rem;
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 999px;
+    background: var(--bg-soft, #f8fafc);
+    color: var(--ink, #0f172a);
+    font: inherit;
+    line-height: 1.15;
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
+}
+.verb-family-pill:hover,
+.verb-family-pill:focus-visible {
+    border-color: var(--accent, #2563eb);
+    background: var(--accent-soft, #eff6ff);
+    transform: translateY(-1px);
+}
+.verb-family-pill.is-current {
+    border-color: var(--accent, #2563eb);
+    background: var(--accent-soft, #eff6ff);
+    cursor: default;
+}
+.verb-family-pill.is-static {
+    cursor: default;
+    border-style: dashed;
+}
+.verb-family-pill.is-static:hover {
+    border-color: var(--border-color, #e2e8f0);
+    background: var(--bg-soft, #f8fafc);
+    transform: none;
+}
+.verb-family-pill-verb {
+    font-weight: 700;
+}
+.verb-family-pill-meta {
+    font-size: 0.72rem;
+    color: var(--ink-soft, #64748b);
+    white-space: nowrap;
+}
+.tense-card[hidden] { display: none; }

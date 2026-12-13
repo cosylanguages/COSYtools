@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Genre des Noms et Pluriels en Français | COSYtools</title>
+    <link rel="icon" href="../../../shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
     <meta name="description" content="Vérificateur de genre des noms français, terminaisons et règles du pluriel.">
     <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/fr/genre/index.html">
     <meta property="og:title" content="Genre des Noms et Pluriels en Français | COSYtools">
@@ -24,12 +25,12 @@
     <link rel="apple-touch-icon" href="../../../shared/images/pwa/apple-touch-icon.png">
     <meta name="theme-color" content="#0ABBB5">
   <link rel="stylesheet" href="../../../shared/css/components.css">
-      <link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip.css">
+      <link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip.css?v=20261202-3">
     <script src="../../../shared/js/sw-register.js" defer></script>
 </head>
 <body data-product="professional">
     <!-- Shared Ecosystem Strip -->
-<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="fr"><button id="cosy-theme-toggle" class="cosy-theme-toggle-btn" aria-label="Changer de thème" style="background:none; cursor:pointer;">Dark</button></div>
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="fr"></div>
 <!-- /Shared Ecosystem Strip -->
     <div class="app-container">
         <header class="app-header">
@@ -51,8 +52,8 @@
             <section id="search-section-container" class="search-section">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="noun-search-input" placeholder="Tapez un nom (ex: soleil, maison, hibou)..." autocomplete="off" autofocus aria-label="Search noun">
-                    <button id="clear-search-btn" class="clear-btn" aria-label="Clear search">&times;</button>
+                    <input type="text" id="noun-search-input" placeholder="Tapez un nom (ex: soleil, maison, hibou)..." autocomplete="off" autofocus aria-label="Rechercher un nom">
+                    <button id="clear-search-btn" class="clear-btn" aria-label="Effacer la recherche">&times;</button>
                 </div>
                 <div id="search-suggestions" class="suggestions-list"></div>
             </section>
@@ -61,12 +62,18 @@
             <section id="game-container" class="game-card" style="display: none;">
                 <div class="game-header">
                     <div class="game-title">
-                        <h2>🎮 Jeu d'Entraînement : Le ou La ?</h2>
-                        <div class="game-mode-selector" style="margin-top: 6px;"><button id="mode-gender-btn" class="badge active-mode" onclick="appEngine.setPracticeMode('gender')">🏷️ Genre</button> <button id="mode-ending-btn" class="badge" onclick="appEngine.setPracticeMode('ending')">🔤 Terminaisons</button> <button id="mode-cases-btn" class="badge" onclick="appEngine.setPracticeMode('articles')">📌 Articles &amp; Pluriels</button></div>
+                        <h2>🎮 Jeu d'Entraînement : Les terminaisons</h2>
+                        <div class="game-mode-selector" style="margin-top: 6px;"><button id="mode-ending-btn" class="badge active-mode" onclick="appEngine.setPracticeMode('ending')">🔤 Terminaisons</button> <button id="mode-cases-btn" class="badge" onclick="appEngine.setPracticeMode('articles')">📌 Articles</button> <button id="mode-plural-btn" class="badge" onclick="appEngine.setPracticeMode('plural')">🔢 Pluriels</button></div>
+                        <div class="game-mode-selector" style="margin-top: 6px;" role="group" aria-label="Filtrer les noms par régularité">
+                            <span class="practice-filter-label">Type de nom :</span>
+                            <button id="regularity-all-btn" class="badge active-mode" onclick="appEngine.setRegularityFilter('all')">Tous</button>
+                            <button id="regularity-regular-btn" class="badge" onclick="appEngine.setRegularityFilter('regular')">Réguliers</button>
+                            <button id="regularity-irregular-btn" class="badge" onclick="appEngine.setRegularityFilter('irregular')">Irréguliers</button>
+                        </div>
                     </div>
                     <div class="score-badge">
                         <span>Score : <strong id="game-score">0</strong></span>
-                        <span class="streak">🔥 Streak: <strong id="game-streak">0</strong></span>
+                        <span class="streak">🔥 Série : <strong id="game-streak">0</strong></span>
                     </div>
                 </div>
 
@@ -76,8 +83,9 @@
                 </div>
 
                 <div class="game-choice-group">
-                    <button class="choice-btn masc-btn" onclick="appEngine.checkGameChoice('Masculin')">♂️ Masculin (Le)</button>
-                    <button class="choice-btn fem-btn" onclick="appEngine.checkGameChoice('Féminin')">♀️ Féminin (La)</button>
+                    <button class="choice-btn masc-btn" data-value="Masculin" onclick="appEngine.checkGameChoice('Masculin')">♂️ Masculin (Le)</button>
+                    <button class="choice-btn fem-btn" data-value="Féminin" onclick="appEngine.checkGameChoice('Féminin')">♀️ Féminin (La)</button>
+                    <button class="choice-btn both-btn" data-value="Masculin / Féminin" onclick="appEngine.checkGameChoice('Masculin / Féminin')">♂️♀️ Les deux</button>
                 </div>
 
                 <div id="game-feedback-box" class="feedback-card" style="display: none;"></div>
@@ -137,8 +145,8 @@
     <!-- Shared Shell Footer -->
 <footer class="app-footer cosy-footer">
   <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
-    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
-    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+    <p><strong>COSYtools</strong> — Outils de référence linguistique dans 14 langues. 100% côté client & privé.</p>
+    <p><small>© COSYlanguages. Outils de référence linguistique ouverts.</small></p>
   </div>
 </footer>
     </div>
@@ -147,6 +155,6 @@
     <script src="js/engine.js"></script>
 <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
-  <script src="../../../shared/vendor/ecosystem-strip.js" defer></script>
+  <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>

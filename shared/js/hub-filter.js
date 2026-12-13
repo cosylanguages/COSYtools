@@ -1,6 +1,6 @@
 /**
  * Hub filtering: language + tool type + free-text search + "in development" toggle.
- * State is mirrored in the URL (?lang=fr&type=gender-case&q=avoir&dev=1) so views can be
+ * State is mirrored in the URL (?lang=fr&type=gender&q=avoir&dev=1) so views can be
  * bookmarked and other COSY apps can deep-link into a filtered hub.
  * Cards and filter controls are rendered by scripts/generate_hub.js from catalog.json.
  */
@@ -68,7 +68,7 @@
     const pill = state.lang !== 'all' ? findPill('data-filter-lang', state.lang) : null;
     if (pill && pill.hasAttribute('data-dev-only') && !state.dev) state.dev = true;
 
-    const hasContext = Boolean(state.lang || state.q);
+    const hasContext = Boolean(state.lang || state.q || (state.type && state.type !== 'all'));
     const secondaryLanguage = state.lang && state.lang !== 'all' && !isPrimaryLanguage(state.lang);
     const languageDetails = $('#hub-more-languages');
     if (languageDetails && secondaryLanguage) languageDetails.open = true;
@@ -80,6 +80,11 @@
     if (devBox) devBox.checked = state.dev;
     setPressed('data-filter-lang', state.lang);
     setPressed('data-filter-type', state.type);
+    const languageSelect = $('#hub-lang-filter');
+    if (languageSelect && state.lang && languageSelect.value !== state.lang) {
+      languageSelect.value = state.lang;
+      if (window.COSYLanguageMenu) window.COSYLanguageMenu.refresh(languageSelect);
+    }
 
     let visibleTools = 0;
     $$('.engine-card').forEach(card => {
@@ -182,6 +187,8 @@
     apply();
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
-  else init();
+  // The language menu renders its pills on DOMContentLoaded, and readUrl() looks
+  // for them. Defer scripts run at readyState "interactive", so always wait.
+  if (document.readyState === 'complete') init();
+  else document.addEventListener('DOMContentLoaded', init);
 })();

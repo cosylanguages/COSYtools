@@ -47,7 +47,7 @@ The central inventory is maintained in `catalog.json`. Each entry defines:
 | :--- | :--- | :--- |
 | `id` | `string` | Unique tool identifier (e.g. `fr-conjugeur`, `ru-rod-padezhi`). |
 | `language` | `string` | Two-letter ISO 639-1 language code (e.g. `fr`, `ru`, `de`). |
-| `type` | `string` | Task category: `conjugation`, `gender-case`, `syntax`, or `speaking`. |
+| `type` | `string` | Task category: `conjugation`, `gender`, `case`, `gender-case`, `nouns`, `prepositions`, `syntax`, or `speaking`. Use `gender` for gender-only tools, `case` for case-only tools, and `gender-case` only when the tool covers both. |
 | `status` | `string` | Maturity level: `stable`, `beta`, or `stub`. |
 | `title` | `string` | Native-language display title. |
 | `description` | `string` | Native-language summary of features. |
@@ -77,8 +77,30 @@ All COSYtools engines accept headword query parameters on page load to link dire
 - **Hub Page Filtering:** `?lang=<code>`, `?type=<type>`, `?q=<search>`, `?dev=1`
   *Example:* `https://cosylanguages.github.io/COSYtools/?lang=de&type=conjugation`
 
-### Daily Page (`practice/daily/`)
-The Daily page shows the verb and preposition of the day (from COSYdata) and a directory of the other daily surfaces across the ecosystem. Each kind of daily element stays in the repository that owns it; COSYtools links out to those pages instead of copying their content.
+### English language tools
+
+- `tools/en/irregular-verbs/` — principal parts, full conjugation tables, pattern groups and practice.
+- `tools/en/verb-prep/` — 553 dependent prepositions for verbs, nouns and adjectives, including phrasal verbs.
+- `tools/en/speaking-bot/` — nine CEFR-levelled role-play scenarios with instant feedback.
+- `tools/en/nouns/` — plurals, countable/uncountable nouns, articles and quantifiers.
+- `tools/en/particles/` — core prepositions of place, time and movement, plus dependent patterns.
+- `tools/en/syntax/` — questions, negatives, word order, clauses and sentence patterns.
+- `verb-patterns/index.html` — cross-language verb pattern guide.
+
+### Daily verb practice (hub element)
+The daily practice lives on the hub itself. `index.html` mounts `shared/js/daily-tools.js` above the tool filters: one self-contained element with three tabs — verb forms, verb + preposition and phrasal verb — and the exercise happens in the card. There is no separate `/practice/daily/` page any more; old links to that path are redirected to `/#daily` by `404.html`.
+
+Form drills keep the `shared/engines/srs-store.js` API, but it now writes the canonical `cosy_study_v1` store through the vendored `shared/vendor/practice-kit-*.js` files. It imports the old per-tool keys, merges a newer review from an old cached page, and keeps them as a rollback snapshot. Cards use the COSYdata entry id plus facet (`fr:parler:verb#conjugation:indicatif-present`) when the dataset carries one; Form pages load generated entry-id maps so migrated progress keeps the same identity. The maps prefer the real COSYdata entry id, so `avoir besoin` resolves to `fr:avoir-besoin-de:phrase`, not a slug guess. The canonical store is owned by COSYpractice and shared with COSYdata Word Lab; the ownership map is `COSYdata/docs/practice.md`.
+
+Lexical metadata follows the same ownership rule. COSYdata owns definitions, examples, transcription, synonyms/antonyms, level and grammatical metadata; COSYtools keeps the drill rules (`grammar_rule`, `common_mistake`, `pattern`, government, phrasal flags). `npm run generate:cosydata-lexicon` writes `shared/data/cosydata-lexicon-<lang>.json` from a COSYdata checkout (`COSYDATA_ROOT` or `../COSYdata`), and `shared/js/cosydata-lexicon.js` merges it into the loaded datasets. Canonical definitions win and canonical examples lead the list; local examples remain for drill coverage, and local content is the fallback for words COSYdata does not cover. `npm run test:cosydata-lexicon` checks both the snapshot and the merge.
+
+Form Lab keeps six questions apart: conjugation drills one lexical verb (`parler`, `se lever`) and never a phrase with its own object (`κάνω σκι`); verb + preposition drills one verb and its governed preposition (`dépendre de`, `depend on`); phrasal verbs drills one particle (`give up`) or two (`put up with`); collocations drill verb + noun/adjective + preposition (`avoir besoin de`, `be interested in`); declension drills noun/adjective case forms; case government drills the case a preposition or verb governs. `practice/index.html` links each facet to its live tool, and `tools/en/verb-prep`, `tools/fr/regime`, `tools/it/reggenza` and `tools/de/praepositionen` accept `?type=verbs|nouns|adjectives` for collocation deep links. COSYtools' practice engine filters phrase entries out of conjugation pools, and `npm run test:engine-base` covers the rule.
+
+The gender tools keep lookup only: `tools/fr/genre`, `tools/it/genere`, `tools/el/genos-ptoseis` and `tools/ru/rod-padezhi` no longer quiz gender because that practice belongs to Word Lab. Their in-page games now practise endings, articles/plurals and cases.
+
+The verb data lives here: `shared/data/verbs-<lang>.json` for paradigms, `tools/<lang>/<tool>/data/verbs.json` for government, transitivity and English phrasal flags, and `tools/<lang>/<tool>/data/nouns.json` / `adjectives.json` for collocations. COSYdata's daily verb cards are content feeds, not the practice item bank.
+
+The exercises read the verb, verb + preposition and phrasal verb cards from COSYdata and drill them locally. Speaking, writing, fun facts, words and idioms stay on their own surfaces. The element accepts `?lang=<code>` and `?band=<a1|a2|b1-b2|c1-c2>`; `?date=<YYYY-MM-DD>` opens another day.
 
 | Element | Owning repository | Where it is shown |
 | :--- | :--- | :--- |
@@ -86,8 +108,6 @@ The Daily page shows the verb and preposition of the day (from COSYdata) and a d
 | Speaking & Writing prompts, Daily Challenge | COSYpractice | COSYpractice `#daily-challenge` |
 | Fun fact, word, idiom (hub strip) | COSYlanguages | COSYlanguages home (daily strip) |
 | Cultural spotlights (holiday, science, music, film & TV) | COSYevents | COSYevents home |
-
-The page accepts `?lang=<code>` and `?level=<CEFR>` (default `B1`). The link directory is generated by `COSYDailyFeed.getDailyDestinations()` in `shared/js/daily-feed.js` and requires no network access.
 
 ---
 

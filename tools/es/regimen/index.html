@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Régimen Preposicional del Español | COSYtools</title>
+    <link rel="icon" href="../../../shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
+    <meta name="description" content="Preposiciones que rigen los verbos, nombres y adjetivos del español, con ejemplos y práctica.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/es/regimen/index.html">
+    <meta property="og:title" content="Régimen Preposicional del Español | COSYtools">
+    <meta property="og:description" content="Preposiciones que rigen los verbos, nombres y adjetivos del español, con ejemplos y práctica.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYtools/tools/es/regimen/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Régimen Preposicional del Español | COSYtools">
+    <meta name="twitter:description" content="Preposiciones que rigen los verbos, nombres y adjetivos del español, con ejemplos y práctica.">
+    <script src="../../../shared/js/cosy-theme.js"></script>
+    <link rel="stylesheet" href="../../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../../shared/css/cosy-tokens.css">
+    <link rel="stylesheet" href="../../../shared/css/tokens.css">
+    <link rel="stylesheet" href="../../../shared/css/base.css">
+    <link rel="stylesheet" href="../../../shared/css/tool-lookup.css">
+    <link rel="stylesheet" href="../../../shared/css/components.css">
+    <link rel="stylesheet" href="style.css?v=20261210-1">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="../../../shared/images/pwa/apple-touch-icon.png">
+    <meta name="theme-color" content="#0ABBB5">
+    <link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip.css?v=20261202-3">
+    <script src="../../../shared/js/sw-register.js" defer></script>
+</head>
+<body data-product="professional">
+<!-- Shared Ecosystem Strip -->
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="es"></div>
+<!-- /Shared Ecosystem Strip -->
+<header class="app-header" data-icon="🇪🇸" data-title="Régimen Preposicional" data-tagline="Preposiciones del español"><h1>Régimen Preposicional del Español</h1></header>
+<main class="tool-container">
+    <section class="intro-card">
+        <h2>¿Qué preposición pide cada palabra?</h2>
+        <p>Escribe un verbo, un nombre o un adjetivo. Verás el patrón, la regla, dos ejemplos y el error típico. Después puedes practicar con la preposición que falta.</p>
+    </section>
+
+    <div class="search-box">
+        <label class="search-label" for="search-input">Buscar una palabra</label>
+        <input type="text" id="search-input" placeholder="pensar, miedo, contento …" autocomplete="off" aria-describedby="search-help">
+        <p id="search-help" class="search-help">Escribe al menos dos letras. Usa las flechas para elegir y Enter para abrir.</p>
+        <div id="search-suggestions" class="suggestions-box" aria-label="Sugerencias"></div>
+    </div>
+
+    <div class="filter-row" role="group" aria-label="Filtrar por tipo de palabra">
+        <button class="filter-chip is-active" data-type="all" type="button">Todo</button>
+        <button class="filter-chip" data-type="verb" type="button">Verbos</button>
+        <button class="filter-chip" data-type="noun" type="button">Nombres</button>
+        <button class="filter-chip" data-type="adjective" type="button">Adjetivos</button>
+    </div>
+
+    <div class="regimen-layout">
+        <section class="results-panel" aria-label="Resultados">
+            <h2 class="panel-title">Entradas <span id="result-count" class="result-count">0</span></h2>
+            <ul id="results" class="results-list"></ul>
+        </section>
+
+        <section id="result-display" class="detail-card" aria-live="polite">
+            <p class="detail-empty">Elige una palabra de la lista para ver su régimen.</p>
+        </section>
+    </div>
+
+    <section class="practice-panel" aria-labelledby="practice-title">
+        <div class="practice-heading">
+            <div>
+                <span class="practice-kicker">Práctica</span>
+                <h2 id="practice-title">La preposición que falta</h2>
+            </div>
+            <span id="practice-level" class="practice-family"></span>
+        </div>
+        <p id="practice-prompt" class="practice-prompt"></p>
+        <div class="practice-controls">
+            <input id="practice-answer" type="text" autocomplete="off" placeholder="Escribe la preposición…" aria-label="Respuesta">
+            <button id="practice-check" type="button">Comprobar</button>
+            <button id="practice-next" type="button" class="secondary">Otra palabra</button>
+        </div>
+        <p id="practice-feedback" class="practice-feedback" aria-live="polite"></p>
+    </section>
+</main>
+<!-- Shared Shell Footer -->
+<footer class="app-footer cosy-footer">
+  <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
+    <p><strong>COSYtools</strong> — Herramientas de consulta lingüística en 14 idiomas. 100% en el cliente y privado.</p>
+    <p><small>© COSYlanguages. Herramientas de consulta lingüística abiertas.</small></p>
+  </div>
+</footer>
+<script src="../../../shared/js/shell.js" defer></script>
+<script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>
+<script>
+(function () {
+    const TYPE_LABEL = { verb: 'Verbo', noun: 'Nombre', adjective: 'Adjetivo' };
+    const state = { entries: [], filter: 'all', current: null, practice: null };
+
+    function fold(text) {
+        return String(text || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    }
+
+    function escapeHtml(value) {
+        return String(value == null ? '' : value).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+    }
+
+    async function loadAll() {
+        const files = [['verb', 'data/verbs.json'], ['noun', 'data/nouns.json'], ['adjective', 'data/adjectives.json']];
+        const groups = await Promise.all(files.map(async ([type, url]) => {
+            try {
+                const response = await fetch(url);
+                if (!response.ok) return [];
+                const data = await response.json();
+                return Object.entries(data).map(([key, record]) => ({ key, type, record }));
+            } catch (error) {
+                return [];
+            }
+        }));
+        return groups.flat().sort((a, b) => fold(a.key).localeCompare(fold(b.key), 'es'));
+    }
+
+    function visibleEntries() {
+        return state.entries.filter(entry => state.filter === 'all' || entry.type === state.filter);
+    }
+
+    function renderResults() {
+        const list = document.getElementById('results');
+        const items = visibleEntries();
+        document.getElementById('result-count').textContent = String(items.length);
+        list.innerHTML = items.map(entry =>
+            '<li><button type="button" class="result-item" data-key="' + escapeHtml(entry.key) + '">' +
+            '<span class="result-word">' + escapeHtml(entry.key) + '</span>' +
+            '<span class="result-prep">' + escapeHtml((entry.record.prepositions || []).join(' / ')) + '</span>' +
+            '<span class="result-type">' + escapeHtml(TYPE_LABEL[entry.type]) + ' · ' + escapeHtml(entry.record.level) + '</span>' +
+            '</button></li>'
+        ).join('');
+        list.querySelectorAll('.result-item').forEach(button => {
+            button.addEventListener('click', () => select(button.dataset.key, true));
+        });
+    }
+
+    function renderDetail(entry) {
+        const record = entry.record;
+        const detail = document.getElementById('result-display');
+        const chips = (record.prepositions || []).map(prep => '<span class="prep-chip">' + escapeHtml(prep) + '</span>').join('');
+        detail.innerHTML =
+            '<div class="detail-head">' +
+                '<h2>' + escapeHtml(entry.key) + '</h2>' +
+                '<span class="detail-type">' + escapeHtml(TYPE_LABEL[entry.type]) + ' · ' + escapeHtml(record.level) + '</span>' +
+            '</div>' +
+            '<p class="detail-pattern">' + escapeHtml(record.pattern) + '</p>' +
+            '<div class="prep-chips">' + chips + (record.pronominal ? '<span class="prep-chip prep-chip-alt">pronominal</span>' : '') + '</div>' +
+            '<p class="detail-definition">' + escapeHtml(record.definition) + '</p>' +
+            '<div class="detail-rule"><h3>Regla</h3><p>' + escapeHtml(record.grammar_rule) + '</p></div>' +
+            '<div class="detail-examples"><h3>Ejemplos</h3><ul>' + (record.examples || []).map(ex => '<li>' + escapeHtml(ex) + '</li>').join('') + '</ul></div>' +
+            '<p class="detail-mistake">' + escapeHtml(record.common_mistake) + '</p>' +
+            (record.synonyms && record.synonyms.length ? '<p class="detail-meta"><strong>Sinónimos:</strong> ' + record.synonyms.map(escapeHtml).join(', ') + '</p>' : '') +
+            (record.antonyms && record.antonyms.length ? '<p class="detail-meta"><strong>Antónimos:</strong> ' + record.antonyms.map(escapeHtml).join(', ') + '</p>' : '');
+    }
+
+    function select(key, scroll) {
+        const entry = state.entries.find(item => item.key === key);
+        if (!entry) return false;
+        state.current = entry;
+        renderDetail(entry);
+        document.querySelectorAll('.result-item').forEach(button => {
+            button.classList.toggle('is-active', button.dataset.key === key);
+        });
+        if (scroll) document.getElementById('result-display').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return true;
+    }
+
+    function search(term) {
+        const query = fold(term);
+        if (!query) return [];
+        return visibleEntries().filter(entry => fold(entry.key).includes(query)).slice(0, 40);
+    }
+
+    function renderSuggestions(term) {
+        const box = document.getElementById('search-suggestions');
+        const matches = search(term).slice(0, 8);
+        if (!matches.length) { box.innerHTML = ''; box.classList.remove('is-open'); return; }
+        box.innerHTML = matches.map(entry =>
+            '<button type="button" class="suggestion-item" data-key="' + escapeHtml(entry.key) + '">' +
+            '<strong>' + escapeHtml(entry.key) + '</strong> <span>' + escapeHtml((entry.record.prepositions || []).join(' / ')) + '</span>' +
+            '</button>'
+        ).join('');
+        box.classList.add('is-open');
+        box.querySelectorAll('.suggestion-item').forEach(button => {
+            button.addEventListener('click', () => {
+                document.getElementById('search-input').value = button.dataset.key;
+                box.innerHTML = '';
+                box.classList.remove('is-open');
+                select(button.dataset.key, true);
+            });
+        });
+    }
+
+    function newPractice() {
+        const pool = visibleEntries().filter(entry => (entry.record.prepositions || []).length);
+        if (!pool.length) return;
+        const entry = pool[Math.floor(Math.random() * pool.length)];
+        state.practice = entry;
+        const preps = entry.record.prepositions.filter(prep => prep !== 'none');
+        const target = preps[Math.floor(Math.random() * preps.length)];
+        state.practice.target = target;
+        state.practice.answer = entry.record.pattern.replace(
+            new RegExp('(^|\\s)' + target + '(?=\\s|$|\\s*\\+)'), '$1___'
+        );
+        document.getElementById('practice-prompt').textContent = state.practice.answer;
+        document.getElementById('practice-level').textContent = TYPE_LABEL[entry.type] + ' · ' + entry.record.level;
+        document.getElementById('practice-feedback').textContent = '';
+        document.getElementById('practice-answer').value = '';
+    }
+
+    function checkPractice() {
+        if (!state.practice) return;
+        const given = fold(document.getElementById('practice-answer').value.trim());
+        const expected = fold(state.practice.target);
+        const feedback = document.getElementById('practice-feedback');
+        if (!given) { feedback.textContent = 'Escribe una preposición.'; return; }
+        if (given === expected) {
+            feedback.textContent = 'Correcto: ' + state.practice.key + ' + ' + state.practice.target;
+            feedback.className = 'practice-feedback is-correct';
+        } else {
+            feedback.textContent = 'No: ' + state.practice.key + ' pide «' + state.practice.target + '».';
+            feedback.className = 'practice-feedback is-wrong';
+        }
+    }
+
+    async function init() {
+        state.entries = await loadAll();
+        renderResults();
+        newPractice();
+
+        const input = document.getElementById('search-input');
+        input.addEventListener('input', event => {
+            renderSuggestions(event.target.value.trim());
+        });
+        input.addEventListener('keydown', event => {
+            if (event.key === 'Enter') {
+                const first = search(input.value.trim())[0];
+                if (first) select(first.key, true);
+            }
+            if (event.key === 'Escape') {
+                const box = document.getElementById('search-suggestions');
+                box.innerHTML = '';
+                box.classList.remove('is-open');
+            }
+        });
+
+        document.querySelectorAll('.filter-chip').forEach(chip => {
+            chip.addEventListener('click', () => {
+                document.querySelectorAll('.filter-chip').forEach(other => other.classList.remove('is-active'));
+                chip.classList.add('is-active');
+                state.filter = chip.dataset.type;
+                renderResults();
+                newPractice();
+            });
+        });
+
+        document.getElementById('practice-check').addEventListener('click', checkPractice);
+        document.getElementById('practice-answer').addEventListener('keydown', event => {
+            if (event.key === 'Enter') checkPractice();
+        });
+        document.getElementById('practice-next').addEventListener('click', newPractice);
+
+        const params = new URLSearchParams(window.location.search);
+        const deep = params.get('q') || params.get('word');
+        if (deep) {
+            input.value = deep;
+            const first = search(deep)[0] || state.entries.find(entry => fold(entry.key) === fold(deep));
+            if (first) select(first.key, false);
+        }
+    }
+
+    init();
+})();
+</script>
+</body>
+</html>

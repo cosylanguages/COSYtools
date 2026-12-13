@@ -49,7 +49,7 @@
           },
           "default_level": {
             "type": "string",
-            "enum": ["A0", "A1", "A2", "B1", "B2", "B2+"]
+            "enum": ["A1", "A1", "A2", "B1", "B2", "B2+"]
           },
           "description": {
             "type": "string"
@@ -117,7 +117,7 @@
                         },
                         "cefr_level": {
                           "type": "string",
-                          "enum": ["A0", "A1", "A2", "B1", "B2", "B2+"]
+                          "enum": ["A1", "A1", "A2", "B1", "B2", "B2+"]
                         },
                         "definition": {
                           "type": "string"
