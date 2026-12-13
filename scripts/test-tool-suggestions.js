@@ -42,6 +42,11 @@ async function testPage(tool) {
   const box = d.getElementById('search-suggestions');
   const input = box && box.parentElement.querySelector('input[type="text"], input[type="search"], input:not([type])');
   if (!box || !input) { ok(false, `${tool}: search box found`); return; }
+  const isVisible = (el) => { for (let n = el; n; n = n.parentElement) if (w.getComputedStyle(n).display === 'none') return false; return true; };
+  if (!isVisible(box)) {
+    const modeBtn = [...d.querySelectorAll('button')].find(b => /dictionary|dictionnaire|dizionario|consulta|lookup|consult|nachschlagen|словарь|λεξικό/i.test((b.id || '') + ' ' + (b.textContent || '')));
+    if (modeBtn) { modeBtn.click(); await sleep(150); }
+  }
 
   // Wait up to 15s for the tool's data to load: keep trying letters until a suggestion shows up
   let typed = null;
