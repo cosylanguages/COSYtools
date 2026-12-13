@@ -1,0 +1,53 @@
+{
+  "id": "./",
+  "name": "COSY Português",
+  "short_name": "COSY PT",
+  "description": "Português: Dicionário e gramática.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0ABBB5",
+  "lang": "pt",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Pesquisar uma palavra",
+      "short_name": "Pesquisar",
+      "url": "./index.html"
+    },
+    {
+      "name": "Conjugação",
+      "short_name": "Verbos",
+      "url": "./conjugeur/"
+    },
+    {
+      "name": "Zona de exercícios",
+      "short_name": "Exercícios",
+      "url": "../../practice/index.html"
+    }
+  ],
+  "categories": [
+    "education",
+    "reference"
+  ]
+}

@@ -40,13 +40,19 @@ class FrenchRegimeEngine {
             this.datasets.verbs = await verbsRes.json();
             this.datasets.nouns = await nounsRes.json();
             this.datasets.adjectives = await adjRes.json();
+            if (typeof COSYDataLexicon !== 'undefined') {
+                this.datasets = await COSYDataLexicon.applyAll(this.datasets, 'cosy-fr-regime', ['verbs', 'nouns', 'adjectives']);
+            }
 
+            const initialType = new URLSearchParams(location.search).get('type');
+            if (initialType && this.datasets[initialType]) this.setWordType(initialType);
             this.renderFilterPills();
             this.updateFilteredKeys();
             this.practice = new PracticeManager(this, this.srs);
 
             this.updateSrsStatsBar();
             this.bindEvents();
+            if (initialType && ['verbs', 'nouns', 'adjectives'].includes(initialType)) this.setSessionFilter(initialType);
             this.handleInitialQueryParams();
             if (!location.search) this.setAppMode('practice');
         } catch (err) {
@@ -135,15 +141,17 @@ class FrenchRegimeEngine {
     }
 
     startSrsSession() {
+        if (!this.practice) return;
+
         const typeFilter = (this.sessionFilter === 'mixed' || this.sessionFilter === 'weak') ? 'all' : this.sessionFilter;
         const isWeak = (this.sessionFilter === 'weak');
 
         const launcherCard = document.getElementById('session-launcher-card');
         if (launcherCard) launcherCard.style.display = 'none';
+        const practiceCard = document.getElementById('srs-practice-card');
+        if (practiceCard) practiceCard.style.display = 'block';
 
-        if (this.practice) {
-            this.practice.startSession('all', typeFilter, isWeak);
-        }
+        this.practice.startSession('all', typeFilter, isWeak);
     }
 
     nextSrsQuestion() {
@@ -269,7 +277,7 @@ class FrenchRegimeEngine {
             isCorrect = true;
         }
 
-        const srsResult = this.srs.recordAnswer(current.type, current.key, isCorrect);
+        const srsResult = this.srs.recordAnswer(current.type, current.key, isCorrect, data);
 
         const feedback = document.getElementById('srs-feedback-box');
         feedback.style.display = 'block';
@@ -551,8 +559,11 @@ class FrenchRegimeEngine {
         if (matches.length > 0 && suggestionsBox) {
             suggestionsBox.innerHTML = matches.slice(0, 6).map(key => {
                 const data = this.activeDb[key];
-                const preps = (data.prepositions || []).join(' / ');
-                const prepLabel = preps === 'none' ? 'Direct' : `Prép : ${preps}`;
+                const preps = data.prepositions || [];
+                const realPreps = preps.filter(p => p !== 'none');
+                const prepLabel = realPreps.length === 0
+                    ? 'Direct'
+                    : (preps.includes('none') ? `Direct / Prép : ${realPreps.join(' / ')}` : `Prép : ${realPreps.join(' / ')}`);
                 return `
                 <button type="button" class="suggestion-item" data-key="${String(key).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}" onclick="appEngine.selectSuggestion(this.dataset.key)">
                     <span><strong>${key}</strong></span>
@@ -648,12 +659,15 @@ class FrenchRegimeEngine {
         }
 
         const prepBadge = document.getElementById('prep-badge');
-        const prepList = (data.prepositions || []).join(' / ');
-        if (prepList === 'none') {
+        const preps = data.prepositions || [];
+        const realPreps = preps.filter(p => p !== 'none');
+        if (realPreps.length === 0) {
             prepBadge.textContent = 'Direct (sans préposition)';
             prepBadge.className = 'badge trans-vt';
         } else {
-            prepBadge.textContent = `Préposition : ${prepList}`;
+            prepBadge.textContent = preps.includes('none')
+                ? `Direct ou préposition : ${realPreps.join(' / ')}`
+                : `Préposition : ${realPreps.join(' / ')}`;
             prepBadge.className = 'badge prep-badge';
         }
 

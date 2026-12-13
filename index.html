@@ -14,7 +14,7 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Language Reference & Practice Tools | COSYtools">
     <meta name="twitter:description" content="COSYtools provides free language reference tools, verb conjugators, noun gender checkers, case declensions, and practice exercises across 14 languages.">
-    <link rel="icon" href="shared/images/cosylanguages.png">
+    <link rel="icon" href="shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="shared/images/pwa/apple-touch-icon.png">
     <meta name="theme-color" content="#0ABBB5">
@@ -31,18 +31,20 @@
     <link rel="stylesheet" href="shared/css/tools.css">
     <link rel="stylesheet" href="shared/styles/reference.css">
     <link rel="stylesheet" href="shared/css/hub.css">
+    <link rel="stylesheet" href="shared/css/daily-board.css?v=20261203-5">
     <link rel="stylesheet" href="shared/css/hero.css">
 
     <script src="shared/js/shell.js" defer></script>
     <script src="shared/js/hub-i18n.js" defer></script>
+    <script src="shared/vendor/language-menu.js" defer></script>
     <script src="shared/js/hub-filter.js" defer></script>
     <script src="shared/js/hero-chips.js" defer></script>
-      <link rel="stylesheet" href="shared/vendor/ecosystem-strip.css">
+      <link rel="stylesheet" href="shared/vendor/ecosystem-strip.css?v=20261202-3">
     <script src="shared/js/sw-register.js" defer></script>
 </head>
 <body class="engines-hub-page" data-product="professional">
     <!-- Shared Ecosystem Strip -->
-<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="en"><button id="cosy-theme-toggle" class="cosy-theme-toggle-btn" aria-label="Switch theme" style="background:none; cursor:pointer;">Dark</button></div>
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="en"></div>
 <!-- /Shared Ecosystem Strip -->
 
     <!-- Sticky Header & Ecosystem Navigation -->
@@ -53,10 +55,9 @@
             <img src="shared/assets/logo.png" alt="COSYtools Logo" style="width: 26px; height: 26px; border-radius: 6px; object-fit: cover;">
             <strong>COSYtools</strong>
           </a>
-          <span class="sep">/</span>
-          <span class="current">Reference Hub</span>
         </div>
-        <nav class="sd-jump-links" aria-label="COSYtools Quick Navigation" style="display: flex; align-items: center; gap: 0.75rem;">
+        <nav class="cosy-global-links" data-ecosystem-links aria-label="COSYlanguages ecosystem"></nav>
+        <nav class="sd-jump-links" aria-label="COSYtools Quick Navigation" style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: nowrap;">
           <a href="#hub-tool-results" class="sd-jump-link" data-i18n="nav_tools" hidden>Tools</a>
           <a href="practice/index.html" class="sd-jump-link" data-i18n="nav_practice">Practice</a>
           <div class="cosy-ui-lang-switcher" style="margin-left: 0.5rem; display: flex; align-items: center; gap: 0.4rem;">
@@ -69,6 +70,8 @@
               <option value="el">Ελληνικά</option>
             </select>
           </div>
+          <div class="cosy-global-tools" data-ecosystem-tools></div>
+          <button type="button" class="cosy-theme-toggle-btn" data-cosy-theme-toggle aria-label="Switch theme">🌙</button>
         </nav>
       </div>
     </header>
@@ -104,49 +107,65 @@
             </div>
             <div class="tools-hero-chips" role="group" aria-label="Tool types">
               <button type="button" class="tools-chip" data-jump-type="conjugation" data-i18n="type_conjugation">Verb conjugation</button>
-              <button type="button" class="tools-chip" data-jump-type="gender-case" data-i18n="type_gender_case">Gender &amp; cases</button>
+              <button type="button" class="tools-chip" data-jump-type="gender" data-i18n="type_gender">Noun gender</button>
+              <button type="button" class="tools-chip" data-jump-type="case" data-i18n="type_case">Noun cases</button>
+              <button type="button" class="tools-chip" data-jump-type="nouns" data-i18n="type_nouns">Nouns &amp; articles</button>
               <button type="button" class="tools-chip" data-jump-type="syntax" data-i18n="type_syntax">Prepositions &amp; syntax</button>
               <button type="button" class="tools-chip" data-jump-type="speaking" data-i18n="type_speaking">Speaking practice</button>
             </div>
+            <p class="tools-hero-app-link"><a href="tools/de/">COSY Deutsch</a><a href="tools/fr/">COSY Français</a><a href="tools/es/">COSY Español</a><a href="tools/it/">COSY Italiano</a><a href="tools/en/">COSY English</a><a href="tools/pt/">COSY Português</a><a href="tools/ru/">COSY Русский</a><a href="tools/el/">COSY Ελληνικά</a><a href="tools/hy/">COSY Հայերեն</a><a href="tools/ka/">COSY ქართული</a><a href="tools/br/">COSY Brezhoneg</a><a href="tools/ba/">COSY Башҡортса</a><a href="tools/cv/">COSY Чӑвашла</a><a href="tools/tt/">COSY Татарча</a></p>
           </div>
         </div>
       </div>
 
       <div class="page" style="max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;">
 
+        <!-- Daily element: the three verb exercises COSYtools owns, drilled in place.
+             No separate daily page: this is the daily practice surface. -->
+        <section id="daily" class="daily-home-section" aria-label="Today's verb practice on COSYtools">
+          <div data-daily-tools
+               data-lang="en"
+               data-band="b1-b2"
+               data-elements="verb,verb-prep,phrasal-verb"
+               data-title="Today on COSYtools"
+               data-subtitle="Three short daily verb exercises: forms, verb + preposition and phrasal verbs."></div>
+        </section>
+
         <!-- Filter Bar -->
         <!-- HUB:FILTERS:START (generated by scripts/generate_hub.js from catalog.json — do not edit by hand) -->
         <div class="filter-section hub-filter-panel">
-            <div class="filter-row hub-primary-languages" id="hub-primary-languages" role="group" aria-labelledby="hub-lang-label">
-            <span class="filter-label" id="hub-lang-label" data-i18n="filter_lang_label">Choose a language:</span>
-            <button type="button" class="fpill" data-filter-lang="en" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">EN</span> English</button>
-            <button type="button" class="fpill" data-filter-lang="fr" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">FR</span> Français</button>
-            <button type="button" class="fpill" data-filter-lang="it" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">IT</span> Italiano</button>
-            <button type="button" class="fpill" data-filter-lang="el" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">EL</span> Ελληνικά</button>
-            <button type="button" class="fpill" data-filter-lang="ru" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">RU</span> Русский</button>
-          </div>
-          <details class="hub-secondary-options" id="hub-more-languages">
-            <summary><span data-i18n="filter_more_languages">Other languages</span><span class="hub-dev-count">9 <span data-i18n="filter_in_development">in development</span></span></summary>
-            <div class="filter-row hub-other-languages" role="group" aria-label="Other languages in development">
-              <button type="button" class="fpill" data-filter-lang="all" data-i18n="filter_all_langs" aria-pressed="false">All languages</button>
-            <button type="button" class="fpill" data-filter-lang="es" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">ES</span> Español</button>
-            <button type="button" class="fpill" data-filter-lang="de" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">DE</span> Deutsch</button>
-            <button type="button" class="fpill" data-filter-lang="pt" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">PT</span> Português</button>
-            <button type="button" class="fpill" data-filter-lang="hy" data-dev-only="true" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">HY</span> Հայերեն</button>
-            <button type="button" class="fpill" data-filter-lang="ka" data-dev-only="true" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">KA</span> ქართული</button>
-            <button type="button" class="fpill" data-filter-lang="tt" data-dev-only="true" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">TT</span> Татарча</button>
-            <button type="button" class="fpill" data-filter-lang="ba" data-dev-only="true" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">BA</span> Башҡортса</button>
-            <button type="button" class="fpill" data-filter-lang="br" data-dev-only="true" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">BR</span> Brezhoneg</button>
-            <button type="button" class="fpill" data-filter-lang="cv" data-dev-only="true" aria-pressed="false"><span class="hub-lang-code" aria-hidden="true">CV</span> Чӑвашла</button>
+            <div class="filter-row hub-language-picker" id="hub-language-picker" role="group" aria-labelledby="hub-lang-label">
+              <span class="filter-label" id="hub-lang-label" data-i18n="filter_lang_label">Choose a language:</span>
+              <select id="hub-lang-filter" data-language-menu data-language-more-label="+ 9 languages"
+                      data-language-main-group-id="hub-primary-languages" data-language-attr="data-filter-lang"
+                      data-language-dev-only="" aria-label="Choose a language">
+                <option value="all" data-i18n="filter_all_langs">All languages</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="it">Italiano</option>
+                <option value="el">Ελληνικά</option>
+                <option value="ru">Русский</option>
+                <option value="es">Español</option>
+                <option value="de">Deutsch</option>
+                <option value="pt">Português</option>
+                <option value="hy">Հայերեն</option>
+                <option value="ka">ქართული</option>
+                <option value="tt">Татарча</option>
+                <option value="ba">Башҡортса</option>
+                <option value="br">Brezhoneg</option>
+                <option value="cv">Чӑвашла</option>
+              </select>
             </div>
-          </details>
           <details class="hub-secondary-options" id="hub-advanced-filters">
             <summary data-i18n="filter_more_options">More filters</summary>
             <div class="filter-row" role="group" aria-labelledby="hub-type-label">
               <span class="filter-label" id="hub-type-label" data-i18n="filter_type_label">Tool type:</span>
               <button type="button" class="fpill active" data-filter-type="all" data-i18n="filter_all_types" aria-pressed="true">All types</button>
             <button type="button" class="fpill" data-filter-type="conjugation" data-i18n="type_conjugation" aria-pressed="false">Verb conjugation</button>
+            <button type="button" class="fpill" data-filter-type="gender" data-i18n="type_gender" aria-pressed="false">Noun gender</button>
+            <button type="button" class="fpill" data-filter-type="case" data-i18n="type_case" aria-pressed="false">Noun cases</button>
             <button type="button" class="fpill" data-filter-type="gender-case" data-i18n="type_gender_case" aria-pressed="false">Gender &amp; cases</button>
+            <button type="button" class="fpill" data-filter-type="nouns" data-i18n="type_nouns" aria-pressed="false">Nouns &amp; articles</button>
             <button type="button" class="fpill" data-filter-type="syntax" data-i18n="type_syntax" aria-pressed="false">Prepositions &amp; syntax</button>
             <button type="button" class="fpill" data-filter-type="speaking" data-i18n="type_speaking" aria-pressed="false">Speaking practice</button>
             </div>
@@ -154,7 +173,7 @@
               <label class="hub-dev-toggle">
                 <input type="checkbox" id="hub-show-dev">
                 <span data-i18n="filter_show_dev">Show incomplete tools</span>
-                <span class="hub-dev-count">(12)</span>
+                <span class="hub-dev-count">(0)</span>
               </label>
             </div>
           </details>
@@ -164,7 +183,7 @@
         </div>
         <!-- HUB:FILTERS:END -->
 
-        <p id="hub-language-prompt" class="hub-language-prompt" data-i18n="choose_language_hint">Choose one of five languages to see its tools.</p>
+        <p id="hub-language-prompt" class="hub-language-prompt" data-i18n="choose_language_hint">Choose a language to see its tools.</p>
 
         <div id="no-results-box" class="no-results" style="display: none;">
             <span class="cosy-icon icon-search no-results-icon" aria-hidden="true"></span>
@@ -261,20 +280,6 @@
                 </div>
             </a>
 
-            <!-- Daily Practice: Verb Conjugation & Prepositions -->
-            <a href="practice/daily/index.html" class="ref-card" data-search="daily verb conjugation preposition governance practice drills word of the day phrasal verb idiom speaking writing fun fact spotlight ecosystem links">
-                <div>
-                    <div class="ref-card-header">
-                        <span class="ref-card-icon"><span class="cosy-icon icon-calendar" aria-hidden="true">📅</span></span>
-                        <h2 class="ref-card-title">Daily Verb &amp; Preposition</h2>
-                    </div>
-                    <p class="ref-card-desc">Featured verb conjugation and case governance drills, plus links to every daily element across the COSY ecosystem: word, phrasal verb, idiom, speaking and writing prompts, fun fact, and cultural spotlights.</p>
-                </div>
-                <div class="engine-cta-btn">
-                    <span>▶ Launch Daily Practice</span>
-                </div>
-            </a>
-
             <!-- Quick Practice Drills -->
             <a href="practice/index.html" class="ref-card" data-search="quick practice drills weak spots srs review flashcards">
                 <div>
@@ -298,20 +303,19 @@
         <section class="hub-section" data-section="conjugation" aria-labelledby="sec-conjugation">
           <div class="category-header" id="sec-conjugation" role="heading" aria-level="2"><span class="cosy-icon icon-book" aria-hidden="true"></span> <span data-i18n="type_conjugation">Verb conjugation</span></div>
           <div class="engines-grid">
-          <a href="tools/en/irregular-verbs/" class="engine-card" data-tool="en-irregular-verbs" data-lang="en" data-type="conjugation" data-status="stable" data-search="english english en conjugation conjugation verb conjugation english irregular verbs engine english irregular verb forms, vowel patterns, and practice drills. english en irregular verbs principal parts base past simple past participle pattern groups conjugation">
+          <a href="tools/en/irregular-verbs/" class="engine-card" data-tool="en-irregular-verbs" data-lang="en" data-type="conjugation" data-status="stable" data-search="english english en conjugation conjugation verb conjugation english verb conjugator english verb conjugation for irregular and regular verbs: principal parts, full tense tables, questions, negatives and practice. english en verbs irregular regular conjugation principal parts base past simple past participle present perfect continuous tenses pattern groups">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">EN</div>
                 <div class="engine-title-area">
-                  <h3>English Irregular Verbs Engine</h3>
+                  <h3>English Verb Conjugator</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">English (English)</span>
                     <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    
                   </div>
                 </div>
               </div>
-              <p class="engine-desc">English irregular verb forms, vowel patterns, and practice drills.</p>
+              <p class="engine-desc">English verb conjugation for irregular and regular verbs: principal parts, full tense tables, questions, negatives and practice.</p>
             </div>
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
@@ -325,7 +329,6 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Français (French)</span>
                     <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    
                   </div>
                 </div>
               </div>
@@ -343,7 +346,6 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Italiano (Italian)</span>
                     <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    
                   </div>
                 </div>
               </div>
@@ -361,7 +363,6 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Русский (Russian)</span>
                     <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    
                   </div>
                 </div>
               </div>
@@ -379,7 +380,6 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Ελληνικά (Greek)</span>
                     <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    
                   </div>
                 </div>
               </div>
@@ -396,8 +396,7 @@
                   <h3>Conjugación de Verbos Españoles</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Español (Spanish)</span>
-                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
                   </div>
                 </div>
               </div>
@@ -415,7 +414,6 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Deutsch (German)</span>
                     <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    
                   </div>
                 </div>
               </div>
@@ -432,8 +430,7 @@
                   <h3>Conjugação de Verbos Portugueses</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Português (Portuguese)</span>
-                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
                   </div>
                 </div>
               </div>
@@ -442,7 +439,7 @@
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
 
-          <a href="tools/hy/conjugeur/" class="engine-card" data-tool="hy-conjugeur" data-lang="hy" data-type="conjugation" data-status="stub" data-search="հայերեն armenian hy conjugation conjugation verb conjugation հայերեն բայերի խոնարհում հայերեն բայերի խոնարհման աղյուսակներ և ժամանակաձևեր: ">
+          <a href="tools/hy/conjugeur/" class="engine-card" data-tool="hy-conjugeur" data-lang="hy" data-type="conjugation" data-status="beta" data-search="հայերեն armenian hy conjugation conjugation verb conjugation հայերեն բայերի խոնարհում հայերեն բայերի խոնարհման աղյուսակներ և ժամանակաձևեր: ">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">HY</div>
@@ -450,8 +447,7 @@
                   <h3>Հայերեն բայերի խոնարհում</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Հայերեն (Armenian)</span>
-                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
                   </div>
                 </div>
               </div>
@@ -460,7 +456,7 @@
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
 
-          <a href="tools/ka/conjugeur/" class="engine-card" data-tool="ka-conjugeur" data-lang="ka" data-type="conjugation" data-status="stub" data-search="ქართული georgian ka conjugation conjugation verb conjugation ქართული ზმნების უღვლილება ქართული ზმნების უღვლილების ცხრილები და მწკრივები. ">
+          <a href="tools/ka/conjugeur/" class="engine-card" data-tool="ka-conjugeur" data-lang="ka" data-type="conjugation" data-status="beta" data-search="ქართული georgian ka conjugation conjugation verb conjugation ქართული ზმნების უღვლილება ქართული ზმნების უღვლილების ცხრილები და მწკრივები. ">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">KA</div>
@@ -468,8 +464,7 @@
                   <h3>ქართული ზმნების უღვლილება</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">ქართული (Georgian)</span>
-                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
                   </div>
                 </div>
               </div>
@@ -478,7 +473,7 @@
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
 
-          <a href="tools/tt/conjugeur/" class="engine-card" data-tool="tt-conjugeur" data-lang="tt" data-type="conjugation" data-status="stub" data-search="татарча tatar tt conjugation conjugation verb conjugation татар фигыльләренең затланышы татар фигыльләренең затланыш таблицалары һәм заман аффикслары. ">
+          <a href="tools/tt/conjugeur/" class="engine-card" data-tool="tt-conjugeur" data-lang="tt" data-type="conjugation" data-status="beta" data-search="татарча tatar tt conjugation conjugation verb conjugation татар фигыльләренең затланышы татар фигыльләренең затланыш таблицалары һәм заман аффикслары. ">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">TT</div>
@@ -486,8 +481,7 @@
                   <h3>Татар фигыльләренең затланышы</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Татарча (Tatar)</span>
-                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
                   </div>
                 </div>
               </div>
@@ -496,7 +490,7 @@
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
 
-          <a href="tools/ba/conjugeur/" class="engine-card" data-tool="ba-conjugeur" data-lang="ba" data-type="conjugation" data-status="stub" data-search="башҡортса bashkir ba conjugation conjugation verb conjugation башҡорт ҡалыплары башҡорт теле ҡалыплары һәм фиғелдәр төҙөлөшө. ">
+          <a href="tools/ba/conjugeur/" class="engine-card" data-tool="ba-conjugeur" data-lang="ba" data-type="conjugation" data-status="beta" data-search="башҡортса bashkir ba conjugation conjugation verb conjugation башҡорт ҡалыплары башҡорт теле ҡалыплары һәм фиғелдәр төҙөлөшө. ">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">BA</div>
@@ -504,8 +498,7 @@
                   <h3>Башҡорт ҡалыплары</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Башҡортса (Bashkir)</span>
-                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
                   </div>
                 </div>
               </div>
@@ -514,7 +507,7 @@
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
 
-          <a href="tools/br/conjugeur/" class="engine-card" data-tool="br-conjugeur" data-lang="br" data-type="conjugation" data-status="stub" data-search="brezhoneg breton br conjugation conjugation verb conjugation anvlazh ar verboù brezhonek taolennoù anvlazh ar verboù brezhonek e pep amzer. ">
+          <a href="tools/br/conjugeur/" class="engine-card" data-tool="br-conjugeur" data-lang="br" data-type="conjugation" data-status="beta" data-search="brezhoneg breton br conjugation conjugation verb conjugation anvlazh ar verboù brezhonek taolennoù anvlazh ar verboù brezhonek e pep amzer. ">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">BR</div>
@@ -522,8 +515,7 @@
                   <h3>Anvlazh ar Verboù Brezhonek</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Brezhoneg (Breton)</span>
-                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
                   </div>
                 </div>
               </div>
@@ -532,7 +524,7 @@
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
 
-          <a href="tools/cv/conjugeur/" class="engine-card" data-tool="cv-conjugeur" data-lang="cv" data-type="conjugation" data-status="stub" data-search="чӑвашла chuvash cv conjugation conjugation verb conjugation чӑваш глаголĕсен сăпăрланăвĕ чӑваш глаголĕсен сăпăрлану таблицисем тата вăхăт хушăмĕсем. ">
+          <a href="tools/cv/conjugeur/" class="engine-card" data-tool="cv-conjugeur" data-lang="cv" data-type="conjugation" data-status="beta" data-search="чӑвашла chuvash cv conjugation conjugation verb conjugation чӑваш глаголĕсен сăпăрланăвĕ чӑваш глаголĕсен сăпăрлану таблицисем тата вăхăт хушăмĕсем. ">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">CV</div>
@@ -540,8 +532,7 @@
                   <h3>Чӑваш глаголĕсен сăпăрланăвĕ</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Чӑвашла (Chuvash)</span>
-                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
+                    <span class="card-type-tag" data-i18n="type_conjugation">Verb conjugation</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
                   </div>
                 </div>
               </div>
@@ -552,10 +543,10 @@
           </div>
         </section>
 
-        <section class="hub-section" data-section="gender-case" aria-labelledby="sec-gender-case">
-          <div class="category-header" id="sec-gender-case" role="heading" aria-level="2"><span class="cosy-icon icon-scale" aria-hidden="true"></span> <span data-i18n="type_gender_case">Gender &amp; cases</span></div>
+        <section class="hub-section" data-section="gender" aria-labelledby="sec-gender">
+          <div class="category-header" id="sec-gender" role="heading" aria-level="2"><span class="cosy-icon icon-scale" aria-hidden="true"></span> <span data-i18n="type_gender">Noun gender</span></div>
           <div class="engines-grid">
-          <a href="tools/fr/genre/" class="engine-card" data-tool="fr-genre" data-lang="fr" data-type="gender-case" data-status="stable" data-search="français french fr gender-case gender-case gender &amp; cases genre des noms et pluriels en français vérificateur de genre des noms français, terminaisons et règles du pluriel. french fr français gender genre nouns articles plurals">
+          <a href="tools/fr/genre/" class="engine-card" data-tool="fr-genre" data-lang="fr" data-type="gender" data-status="stable" data-search="français french fr gender gender noun gender genre des noms et pluriels en français vérificateur de genre des noms français, terminaisons et règles du pluriel. french fr français gender genre nouns articles plurals">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">FR</div>
@@ -563,8 +554,7 @@
                   <h3>Genre des Noms et Pluriels en Français</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Français (French)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span>
                   </div>
                 </div>
               </div>
@@ -573,7 +563,7 @@
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
 
-          <a href="tools/it/genere/" class="engine-card" data-tool="it-genere" data-lang="it" data-type="gender-case" data-status="stable" data-search="italiano italian it gender-case gender-case gender &amp; cases genere dei nomi e articoli italiani guida al genere dei nomi italiani, regole ed eccezioni. italian it italiano genere gender nouns articles">
+          <a href="tools/it/genere/" class="engine-card" data-tool="it-genere" data-lang="it" data-type="gender" data-status="stable" data-search="italiano italian it gender gender noun gender genere dei nomi e articoli italiani guida al genere dei nomi italiani, regole ed eccezioni. italian it italiano genere gender nouns articles">
             <div>
               <div class="engine-card-top">
                 <div class="engine-icon" aria-hidden="true">IT</div>
@@ -581,8 +571,7 @@
                   <h3>Genere dei Nomi e Articoli Italiani</h3>
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Italiano (Italian)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span>
                   </div>
                 </div>
               </div>
@@ -591,6 +580,169 @@
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
 
+          <a href="tools/es/genre/" class="engine-card" data-tool="es-genre" data-lang="es" data-type="gender" data-status="beta" data-search="español spanish es gender gender noun gender género de sustantivos en español reglas de género masculino y femenino para sustantivos en español. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">ES</div>
+                <div class="engine-title-area">
+                  <h3>Género de Sustantivos en Español</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Español (Spanish)</span>
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Reglas de género masculino y femenino para sustantivos en español.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/de/genus/" class="engine-card" data-tool="de-genus" data-lang="de" data-type="gender" data-status="beta" data-search="deutsch german de gender gender noun gender genus der substantive &amp; artikel regeln für der, die, das und genusbestimmung deutscher nomen. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">DE</div>
+                <div class="engine-title-area">
+                  <h3>Genus der Substantive &amp; Artikel</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Deutsch (German)</span>
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Regeln für der, die, das und Genusbestimmung deutscher Nomen.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/pt/genre/" class="engine-card" data-tool="pt-genre" data-lang="pt" data-type="gender" data-status="beta" data-search="português portuguese pt gender gender noun gender gênero dos substantivos em português regras de gênero gramatical e uso de artigos em português. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">PT</div>
+                <div class="engine-title-area">
+                  <h3>Gênero dos Substantivos em Português</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Português (Portuguese)</span>
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Regras de gênero gramatical e uso de artigos em português.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/br/genre/" class="engine-card" data-tool="br-genre" data-lang="br" data-type="gender" data-status="beta" data-search="brezhoneg breton br gender gender noun gender rizh an anvioù brezhonek reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">BR</div>
+                <div class="engine-title-area">
+                  <h3>Rizh an Anvioù Brezhonek</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Brezhoneg (Breton)</span>
+                    <span class="card-type-tag" data-i18n="type_gender">Noun gender</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+          </div>
+        </section>
+
+        <section class="hub-section" data-section="case" aria-labelledby="sec-case">
+          <div class="category-header" id="sec-case" role="heading" aria-level="2"><span class="cosy-icon icon-scale" aria-hidden="true"></span> <span data-i18n="type_case">Noun cases</span></div>
+          <div class="engines-grid">
+          <a href="tools/hy/cases/" class="engine-card" data-tool="hy-cases" data-lang="hy" data-type="case" data-status="beta" data-search="հայերեն armenian hy case case noun cases հայերեն հոլովումներ գոյականների հոլովման աղյուսակներ և վերջավորություններ: ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">HY</div>
+                <div class="engine-title-area">
+                  <h3>Հայերեն հոլովումներ</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Հայերեն (Armenian)</span>
+                    <span class="card-type-tag" data-i18n="type_case">Noun cases</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Գոյականների հոլովման աղյուսակներ և վերջավորություններ:</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/ka/cases/" class="engine-card" data-tool="ka-cases" data-lang="ka" data-type="case" data-status="beta" data-search="ქართული georgian ka case case noun cases ქართული ბრუნება არსებითი სახელების ბრუნების ცხრილები და ნიშნები. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">KA</div>
+                <div class="engine-title-area">
+                  <h3>ქართული ბრუნება</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">ქართული (Georgian)</span>
+                    <span class="card-type-tag" data-i18n="type_case">Noun cases</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">არსებითი სახელების ბრუნების ცხრილები და ნიშნები.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/tt/cases/" class="engine-card" data-tool="tt-cases" data-lang="tt" data-type="case" data-status="beta" data-search="татарча tatar tt case case noun cases татар килешләре татар теле исемнәренең килеш аффикслары таблицасы. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">TT</div>
+                <div class="engine-title-area">
+                  <h3>Татар килешләре</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Татарча (Tatar)</span>
+                    <span class="card-type-tag" data-i18n="type_case">Noun cases</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Татар теле исемнәренең килеш аффикслары таблицасы.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/ba/cases/" class="engine-card" data-tool="ba-cases" data-lang="ba" data-type="case" data-status="beta" data-search="башҡортса bashkir ba case case noun cases башҡорт килештәре башҡорт теле исемдәренең килеш ялғауҙары таблицаһы. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">BA</div>
+                <div class="engine-title-area">
+                  <h3>Башҡорт килештәре</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Башҡортса (Bashkir)</span>
+                    <span class="card-type-tag" data-i18n="type_case">Noun cases</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Башҡорт теле исемдәренең килеш ялғауҙары таблицаһы.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/cv/cases/" class="engine-card" data-tool="cv-cases" data-lang="cv" data-type="case" data-status="beta" data-search="чӑвашла chuvash cv case case noun cases чӑваш ятсен падежĕсем чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем. ">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">CV</div>
+                <div class="engine-title-area">
+                  <h3>Чӑваш ятсен падежĕсем</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Чӑвашла (Chuvash)</span>
+                    <span class="card-type-tag" data-i18n="type_case">Noun cases</span><span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+          </div>
+        </section>
+
+        <section class="hub-section" data-section="gender-case" aria-labelledby="sec-gender-case">
+          <div class="category-header" id="sec-gender-case" role="heading" aria-level="2"><span class="cosy-icon icon-scale" aria-hidden="true"></span> <span data-i18n="type_gender_case">Gender &amp; cases</span></div>
+          <div class="engines-grid">
           <a href="tools/ru/rod-padezhi/" class="engine-card" data-tool="ru-rod-padezhi" data-lang="ru" data-type="gender-case" data-status="stable" data-search="русский russian ru gender-case gender-case gender &amp; cases род и 6 падежей имен существительных определитель рода и таблица 6 падежей существительных русского языка. russian ru русский gender cases rod padezhi declension 6 cases">
             <div>
               <div class="engine-card-top">
@@ -600,11 +752,27 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Русский (Russian)</span>
                     <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    
                   </div>
                 </div>
               </div>
               <p class="engine-desc">Определитель рода и таблица 6 падежей существительных русского языка.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/ru/sklonenie/" class="engine-card" data-tool="ru-sklonenie" data-lang="ru" data-type="gender-case" data-status="stable" data-search="русский russian ru gender-case gender-case gender &amp; cases склонение прилагательных и местоимений падежные формы русских прилагательных, местоимений и правила для числительных. russian ru русский склонение прилагательные местоимения числительные adjectives pronouns declension">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">RU</div>
+                <div class="engine-title-area">
+                  <h3>Склонение прилагательных и местоимений</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Русский (Russian)</span>
+                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Падежные формы русских прилагательных, местоимений и правила для числительных.</p>
             </div>
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
@@ -618,7 +786,6 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Ελληνικά (Greek)</span>
                     <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    
                   </div>
                 </div>
               </div>
@@ -626,165 +793,25 @@
             </div>
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
+          </div>
+        </section>
 
-          <a href="tools/es/genre/" class="engine-card" data-tool="es-genre" data-lang="es" data-type="gender-case" data-status="beta" data-search="español spanish es gender-case gender-case gender &amp; cases género de sustantivos en español reglas de género masculino y femenino para sustantivos en español. ">
+        <section class="hub-section" data-section="nouns" aria-labelledby="sec-nouns">
+          <div class="category-header" id="sec-nouns" role="heading" aria-level="2"><span class="cosy-icon icon-scale" aria-hidden="true"></span> <span data-i18n="type_nouns">Nouns &amp; articles</span></div>
+          <div class="engines-grid">
+          <a href="tools/en/nouns/" class="engine-card" data-tool="en-nouns" data-lang="en" data-type="nouns" data-status="stable" data-search="english english en nouns nouns nouns &amp; articles english nouns &amp; articles english noun plurals, countable and uncountable nouns, a/an/the and quantifiers, with examples and a quick quiz. english en nouns plurals countable uncountable articles a an the quantifiers irregular plural">
             <div>
               <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">ES</div>
+                <div class="engine-icon" aria-hidden="true">EN</div>
                 <div class="engine-title-area">
-                  <h3>Género de Sustantivos en Español</h3>
+                  <h3>English Nouns &amp; Articles</h3>
                   <div class="engine-subtitle">
-                    <span class="card-lang-tag">Español (Spanish)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
+                    <span class="card-lang-tag">English (English)</span>
+                    <span class="card-type-tag" data-i18n="type_nouns">Nouns &amp; articles</span>
                   </div>
                 </div>
               </div>
-              <p class="engine-desc">Reglas de género masculino y femenino para sustantivos en español.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/de/genus/" class="engine-card" data-tool="de-genus" data-lang="de" data-type="gender-case" data-status="beta" data-search="deutsch german de gender-case gender-case gender &amp; cases genus der substantive &amp; artikel regeln für der, die, das und genusbestimmung deutscher nomen. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">DE</div>
-                <div class="engine-title-area">
-                  <h3>Genus der Substantive &amp; Artikel</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Deutsch (German)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Regeln für der, die, das und Genusbestimmung deutscher Nomen.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/pt/genre/" class="engine-card" data-tool="pt-genre" data-lang="pt" data-type="gender-case" data-status="beta" data-search="português portuguese pt gender-case gender-case gender &amp; cases gênero dos substantivos em português regras de gênero gramatical e uso de artigos em português. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">PT</div>
-                <div class="engine-title-area">
-                  <h3>Gênero dos Substantivos em Português</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Português (Portuguese)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-beta" data-i18n="status_beta">Beta</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Regras de gênero gramatical e uso de artigos em português.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/hy/cases/" class="engine-card" data-tool="hy-cases" data-lang="hy" data-type="gender-case" data-status="stub" data-search="հայերեն armenian hy gender-case gender-case gender &amp; cases հայերեն հոլովումներ գոյականների հոլովման աղյուսակներ և վերջավորություններ: ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">HY</div>
-                <div class="engine-title-area">
-                  <h3>Հայերեն հոլովումներ</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Հայերեն (Armenian)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Գոյականների հոլովման աղյուսակներ և վերջավորություններ:</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/ka/cases/" class="engine-card" data-tool="ka-cases" data-lang="ka" data-type="gender-case" data-status="stub" data-search="ქართული georgian ka gender-case gender-case gender &amp; cases ქართული ბრუნება არსებითი სახელების ბრუნების ცხრილები და ნიშნები. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">KA</div>
-                <div class="engine-title-area">
-                  <h3>ქართული ბრუნება</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">ქართული (Georgian)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">არსებითი სახელების ბრუნების ცხრილები და ნიშნები.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/tt/cases/" class="engine-card" data-tool="tt-cases" data-lang="tt" data-type="gender-case" data-status="stub" data-search="татарча tatar tt gender-case gender-case gender &amp; cases татар килешләре татар теле исемнәренең килеш аффикслары таблицасы. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">TT</div>
-                <div class="engine-title-area">
-                  <h3>Татар килешләре</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Татарча (Tatar)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Татар теле исемнәренең килеш аффикслары таблицасы.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/ba/cases/" class="engine-card" data-tool="ba-cases" data-lang="ba" data-type="gender-case" data-status="stub" data-search="башҡортса bashkir ba gender-case gender-case gender &amp; cases башҡорт килештәре башҡорт теле исемдәренең килеш ялғауҙары таблицаһы. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">BA</div>
-                <div class="engine-title-area">
-                  <h3>Башҡорт килештәре</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Башҡортса (Bashkir)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Башҡорт теле исемдәренең килеш ялғауҙары таблицаһы.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/br/genre/" class="engine-card" data-tool="br-genre" data-lang="br" data-type="gender-case" data-status="stub" data-search="brezhoneg breton br gender-case gender-case gender &amp; cases rizh an anvioù brezhonek reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">BR</div>
-                <div class="engine-title-area">
-                  <h3>Rizh an Anvioù Brezhonek</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Brezhoneg (Breton)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Reolennoù rizh an anvioù hag kemmoù-iñvadiñ e brezhoneg.</p>
-            </div>
-            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
-          </a>
-
-          <a href="tools/cv/cases/" class="engine-card" data-tool="cv-cases" data-lang="cv" data-type="gender-case" data-status="stub" data-search="чӑвашла chuvash cv gender-case gender-case gender &amp; cases чӑваш ятсен падежĕсем чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем. ">
-            <div>
-              <div class="engine-card-top">
-                <div class="engine-icon" aria-hidden="true">CV</div>
-                <div class="engine-title-area">
-                  <h3>Чӑваш ятсен падежĕсем</h3>
-                  <div class="engine-subtitle">
-                    <span class="card-lang-tag">Чӑвашла (Chuvash)</span>
-                    <span class="card-type-tag" data-i18n="type_gender_case">Gender &amp; cases</span>
-                    <span class="status-badge status-stub" data-i18n="status_stub">In development</span>
-                  </div>
-                </div>
-              </div>
-              <p class="engine-desc">Чӑваш ятсен падеж сăпăрлавĕ тата хушăмĕсен правиласем.</p>
+              <p class="engine-desc">English noun plurals, countable and uncountable nouns, a/an/the and quantifiers, with examples and a quick quiz.</p>
             </div>
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
@@ -794,6 +821,40 @@
         <section class="hub-section" data-section="syntax" aria-labelledby="sec-syntax">
           <div class="category-header" id="sec-syntax" role="heading" aria-level="2"><span class="cosy-icon icon-puzzle" aria-hidden="true"></span> <span data-i18n="type_syntax">Prepositions &amp; syntax</span></div>
           <div class="engines-grid">
+          <a href="tools/en/particles/" class="engine-card" data-tool="en-core-prepositions" data-lang="en" data-type="syntax" data-status="stable" data-search="english english en prepositions syntax prepositions &amp; syntax english core prepositions english prepositions of place, time and movement, plus dependent patterns, with examples and a quick quiz. english en prepositions place time movement direction dependent in on at since through quiz">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">EN</div>
+                <div class="engine-title-area">
+                  <h3>English Core Prepositions</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">English (English)</span>
+                    <span class="card-type-tag" data-i18n="type_syntax">Prepositions &amp; syntax</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">English prepositions of place, time and movement, plus dependent patterns, with examples and a quick quiz.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/en/syntax/" class="engine-card" data-tool="en-syntax" data-lang="en" data-type="syntax" data-status="stable" data-search="english english en syntax syntax prepositions &amp; syntax english syntax &amp; word order english questions, negatives, word order, relative clauses, conditionals and reported speech, with examples and a quick quiz. english en syntax word order questions negation relative clauses conditionals reported speech passive">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">EN</div>
+                <div class="engine-title-area">
+                  <h3>English Syntax &amp; Word Order</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">English (English)</span>
+                    <span class="card-type-tag" data-i18n="type_syntax">Prepositions &amp; syntax</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">English questions, negatives, word order, relative clauses, conditionals and reported speech, with examples and a quick quiz.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
           <a href="tools/en/verb-prep/" class="engine-card" data-tool="en-verb-prep" data-lang="en" data-type="syntax" data-status="stable" data-search="english english en prepositions syntax prepositions &amp; syntax english dependent prepositions english dependent prepositions, phrasal verbs, and prepositional patterns. english en verb prep dependent prepositions phrasals">
             <div>
               <div class="engine-card-top">
@@ -803,7 +864,6 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">English (English)</span>
                     <span class="card-type-tag" data-i18n="type_syntax">Prepositions &amp; syntax</span>
-                    
                   </div>
                 </div>
               </div>
@@ -821,7 +881,6 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Français (French)</span>
                     <span class="card-type-tag" data-i18n="type_syntax">Prepositions &amp; syntax</span>
-                    
                   </div>
                 </div>
               </div>
@@ -839,11 +898,27 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Italiano (Italian)</span>
                     <span class="card-type-tag" data-i18n="type_syntax">Prepositions &amp; syntax</span>
-                    
                   </div>
                 </div>
               </div>
               <p class="engine-desc">Preposizioni dei verbi e aggettivi italiani e sintassi.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/ru/particles/" class="engine-card" data-tool="ru-particles" data-lang="ru" data-type="syntax" data-status="stable" data-search="русский russian ru prepositions syntax prepositions &amp; syntax предлоги и падежное управление русского языка русские предлоги места, времени и направления, а также предложное управление глаголов с падежами и примерами. russian ru русский предлоги падежи управление prepositions cases">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">RU</div>
+                <div class="engine-title-area">
+                  <h3>Предлоги и падежное управление русского языка</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Русский (Russian)</span>
+                    <span class="card-type-tag" data-i18n="type_syntax">Prepositions &amp; syntax</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Русские предлоги места, времени и направления, а также предложное управление глаголов с падежами и примерами.</p>
             </div>
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
@@ -857,11 +932,27 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Ελληνικά (Greek)</span>
                     <span class="card-type-tag" data-i18n="type_syntax">Prepositions &amp; syntax</span>
-                    
                   </div>
                 </div>
               </div>
               <p class="engine-desc">Σύνταξη ελληνικών ρημάτων και εξαρτημένες προθέσεις.</p>
+            </div>
+            <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
+          </a>
+
+          <a href="tools/es/regimen/" class="engine-card" data-tool="es-regimen" data-lang="es" data-type="syntax" data-status="stable" data-search="español spanish es prepositions syntax prepositions &amp; syntax régimen preposicional del español preposiciones que rigen los verbos, nombres y adjetivos del español, con reglas, ejemplos y práctica. spanish es espanol regimen prepositions verb prepositions">
+            <div>
+              <div class="engine-card-top">
+                <div class="engine-icon" aria-hidden="true">ES</div>
+                <div class="engine-title-area">
+                  <h3>Régimen Preposicional del Español</h3>
+                  <div class="engine-subtitle">
+                    <span class="card-lang-tag">Español (Spanish)</span>
+                    <span class="card-type-tag" data-i18n="type_syntax">Prepositions &amp; syntax</span>
+                  </div>
+                </div>
+              </div>
+              <p class="engine-desc">Preposiciones que rigen los verbos, nombres y adjetivos del español, con reglas, ejemplos y práctica.</p>
             </div>
             <div class="engine-cta-btn"><span data-i18n="btn_open_tool">▶ Open tool</span></div>
           </a>
@@ -875,7 +966,6 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">Deutsch (German)</span>
                     <span class="card-type-tag" data-i18n="type_syntax">Prepositions &amp; syntax</span>
-                    
                   </div>
                 </div>
               </div>
@@ -898,7 +988,6 @@
                   <div class="engine-subtitle">
                     <span class="card-lang-tag">English (English)</span>
                     <span class="card-type-tag" data-i18n="type_speaking">Speaking practice</span>
-                    
                   </div>
                 </div>
               </div>
@@ -933,6 +1022,9 @@
     <p><small>© COSYlanguages. Open language reference tools.</small></p>
   </div>
 </footer>
-  <script src="shared/vendor/ecosystem-strip.js" defer></script>
+  <script src="shared/js/daily-engine.js?v=20261203-5" defer></script>
+  <script src="shared/js/daily-feed.js?v=20261210-1" defer></script>
+  <script src="shared/js/daily-tools.js?v=20261210-1" defer></script>
+  <script src="shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>

@@ -421,9 +421,9 @@
 .status-beta { color: #8a5a00; background: #fff4d6; border-color: #d99b00; }
 .status-stub { color: #555; background: #f0f0f0; border-color: #ccc; }
 
-[data-theme="dark"] .card-type-tag { color: #81c784; background: #1e3323; }
-[data-theme="dark"] .status-beta { color: #ffd479; background: #3a2d0b; border-color: #8a5a00; }
-[data-theme="dark"] .status-stub { color: #ccc; background: #333; border-color: #555; }
+[data-theme="cosy-dark-disabled"] .card-type-tag { color: #81c784; background: #1e3323; }
+[data-theme="cosy-dark-disabled"] .status-beta { color: #ffd479; background: #3a2d0b; border-color: #8a5a00; }
+[data-theme="cosy-dark-disabled"] .status-stub { color: #ccc; background: #333; border-color: #555; }
 
 .engine-card[data-status="stub"] { opacity: 0.88; border-style: dashed; }
 .hub-section + .hub-section { margin-top: 0.5rem; }
@@ -590,6 +590,42 @@ html.is-embedded body.engines-hub-page #hub > .page {
   padding: 0 0.65rem 0.75rem;
 }
 
+/* Daily board on the hub: full-width section above the tool filters. */
+.daily-home-section {
+  margin: 0 0 1.75rem;
+}
+
+.daily-home-section .daily-board {
+  padding: clamp(1rem, 2.4vw, 1.75rem);
+}
+
+.daily-home-link {
+  margin: 0.6rem 0 0;
+  text-align: right;
+}
+
+.daily-home-link a {
+  font-weight: 700;
+  color: var(--cosy-ink-sage, #2d6a4f);
+  text-decoration: none;
+}
+
+.daily-home-link a:hover,
+.daily-home-link a:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .daily-home-section .daily-board-head {
+    gap: 0.9rem;
+  }
+
+  .daily-home-section .daily-board-progress {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
 /* ── Product identity ─────────────────────────────────────────────────────
    The hub cards take their corner and lift from the product layer, so the
    `professional` identity on <body> drives them instead of a fixed choice. */
@@ -605,4 +641,24 @@ body[data-product] .ref-hero h1 {
   font-weight: var(--cosy-product-display-weight);
   letter-spacing: var(--cosy-product-tracking);
   line-height: var(--cosy-product-leading);
+}
+
+.tools-hero-app-link {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.35rem 0.9rem;
+    margin: 1rem 0 0;
+    font-size: 0.84rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.tools-hero-app-link a {
+    color: var(--cosy-ink-teal, #087a80);
+}
+
+.tools-hero-app-link a:hover,
+.tools-hero-app-link a:focus-visible {
+    text-decoration: underline;
 }

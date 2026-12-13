@@ -6,7 +6,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const { JSDOM, ResourceLoader } = require('jsdom');
+const { JSDOM, requestInterceptor } = require('jsdom');
 
 const ROOT = path.join(__dirname, '..');
 const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
@@ -23,9 +23,9 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(file).pipe(res);
 });
 
-class LocalOnly extends ResourceLoader {
-  fetch(url, opts) { return url.startsWith('http://127.0.0.1') ? super.fetch(url, opts) : Promise.resolve(Buffer.from('')); }
-}
+const localOnly = requestInterceptor((request) => {
+  if (!request.url.startsWith('http://127.0.0.1')) return new Response('', { status: 404 });
+});
 
 let failures = 0;
 function check(name, cond, detail) {
@@ -35,7 +35,7 @@ function check(name, cond, detail) {
 
 async function load(base, query) {
   const dom = await JSDOM.fromURL(`${base}/index.html${query || ''}`, {
-    runScripts: 'dangerously', resources: new LocalOnly(), pretendToBeVisual: true
+    runScripts: 'dangerously', resources: { interceptors: [localOnly] }, pretendToBeVisual: true
   });
   await new Promise(resolve => dom.window.addEventListener('load', resolve));
   await new Promise(r => setTimeout(r, 30));
@@ -58,9 +58,9 @@ const click = (doc, sel) => doc.querySelector(sel).click();
   check('every card links to an existing page', [...d.querySelectorAll('.engine-card')].every(a => fs.existsSync(path.join(ROOT, a.getAttribute('href'), 'index.html'))));
   check('cards render task category badges', [...d.querySelectorAll('.card-type-tag')].length === catalog.length);
   check('language filters use stable language codes', [...d.querySelectorAll('[data-filter-lang]:not([data-filter-lang="all"])')].every(button =>
-    button.querySelector('.hub-lang-code')?.textContent.trim().toLowerCase() === button.dataset.filterLang));
+    button.dataset.code === button.dataset.filterLang));
   check('primary language buttons follow the central registry', primaryLanguages.join(',') ===
-    [...d.querySelectorAll('#hub-primary-languages [data-filter-lang]')].map(button => button.dataset.filterLang).join(','));
+    [...d.querySelectorAll('#hub-primary-languages [data-filter-lang]:not([data-filter-lang="all"])')].map(button => button.dataset.filterLang).join(','));
   check('tool cards use stable language codes', [...d.querySelectorAll('.engine-card')].every(card =>
     card.querySelector('.engine-icon')?.textContent.trim().toLowerCase() === card.dataset.lang));
   check('section icons use COSY masks', [...d.querySelectorAll('.hub-section .category-header .cosy-icon')].length === d.querySelectorAll('.hub-section').length);
@@ -68,8 +68,8 @@ const click = (doc, sel) => doc.querySelector(sel).click();
   check('search input has aria-describedby search hint', d.getElementById('hub-search-input').getAttribute('aria-describedby') === 'search-hint');
 
   console.log('Hub: defaults');
-  check('five primary languages are shown first', [...d.querySelectorAll('#hub-primary-languages [data-filter-lang]')].map(b => b.dataset.filterLang).join(',') === 'en,fr,it,el,ru');
-  check('nine other languages are grouped in a collapsed section', d.querySelectorAll('#hub-more-languages [data-filter-lang]:not([data-filter-lang="all"])').length === 9 && !d.getElementById('hub-more-languages').open);
+  check('five primary languages are shown first', [...d.querySelectorAll('#hub-primary-languages [data-filter-lang]:not([data-filter-lang="all"])')].map(b => b.dataset.filterLang).join(',') === 'en,fr,it,el,ru');
+  check('nine other languages are grouped in a collapsed section', d.querySelectorAll('.clm-more .clm-item[data-filter-lang]:not([data-filter-lang="all"])').length === 9 && d.querySelector('.clm-more .clm-menu').hidden);
   check('language-specific tools wait for a language choice', d.getElementById('hub-tool-results').hidden && visibleIds(d).length === 0);
   check('language prompt is visible before a choice', !d.getElementById('hub-language-prompt').hidden);
   check('tools navigation waits for a language or search', d.querySelector('.sd-jump-link[href="#hub-tool-results"]').hidden);
@@ -84,8 +84,14 @@ const click = (doc, sel) => doc.querySelector(sel).click();
   check('tools navigation appears after language selection', !d.querySelector('.sd-jump-link[href="#hub-tool-results"]').hidden);
   click(d, '[data-filter-lang="all"]');
   check('all-language view shows stable tools only', visibleIds(d).length === stable.length, `${visibleIds(d).length} vs ${stable.length}`);
+  d.getElementById('hub-show-dev').click();
+  check('dev toggle reveals all tools before type checks', visibleIds(d).length === catalog.length);
+  click(d, '[data-filter-type="gender"]');
+  check('gender filter shows only gender tools', visibleIds(d).length === 6 && visibleIds(d).every(id => catalog.find(t => t.id === id).type === 'gender'));
+  click(d, '[data-filter-type="case"]');
+  check('case filter shows only case tools', visibleIds(d).length === 5 && visibleIds(d).every(id => catalog.find(t => t.id === id).type === 'case'));
   click(d, '[data-filter-type="gender-case"]');
-  check('type filter hides other types', visibleIds(d).every(id => catalog.find(t => t.id === id).type === 'gender-case'));
+  check('combined filter shows only tools covering both', visibleIds(d).length === 3 && visibleIds(d).every(id => catalog.find(t => t.id === id).type === 'gender-case'));
   check('empty sections are hidden', [...d.querySelectorAll('.hub-section')].filter(s => !s.hidden).length === 1);
   click(d, '[data-filter-lang="en"]');
   check('empty state appears when nothing matches (en + gender-case)', d.getElementById('no-results-box').style.display === 'block');

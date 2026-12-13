@@ -26,8 +26,7 @@
     function bandFromLevel(level) {
         var raw = String(level == null ? '' : level).trim().toLowerCase();
         if (!raw) return '';
-        if (raw === 'a0-a1' || raw === 'a2' || raw === 'b1-b2' || raw === 'c1-c2') return raw;
-        if (raw === 'a0' || raw === 'a1') return 'a0-a1';
+        if (raw === 'a1' || raw === 'a2' || raw === 'b1-b2' || raw === 'c1-c2') return raw;
         if (raw === 'a2') return 'a2';
         if (raw === 'b1' || raw === 'b2') return 'b1-b2';
         if (raw === 'c1' || raw === 'c2') return 'c1-c2';

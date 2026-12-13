@@ -25,24 +25,37 @@ class PracticeManager extends PracticeEngine {
         const rawKey = item.key;
         const type = item.type;
 
+        const articulated = {
+            a: ['al', 'allo', 'alla', "all'", 'ai', 'agli', 'alle', 'ad'],
+            di: ['del', 'dello', 'della', "dell'", 'dei', 'degli', 'delle', "d'"],
+            da: ['dal', 'dallo', 'dalla', "dall'", 'dai', 'dagli', 'dalle'],
+            in: ['nel', 'nello', 'nella', "nell'", 'nei', 'negli', 'nelle'],
+            con: ['col', 'collo', 'colla', "coll'", 'coi', 'cogli', 'colle'],
+            su: ['sul', 'sullo', 'sulla', "sull'", 'sui', 'sugli', 'sulle'],
+            'davanti a': ['davanti al', 'davanti allo', 'davanti alla', "davanti all'", 'davanti ai', 'davanti agli', 'davanti alle'],
+        };
+
         // Clean prompt word to avoid leaking trailing preposition in key name
         let promptWord = rawKey;
         if (data.prepositions && data.prepositions.length > 0 && data.prepositions[0] !== 'none') {
             for (const p of data.prepositions) {
                 if (p === 'none') continue;
-                const reg = new RegExp(`\\s+${p.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&')}$`, 'i');
-                if (reg.test(promptWord)) {
-                    promptWord = promptWord.replace(reg, '');
-                    break;
+                for (const candidate of [p, ...(articulated[p] || [])]) {
+                    const reg = new RegExp(`\\s+${candidate.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&')}$`, 'i');
+                    if (reg.test(promptWord)) {
+                        promptWord = promptWord.replace(reg, '');
+                        break;
+                    }
                 }
             }
             promptWord = promptWord.trim();
         }
 
         const primaryPrep = data.prepositions?.[0] || 'none';
-        const prepPool = ['a', 'di', 'su', 'in', 'con', 'da', 'per', 'tra', 'fra', 'none'];
+        const acceptedPreps = (data.prepositions?.length ? data.prepositions : ['none']).map(p => String(p).toLowerCase());
+        const prepPool = ['a', 'di', 'su', 'in', 'con', 'da', 'per', 'tra', 'fra', 'contro', 'verso', 'none'];
 
-        let choices = [primaryPrep];
+        let choices = [...new Set(acceptedPreps)];
         while (choices.length < 4) {
             const pick = prepPool[Math.floor(Math.random() * prepPool.length)];
             if (!choices.includes(pick)) choices.push(pick);
@@ -53,8 +66,34 @@ class PracticeManager extends PracticeEngine {
             item: item,
             format: format,
             expected: primaryPrep,
-            choices: choices
+            choices: choices,
+            comparator: (typed) => acceptedPreps.includes(String(typed).trim().toLowerCase())
         };
+
+        let blankSentence = null;
+        let blankMatched = null;
+        let blankAnswer = null;
+        if (format === 'blank' && primaryPrep !== 'none' && data.examples?.length) {
+            const escapePrep = p => p.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+            const prepForms = acceptedPreps
+                .filter(p => p !== 'none')
+                .flatMap(p => [p, ...(articulated[p] || [])])
+                .sort((a, b) => b.length - a.length);
+            const prepRegex = new RegExp(`\\b(${prepForms.map(escapePrep).join('|')})\\b`, 'i');
+            const primaryForms = [primaryPrep, ...(articulated[primaryPrep] || [])];
+            const primaryRegex = new RegExp(`\\b(${primaryForms.map(escapePrep).join('|')})\\b`, 'i');
+            const example = data.examples.find(ex => primaryRegex.test(ex)) || data.examples.find(ex => prepRegex.test(ex));
+            if (example) {
+                const matcher = primaryRegex.test(example) ? primaryRegex : prepRegex;
+                blankMatched = example.match(matcher)[0];
+                blankAnswer = blankMatched.toLowerCase();
+                if (!choices.includes(blankMatched)) choices.push(blankMatched);
+                this.activeQuestion.choices = choices;
+                this.activeQuestion.blankAnswer = blankAnswer;
+                this.activeQuestion.comparator = (typed) => String(typed).trim().toLowerCase() === blankAnswer;
+                blankSentence = example.replace(matcher, '<strong class="blank-spot">[ ___ ]</strong>');
+            }
+        }
 
         let questionPromptHtml = '';
 
@@ -63,20 +102,10 @@ class PracticeManager extends PracticeEngine {
                 <div class="mistake-spot-prompt">
                     <span class="prompt-badge spot-badge">⚠️ Correggi l'errore</span>
                     <h2 style="font-size: 1em;">Identifica la struttura corretta per: <strong class="highlight-word">${promptWord}</strong></h2>
-                    <p class="mistake-line">${data.common_mistake.split('➜')[0] || data.common_mistake}</p>
+                    <p class="mistake-line">${data.common_mistake.split(/[➜➔]/)[0] || data.common_mistake}</p>
                 </div>
             `;
-        } else if (format === 'blank' && data.examples?.[0]) {
-            const ex = data.examples[0];
-            let blankSentence = ex;
-
-            if (primaryPrep !== 'none') {
-                // Check if sentence contains preposizione articolata (al, allo, alla, del, della, sul...)
-                const prepRegex = new RegExp(`\\b(${primaryPrep}|al|allo|alla|ai|agli|alle|del|dello|della|dei|degli|delle|dal|dallo|dalla|dai|dagli|dalle|nel|nello|nella|nei|negli|nelle|sul|sullo|sulla|sui|sugli|sulle)\\b`, 'i');
-                blankSentence = ex.replace(prepRegex, '<strong class="blank-spot">[ ___ ]</strong>');
-            } else {
-                blankSentence = ex.replace(new RegExp(`\\b${promptWord}\\b`, 'i'), `${promptWord} <strong class="blank-spot">[ ___ ]</strong>`);
-            }
+        } else if (blankSentence) {
             questionPromptHtml = `
                 <div class="blank-prompt">
                     <span class="prompt-badge blank-badge">💡 Completa la frase</span>
@@ -100,7 +129,7 @@ class PracticeManager extends PracticeEngine {
         else if (type === 'adjectives') typeBadgeLabel = 'Aggettivo 🎨';
 
         const choiceButtonsHtml = choices.map(choice => `
-            <button class="choice-btn" onclick="appEngine.practice.checkAnswer('${choice}')">
+            <button class="choice-btn" data-choice="${String(choice).replace(/&/g, '&amp;').replace(/"/g, '&quot;')}" onclick="appEngine.practice.checkAnswer(this.dataset.choice)">
                 ${choice === 'none' ? 'Diretto (senza prep)' : choice}
             </button>
         `).join('');
@@ -138,18 +167,22 @@ class PracticeManager extends PracticeEngine {
         const choiceGrid = document.querySelector('.choice-grid');
 
         const entry = item.entry || item.data;
+        const formatPrep = value => value === 'none' ? 'Diretto (senza preposizione)' : value;
+        const acceptedLabel = this.activeQuestion.blankAnswer
+            ? formatPrep(this.activeQuestion.blankAnswer)
+            : (entry.prepositions?.length ? entry.prepositions : [expected]).map(formatPrep).join(' / ');
 
         if (isCorrect) {
             feedbackBox.className = 'inline-feedback-card feedback-correct';
             feedbackBox.innerHTML = `
-                <div class="feedback-title">✅ Esatto! (${expected === 'none' ? 'Diretto / Senza preposizione' : 'Preposizione: ' + expected})</div>
+                <div class="feedback-title">✅ Esatto! (${formatPrep(userChoice)})</div>
                 <div class="feedback-srs-info" style="margin: 0.25rem 0; font-weight: 600; font-size: 0.9rem;">⭐ Livello di maestria: ${newProg.masteryLevel}/5</div>
                 <div class="feedback-rule">📌 Regola: ${entry.grammar_rule}</div>
             `;
         } else {
             feedbackBox.className = 'inline-feedback-card feedback-wrong';
             feedbackBox.innerHTML = `
-                <div class="feedback-title">❌ Errato! Risposta corretta: <strong>${expected === 'none' ? 'Diretto (senza preposizione)' : expected}</strong></div>
+                <div class="feedback-title">❌ Errato! Risposta corretta: <strong>${acceptedLabel}</strong></div>
                 <div class="feedback-srs-info" style="margin: 0.25rem 0; font-weight: 600; font-size: 0.9rem;">⭐ Livello di maestria: ${newProg.masteryLevel}/5</div>
                 <div class="feedback-rule">📌 Regola: ${entry.grammar_rule}</div>
                 ${entry.common_mistake ? `<div class="feedback-mistake">⚠️ Errore da evitare: ${entry.common_mistake}</div>` : ''}

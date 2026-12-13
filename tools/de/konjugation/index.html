@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deutsche Verbkonjugation | COSYtools</title>
+    <link rel="icon" href="../../../shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
     <meta name="description" content="Konjugationstabellen deutscher Verben in allen Zeiten und Modi.">
     <link rel="canonical" href="https://cosylanguages.github.io/COSYtools/tools/de/konjugation/index.html">
     <meta property="og:title" content="Deutsche Verbkonjugation | COSYtools">
@@ -22,13 +23,13 @@
     <link rel="stylesheet" href="../../../shared/css/tool-lookup.css">
     <link rel="stylesheet" href="../../../shared/css/components.css">
     <link rel="stylesheet" href="style.css">
-      <link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip.css">
+      <link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip.css?v=20261202-3">
     <script src="../../../shared/js/sw-register.js" defer></script>
   <meta name="theme-color" content="#0ABBB5">
 </head>
 <body data-product="professional">
     <!-- Shared Ecosystem Strip -->
-<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="de"><button id="cosy-theme-toggle" class="cosy-theme-toggle-btn" aria-label="Design wechseln" style="background:none; cursor:pointer;">Dark</button></div>
+<div class="cosy-ecosystem-strip" data-ecosystem-strip data-self="tools" data-lang="de"></div>
 <!-- /Shared Ecosystem Strip -->
     <header class="app-header" data-icon="🇩🇪" data-title="Deutsch" data-tagline="German Verb Conjugation Engine"><h1>Deutsche Verbkonjugation</h1></header>
     <main class="tool-container">
@@ -71,6 +72,7 @@
     </main>
     <script src="../../../shared/js/languages.js"></script>
     <script src="../../../shared/js/conjugation_table.js"></script>
+    <script src="../../../shared/js/verb-families.js"></script>
     <script src="../../../shared/js/supplemental_lexicon.js"></script>
     <script src="../../../shared/js/top_verbs_preset.js"></script>
     <script src="../../../shared/js/shell.js" defer></script>
@@ -110,6 +112,7 @@
                         html += `<p class="table-unavailable" style="color: var(--ink-soft, #666); font-style: italic; margin-top: 1rem;">Full conjugation table not available for this verb yet.</p>`;
                     }
                     display.innerHTML = html;
+                    if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('de', v, display, render);
                     return;
                 }
 
@@ -123,6 +126,7 @@
                         html += `<p class="table-unavailable" style="color: var(--ink-soft, #666); font-style: italic; margin-top: 1rem;">Full conjugation table not available for this verb yet.</p>`;
                     }
                     display.innerHTML = html;
+                    if (window.COSYVerbFamilies) window.COSYVerbFamilies.render('de', v, display, render);
                     return;
                 }
 
@@ -217,10 +221,10 @@
     <!-- Shared Shell Footer -->
 <footer class="app-footer cosy-footer">
   <div class="cosy-footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; text-align: center; color: var(--ink-soft, #666);">
-    <p><strong>COSYtools</strong> — Language reference tools across 14 languages. 100% client-side &amp; private.</p>
-    <p><small>© COSYlanguages. Open language reference tools.</small></p>
+    <p><strong>COSYtools</strong> — Sprachnachschlagewerke für 14 Sprachen. 100% clientseitig & privat.</p>
+    <p><small>© COSYlanguages. Offene Sprachnachschlagewerke.</small></p>
   </div>
 </footer>
-  <script src="../../../shared/vendor/ecosystem-strip.js" defer></script>
+  <script src="../../../shared/vendor/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>

@@ -13,7 +13,12 @@
       "They have brought their homework."
     ],
     "subgroup": "ought_aught",
-    "vowel_pattern": "i-o-o"
+    "vowel_pattern": "i-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "build": {
     "base": "build",
@@ -29,7 +34,33 @@
       "They have built a strong house."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "family": {
+      "root": "build",
+      "members": [
+        {
+          "verb": "build",
+          "prefix": null,
+          "gloss": "To construct or erect a building or structure.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rebuild",
+          "prefix": "re-",
+          "gloss": "To construct again after damage.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "buy": {
     "base": "buy",
@@ -45,7 +76,12 @@
       "We have bought tickets for the concert."
     ],
     "subgroup": "ought_aught",
-    "vowel_pattern": "u-o-o"
+    "vowel_pattern": "u-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "catch": {
     "base": "catch",
@@ -61,7 +97,12 @@
       "They have caught a cold this winter."
     ],
     "subgroup": "ought_aught",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "a-a-a",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "feel": {
     "base": "feel",
@@ -77,7 +118,12 @@
       "They have felt better recently."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "hear": {
     "base": "hear",
@@ -93,7 +139,33 @@
       "We have heard the news already."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "hear",
+      "members": [
+        {
+          "verb": "hear",
+          "prefix": null,
+          "gloss": "To perceive sound with the ear.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "overhear",
+          "prefix": "over-",
+          "gloss": "To hear unintentionally.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "keep": {
     "base": "keep",
@@ -109,12 +181,17 @@
       "We have kept all our old photos."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "learn": {
     "base": "learn",
-    "past_simple": "learnt",
-    "past_participle": "learnt",
+    "past_simple": "learnt/learned",
+    "past_participle": "learnt/learned",
     "third_person_singular": "learns",
     "pattern_group": "same_past_participle",
     "level": "A1",
@@ -125,7 +202,12 @@
       "They have learnt a lot in this course."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "leave": {
     "base": "leave",
@@ -141,7 +223,12 @@
       "She has left her keys on the table."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "lose": {
     "base": "lose",
@@ -157,7 +244,12 @@
       "We have lost our way in the fog."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "make": {
     "base": "make",
@@ -169,11 +261,37 @@
     "definition": "To create, construct, or produce.",
     "examples": [
       "She makes delicious cakes.",
-      "He made a wooden chair in workshop.",
+      "He made a wooden chair in the workshop.",
       "They have made great progress."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "a-a-a",
+    "family": {
+      "root": "make",
+      "members": [
+        {
+          "verb": "make",
+          "prefix": null,
+          "gloss": "To create, construct, or produce.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "remake",
+          "prefix": "re-",
+          "gloss": "To make again or differently.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "mean": {
     "base": "mean",
@@ -189,7 +307,12 @@
       "She has meant well all along."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "pay": {
     "base": "pay",
@@ -201,11 +324,16 @@
     "definition": "To give money in exchange for goods/services.",
     "examples": [
       "He pays his bills on time.",
-      "She paid for the lunch bill yesterday.",
+      "She paid the lunch bill yesterday.",
       "They have paid for the flight tickets."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "a-a-a",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "say": {
     "base": "say",
@@ -221,7 +349,12 @@
       "They have said everything needed."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "a-a-a",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "sell": {
     "base": "sell",
@@ -237,7 +370,33 @@
       "They have sold all the tickets."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "family": {
+      "root": "sell",
+      "members": [
+        {
+          "verb": "sell",
+          "prefix": null,
+          "gloss": "To transfer goods in exchange for money.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "resell",
+          "prefix": "re-",
+          "gloss": "To sell again to another buyer.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "send": {
     "base": "send",
@@ -253,7 +412,12 @@
       "They have sent the package by mail."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "sleep": {
     "base": "sleep",
@@ -269,7 +433,33 @@
       "They have slept soundly all night."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "sleep",
+      "members": [
+        {
+          "verb": "sleep",
+          "prefix": null,
+          "gloss": "To rest in state of natural unconsciousness.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "oversleep",
+          "prefix": "over-",
+          "gloss": "To sleep past intended time.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "spend": {
     "base": "spend",
@@ -285,7 +475,33 @@
       "They have spent all their savings."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "spend",
+      "members": [
+        {
+          "verb": "spend",
+          "prefix": null,
+          "gloss": "To pay out money or pass time.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "misspend",
+          "prefix": "mis-",
+          "gloss": "To spend wastefully or foolishly.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "stand": {
     "base": "stand",
@@ -301,7 +517,41 @@
       "We have stood in line for hours."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "a-o-o"
+    "vowel_pattern": "a-o-o",
+    "family": {
+      "root": "stand",
+      "members": [
+        {
+          "verb": "stand",
+          "prefix": null,
+          "gloss": "To maintain an upright position on feet.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "understand",
+          "prefix": "under-",
+          "gloss": "To perceive meaning or comprehend.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "withstand",
+          "prefix": "with-",
+          "gloss": "To resist or remain undamaged by.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "teach": {
     "base": "teach",
@@ -317,7 +567,12 @@
       "They have taught many students."
     ],
     "subgroup": "ought_aught",
-    "vowel_pattern": "e-a-a"
+    "vowel_pattern": "e-a-a",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "tell": {
     "base": "tell",
@@ -333,7 +588,33 @@
       "They have told everyone the good news."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "family": {
+      "root": "tell",
+      "members": [
+        {
+          "verb": "tell",
+          "prefix": null,
+          "gloss": "To relate or communicate information.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "foretell",
+          "prefix": "fore-",
+          "gloss": "To predict or prophesy future.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "think": {
     "base": "think",
@@ -349,7 +630,33 @@
       "We have thought of a good plan."
     ],
     "subgroup": "ought_aught",
-    "vowel_pattern": "i-o-o"
+    "vowel_pattern": "i-o-o",
+    "family": {
+      "root": "think",
+      "members": [
+        {
+          "verb": "think",
+          "prefix": null,
+          "gloss": "To use the mind to consider.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rethink",
+          "prefix": "re-",
+          "gloss": "To reconsider or think again.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "understand": {
     "base": "understand",
@@ -365,7 +672,44 @@
       "They have understood the rules."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "a-o-o",
+    "family_prefix": "under-",
+    "family_meaning": "comprehend",
+    "family": {
+      "root": "stand",
+      "members": [
+        {
+          "verb": "stand",
+          "prefix": null,
+          "gloss": "To maintain an upright position on feet.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "understand",
+          "prefix": "under-",
+          "gloss": "To perceive meaning or comprehend.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "withstand",
+          "prefix": "with-",
+          "gloss": "To resist or remain undamaged by.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "stand",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "bend": {
     "base": "bend",
@@ -381,12 +725,17 @@
       "The metal pole has bent under pressure."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "burn": {
     "base": "burn",
-    "past_simple": "burnt",
-    "past_participle": "burnt",
+    "past_simple": "burnt/burned",
+    "past_participle": "burnt/burned",
     "third_person_singular": "burns",
     "pattern_group": "same_past_participle",
     "level": "A2",
@@ -397,7 +746,12 @@
       "The bonfire has burnt down completely."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "u-u-u"
+    "vowel_pattern": "u-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "deal": {
     "base": "deal",
@@ -413,12 +767,17 @@
       "We have dealt with similar issues."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "dream": {
     "base": "dream",
-    "past_simple": "dreamt",
-    "past_participle": "dreamt",
+    "past_simple": "dreamt/dreamed",
+    "past_participle": "dreamt/dreamed",
     "third_person_singular": "dreams",
     "pattern_group": "same_past_participle",
     "level": "A2",
@@ -429,7 +788,12 @@
       "I have dreamt of this moment."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "fight": {
     "base": "fight",
@@ -445,7 +809,12 @@
       "We have fought for our rights."
     ],
     "subgroup": "ought_aught",
-    "vowel_pattern": "i-o-o"
+    "vowel_pattern": "i-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "kneel": {
     "base": "kneel",
@@ -461,7 +830,12 @@
       "They have knelt before the throne."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "lay": {
     "base": "lay",
@@ -477,12 +851,46 @@
       "He has laid out his clean clothes."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "a-a-a",
+    "family": {
+      "root": "lay",
+      "members": [
+        {
+          "verb": "lay",
+          "prefix": null,
+          "gloss": "To place gently or lay down flat.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "inlay",
+          "prefix": "in-",
+          "gloss": "To embed decorative material.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "mislay",
+          "prefix": "mis-",
+          "gloss": "To lose temporarily or misplace.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "leap": {
     "base": "leap",
-    "past_simple": "leapt",
-    "past_participle": "leapt",
+    "past_simple": "leapt/leaped",
+    "past_participle": "leapt/leaped",
     "third_person_singular": "leaps",
     "pattern_group": "same_past_participle",
     "level": "A2",
@@ -493,7 +901,12 @@
       "She has leapt at the opportunity."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "lend": {
     "base": "lend",
@@ -509,12 +922,17 @@
       "They have lent us their lawnmower."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "smell": {
     "base": "smell",
-    "past_simple": "smelt",
-    "past_participle": "smelt",
+    "past_simple": "smelt/smelled",
+    "past_participle": "smelt/smelled",
     "third_person_singular": "smells",
     "pattern_group": "same_past_participle",
     "level": "A2",
@@ -525,12 +943,17 @@
       "We have smelt something burning."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "spell": {
     "base": "spell",
-    "past_simple": "spelt",
-    "past_participle": "spelt",
+    "past_simple": "spelt/spelled",
+    "past_participle": "spelt/spelled",
     "third_person_singular": "spells",
     "pattern_group": "same_past_participle",
     "level": "A2",
@@ -541,12 +964,38 @@
       "He has spelt the difficult word correctly."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "spell",
+      "members": [
+        {
+          "verb": "spell",
+          "prefix": null,
+          "gloss": "To write or name letters in order.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "misspell",
+          "prefix": "mis-",
+          "gloss": "To spell a word incorrectly.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "spill": {
     "base": "spill",
-    "past_simple": "spilt",
-    "past_participle": "spilt",
+    "past_simple": "spilt/spilled",
+    "past_participle": "spilt/spilled",
     "third_person_singular": "spills",
     "pattern_group": "same_past_participle",
     "level": "A2",
@@ -557,7 +1006,12 @@
       "Someone has spilt water on papers."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "i-i-i",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "sweep": {
     "base": "sweep",
@@ -573,7 +1027,12 @@
       "We have swept away the debris."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "weep": {
     "base": "weep",
@@ -589,7 +1048,12 @@
       "They have wept for their loss."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "creep": {
     "base": "creep",
@@ -605,23 +1069,12 @@
       "Mist has crept over the valley."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
-  },
-  "dare": {
-    "base": "dare",
-    "past_simple": "dared",
-    "past_participle": "dared",
-    "third_person_singular": "dares",
-    "pattern_group": "same_past_participle",
-    "level": "B1",
-    "definition": "To have courage or challenge someone.",
-    "examples": [
-      "He dares to speak against injustice.",
-      "She dared him to jump into lake.",
-      "Nobody has dared to question him."
-    ],
-    "subgroup": "base_past_past",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "flee": {
     "base": "flee",
@@ -637,7 +1090,12 @@
       "Many inhabitants have fled the area."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "overhear": {
     "base": "overhear",
@@ -648,28 +1106,39 @@
     "level": "B1",
     "definition": "To hear unintentionally.",
     "examples": [
-      "She overhears conversations on bus.",
+      "She overhears conversations on the bus.",
       "He overheard two colleagues arguing.",
       "I have overheard interesting news."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "o-o-o"
-  },
-  "overlook": {
-    "base": "overlook",
-    "past_simple": "overlooked",
-    "past_participle": "overlooked",
-    "third_person_singular": "overlooks",
-    "pattern_group": "same_past_participle",
-    "level": "B1",
-    "definition": "To fail to notice or consider.",
-    "examples": [
-      "He overlooks small spelling mistakes.",
-      "She overlooked a crucial detail in text.",
-      "We have overlooked these figures."
-    ],
-    "subgroup": "base_past_past",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "hear",
+      "members": [
+        {
+          "verb": "hear",
+          "prefix": null,
+          "gloss": "To perceive sound with the ear.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "overhear",
+          "prefix": "over-",
+          "gloss": "To hear unintentionally.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "hear",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "oversleep": {
     "base": "oversleep",
@@ -680,12 +1149,39 @@
     "level": "B1",
     "definition": "To sleep past intended time.",
     "examples": [
-      "He oversleeps when alarm fails.",
+      "He oversleeps when the alarm fails.",
       "She overslept and missed her train.",
       "I have overslept twice this week."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "sleep",
+      "members": [
+        {
+          "verb": "sleep",
+          "prefix": null,
+          "gloss": "To rest in state of natural unconsciousness.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "oversleep",
+          "prefix": "over-",
+          "gloss": "To sleep past intended time.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "sleep",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "seek": {
     "base": "seek",
@@ -701,12 +1197,17 @@
       "They have sought peace negotiations."
     ],
     "subgroup": "ought_aught",
-    "vowel_pattern": "e-o-o"
+    "vowel_pattern": "e-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "spoil": {
     "base": "spoil",
-    "past_simple": "spoilt",
-    "past_participle": "spoilt",
+    "past_simple": "spoilt/spoiled",
+    "past_participle": "spoilt/spoiled",
     "third_person_singular": "spoils",
     "pattern_group": "same_past_participle",
     "level": "B1",
@@ -714,10 +1215,15 @@
     "examples": [
       "Rain spoils outdoor picnic plans.",
       "The bad news spoilt her weekend.",
-      "The food has spoilt in heat."
+      "The food has spoilt in the heat."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "o-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "withstand": {
     "base": "withstand",
@@ -729,11 +1235,48 @@
     "definition": "To resist or remain undamaged by.",
     "examples": [
       "The bridge withstands heavy storms.",
-      "Materials withstood extreme heat test.",
+      "Materials withstood an extreme heat test.",
       "The fortress has withstood attacks."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "a-o-o",
+    "family_prefix": "with-",
+    "family_meaning": "resist",
+    "family": {
+      "root": "stand",
+      "members": [
+        {
+          "verb": "stand",
+          "prefix": null,
+          "gloss": "To maintain an upright position on feet.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "understand",
+          "prefix": "under-",
+          "gloss": "To perceive meaning or comprehend.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "withstand",
+          "prefix": "with-",
+          "gloss": "To resist or remain undamaged by.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "stand",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "abide": {
     "base": "abide",
@@ -742,46 +1285,40 @@
     "third_person_singular": "abides",
     "pattern_group": "same_past_participle",
     "level": "B2",
-    "definition": "To accept, tolerate, or stay.",
+    "definition": "To dwell or stay (literary); also to accept or tolerate.",
     "examples": [
-      "She abides by rules of conduct.",
-      "He abode in quiet cottage years.",
-      "They have abode by agreement terms."
+      "The hermit abides in a quiet valley.",
+      "He abode in a quiet cottage for years.",
+      "They have abode in this village for generations."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "i-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "beseech": {
     "base": "beseech",
-    "past_simple": "besought",
-    "past_participle": "besought",
+    "past_simple": "besought/beseeched",
+    "past_participle": "besought/beseeched",
     "third_person_singular": "beseeches",
     "pattern_group": "same_past_participle",
     "level": "B2",
     "definition": "To implore or beg urgently.",
     "examples": [
-      "He beseeches mercy from judge.",
+      "He beseeches mercy from the judge.",
       "She besought him to stay safe.",
       "They have besought aid from neighbors."
     ],
     "subgroup": "ought_aught",
-    "vowel_pattern": "e-e-e"
-  },
-  "blend": {
-    "base": "blend",
-    "past_simple": "blent",
-    "past_participle": "blent",
-    "third_person_singular": "blends",
-    "pattern_group": "same_past_participle",
-    "level": "B2",
-    "definition": "To mix together smoothly.",
-    "examples": [
-      "The artist blends colors harmoniously.",
-      "He blent spices into curry powder.",
-      "Flavors have blent together well."
-    ],
-    "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "cleave": {
     "base": "cleave",
@@ -790,14 +1327,19 @@
     "third_person_singular": "cleaves",
     "pattern_group": "same_past_participle",
     "level": "B2+",
-    "definition": "To adhere firmly and loyally.",
+    "definition": "To split or divide something forcibly.",
     "examples": [
-      "He cleaves to his principles always.",
-      "She cleft to faith through trial.",
-      "They have cleft to ancient custom."
+      "The axe cleaves the log in two.",
+      "She cleft the branch from the tree.",
+      "The ship has cleft the waves."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "dwell": {
     "base": "dwell",
@@ -808,12 +1350,17 @@
     "level": "B2",
     "definition": "To reside or live in a place.",
     "examples": [
-      "Monks dwell in remote monastery.",
-      "She dwelt in mountain village years.",
+      "Monks dwell in a remote monastery.",
+      "She dwelt in a mountain village for years.",
       "They have dwelt in peace together."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "foretell": {
     "base": "foretell",
@@ -826,10 +1373,37 @@
     "examples": [
       "Prophets foretell future events.",
       "Oracles foretold victory in battle.",
-      "Signs have foretold economic shift."
+      "Signs have foretold an economic shift."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "e-o-o",
+    "family": {
+      "root": "tell",
+      "members": [
+        {
+          "verb": "tell",
+          "prefix": null,
+          "gloss": "To relate or communicate information.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "foretell",
+          "prefix": "fore-",
+          "gloss": "To predict or prophesy future.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "tell",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "gainsay": {
     "base": "gainsay",
@@ -840,12 +1414,17 @@
     "level": "B2",
     "definition": "To deny or contradict facts.",
     "examples": [
-      "No one gainsays facts presented.",
+      "No one gainsays the facts presented.",
       "She gainsaid his claims in court.",
       "His integrity cannot be gainsaid."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "a-a-a",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "inlay": {
     "base": "inlay",
@@ -857,11 +1436,46 @@
     "definition": "To embed decorative material.",
     "examples": [
       "Artisans inlay wood with ivory.",
-      "Craftsman inlaid gold pattern table.",
-      "Jewels have been inlaid in crown."
+      "The craftsman inlaid a gold pattern into the table.",
+      "Jewels have been inlaid in the crown."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "a-a-a",
+    "family": {
+      "root": "lay",
+      "members": [
+        {
+          "verb": "lay",
+          "prefix": null,
+          "gloss": "To place gently or lay down flat.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "inlay",
+          "prefix": "in-",
+          "gloss": "To embed decorative material.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "mislay",
+          "prefix": "mis-",
+          "gloss": "To lose temporarily or misplace.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "lay",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "mislay": {
     "base": "mislay",
@@ -873,11 +1487,46 @@
     "definition": "To lose temporarily or misplace.",
     "examples": [
       "He mislays his glasses frequently.",
-      "She mislaid important document folder.",
+      "She mislaid an important document folder.",
       "I have mislaid my house keys."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "a-a-a",
+    "family": {
+      "root": "lay",
+      "members": [
+        {
+          "verb": "lay",
+          "prefix": null,
+          "gloss": "To place gently or lay down flat.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "inlay",
+          "prefix": "in-",
+          "gloss": "To embed decorative material.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "mislay",
+          "prefix": "mis-",
+          "gloss": "To lose temporarily or misplace.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "lay",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "misspell": {
     "base": "misspell",
@@ -889,11 +1538,38 @@
     "definition": "To spell a word incorrectly.",
     "examples": [
       "Students misspell difficult words.",
-      "He misspelt surname on application.",
+      "He misspelt his surname on the application.",
       "The word has been misspelt twice."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "i-i-i"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "spell",
+      "members": [
+        {
+          "verb": "spell",
+          "prefix": null,
+          "gloss": "To write or name letters in order.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "misspell",
+          "prefix": "mis-",
+          "gloss": "To spell a word incorrectly.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "spell",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "misspend": {
     "base": "misspend",
@@ -905,27 +1581,38 @@
     "definition": "To spend wastefully or foolishly.",
     "examples": [
       "He misspends money on gambling.",
-      "She misspent youth on trivial pursuits.",
+      "She misspent her youth on trivial pursuits.",
       "Funds have been misspent unwisely."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "i-i-i"
-  },
-  "overshadow": {
-    "base": "overshadow",
-    "past_simple": "overshadowed",
-    "past_participle": "overshadowed",
-    "third_person_singular": "overshadows",
-    "pattern_group": "same_past_participle",
-    "level": "B2",
-    "definition": "To cast shadow over or eclipse.",
-    "examples": [
-      "Tall tower overshadows small houses.",
-      "Scandal overshadowed success story.",
-      "His achievements were overshadowed."
-    ],
-    "subgroup": "base_past_past",
-    "vowel_pattern": "o-o-o"
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "spend",
+      "members": [
+        {
+          "verb": "spend",
+          "prefix": null,
+          "gloss": "To pay out money or pass time.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "misspend",
+          "prefix": "mis-",
+          "gloss": "To spend wastefully or foolishly.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "spend",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "rebuild": {
     "base": "rebuild",
@@ -936,12 +1623,39 @@
     "level": "B2",
     "definition": "To construct again after damage.",
     "examples": [
-      "City rebuilds after earthquake disaster.",
-      "They rebuilt bridge in six months.",
+      "The city rebuilds after the earthquake disaster.",
+      "They rebuilt the bridge in six months.",
       "Community has rebuilt homes."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "u-u-u",
+    "family": {
+      "root": "build",
+      "members": [
+        {
+          "verb": "build",
+          "prefix": null,
+          "gloss": "To construct or erect a building or structure.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rebuild",
+          "prefix": "re-",
+          "gloss": "To construct again after damage.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "build",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "remake": {
     "base": "remake",
@@ -952,12 +1666,39 @@
     "level": "B2",
     "definition": "To make again or differently.",
     "examples": [
-      "Studio remakes classic film version.",
-      "She remade dress for gala evening.",
-      "Song has been remade in acoustic."
+      "The studio remakes a classic film.",
+      "She remade the dress for the gala evening.",
+      "The song has been remade in an acoustic version."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "a-a-a",
+    "family": {
+      "root": "make",
+      "members": [
+        {
+          "verb": "make",
+          "prefix": null,
+          "gloss": "To create, construct, or produce.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "remake",
+          "prefix": "re-",
+          "gloss": "To make again or differently.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "make",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "resell": {
     "base": "resell",
@@ -970,10 +1711,37 @@
     "examples": [
       "He resells vintage clothes online.",
       "She resold concert tickets at cost.",
-      "Items have been resold at profit."
+      "Items have been resold at a profit."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "e-o-o",
+    "family": {
+      "root": "sell",
+      "members": [
+        {
+          "verb": "sell",
+          "prefix": null,
+          "gloss": "To transfer goods in exchange for money.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "resell",
+          "prefix": "re-",
+          "gloss": "To sell again to another buyer.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "sell",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "rethink": {
     "base": "rethink",
@@ -984,12 +1752,39 @@
     "level": "B2",
     "definition": "To reconsider or think again.",
     "examples": [
-      "Company rethinks marketing strategy.",
-      "They rethought plans after review.",
+      "The company rethinks its marketing strategy.",
+      "They rethought the plans after the review.",
       "We have rethought our approach."
     ],
     "subgroup": "ought_aught",
-    "vowel_pattern": "e-e-e"
+    "vowel_pattern": "i-o-o",
+    "family": {
+      "root": "think",
+      "members": [
+        {
+          "verb": "think",
+          "prefix": null,
+          "gloss": "To use the mind to consider.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "rethink",
+          "prefix": "re-",
+          "gloss": "To reconsider or think again.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "think",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   },
   "waylay": {
     "base": "waylay",
@@ -1000,11 +1795,1160 @@
     "level": "B2+",
     "definition": "To ambush or intercept someone.",
     "examples": [
-      "Bandits waylay travelers in forest.",
-      "Reporters waylaid minister at exit.",
+      "Bandits waylay travelers in the forest.",
+      "Reporters waylaid the minister at the exit.",
       "Delegates have been waylaid."
     ],
     "subgroup": "base_past_past",
-    "vowel_pattern": "a-a-a"
+    "vowel_pattern": "a-a-a",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "have": {
+    "base": "have",
+    "past_simple": "had",
+    "past_participle": "had",
+    "third_person_singular": "has",
+    "pattern_group": "same_past_participle",
+    "level": "A1",
+    "definition": "To possess or hold.",
+    "examples": [
+      "She has two brothers and one sister.",
+      "He had a cold last week.",
+      "They have had a wonderful holiday."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "a-a-a",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "wind": {
+    "base": "wind",
+    "past_simple": "wound",
+    "past_participle": "wound",
+    "third_person_singular": "winds",
+    "pattern_group": "same_past_participle",
+    "level": "B1",
+    "definition": "To turn or twist something around an object.",
+    "examples": [
+      "She winds the clock every Sunday.",
+      "He wound the rope around the post.",
+      "The path has wound through the hills."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-o-o",
+    "family": {
+      "root": "wind",
+      "members": [
+        {
+          "verb": "wind",
+          "prefix": null,
+          "gloss": "To turn or twist something around an object.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "rewind",
+          "prefix": "re-",
+          "gloss": "To wind back to beginning.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "unwind",
+          "prefix": "un-",
+          "gloss": "To relax or uncoil string.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "fling": {
+    "base": "fling",
+    "past_simple": "flung",
+    "past_participle": "flung",
+    "third_person_singular": "flings",
+    "pattern_group": "same_past_participle",
+    "level": "B1",
+    "definition": "To throw something with force or enthusiasm.",
+    "examples": [
+      "She flung her coat onto the chair.",
+      "He flung the ball across the field.",
+      "The storm has flung debris everywhere."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "spin": {
+    "base": "spin",
+    "past_simple": "spun",
+    "past_participle": "spun",
+    "third_person_singular": "spins",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To turn around quickly, or to make thread from wool.",
+    "examples": [
+      "The wheels spun on the icy road.",
+      "She spun around when she heard her name.",
+      "The spider has spun a large web."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "find": {
+    "base": "find",
+    "past_simple": "found",
+    "past_participle": "found",
+    "third_person_singular": "finds",
+    "pattern_group": "same_past_participle",
+    "level": "A1",
+    "definition": "To discover or locate something.",
+    "examples": [
+      "She finds good deals online.",
+      "He found his missing keys under the sofa.",
+      "We have found a solution to the problem."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "hold": {
+    "base": "hold",
+    "past_simple": "held",
+    "past_participle": "held",
+    "third_person_singular": "holds",
+    "pattern_group": "same_past_participle",
+    "level": "A1",
+    "definition": "To grasp or support with hands.",
+    "examples": [
+      "She holds the baby gently.",
+      "He held the door open for everyone.",
+      "They have held the event annually."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "o-e-e",
+    "family": {
+      "root": "hold",
+      "members": [
+        {
+          "verb": "hold",
+          "prefix": null,
+          "gloss": "To grasp or support with hands.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "withhold",
+          "prefix": "with-",
+          "gloss": "To refuse to give or hold back.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "meet": {
+    "base": "meet",
+    "past_simple": "met",
+    "past_participle": "met",
+    "third_person_singular": "meets",
+    "pattern_group": "same_past_participle",
+    "level": "A1",
+    "definition": "To encounter or assemble with someone.",
+    "examples": [
+      "She meets her friends every weekend.",
+      "He met the director yesterday morning.",
+      "We have met before at a conference."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "sit": {
+    "base": "sit",
+    "past_simple": "sat",
+    "past_participle": "sat",
+    "third_person_singular": "sits",
+    "pattern_group": "same_past_participle",
+    "level": "A1",
+    "definition": "To rest weight on buttocks or seat.",
+    "examples": [
+      "He sits near the window in class.",
+      "She sat on the bench in the park.",
+      "We have sat here for an hour."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-a-a",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "win": {
+    "base": "win",
+    "past_simple": "won",
+    "past_participle": "won",
+    "third_person_singular": "wins",
+    "pattern_group": "same_past_participle",
+    "level": "A1",
+    "definition": "To achieve victory in a contest.",
+    "examples": [
+      "He wins matches consistently.",
+      "She won first prize in the competition.",
+      "They have won three awards."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "bind": {
+    "base": "bind",
+    "past_simple": "bound",
+    "past_participle": "bound",
+    "third_person_singular": "binds",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To tie or fasten tightly.",
+    "examples": [
+      "The contract binds both parties legally.",
+      "He bound the package with strong rope.",
+      "They have bound the documents together."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-o-o",
+    "family": {
+      "root": "bind",
+      "members": [
+        {
+          "verb": "bind",
+          "prefix": null,
+          "gloss": "To tie or fasten tightly.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "rebind",
+          "prefix": "re-",
+          "gloss": "To bind something again, especially a book.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "bleed": {
+    "base": "bleed",
+    "past_simple": "bled",
+    "past_participle": "bled",
+    "third_person_singular": "bleeds",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To lose blood from the body.",
+    "examples": [
+      "A small cut bleeds slightly.",
+      "His nose bled after he fell.",
+      "The wound has bled through the bandage."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "breed": {
+    "base": "breed",
+    "past_simple": "bred",
+    "past_participle": "bred",
+    "third_person_singular": "breeds",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To raise animals or reproduce.",
+    "examples": [
+      "He breeds racehorses on his farm.",
+      "They bred sheep for wool for generations.",
+      "They have bred high-quality cattle."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "cling": {
+    "base": "cling",
+    "past_simple": "clung",
+    "past_participle": "clung",
+    "third_person_singular": "clings",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To hold on tightly or adhere.",
+    "examples": [
+      "The wet shirt clings to his back.",
+      "The child clung to her mother's coat.",
+      "They have clung to old traditions."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "dig": {
+    "base": "dig",
+    "past_simple": "dug",
+    "past_participle": "dug",
+    "third_person_singular": "digs",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To break up and turn earth.",
+    "examples": [
+      "The dog digs holes in the garden.",
+      "He dug a deep trench for the pipes.",
+      "They have dug a new well."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "feed": {
+    "base": "feed",
+    "past_simple": "fed",
+    "past_participle": "fed",
+    "third_person_singular": "feeds",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To supply with food.",
+    "examples": [
+      "She feeds her cat every morning.",
+      "He fed the horses in the barn.",
+      "They have fed the hungry visitors."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "hang": {
+    "base": "hang",
+    "past_simple": "hung",
+    "past_participle": "hung",
+    "third_person_singular": "hangs",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To suspend from above.",
+    "examples": [
+      "She hangs her coat on the hook.",
+      "He hung a painting on the living room wall.",
+      "They have hung decorations outside."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "a-u-u",
+    "family": {
+      "root": "hang",
+      "members": [
+        {
+          "verb": "hang",
+          "prefix": null,
+          "gloss": "To suspend from above.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overhang",
+          "prefix": "over-",
+          "gloss": "To project or hang over.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "lead": {
+    "base": "lead",
+    "past_simple": "led",
+    "past_participle": "led",
+    "third_person_singular": "leads",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To guide or conduct along a way.",
+    "examples": [
+      "The tour guide leads the group.",
+      "She led the team to a great victory.",
+      "He has led the organization well."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "lead",
+      "members": [
+        {
+          "verb": "lead",
+          "prefix": null,
+          "gloss": "To guide or conduct along a way.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "mislead",
+          "prefix": "mis-",
+          "gloss": "To lead astray or deceive.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "light": {
+    "base": "light",
+    "past_simple": "lit/lighted",
+    "past_participle": "lit/lighted",
+    "third_person_singular": "lights",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To ignite or illuminate.",
+    "examples": [
+      "She lights a candle every evening.",
+      "He lit the fireplace when it got cold.",
+      "They have lit up the entire street."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-i-i",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "shine": {
+    "base": "shine",
+    "past_simple": "shone",
+    "past_participle": "shone",
+    "third_person_singular": "shines",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To emit or reflect light.",
+    "examples": [
+      "The sun shines brightly today.",
+      "His flashlight shone through the dark.",
+      "Her eyes have shone with joy."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "shoot": {
+    "base": "shoot",
+    "past_simple": "shot",
+    "past_participle": "shot",
+    "third_person_singular": "shoots",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To fire a weapon or film a scene.",
+    "examples": [
+      "He shoots arrows at the target.",
+      "The photographer shot great pictures.",
+      "They have shot a new documentary."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "o-o-o",
+    "family": {
+      "root": "shoot",
+      "members": [
+        {
+          "verb": "shoot",
+          "prefix": null,
+          "gloss": "To fire a weapon or film a scene.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overshoot",
+          "prefix": "over-",
+          "gloss": "To shoot or pass beyond target.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "slide": {
+    "base": "slide",
+    "past_simple": "slid",
+    "past_participle": "slid",
+    "third_person_singular": "slides",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To glide smoothly along a surface.",
+    "examples": [
+      "Children slide down the icy hill.",
+      "The glass slid off the smooth table.",
+      "He has slid into third base."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-i-i",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "speed": {
+    "base": "speed",
+    "past_simple": "sped",
+    "past_participle": "sped",
+    "third_person_singular": "speeds",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To move at high speed or hurry.",
+    "examples": [
+      "The ambulance speeds through traffic.",
+      "He sped past the radar checkpoint.",
+      "The train has sped away."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "e-e-e",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "spit": {
+    "base": "spit",
+    "past_simple": "spat/spit",
+    "past_participle": "spat/spit",
+    "third_person_singular": "spits",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To eject saliva or liquid from mouth.",
+    "examples": [
+      "The camel spits when annoyed.",
+      "He spat out the bitter medicine.",
+      "He has spat on the ground."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-a-a",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "stick": {
+    "base": "stick",
+    "past_simple": "stuck",
+    "past_participle": "stuck",
+    "third_person_singular": "sticks",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To adhere or attach firmly.",
+    "examples": [
+      "Glue sticks paper together well.",
+      "The key stuck in the old lock.",
+      "We have stuck to our original plan."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "sting": {
+    "base": "sting",
+    "past_simple": "stung",
+    "past_participle": "stung",
+    "third_person_singular": "stings",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To wound with a sharp organ/stinger.",
+    "examples": [
+      "A bee stings when threatened.",
+      "A wasp stung him on his arm.",
+      "The insect has stung her leg."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "strike": {
+    "base": "strike",
+    "past_simple": "struck",
+    "past_participle": "struck",
+    "third_person_singular": "strikes",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To hit sharply or deliver blow.",
+    "examples": [
+      "Clock strikes twelve at midnight.",
+      "Lightning struck the tall tower.",
+      "Disaster has struck the small town."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "swing": {
+    "base": "swing",
+    "past_simple": "swung",
+    "past_participle": "swung",
+    "third_person_singular": "swings",
+    "pattern_group": "same_past_participle",
+    "level": "A2",
+    "definition": "To sway or move back and forth.",
+    "examples": [
+      "The pendulum swings continuously.",
+      "He swung the bat and hit the ball.",
+      "The gate has swung wide open."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "grind": {
+    "base": "grind",
+    "past_simple": "ground",
+    "past_participle": "ground",
+    "third_person_singular": "grinds",
+    "pattern_group": "same_past_participle",
+    "level": "B1",
+    "definition": "To crush into small particles.",
+    "examples": [
+      "The mill grinds wheat into flour.",
+      "He ground coffee beans this morning.",
+      "The pepper has been ground finely."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-o-o",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "sling": {
+    "base": "sling",
+    "past_simple": "slung",
+    "past_participle": "slung",
+    "third_person_singular": "slings",
+    "pattern_group": "same_past_participle",
+    "level": "B1",
+    "definition": "To throw or hurl forcefully.",
+    "examples": [
+      "He slings his backpack over his shoulder.",
+      "She slung a stone across the river bank.",
+      "The hammock was slung between trees."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "slink": {
+    "base": "slink",
+    "past_simple": "slunk",
+    "past_participle": "slunk",
+    "third_person_singular": "slinks",
+    "pattern_group": "same_past_participle",
+    "level": "B2+",
+    "definition": "To move guiltily or stealthily.",
+    "examples": [
+      "The thief slinks through the narrow alley.",
+      "He slunk away from the scene of the accusation.",
+      "The shadow has slunk into the alley."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "unwind": {
+    "base": "unwind",
+    "past_simple": "unwound",
+    "past_participle": "unwound",
+    "third_person_singular": "unwinds",
+    "pattern_group": "same_past_participle",
+    "level": "B1",
+    "definition": "To relax or uncoil string.",
+    "examples": [
+      "She unwinds by reading novels.",
+      "He unwound the long garden hose.",
+      "He has unwound after a hard day."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-o-o",
+    "family": {
+      "root": "wind",
+      "members": [
+        {
+          "verb": "wind",
+          "prefix": null,
+          "gloss": "To turn or twist something around an object.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "rewind",
+          "prefix": "re-",
+          "gloss": "To wind back to beginning.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "unwind",
+          "prefix": "un-",
+          "gloss": "To relax or uncoil string.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "wind",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "withhold": {
+    "base": "withhold",
+    "past_simple": "withheld",
+    "past_participle": "withheld",
+    "third_person_singular": "withholds",
+    "pattern_group": "same_past_participle",
+    "level": "B1",
+    "definition": "To refuse to give or hold back.",
+    "examples": [
+      "The company withholds tax from salaries.",
+      "He withheld vital information in court.",
+      "They have withheld payment details."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "o-e-e",
+    "family": {
+      "root": "hold",
+      "members": [
+        {
+          "verb": "hold",
+          "prefix": null,
+          "gloss": "To grasp or support with hands.",
+          "aspect": null,
+          "pair": null,
+          "level": "A1"
+        },
+        {
+          "verb": "withhold",
+          "prefix": "with-",
+          "gloss": "To refuse to give or hold back.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "hold",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "alight": {
+    "base": "alight",
+    "past_simple": "alit/alighted",
+    "past_participle": "alit/alighted",
+    "third_person_singular": "alights",
+    "pattern_group": "same_past_participle",
+    "level": "B2",
+    "definition": "To step down or land upon.",
+    "examples": [
+      "A bird alights on a tree branch.",
+      "Passengers alit on the train platform.",
+      "The falcon has alit on the roof."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-i-i",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "mislead": {
+    "base": "mislead",
+    "past_simple": "misled",
+    "past_participle": "misled",
+    "third_person_singular": "misleads",
+    "pattern_group": "same_past_participle",
+    "level": "B2",
+    "definition": "To lead astray or deceive.",
+    "examples": [
+      "False ads mislead consumers easily.",
+      "The map misled hikers into the woods.",
+      "The public has been misled by the claims."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "e-e-e",
+    "family": {
+      "root": "lead",
+      "members": [
+        {
+          "verb": "lead",
+          "prefix": null,
+          "gloss": "To guide or conduct along a way.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "mislead",
+          "prefix": "mis-",
+          "gloss": "To lead astray or deceive.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "lead",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "overhang": {
+    "base": "overhang",
+    "past_simple": "overhung",
+    "past_participle": "overhung",
+    "third_person_singular": "overhangs",
+    "pattern_group": "same_past_participle",
+    "level": "B2",
+    "definition": "To project or hang over.",
+    "examples": [
+      "The cliff overhangs the stormy sea below.",
+      "The branches overhung the narrow forest trail.",
+      "The roof has overhung the balcony deck."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "a-u-u",
+    "family": {
+      "root": "hang",
+      "members": [
+        {
+          "verb": "hang",
+          "prefix": null,
+          "gloss": "To suspend from above.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overhang",
+          "prefix": "over-",
+          "gloss": "To project or hang over.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "hang",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "overshoot": {
+    "base": "overshoot",
+    "past_simple": "overshot",
+    "past_participle": "overshot",
+    "third_person_singular": "overshoots",
+    "pattern_group": "same_past_participle",
+    "level": "B2",
+    "definition": "To shoot or pass beyond target.",
+    "examples": [
+      "The plane overshoots the runway on landing.",
+      "The pilot overshot the runway in heavy fog.",
+      "Target metrics have been overshot."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "o-o-o",
+    "family": {
+      "root": "shoot",
+      "members": [
+        {
+          "verb": "shoot",
+          "prefix": null,
+          "gloss": "To fire a weapon or film a scene.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "overshoot",
+          "prefix": "over-",
+          "gloss": "To shoot or pass beyond target.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "shoot",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "rebind": {
+    "base": "rebind",
+    "past_simple": "rebound",
+    "past_participle": "rebound",
+    "third_person_singular": "rebinds",
+    "pattern_group": "same_past_participle",
+    "level": "B2",
+    "definition": "To bind something again, especially a book.",
+    "examples": [
+      "The library rebinds worn books every year.",
+      "They rebound the old atlas in leather.",
+      "The damaged volume has been rebound."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-o-o",
+    "family": {
+      "root": "bind",
+      "members": [
+        {
+          "verb": "bind",
+          "prefix": null,
+          "gloss": "To tie or fasten tightly.",
+          "aspect": null,
+          "pair": null,
+          "level": "A2"
+        },
+        {
+          "verb": "rebind",
+          "prefix": "re-",
+          "gloss": "To bind something again, especially a book.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        }
+      ]
+    },
+    "family_root": "bind",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "rewind": {
+    "base": "rewind",
+    "past_simple": "rewound",
+    "past_participle": "rewound",
+    "third_person_singular": "rewinds",
+    "pattern_group": "same_past_participle",
+    "level": "B2",
+    "definition": "To wind back to beginning.",
+    "examples": [
+      "He rewinds the video cassette.",
+      "She rewound the film to the start of the scene.",
+      "Tape has been rewound completely."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-o-o",
+    "family": {
+      "root": "wind",
+      "members": [
+        {
+          "verb": "wind",
+          "prefix": null,
+          "gloss": "To turn or twist something around an object.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        },
+        {
+          "verb": "rewind",
+          "prefix": "re-",
+          "gloss": "To wind back to beginning.",
+          "aspect": null,
+          "pair": null,
+          "level": "B2"
+        },
+        {
+          "verb": "unwind",
+          "prefix": "un-",
+          "gloss": "To relax or uncoil string.",
+          "aspect": null,
+          "pair": null,
+          "level": "B1"
+        }
+      ]
+    },
+    "family_root": "wind",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "string": {
+    "base": "string",
+    "past_simple": "strung",
+    "past_participle": "strung",
+    "third_person_singular": "strings",
+    "pattern_group": "same_past_participle",
+    "level": "B2",
+    "definition": "To thread on cord or tune guitar.",
+    "examples": [
+      "She strings beads into a necklace.",
+      "He strung the guitar with new strings.",
+      "Lights have been strung on the trees."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
+  },
+  "wring": {
+    "base": "wring",
+    "past_simple": "wrung",
+    "past_participle": "wrung",
+    "third_person_singular": "wrings",
+    "pattern_group": "same_past_participle",
+    "level": "B2+",
+    "definition": "To extract money or truth by force.",
+    "examples": [
+      "The interrogator wrings a confession from the suspect.",
+      "He wrung a promise from a reluctant partner.",
+      "Truth was wrung from him."
+    ],
+    "subgroup": "base_past_past",
+    "vowel_pattern": "i-u-u",
+    "group": "same_past_participle",
+    "group_label": "Same Past Participle",
+    "group_id": "same_past_participle",
+    "regularity": "irregular",
+    "irregular": true
   }
 }

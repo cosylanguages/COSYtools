@@ -33,6 +33,24 @@
     function norm(s) { return String(s == null ? '' : s).toLowerCase().replace(/[^a-z0-9'\s]/g, ' ').replace(/\s+/g, ' ').trim(); }
     function words(s) { return norm(s).split(' ').filter(Boolean); }
 
+    function speak(text) {
+        if (!text || !('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        var utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'en-US';
+        utterance.rate = 0.95;
+        window.speechSynthesis.speak(utterance);
+    }
+
+    function speakButton(text, label) {
+        if (!('speechSynthesis' in window)) return null;
+        var button = el('button', 'sb-speak', '🔊');
+        button.type = 'button';
+        button.setAttribute('aria-label', label || 'Listen to this line');
+        button.addEventListener('click', function () { speak(text); });
+        return button;
+    }
+
     // Evaluate a learner response against an accept spec. Returns {ok, why}.
     function evaluate(response, accept) {
         var r = norm(response);
@@ -46,15 +64,19 @@
         if (accept.contains) {
             var hit = accept.contains.some(function (kw) {
                 kw = norm(kw);
-                return w.some(function (x) { return x === kw || (x.indexOf(kw) === 0 && kw.length >= 4 && x.indexOf(kw) === 0); });
+                return w.some(function (x) { return x === kw || (x.indexOf(kw) === 0 && kw.length >= 4); });
             });
-            // also allow substring match for multi-word phrases
-            if (!hit) hit = accept.contains.some(function (kw) { return r.indexOf(norm(kw)) !== -1; });
+            // Multi-word phrases are matched as substrings; single words must be whole words or prefixes.
+            if (!hit) hit = accept.contains.some(function (kw) {
+                var k = norm(kw);
+                return k.indexOf(' ') !== -1 && r.indexOf(k) !== -1;
+            });
             return { ok: hit, why: hit ? 'contains' : 'no-keyword' };
         }
         if (accept.anyOf) {
+            var responseWords = words(response);
             var anyHit = accept.anyOf.some(function (group) {
-                return group.some(function (kw) { return r.indexOf(norm(kw)) !== -1; });
+                return group.some(function (kw) { return responseWords.indexOf(norm(kw)) !== -1; });
             });
             return { ok: anyHit, why: anyHit ? 'anyOf' : 'no-group' };
         }
@@ -97,6 +119,8 @@
         var row = el('div', 'sb-msg sb-bot');
         row.appendChild(el('span', 'sb-avatar', state.scenario ? state.scenario.botRole.slice(0, 1) : '🤖'));
         row.appendChild(el('span', 'sb-bubble ' + (kind || ''), text));
+        var listen = speakButton(text, 'Listen to the bot');
+        if (listen) row.appendChild(listen);
         $('sb-log').appendChild(row);
         $('sb-log').scrollTop = $('sb-log').scrollHeight;
     }
@@ -108,9 +132,11 @@
         $('sb-log').scrollTop = $('sb-log').scrollHeight;
     }
 
-    function addFeedback(text, ok) {
+    function addFeedback(text, ok, model) {
         var row = el('div', 'sb-feedback ' + (ok ? 'ok' : 'no'));
         row.textContent = (ok ? '✓ ' : '✗ ') + text;
+        var listen = model ? speakButton(model, 'Listen to the model answer') : null;
+        if (listen) row.appendChild(listen);
         $('sb-log').appendChild(row);
         $('sb-log').scrollTop = $('sb-log').scrollHeight;
     }
@@ -137,7 +163,7 @@
         var res = evaluate(resp, t.accept);
         if (res.ok) {
             state.completed++;
-            addFeedback('Good — that hit the target language function. Model: "' + t.model + '"', true);
+            addFeedback('Good — that hit the target language function. Model: "' + t.model + '"', true, t.model);
             state.turn++;
             playTurn();
         } else {
@@ -166,7 +192,13 @@
             if (!r.ok) throw new Error('scenarios not found');
             return r.json();
         }).then(function (data) {
-            renderScenarioList(data.scenarios || []);
+            var scenarios = data.scenarios || [];
+            renderScenarioList(scenarios);
+            var requested = new URLSearchParams(window.location.search).get('scenario');
+            if (requested) {
+                var match = scenarios.find(function (scenario) { return scenario.id === requested; });
+                if (match) startScenario(match);
+            }
         }).catch(function (e) {
             $('sb-error').textContent = 'Could not load scenarios: ' + e.message;
             $('sb-error').hidden = false;

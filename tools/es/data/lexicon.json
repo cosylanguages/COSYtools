@@ -2,6 +2,578 @@
   "language": "es",
   "units": [
     {
+      "lemma": "acostumbrado",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "acostumbrado + a + [algo/infinitivo]",
+        "level": "A2",
+        "definition": "Que tiene costumbre de algo.",
+        "grammar_rule": "«a» + cosa o infinitivo: acostumbrado al frío. Contracción: al.",
+        "examples": [
+          "Estoy acostumbrado al frío.",
+          "Está acostumbrada a madrugar."
+        ],
+        "common_mistake": "❌ Acostumbrado de madrugar. ➜ ✅ Acostumbrado a madrugar.",
+        "synonyms": [
+          "habituado"
+        ],
+        "antonyms": [
+          "desacostumbrado"
+        ]
+      }
+    },
+    {
+      "lemma": "alérgico",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "alérgico + a + [algo]",
+        "level": "A2",
+        "definition": "Que tiene una reacción anormal a una sustancia.",
+        "grammar_rule": "«a» + sustancia: alérgico al polen. Contracción: al.",
+        "examples": [
+          "Soy alérgico al polen.",
+          "Es alérgica a los frutos secos."
+        ],
+        "common_mistake": "❌ Alérgico de el polen. ➜ ✅ Alérgico al polen.",
+        "synonyms": [],
+        "antonyms": []
+      }
+    },
+    {
+      "lemma": "cansado",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "cansado + de + [algo/infinitivo]",
+        "level": "A1",
+        "definition": "Que siente fatiga o hastío.",
+        "grammar_rule": "«de» + cosa o infinitivo: cansado de esperar.",
+        "examples": [
+          "Estoy cansado de esperar.",
+          "Está cansada del ruido."
+        ],
+        "common_mistake": "❌ Cansado con esperar. ➜ ✅ Cansado de esperar.",
+        "synonyms": [
+          "agotado"
+        ],
+        "antonyms": [
+          "descansado"
+        ],
+        "vocabulary_id": "es:cansado:adjective"
+      }
+    },
+    {
+      "lemma": "capaz",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "capaz + de + [infinitivo/algo]",
+        "level": "B1",
+        "definition": "Que tiene aptitud o valor para algo.",
+        "grammar_rule": "«de» + infinitivo o cosa: capaz de hacerlo.",
+        "examples": [
+          "Es capaz de hacerlo solo.",
+          "No soy capaz de mentir."
+        ],
+        "common_mistake": "❌ Capaz a hacerlo. ➜ ✅ Capaz de hacerlo.",
+        "synonyms": [
+          "apto"
+        ],
+        "antonyms": [
+          "incapaz"
+        ],
+        "vocabulary_id": "es:capaz:adjective"
+      }
+    },
+    {
+      "lemma": "casado",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "con"
+        ],
+        "pattern": "casado + con + [persona]",
+        "level": "A1",
+        "definition": "Que ha contraído matrimonio con alguien.",
+        "grammar_rule": "«con» + persona: casado con Ana.",
+        "examples": [
+          "Está casado con Ana.",
+          "Mi hermana está casada con un médico."
+        ],
+        "common_mistake": "❌ Casado a Ana. ➜ ✅ Casado con Ana.",
+        "synonyms": [],
+        "antonyms": [],
+        "vocabulary_id": "es:casado:noun"
+      }
+    },
+    {
+      "lemma": "celoso",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "celoso + de + [persona]",
+        "level": "A2",
+        "definition": "Que siente celos de alguien.",
+        "grammar_rule": "«de» + persona: celoso de su hermano.",
+        "examples": [
+          "Está celoso de su hermano.",
+          "Es celosa de su éxito."
+        ],
+        "common_mistake": "❌ Celoso con su hermano. ➜ ✅ Celoso de su hermano.",
+        "synonyms": [
+          "envidioso"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:celoso:adjective"
+      }
+    },
+    {
+      "lemma": "contento",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "con"
+        ],
+        "pattern": "contento + con + [algo/alguien]",
+        "level": "A2",
+        "definition": "Que siente satisfacción por algo.",
+        "grammar_rule": "«con» + causa: contento con el resultado.",
+        "examples": [
+          "Estoy contento con el resultado.",
+          "Está contenta con sus notas."
+        ],
+        "common_mistake": "❌ Contento de el resultado. ➜ ✅ Contento con el resultado.",
+        "synonyms": [
+          "satisfecho"
+        ],
+        "antonyms": [
+          "descontento"
+        ],
+        "vocabulary_id": "es:contento:adjective"
+      }
+    },
+    {
+      "lemma": "diferente",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de",
+          "a"
+        ],
+        "pattern": "diferente + de / a + [algo/alguien]",
+        "level": "A1",
+        "definition": "Que no es igual a otra cosa.",
+        "grammar_rule": "«de» (o «a») + término de comparación: diferente de los demás.",
+        "examples": [
+          "Es diferente de los demás.",
+          "Mi opinión es diferente de la tuya."
+        ],
+        "common_mistake": "❌ Diferente con los demás. ➜ ✅ Diferente de los demás.",
+        "synonyms": [
+          "distinto"
+        ],
+        "antonyms": [
+          "igual"
+        ],
+        "vocabulary_id": "es:diferente:adjective"
+      }
+    },
+    {
+      "lemma": "difícil",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "difícil + de + [infinitivo]",
+        "level": "A1",
+        "definition": "Que requiere esfuerzo o habilidad.",
+        "grammar_rule": "«de» + infinitivo: difícil de explicar.",
+        "examples": [
+          "Es difícil de explicar.",
+          "Este texto es difícil de leer."
+        ],
+        "common_mistake": "❌ Difícil a explicar. ➜ ✅ Difícil de explicar.",
+        "synonyms": [
+          "complicado"
+        ],
+        "antonyms": [
+          "fácil"
+        ],
+        "vocabulary_id": "es:dificil:adjective"
+      }
+    },
+    {
+      "lemma": "dispuesto",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "dispuesto + a + [infinitivo]",
+        "level": "B1",
+        "definition": "Que está decidido a hacer algo.",
+        "grammar_rule": "«a» + infinitivo: dispuesto a ayudar.",
+        "examples": [
+          "Estoy dispuesto a ayudar.",
+          "Está dispuesta a escuchar."
+        ],
+        "common_mistake": "❌ Dispuesto de ayudar. ➜ ✅ Dispuesto a ayudar.",
+        "synonyms": [
+          "decidido"
+        ],
+        "antonyms": [
+          "reacio"
+        ]
+      }
+    },
+    {
+      "lemma": "enamorado",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "enamorado + de + [persona]",
+        "level": "A2",
+        "definition": "Que siente amor por alguien.",
+        "grammar_rule": "«de» + persona: enamorado de ella.",
+        "examples": [
+          "Está enamorado de ella.",
+          "Estoy enamorada de esta ciudad."
+        ],
+        "common_mistake": "❌ Enamorado con ella. ➜ ✅ Enamorado de ella.",
+        "synonyms": [],
+        "antonyms": []
+      }
+    },
+    {
+      "lemma": "fácil",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "fácil + de + [infinitivo]",
+        "level": "A1",
+        "definition": "Que requiere poco esfuerzo.",
+        "grammar_rule": "«de» + infinitivo: fácil de usar.",
+        "examples": [
+          "Es fácil de usar.",
+          "La tarea es fácil de entender."
+        ],
+        "common_mistake": "❌ Fácil a usar. ➜ ✅ Fácil de usar.",
+        "synonyms": [
+          "sencillo"
+        ],
+        "antonyms": [
+          "difícil"
+        ],
+        "vocabulary_id": "es:facil:adjective"
+      }
+    },
+    {
+      "lemma": "famoso",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "por"
+        ],
+        "pattern": "famoso + por + [algo]",
+        "level": "A2",
+        "definition": "Que es muy conocido por algo.",
+        "grammar_rule": "«por» + causa de la fama: famoso por sus novelas.",
+        "examples": [
+          "Es famoso por sus novelas.",
+          "La ciudad es famosa por su catedral."
+        ],
+        "common_mistake": "❌ Famoso de sus novelas. ➜ ✅ Famoso por sus novelas.",
+        "synonyms": [
+          "conocido"
+        ],
+        "antonyms": [
+          "desconocido"
+        ],
+        "vocabulary_id": "es:famoso:adjective"
+      }
+    },
+    {
+      "lemma": "harto",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "harto + de + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Que está saturado de algo molesto.",
+        "grammar_rule": "«de» + cosa o infinitivo: harto de mentiras.",
+        "examples": [
+          "Estoy harto de mentiras.",
+          "Está harta de trabajar los sábados."
+        ],
+        "common_mistake": "❌ Harto con mentiras. ➜ ✅ Harto de mentiras.",
+        "synonyms": [
+          "saturado"
+        ],
+        "antonyms": [
+          "satisfecho"
+        ]
+      }
+    },
+    {
+      "lemma": "interesado",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "en"
+        ],
+        "pattern": "interesado + en + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Que muestra atención o curiosidad por algo.",
+        "grammar_rule": "«en» + tema o infinitivo: interesado en el curso.",
+        "examples": [
+          "Estoy interesado en el curso.",
+          "Está interesada en aprender ruso."
+        ],
+        "common_mistake": "❌ Interesado a el curso. ➜ ✅ Interesado en el curso.",
+        "synonyms": [
+          "atraído"
+        ],
+        "antonyms": [
+          "indiferente"
+        ]
+      }
+    },
+    {
+      "lemma": "listo",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "para"
+        ],
+        "pattern": "listo + para + [algo/infinitivo]",
+        "level": "A1",
+        "definition": "Que está preparado para algo.",
+        "grammar_rule": "«para» + cosa o infinitivo: listo para empezar.",
+        "examples": [
+          "Estoy listo para empezar.",
+          "¿Estás lista para el examen?"
+        ],
+        "common_mistake": "❌ Listo de empezar. ➜ ✅ Listo para empezar.",
+        "synonyms": [
+          "preparado"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:listo:adjective"
+      }
+    },
+    {
+      "lemma": "lleno",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "lleno + de + [algo]",
+        "level": "A1",
+        "definition": "Que contiene todo lo que puede o mucho de algo.",
+        "grammar_rule": "«de» + contenido: lleno de agua.",
+        "examples": [
+          "El vaso está lleno de agua.",
+          "La sala está llena de gente."
+        ],
+        "common_mistake": "❌ Lleno con agua. ➜ ✅ Lleno de agua.",
+        "synonyms": [
+          "repleto"
+        ],
+        "antonyms": [
+          "vacío"
+        ],
+        "vocabulary_id": "es:lleno:adjective"
+      }
+    },
+    {
+      "lemma": "orgulloso",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "orgulloso + de + [algo/alguien]",
+        "level": "A1",
+        "definition": "Que siente satisfacción por un logro propio o ajeno.",
+        "grammar_rule": "«de» + causa: orgulloso de ti.",
+        "examples": [
+          "Estoy orgulloso de ti.",
+          "Está orgullosa de su trabajo."
+        ],
+        "common_mistake": "❌ Orgulloso con ti. ➜ ✅ Orgulloso de ti.",
+        "synonyms": [
+          "satisfecho"
+        ],
+        "antonyms": [
+          "avergonzado"
+        ],
+        "vocabulary_id": "es:orgulloso:adjective"
+      }
+    },
+    {
+      "lemma": "parecido",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "parecido + a + [algo/alguien]",
+        "level": "B1",
+        "definition": "Que se parece a otra persona o cosa.",
+        "grammar_rule": "«a» + término de comparación: parecido a su padre. Contracción: al limón.",
+        "examples": [
+          "Es parecido a su padre.",
+          "El sabor es parecido al limón."
+        ],
+        "common_mistake": "❌ Parecido de su padre. ➜ ✅ Parecido a su padre.",
+        "synonyms": [
+          "similar"
+        ],
+        "antonyms": [
+          "distinto"
+        ],
+        "vocabulary_id": "es:parecido:adjective"
+      }
+    },
+    {
+      "lemma": "preparado",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "para"
+        ],
+        "pattern": "preparado + para + [algo/infinitivo]",
+        "level": "A2",
+        "definition": "Que tiene la preparación necesaria.",
+        "grammar_rule": "«para» + cosa o infinitivo: preparado para el examen.",
+        "examples": [
+          "Estoy preparado para el examen.",
+          "El equipo está preparado para jugar."
+        ],
+        "common_mistake": "❌ Preparado de jugar. ➜ ✅ Preparado para jugar.",
+        "synonyms": [
+          "listo"
+        ],
+        "antonyms": [
+          "improvisado"
+        ]
+      }
+    },
+    {
+      "lemma": "responsable",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "responsable + de + [algo/alguien]",
+        "level": "B1",
+        "definition": "Que tiene a su cargo algo o responde de ello.",
+        "grammar_rule": "«de» + cosa o persona: responsable de los resultados.",
+        "examples": [
+          "Es responsable de los resultados.",
+          "Soy responsable de mi equipo."
+        ],
+        "common_mistake": "❌ Responsable a los resultados. ➜ ✅ Responsable de los resultados.",
+        "synonyms": [
+          "encargado"
+        ],
+        "antonyms": [
+          "irresponsable"
+        ],
+        "vocabulary_id": "es:responsable:adjective"
+      }
+    },
+    {
+      "lemma": "sensible",
+      "kind": "adjectives",
+      "source": "tools/es/regimen/data/adjectives.json",
+      "data": {
+        "word_type": "adjective",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "sensible + a + [algo]",
+        "level": "B2",
+        "definition": "Que reacciona con facilidad a un estímulo.",
+        "grammar_rule": "«a» + estímulo: sensible a las críticas.",
+        "examples": [
+          "Es sensible a los cambios de temperatura.",
+          "Soy sensible a las críticas."
+        ],
+        "common_mistake": "❌ Sensible de las críticas. ➜ ✅ Sensible a las críticas.",
+        "synonyms": [
+          "susceptible"
+        ],
+        "antonyms": [
+          "insensible"
+        ],
+        "vocabulary_id": "es:sensible:adjective"
+      }
+    },
+    {
       "lemma": "abrigo",
       "kind": "nouns",
       "source": "tools/es/genre/data/nouns.json",
@@ -15,6 +587,59 @@
           "En invierno siempre uso abrigo."
         ],
         "indefinite_article": "un"
+      }
+    },
+    {
+      "lemma": "acceso",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "acceso + a + [lugar/información]",
+        "level": "B1",
+        "definition": "Posibilidad de entrar o de llegar a algo.",
+        "grammar_rule": "«a» + lugar o información: acceso al edificio. Contracción: al.",
+        "examples": [
+          "El acceso al edificio está cerrado.",
+          "Todos tienen acceso a la información."
+        ],
+        "common_mistake": "❌ Acceso a el edificio. ➜ ✅ Acceso al edificio.",
+        "synonyms": [
+          "entrada"
+        ],
+        "antonyms": [
+          "salida"
+        ]
+      }
+    },
+    {
+      "lemma": "acuerdo",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "con"
+        ],
+        "pattern": "acuerdo + con + [persona/organización]",
+        "level": "A2",
+        "definition": "Decisión tomada en común por dos partes.",
+        "grammar_rule": "«con» + persona u organización: acuerdo con la empresa.",
+        "examples": [
+          "Llegamos a un acuerdo con la empresa.",
+          "Tengo un acuerdo con mi socio."
+        ],
+        "common_mistake": "❌ Un acuerdo a la empresa. ➜ ✅ Un acuerdo con la empresa.",
+        "synonyms": [
+          "pacto"
+        ],
+        "antonyms": [
+          "desacuerdo"
+        ],
+        "vocabulary_id": "es:acuerdo:noun"
       }
     },
     {
@@ -290,6 +915,32 @@
       }
     },
     {
+      "lemma": "capacidad",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "para"
+        ],
+        "pattern": "capacidad + para + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Aptitud para hacer algo.",
+        "grammar_rule": "«para» + cosa o infinitivo: capacidad para liderar.",
+        "examples": [
+          "Tiene capacidad para liderar.",
+          "La capacidad para resolver problemas es clave."
+        ],
+        "common_mistake": "❌ Capacidad en liderar. ➜ ✅ Capacidad para liderar.",
+        "synonyms": [
+          "aptitud"
+        ],
+        "antonyms": [
+          "incapacidad"
+        ]
+      }
+    },
+    {
       "lemma": "carne",
       "kind": "nouns",
       "source": "tools/es/genre/data/nouns.json",
@@ -370,6 +1021,33 @@
       }
     },
     {
+      "lemma": "confianza",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "en"
+        ],
+        "pattern": "confianza + en + [algo/alguien]",
+        "level": "B1",
+        "definition": "Seguridad que se tiene en alguien o algo.",
+        "grammar_rule": "«en» + objeto de la confianza: confianza en el equipo.",
+        "examples": [
+          "Tengo confianza en el equipo.",
+          "La confianza en uno mismo es clave."
+        ],
+        "common_mistake": "❌ Confianza de el equipo. ➜ ✅ Confianza en el equipo.",
+        "synonyms": [
+          "seguridad"
+        ],
+        "antonyms": [
+          "desconfianza"
+        ],
+        "vocabulary_id": "es:confianza:noun"
+      }
+    },
+    {
       "lemma": "cuadro",
       "kind": "nouns",
       "source": "tools/es/genre/data/nouns.json",
@@ -383,6 +1061,33 @@
           "El cuadro representa un paisaje bonito."
         ],
         "indefinite_article": "un"
+      }
+    },
+    {
+      "lemma": "derecho",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "derecho + a + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Facultad reconocida para exigir algo.",
+        "grammar_rule": "«a» + cosa o infinitivo: derecho a un abogado.",
+        "examples": [
+          "Tienes derecho a un abogado.",
+          "El derecho a la educación es básico."
+        ],
+        "common_mistake": "❌ Derecho de un abogado. ➜ ✅ Derecho a un abogado.",
+        "synonyms": [
+          "facultad"
+        ],
+        "antonyms": [
+          "deber"
+        ],
+        "vocabulary_id": "es:derecho:noun"
       }
     },
     {
@@ -415,6 +1120,33 @@
           "El tren llega a la estación a las diez."
         ],
         "indefinite_article": "una"
+      }
+    },
+    {
+      "lemma": "experiencia",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "en"
+        ],
+        "pattern": "experiencia + en + [campo]",
+        "level": "B1",
+        "definition": "Conocimiento adquirido con la práctica.",
+        "grammar_rule": "«en» + campo o actividad: experiencia en ventas.",
+        "examples": [
+          "Tiene experiencia en ventas.",
+          "Busco experiencia en el sector."
+        ],
+        "common_mistake": "❌ Experiencia de ventas. ➜ ✅ Experiencia en ventas.",
+        "synonyms": [
+          "práctica"
+        ],
+        "antonyms": [
+          "inexperiencia"
+        ],
+        "vocabulary_id": "es:experiencia:noun"
       }
     },
     {
@@ -463,6 +1195,30 @@
           "Uso gafas de sol en verano."
         ],
         "indefinite_article": "una"
+      }
+    },
+    {
+      "lemma": "ganas",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "de"
+        ],
+        "pattern": "ganas + de + [algo/infinitivo]",
+        "level": "A2",
+        "definition": "Deseo o impulso de hacer algo.",
+        "grammar_rule": "«de» + cosa o infinitivo: ganas de verte. Contracción: del viaje.",
+        "examples": [
+          "Tengo ganas de verte.",
+          "No tengo ganas de salir."
+        ],
+        "common_mistake": "❌ Tengo ganas a verte. ➜ ✅ Tengo ganas de verte.",
+        "synonyms": [
+          "deseo"
+        ],
+        "antonyms": []
       }
     },
     {
@@ -543,6 +1299,33 @@
           "Desayuno dos huevos fritos."
         ],
         "indefinite_article": "un"
+      }
+    },
+    {
+      "lemma": "interés",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "en",
+          "por"
+        ],
+        "pattern": "interés + en / por + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Atención o curiosidad por algo.",
+        "grammar_rule": "«en» o «por» + tema: interés en la música, interés por aprender.",
+        "examples": [
+          "Muestra interés en la música.",
+          "Tengo interés por aprender."
+        ],
+        "common_mistake": "❌ Tengo interés de la música. ➜ ✅ Tengo interés en la música.",
+        "synonyms": [
+          "curiosidad"
+        ],
+        "antonyms": [
+          "desinterés"
+        ]
       }
     },
     {
@@ -655,6 +1438,33 @@
           "Puse los platos sobre la mesa."
         ],
         "indefinite_article": "una"
+      }
+    },
+    {
+      "lemma": "miedo",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "miedo + a + [algo/alguien]",
+        "level": "A1",
+        "definition": "Sensación de temor ante un peligro.",
+        "grammar_rule": "«a» + causa: miedo a los perros. Contracción: al fracaso.",
+        "examples": [
+          "Tengo miedo a los perros.",
+          "Le tiene miedo al fracaso."
+        ],
+        "common_mistake": "❌ Tengo miedo a el fracaso. ➜ ✅ Tengo miedo al fracaso.",
+        "synonyms": [
+          "temor"
+        ],
+        "antonyms": [
+          "valor"
+        ],
+        "vocabulary_id": "es:miedo:noun"
       }
     },
     {
@@ -802,6 +1612,87 @@
       }
     },
     {
+      "lemma": "pregunta",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "sobre"
+        ],
+        "pattern": "pregunta + sobre + [tema]",
+        "level": "A2",
+        "definition": "Frase con la que se pide información.",
+        "grammar_rule": "«sobre» + tema: pregunta sobre el horario.",
+        "examples": [
+          "Una pregunta sobre el horario.",
+          "Hizo preguntas sobre el precio."
+        ],
+        "common_mistake": "❌ Preguntas en el horario. ➜ ✅ Preguntas sobre el horario.",
+        "synonyms": [
+          "duda"
+        ],
+        "antonyms": [
+          "respuesta"
+        ],
+        "vocabulary_id": "es:pregunta:noun"
+      }
+    },
+    {
+      "lemma": "preocupación",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "por"
+        ],
+        "pattern": "preocupación + por + [algo/alguien]",
+        "level": "B1",
+        "definition": "Inquietud causada por algo o alguien.",
+        "grammar_rule": "«por» + causa: preocupación por los hijos.",
+        "examples": [
+          "Su preocupación por los hijos es constante.",
+          "Hay preocupación por el precio."
+        ],
+        "common_mistake": "❌ Preocupación a los hijos. ➜ ✅ Preocupación por los hijos.",
+        "synonyms": [
+          "inquietud"
+        ],
+        "antonyms": [
+          "tranquilidad"
+        ],
+        "vocabulary_id": "es:preocupacion:noun"
+      }
+    },
+    {
+      "lemma": "problema",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "con"
+        ],
+        "pattern": "problema + con + [algo/alguien]",
+        "level": "A2",
+        "definition": "Dificultad que hay que resolver.",
+        "grammar_rule": "«con» + cosa o persona: problema con el coche.",
+        "examples": [
+          "Tengo un problema con el coche.",
+          "Surgió un problema con el pedido."
+        ],
+        "common_mistake": "❌ Un problema a el coche. ➜ ✅ Un problema con el coche.",
+        "synonyms": [
+          "dificultad"
+        ],
+        "antonyms": [
+          "solución"
+        ],
+        "vocabulary_id": "es:problema:noun"
+      }
+    },
+    {
       "lemma": "puerta",
       "kind": "nouns",
       "source": "tools/es/genre/data/nouns.json",
@@ -834,6 +1725,56 @@
       }
     },
     {
+      "lemma": "razón",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "para"
+        ],
+        "pattern": "razón + para + [algo/infinitivo]",
+        "level": "A2",
+        "definition": "Motivo o causa de algo.",
+        "grammar_rule": "«para» + cosa o infinitivo: razón para preocuparse.",
+        "examples": [
+          "No hay razón para preocuparse.",
+          "Tienes razón para estar enfadado."
+        ],
+        "common_mistake": "❌ Razón de preocuparse. ➜ ✅ Razón para preocuparse.",
+        "synonyms": [
+          "motivo"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:razon:noun"
+      }
+    },
+    {
+      "lemma": "relación",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "con"
+        ],
+        "pattern": "relación + con + [persona/cosa]",
+        "level": "A2",
+        "definition": "Vínculo entre personas o cosas.",
+        "grammar_rule": "«con» + persona o cosa: relación con los vecinos.",
+        "examples": [
+          "Tiene una buena relación con sus vecinos.",
+          "La relación con el trabajo ha cambiado."
+        ],
+        "common_mistake": "❌ Relación a los vecinos. ➜ ✅ Relación con los vecinos.",
+        "synonyms": [
+          "vínculo"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:relacion:noun"
+      }
+    },
+    {
       "lemma": "reloj",
       "kind": "nouns",
       "source": "tools/es/genre/data/nouns.json",
@@ -847,6 +1788,33 @@
           "Miro el reloj para saber la hora exacta."
         ],
         "indefinite_article": "un"
+      }
+    },
+    {
+      "lemma": "respuesta",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "respuesta + a + [pregunta/mensaje]",
+        "level": "A2",
+        "definition": "Lo que se dice o se escribe para contestar.",
+        "grammar_rule": "«a» + pregunta o mensaje: respuesta a tu pregunta.",
+        "examples": [
+          "La respuesta a tu pregunta es no.",
+          "No hubo respuesta al correo."
+        ],
+        "common_mistake": "❌ La respuesta de tu pregunta. ➜ ✅ La respuesta a tu pregunta.",
+        "synonyms": [
+          "contestación"
+        ],
+        "antonyms": [
+          "pregunta"
+        ],
+        "vocabulary_id": "es:respuesta:noun"
       }
     },
     {
@@ -898,6 +1866,33 @@
       }
     },
     {
+      "lemma": "solución",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "solución + a + [problema]",
+        "level": "B1",
+        "definition": "Respuesta que resuelve una dificultad.",
+        "grammar_rule": "«a» + problema. Contracción: al problema.",
+        "examples": [
+          "Buscamos una solución al problema.",
+          "La solución a la crisis es compleja."
+        ],
+        "common_mistake": "❌ Una solución a el problema. ➜ ✅ Una solución al problema.",
+        "synonyms": [
+          "respuesta"
+        ],
+        "antonyms": [
+          "problema"
+        ],
+        "vocabulary_id": "es:solucion:noun"
+      }
+    },
+    {
       "lemma": "sombrero",
       "kind": "nouns",
       "source": "tools/es/genre/data/nouns.json",
@@ -946,6 +1941,31 @@
       }
     },
     {
+      "lemma": "tiempo",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "para"
+        ],
+        "pattern": "tiempo + para + [algo/infinitivo]",
+        "level": "A1",
+        "definition": "Periodo disponible para hacer algo.",
+        "grammar_rule": "«para» + cosa o infinitivo: tiempo para cocinar.",
+        "examples": [
+          "No tengo tiempo para cocinar.",
+          "Hay tiempo para preguntas."
+        ],
+        "common_mistake": "❌ Tiempo a cocinar. ➜ ✅ Tiempo para cocinar.",
+        "synonyms": [
+          "rato"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:tiempo:noun"
+      }
+    },
+    {
       "lemma": "tren",
       "kind": "nouns",
       "source": "tools/es/genre/data/nouns.json",
@@ -975,6 +1995,31 @@
           "Comemos verduras frescas en la ensalada."
         ],
         "indefinite_article": "una"
+      }
+    },
+    {
+      "lemma": "viaje",
+      "kind": "nouns",
+      "source": "tools/es/regimen/data/nouns.json",
+      "data": {
+        "word_type": "noun",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "viaje + a + [lugar]",
+        "level": "A1",
+        "definition": "Desplazamiento de un lugar a otro.",
+        "grammar_rule": "«a» + destino: viaje a Perú. Contracción: al Perú.",
+        "examples": [
+          "Un viaje a Perú cambia la vida.",
+          "El viaje a la costa fue largo."
+        ],
+        "common_mistake": "❌ Un viaje a el Perú. ➜ ✅ Un viaje al Perú.",
+        "synonyms": [
+          "excursión"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:viaje:noun"
       }
     },
     {
@@ -1070,7 +2115,277 @@
         },
         "examples": [
           "Abro la ventana para que entre aire fresco."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "acabar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de",
+          "con"
+        ],
+        "pronominal": false,
+        "pattern": "acabar + de + [infinitivo] / con + [algo]",
+        "level": "A2",
+        "definition": "Terminar algo o haber hecho algo hace poco.",
+        "grammar_rule": "«de» + infinitivo = acción recién terminada; «con» = poner fin a algo: acabo de llegar, acabo con el problema.",
+        "examples": [
+          "Acabo de llegar a casa.",
+          "Hay que acabar con el ruido."
+        ],
+        "common_mistake": "❌ Acabo a llegar. ➜ ✅ Acabo de llegar.",
+        "synonyms": [
+          "terminar"
+        ],
+        "antonyms": [
+          "empezar"
+        ],
+        "vocabulary_id": "es:acabar:verb"
+      }
+    },
+    {
+      "lemma": "aceptar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Recibir algo o estar de acuerdo con ello.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "acepto",
+            "aceptas",
+            "acepta",
+            "aceptamos",
+            "aceptáis",
+            "aceptan"
+          ],
+          "pasado": [
+            "acepté",
+            "aceptaste",
+            "aceptó",
+            "aceptamos",
+            "aceptasteis",
+            "aceptaron"
+          ],
+          "preterito_imperfecto": [
+            "aceptaba",
+            "aceptabas",
+            "aceptaba",
+            "aceptábamos",
+            "aceptabais",
+            "aceptaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he aceptado",
+            "has aceptado",
+            "ha aceptado",
+            "hemos aceptado",
+            "habéis aceptado",
+            "han aceptado"
+          ],
+          "futuro_simple": [
+            "aceptaré",
+            "aceptarás",
+            "aceptará",
+            "aceptaremos",
+            "aceptaréis",
+            "aceptarán"
+          ],
+          "condicional_simple": [
+            "aceptaría",
+            "aceptarías",
+            "aceptaría",
+            "aceptaríamos",
+            "aceptaríais",
+            "aceptarían"
+          ],
+          "subjuntivo_presente": [
+            "acepte",
+            "aceptes",
+            "acepte",
+            "aceptemos",
+            "aceptéis",
+            "acepten"
+          ],
+          "imperativo": [
+            "acepta!",
+            "acepte!",
+            "aceptad!",
+            "acepten!"
+          ]
+        },
+        "examples": [
+          "Acepto tu invitación."
+        ],
+        "en_lemma": "agree",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "acordarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "acordarse + de + [algo/alguien]",
+        "level": "A2",
+        "definition": "Tener algo en la memoria.",
+        "grammar_rule": "Verbo pronominal con «de»: me acuerdo de ti. Contracción: del viaje.",
+        "examples": [
+          "Me acuerdo de aquel verano.",
+          "¿Te acuerdas del nombre?"
+        ],
+        "common_mistake": "❌ Me acuerdo de el viaje. ➜ ✅ Me acuerdo del viaje.",
+        "synonyms": [
+          "recordar"
+        ],
+        "antonyms": [
+          "olvidar"
+        ],
+        "vocabulary_id": "es:acordar:verb"
+      }
+    },
+    {
+      "lemma": "acostumbrarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "a"
+        ],
+        "pronominal": true,
+        "pattern": "acostumbrarse + a + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Adaptarse a una situación nueva.",
+        "grammar_rule": "Pronominal con «a»: acostumbrarse al frío. Contracción: al.",
+        "examples": [
+          "Me he acostumbrado al frío.",
+          "Acostúmbrate a madrugar."
+        ],
+        "common_mistake": "❌ Me acostumbro a el frío. ➜ ✅ Me acostumbro al frío.",
+        "synonyms": [
+          "adaptarse"
+        ],
+        "antonyms": []
+      }
+    },
+    {
+      "lemma": "acudir",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "a"
+        ],
+        "pronominal": false,
+        "pattern": "acudir + a + [lugar/persona]",
+        "level": "B1",
+        "definition": "Ir a un lugar o recurrir a alguien.",
+        "grammar_rule": "«a» + lugar o persona: acudir al médico. Contracción: al.",
+        "examples": [
+          "Acudo al médico cada año.",
+          "Acudieron a la policía."
+        ],
+        "common_mistake": "❌ Acudo el médico. ➜ ✅ Acudo al médico.",
+        "synonyms": [
+          "ir"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:acudir:verb"
+      }
+    },
+    {
+      "lemma": "adorar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Gustar mucho algo o querer profundamente a alguien.",
+        "antonyms": [
+          "odiar"
+        ],
+        "tenses": {
+          "presente": [
+            "adoro",
+            "adoras",
+            "adora",
+            "adoramos",
+            "adoráis",
+            "adoran"
+          ],
+          "pasado": [
+            "adoré",
+            "adoraste",
+            "adoró",
+            "adoramos",
+            "adorasteis",
+            "adoraron"
+          ],
+          "preterito_imperfecto": [
+            "adoraba",
+            "adorabas",
+            "adoraba",
+            "adorábamos",
+            "adorabais",
+            "adoraban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he adorado",
+            "has adorado",
+            "ha adorado",
+            "hemos adorado",
+            "habéis adorado",
+            "han adorado"
+          ],
+          "futuro_simple": [
+            "adoraré",
+            "adorarás",
+            "adorará",
+            "adoraremos",
+            "adoraréis",
+            "adorarán"
+          ],
+          "condicional_simple": [
+            "adoraría",
+            "adorarías",
+            "adoraría",
+            "adoraríamos",
+            "adoraríais",
+            "adorarían"
+          ],
+          "subjuntivo_presente": [
+            "adore",
+            "adores",
+            "adore",
+            "adoremos",
+            "adoréis",
+            "adoren"
+          ],
+          "imperativo": [
+            "adora!",
+            "adore!",
+            "adorad!",
+            "adoren!"
+          ]
+        },
+        "examples": [
+          "Ella adora viajar a lugares antiguos."
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1148,7 +2463,63 @@
         },
         "examples": [
           "Agradezco enormemente tu valiosa ayuda."
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "alegrarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "alegrarse + de + [algo/infinitivo]",
+        "level": "A2",
+        "definition": "Sentir alegría por algo.",
+        "grammar_rule": "Pronominal con «de» + causa: alegrarse de verte. Contracción: del resultado.",
+        "examples": [
+          "Me alegro de verte.",
+          "Se alegró del resultado."
+        ],
+        "common_mistake": "❌ Me alegro de el resultado. ➜ ✅ Me alegro del resultado.",
+        "synonyms": [
+          "celebrar"
+        ],
+        "antonyms": [
+          "entristecerse"
         ]
+      }
+    },
+    {
+      "lemma": "alejarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "alejarse + de + [lugar/persona]",
+        "level": "B1",
+        "definition": "Aumentar la distancia respecto a algo.",
+        "grammar_rule": "Pronominal con «de»: alejarse del centro. Contracción: del.",
+        "examples": [
+          "Me alejo del centro en tren.",
+          "El barco se alejó de la costa."
+        ],
+        "common_mistake": "❌ Me alejo de el centro. ➜ ✅ Me alejo del centro.",
+        "synonyms": [
+          "apartarse"
+        ],
+        "antonyms": [
+          "acercarse"
+        ],
+        "vocabulary_id": "es:alejarse:verb"
       }
     },
     {
@@ -1226,7 +2597,90 @@
         },
         "examples": [
           "Alquilamos un apartamento cerca del centro."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "amar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Tener amor por alguien o algo.",
+        "antonyms": [
+          "odiar"
+        ],
+        "tenses": {
+          "presente": [
+            "amo",
+            "amas",
+            "ama",
+            "amamos",
+            "amáis",
+            "aman"
+          ],
+          "pasado": [
+            "amé",
+            "amaste",
+            "amó",
+            "amamos",
+            "amasteis",
+            "amaron"
+          ],
+          "preterito_imperfecto": [
+            "amaba",
+            "amabas",
+            "amaba",
+            "amábamos",
+            "amabais",
+            "amaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he amado",
+            "has amado",
+            "ha amado",
+            "hemos amado",
+            "habéis amado",
+            "han amado"
+          ],
+          "futuro_simple": [
+            "amaré",
+            "amarás",
+            "amará",
+            "amaremos",
+            "amaréis",
+            "amarán"
+          ],
+          "condicional_simple": [
+            "amaría",
+            "amarías",
+            "amaría",
+            "amaríamos",
+            "amaríais",
+            "amarían"
+          ],
+          "subjuntivo_presente": [
+            "ame",
+            "ames",
+            "ame",
+            "amemos",
+            "améis",
+            "amen"
+          ],
+          "imperativo": [
+            "ama!",
+            "ame!",
+            "amad!",
+            "amen!"
+          ]
+        },
+        "examples": [
+          "Amo la música clásica y el arte."
+        ],
+        "en_lemma": "love",
+        "regularity": "regular"
       }
     },
     {
@@ -1306,7 +2760,166 @@
         },
         "examples": [
           "Aprendo español con mucho entusiasmo."
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "arrepentirse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "arrepentirse + de + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Sentir pesar por algo hecho.",
+        "grammar_rule": "Pronominal con «de»: arrepentirse de una decisión.",
+        "examples": [
+          "Me arrepiento de no haber estudiado.",
+          "Se arrepintió de sus palabras."
+        ],
+        "common_mistake": "❌ Me arrepiento de el error. ➜ ✅ Me arrepiento del error.",
+        "synonyms": [
+          "lamentar"
+        ],
+        "antonyms": []
+      }
+    },
+    {
+      "lemma": "asistir",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "a"
+        ],
+        "pronominal": false,
+        "pattern": "asistir + a + [evento]",
+        "level": "A2",
+        "definition": "Estar presente en un acto o reunión.",
+        "grammar_rule": "«a» + evento: asistir a la reunión. Contracción: al concierto.",
+        "examples": [
+          "Asisto a la reunión de vecinos.",
+          "Asistimos al concierto."
+        ],
+        "common_mistake": "❌ Asisto la reunión. ➜ ✅ Asisto a la reunión.",
+        "synonyms": [],
+        "antonyms": [
+          "faltar"
+        ],
+        "vocabulary_id": "es:asistir:verb"
+      }
+    },
+    {
+      "lemma": "atreverse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "a"
+        ],
+        "pronominal": true,
+        "pattern": "atreverse + a + [infinitivo]",
+        "level": "B1",
+        "definition": "Tener valor para hacer algo.",
+        "grammar_rule": "Pronominal con «a» + infinitivo: atreverse a hablar.",
+        "examples": [
+          "No me atrevo a decirlo.",
+          "Se atrevió a preguntar."
+        ],
+        "common_mistake": "❌ No me atrevo de decirlo. ➜ ✅ No me atrevo a decirlo.",
+        "synonyms": [
+          "osar"
+        ],
+        "antonyms": [
+          "temer"
         ]
+      }
+    },
+    {
+      "lemma": "ayudar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Hacer algo para facilitar el trabajo a otra persona.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "ayudo",
+            "ayudas",
+            "ayuda",
+            "ayudamos",
+            "ayudáis",
+            "ayudan"
+          ],
+          "pasado": [
+            "ayudé",
+            "ayudaste",
+            "ayudó",
+            "ayudamos",
+            "ayudasteis",
+            "ayudaron"
+          ],
+          "preterito_imperfecto": [
+            "ayudaba",
+            "ayudabas",
+            "ayudaba",
+            "ayudábamos",
+            "ayudabais",
+            "ayudaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he ayudado",
+            "has ayudado",
+            "ha ayudado",
+            "hemos ayudado",
+            "habéis ayudado",
+            "han ayudado"
+          ],
+          "futuro_simple": [
+            "ayudaré",
+            "ayudarás",
+            "ayudará",
+            "ayudaremos",
+            "ayudaréis",
+            "ayudarán"
+          ],
+          "condicional_simple": [
+            "ayudaría",
+            "ayudarías",
+            "ayudaría",
+            "ayudaríamos",
+            "ayudaríais",
+            "ayudarían"
+          ],
+          "subjuntivo_presente": [
+            "ayude",
+            "ayudes",
+            "ayude",
+            "ayudemos",
+            "ayudéis",
+            "ayuden"
+          ],
+          "imperativo": [
+            "ayuda!",
+            "ayude!",
+            "ayudad!",
+            "ayuden!"
+          ]
+        },
+        "examples": [
+          "Ayudo a mi madre en casa."
+        ],
+        "en_lemma": "help",
+        "regularity": "regular"
       }
     },
     {
@@ -1384,7 +2997,90 @@
         },
         "examples": [
           "Bailamos salsa las noches de sábado."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "beber",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "2do grupo (-er)",
+        "level": "A1",
+        "definition": "Ingerir un líquido.",
+        "antonyms": [
+          "comer"
+        ],
+        "tenses": {
+          "presente": [
+            "bebo",
+            "bebes",
+            "bebe",
+            "bebemos",
+            "bebéis",
+            "beben"
+          ],
+          "pasado": [
+            "bebí",
+            "bebiste",
+            "bebió",
+            "bebimos",
+            "bebisteis",
+            "bebieron"
+          ],
+          "preterito_imperfecto": [
+            "bebía",
+            "bebías",
+            "bebía",
+            "bebíamos",
+            "bebíais",
+            "bebían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he bebido",
+            "has bebido",
+            "ha bebido",
+            "hemos bebido",
+            "habéis bebido",
+            "han bebido"
+          ],
+          "futuro_simple": [
+            "beberé",
+            "beberás",
+            "beberá",
+            "beberemos",
+            "beberéis",
+            "beberán"
+          ],
+          "condicional_simple": [
+            "bebería",
+            "beberías",
+            "bebería",
+            "beberíamos",
+            "beberíais",
+            "beberían"
+          ],
+          "subjuntivo_presente": [
+            "beba",
+            "bebas",
+            "beba",
+            "bebamos",
+            "bebáis",
+            "beban"
+          ],
+          "imperativo": [
+            "bebe!",
+            "beba!",
+            "bebed!",
+            "beban!"
+          ]
+        },
+        "examples": [
+          "Debes beber suficiente agua todos los días."
+        ],
+        "en_lemma": "drink",
+        "regularity": "regular"
       }
     },
     {
@@ -1464,7 +3160,36 @@
         },
         "examples": [
           "Busco mis llaves por toda la casa."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "cambiar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "por"
+        ],
+        "pronominal": false,
+        "pattern": "cambiar + por + [algo]",
+        "level": "A2",
+        "definition": "Dar una cosa y recibir otra a cambio.",
+        "grammar_rule": "«por» + cosa recibida: cambiar el libro por otro.",
+        "examples": [
+          "Cambio el libro por otro.",
+          "Cambié el coche por una bici."
+        ],
+        "common_mistake": "❌ Cambio el libro con otro. ➜ ✅ Cambio el libro por otro.",
+        "synonyms": [
+          "sustituir"
+        ],
+        "antonyms": [
+          "mantener"
+        ],
+        "vocabulary_id": "es:cambiar:verb"
       }
     },
     {
@@ -1542,7 +3267,8 @@
         },
         "examples": [
           "Camino treinta minutos cada mañana."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1620,6 +3346,32 @@
         },
         "examples": [
           "Canto una canción alegre bajo la ducha."
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "casarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "con"
+        ],
+        "pronominal": true,
+        "pattern": "casarse + con + [persona]",
+        "level": "A2",
+        "definition": "Contraer matrimonio con alguien.",
+        "grammar_rule": "Pronominal con «con» + persona: casarse con Ana.",
+        "examples": [
+          "Se casó con Ana en junio.",
+          "Quiero casarme contigo."
+        ],
+        "common_mistake": "❌ Se casó a Ana. ➜ ✅ Se casó con Ana.",
+        "synonyms": [],
+        "antonyms": [
+          "divorciarse"
         ]
       }
     },
@@ -1700,7 +3452,8 @@
         },
         "examples": [
           "Por favor, cierra la puerta al salir."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -1778,7 +3531,34 @@
         },
         "examples": [
           "Cocino la cena para toda la familia."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "colaborar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "con"
+        ],
+        "pronominal": false,
+        "pattern": "colaborar + con + [persona/organización]",
+        "level": "A2",
+        "definition": "Trabajar junto a otros en algo.",
+        "grammar_rule": "«con» + persona u organización: colaborar con una ONG.",
+        "examples": [
+          "Colaboro con una ONG los veranos.",
+          "Colabora con sus compañeros."
+        ],
+        "common_mistake": "❌ Colaboro a una ONG. ➜ ✅ Colaboro con una ONG.",
+        "synonyms": [
+          "cooperar"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:colaborar:verb"
       }
     },
     {
@@ -1858,7 +3638,9 @@
         },
         "examples": [
           "Comemos una paella deliciosa los domingos."
-        ]
+        ],
+        "en_lemma": "eat",
+        "regularity": "regular"
       }
     },
     {
@@ -1938,6 +3720,116 @@
         },
         "examples": [
           "Compro frutas frescas en el mercado."
+        ],
+        "en_lemma": "buy",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "comprender",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "2do grupo (-er)",
+        "level": "A1",
+        "definition": "Entender el significado de algo.",
+        "antonyms": [
+          "ignorar"
+        ],
+        "tenses": {
+          "presente": [
+            "comprendo",
+            "comprendes",
+            "comprende",
+            "comprendemos",
+            "comprendéis",
+            "comprenden"
+          ],
+          "pasado": [
+            "comprendí",
+            "comprendiste",
+            "comprendió",
+            "comprendimos",
+            "comprendisteis",
+            "comprendieron"
+          ],
+          "preterito_imperfecto": [
+            "comprendía",
+            "comprendías",
+            "comprendía",
+            "comprendíamos",
+            "comprendíais",
+            "comprendían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he comprendido",
+            "has comprendido",
+            "ha comprendido",
+            "hemos comprendido",
+            "habéis comprendido",
+            "han comprendido"
+          ],
+          "futuro_simple": [
+            "comprenderé",
+            "comprenderás",
+            "comprenderá",
+            "comprenderemos",
+            "comprenderéis",
+            "comprenderán"
+          ],
+          "condicional_simple": [
+            "comprendería",
+            "comprenderías",
+            "comprendería",
+            "comprenderíamos",
+            "comprenderíais",
+            "comprenderían"
+          ],
+          "subjuntivo_presente": [
+            "comprenda",
+            "comprendas",
+            "comprenda",
+            "comprendamos",
+            "comprendáis",
+            "comprendan"
+          ],
+          "imperativo": [
+            "comprende!",
+            "comprenda!",
+            "comprended!",
+            "comprendan!"
+          ]
+        },
+        "examples": [
+          "Ahora comprendo perfectamente tu punto de vista."
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "confiar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "en"
+        ],
+        "pronominal": false,
+        "pattern": "confiar + en + [persona/algo]",
+        "level": "B1",
+        "definition": "Tener confianza en alguien o algo.",
+        "grammar_rule": "«en» + persona o cosa: confiar en ti.",
+        "examples": [
+          "Confío en ti.",
+          "Confiamos en los resultados."
+        ],
+        "common_mistake": "❌ Confío de ti. ➜ ✅ Confío en ti.",
+        "synonyms": [
+          "fiarse de"
+        ],
+        "antonyms": [
+          "desconfiar"
         ]
       }
     },
@@ -2018,7 +3910,115 @@
         },
         "examples": [
           "Conozco muy bien esta ciudad hermosa."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "conseguir",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "3er grupo (-ir)",
+        "level": "A2",
+        "definition": "Alcanzar, obtener o lograr lo que se pretende.",
+        "antonyms": [
+          "perder"
+        ],
+        "tenses": {
+          "presente": [
+            "consigo",
+            "consigues",
+            "consigue",
+            "conseguimos",
+            "conseguís",
+            "consiguen"
+          ],
+          "pasado": [
+            "conseguí",
+            "conseguiste",
+            "consiguió",
+            "conseguimos",
+            "conseguisteis",
+            "consiguieron"
+          ],
+          "preterito_imperfecto": [
+            "conseguía",
+            "conseguías",
+            "conseguía",
+            "conseguíamos",
+            "conseguíais",
+            "conseguían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he conseguido",
+            "has conseguido",
+            "ha conseguido",
+            "hemos conseguido",
+            "habéis conseguido",
+            "han conseguido"
+          ],
+          "futuro_simple": [
+            "conseguiré",
+            "conseguirás",
+            "conseguirá",
+            "conseguiremos",
+            "conseguiréis",
+            "conseguirán"
+          ],
+          "condicional_simple": [
+            "conseguiría",
+            "conseguirías",
+            "conseguiría",
+            "conseguiríamos",
+            "conseguiríais",
+            "conseguirían"
+          ],
+          "subjuntivo_presente": [
+            "consiga",
+            "consigas",
+            "consiga",
+            "consigamos",
+            "consigáis",
+            "consigan"
+          ],
+          "imperativo": [
+            "consigue!",
+            "consiga!",
+            "conseguid!",
+            "consigan!"
+          ]
+        },
+        "examples": [
+          "Logró conseguir el trabajo que deseaba."
+        ],
+        "en_lemma": "get",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "consistir",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "en"
+        ],
+        "pronominal": false,
+        "pattern": "consistir + en + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Estar formado por algo o tener como esencia algo.",
+        "grammar_rule": "«en» + cosa o infinitivo: consistir en dos partes.",
+        "examples": [
+          "El examen consiste en dos partes.",
+          "La tarea consiste en ordenar la casa."
+        ],
+        "common_mistake": "❌ Consiste de dos partes. ➜ ✅ Consiste en dos partes.",
+        "synonyms": [
+          "constar de"
+        ],
+        "antonyms": []
       }
     },
     {
@@ -2096,7 +4096,228 @@
         },
         "examples": [
           "Mi abuelo me cuenta historias fascinantes."
-        ]
+        ],
+        "en_lemma": "tell",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "contestar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Responder a lo que se pregunta o a una llamada.",
+        "antonyms": [
+          "preguntar"
+        ],
+        "tenses": {
+          "presente": [
+            "contesto",
+            "contestas",
+            "contesta",
+            "contestamos",
+            "contestáis",
+            "contestan"
+          ],
+          "pasado": [
+            "contesté",
+            "contestaste",
+            "contestó",
+            "contestamos",
+            "contestasteis",
+            "contestaron"
+          ],
+          "preterito_imperfecto": [
+            "contestaba",
+            "contestabas",
+            "contestaba",
+            "contestábamos",
+            "contestabais",
+            "contestaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he contestado",
+            "has contestado",
+            "ha contestado",
+            "hemos contestado",
+            "habéis contestado",
+            "han contestado"
+          ],
+          "futuro_simple": [
+            "contestaré",
+            "contestarás",
+            "contestará",
+            "contestaremos",
+            "contestaréis",
+            "contestarán"
+          ],
+          "condicional_simple": [
+            "contestaría",
+            "contestarías",
+            "contestaría",
+            "contestaríamos",
+            "contestaríais",
+            "contestarían"
+          ],
+          "subjuntivo_presente": [
+            "conteste",
+            "contestes",
+            "conteste",
+            "contestemos",
+            "contestéis",
+            "contesten"
+          ],
+          "imperativo": [
+            "contesta!",
+            "conteste!",
+            "contestad!",
+            "contesten!"
+          ]
+        },
+        "examples": [
+          "Por favor, contesta a mi pregunta."
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "contribuir",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "a"
+        ],
+        "pronominal": false,
+        "pattern": "contribuir + a + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Ayudar a que ocurra algo.",
+        "grammar_rule": "«a» + cosa o infinitivo: contribuir al éxito. Contracción: al.",
+        "examples": [
+          "Contribuye al éxito del proyecto.",
+          "Todos contribuimos a mejorar el barrio."
+        ],
+        "common_mistake": "❌ Contribuye el éxito. ➜ ✅ Contribuye al éxito.",
+        "synonyms": [
+          "ayudar"
+        ],
+        "antonyms": [
+          "obstaculizar"
+        ],
+        "vocabulary_id": "es:contribuir:verb"
+      }
+    },
+    {
+      "lemma": "convencer",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": false,
+        "pattern": "convencer + de + [algo / de que + subjuntivo]",
+        "level": "B1",
+        "definition": "Lograr que alguien cambie de opinión.",
+        "grammar_rule": "«de» + cosa, o «de que» + subjuntivo: convencer de que venga.",
+        "examples": [
+          "Te convenzo de que vengas.",
+          "Me convenció de la idea."
+        ],
+        "common_mistake": "❌ Me convenció que venga. ➜ ✅ Me convenció de que venga.",
+        "synonyms": [
+          "persuadir"
+        ],
+        "antonyms": [
+          "disuadir"
+        ],
+        "vocabulary_id": "es:convencer:verb"
+      }
+    },
+    {
+      "lemma": "conversar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Hablar familiarmente una o varias personas con otra u otras.",
+        "antonyms": [
+          "callar"
+        ],
+        "tenses": {
+          "presente": [
+            "converso",
+            "conversas",
+            "conversa",
+            "conversamos",
+            "conversáis",
+            "conversan"
+          ],
+          "pasado": [
+            "conversé",
+            "conversaste",
+            "conversó",
+            "conversamos",
+            "conversasteis",
+            "conversaron"
+          ],
+          "preterito_imperfecto": [
+            "conversaba",
+            "conversabas",
+            "conversaba",
+            "conversábamos",
+            "conversabais",
+            "conversaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he conversado",
+            "has conversado",
+            "ha conversado",
+            "hemos conversado",
+            "habéis conversado",
+            "han conversado"
+          ],
+          "futuro_simple": [
+            "conversaré",
+            "conversarás",
+            "conversará",
+            "conversaremos",
+            "conversaréis",
+            "conversarán"
+          ],
+          "condicional_simple": [
+            "conversaría",
+            "conversarías",
+            "conversaría",
+            "conversaríamos",
+            "conversaríais",
+            "conversarían"
+          ],
+          "subjuntivo_presente": [
+            "converse",
+            "converses",
+            "converse",
+            "conversemos",
+            "converséis",
+            "conversen"
+          ],
+          "imperativo": [
+            "conversa!",
+            "converse!",
+            "conversad!",
+            "conversen!"
+          ]
+        },
+        "examples": [
+          "Nos gusta conversar en el café por las tardes."
+        ],
+        "en_lemma": "talk",
+        "regularity": "regular"
       }
     },
     {
@@ -2176,7 +4397,8 @@
         },
         "examples": [
           "Corro en el parque antes de trabajar."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -2256,7 +4478,37 @@
         },
         "examples": [
           "Creo que mañana va a hacer sol."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "cuidar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "a",
+          "de"
+        ],
+        "pronominal": false,
+        "pattern": "cuidar + a / de",
+        "level": "A2",
+        "definition": "Atender a personas o cosas para que estén bien.",
+        "grammar_rule": "«a» + persona, «de» + cosa o persona: cuidar a mi abuela, cuidar de las plantas.",
+        "examples": [
+          "Cuido a mi abuela los fines de semana.",
+          "Cuida de las plantas del balcón."
+        ],
+        "common_mistake": "❌ Cuido a las plantas. ➜ ✅ Cuido de las plantas.",
+        "synonyms": [
+          "atender"
+        ],
+        "antonyms": [
+          "desatender"
+        ],
+        "vocabulary_id": "es:cuidar:verb"
       }
     },
     {
@@ -2336,7 +4588,91 @@
         },
         "examples": [
           "Le doy un regalo por su cumpleaños."
-        ]
+        ],
+        "en_lemma": "give",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "deber",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "2do grupo (-er)",
+        "level": "A1",
+        "definition": "Tener la obligación de hacer algo.",
+        "antonyms": [
+          "eximir"
+        ],
+        "tenses": {
+          "presente": [
+            "debo",
+            "debes",
+            "debe",
+            "debemos",
+            "debéis",
+            "deben"
+          ],
+          "pasado": [
+            "debí",
+            "debiste",
+            "debió",
+            "debimos",
+            "debisteis",
+            "debieron"
+          ],
+          "preterito_imperfecto": [
+            "debía",
+            "debías",
+            "debía",
+            "debíamos",
+            "debíais",
+            "debían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he debido",
+            "has debido",
+            "ha debido",
+            "hemos debido",
+            "habéis debido",
+            "han debido"
+          ],
+          "futuro_simple": [
+            "deberé",
+            "deberás",
+            "deberá",
+            "deberemos",
+            "deberéis",
+            "deberán"
+          ],
+          "condicional_simple": [
+            "debería",
+            "deberías",
+            "debería",
+            "deberíamos",
+            "deberíais",
+            "deberían"
+          ],
+          "subjuntivo_presente": [
+            "deba",
+            "debas",
+            "deba",
+            "debamos",
+            "debáis",
+            "deban"
+          ],
+          "imperativo": [
+            "debe!",
+            "deba!",
+            "debed!",
+            "deban!"
+          ]
+        },
+        "examples": [
+          "Debes estudiar más para el examen."
+        ],
+        "en_lemma": "must",
+        "regularity": "regular"
       }
     },
     {
@@ -2414,7 +4750,9 @@
         },
         "examples": [
           "Decido tomar unas vacaciones cortas."
-        ]
+        ],
+        "en_lemma": "decide",
+        "regularity": "regular"
       }
     },
     {
@@ -2494,7 +4832,330 @@
         },
         "examples": [
           "Digo siempre la verdad a mis amigos."
-        ]
+        ],
+        "en_lemma": "say",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "dedicarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "a"
+        ],
+        "pronominal": true,
+        "pattern": "dedicarse + a + [actividad]",
+        "level": "B1",
+        "definition": "Ocupar el tiempo o la profesión en algo.",
+        "grammar_rule": "Pronominal con «a» + actividad: dedicarse a la música. Contracción: al deporte.",
+        "examples": [
+          "Se dedica a la música.",
+          "Me dedico al deporte los fines de semana."
+        ],
+        "common_mistake": "❌ Se dedica la música. ➜ ✅ Se dedica a la música.",
+        "synonyms": [
+          "consagrarse"
+        ],
+        "antonyms": []
+      }
+    },
+    {
+      "lemma": "dejar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": false,
+        "pattern": "dejar + de + [infinitivo]",
+        "level": "A2",
+        "definition": "Interrumpir una acción o un hábito.",
+        "grammar_rule": "«de» + infinitivo: dejar de fumar. Con un nombre no se usa preposición: dejar el trabajo.",
+        "examples": [
+          "Dejé de fumar hace un año.",
+          "Deja de gritar, por favor."
+        ],
+        "common_mistake": "❌ Dejo a fumar. ➜ ✅ Dejo de fumar.",
+        "synonyms": [
+          "abandonar"
+        ],
+        "antonyms": [
+          "empezar"
+        ],
+        "vocabulary_id": "es:dejar:verb"
+      }
+    },
+    {
+      "lemma": "depender",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": false,
+        "pattern": "depender + de + [algo/alguien]",
+        "level": "A2",
+        "definition": "Estar condicionado por algo o alguien.",
+        "grammar_rule": "«de» + causa: depender del tiempo. Contracción: del.",
+        "examples": [
+          "Todo depende del tiempo.",
+          "Dependemos de tu respuesta."
+        ],
+        "common_mistake": "❌ Depende el tiempo. ➜ ✅ Depende del tiempo.",
+        "synonyms": [],
+        "antonyms": [
+          "decidir"
+        ],
+        "vocabulary_id": "es:depender:verb"
+      }
+    },
+    {
+      "lemma": "descansar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Pausar el trabajo o la actividad para recuperar fuerzas.",
+        "antonyms": [
+          "cansar",
+          "trabajar"
+        ],
+        "tenses": {
+          "presente": [
+            "descanso",
+            "descansas",
+            "descansa",
+            "descansamos",
+            "descansáis",
+            "descansan"
+          ],
+          "pasado": [
+            "descansé",
+            "descansaste",
+            "descansó",
+            "descansamos",
+            "descansasteis",
+            "descansaron"
+          ],
+          "preterito_imperfecto": [
+            "descansaba",
+            "descansabas",
+            "descansaba",
+            "descansábamos",
+            "descansabais",
+            "descansaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he descansado",
+            "has descansado",
+            "ha descansado",
+            "hemos descansado",
+            "habéis descansado",
+            "han descansado"
+          ],
+          "futuro_simple": [
+            "descansaré",
+            "descansarás",
+            "descansará",
+            "descansaremos",
+            "descansaréis",
+            "descansarán"
+          ],
+          "condicional_simple": [
+            "descansaría",
+            "descansarías",
+            "descansaría",
+            "descansaríamos",
+            "descansaríais",
+            "descansarían"
+          ],
+          "subjuntivo_presente": [
+            "descanse",
+            "descanses",
+            "descanse",
+            "descansemos",
+            "descanséis",
+            "descansen"
+          ],
+          "imperativo": [
+            "descansa!",
+            "descanse!",
+            "descansad!",
+            "descansen!"
+          ]
+        },
+        "examples": [
+          "Voy a descansar un poco después del trabajo."
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "desperdiciar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "B1",
+        "definition": "Usar algo sin provecho.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "desperdicio",
+            "desperdicias",
+            "desperdicia",
+            "desperdiciamos",
+            "desperdiciáis",
+            "desperdician"
+          ],
+          "pasado": [
+            "desperdicié",
+            "desperdiciaste",
+            "desperdició",
+            "desperdiciamos",
+            "desperdiciasteis",
+            "desperdiciaron"
+          ],
+          "preterito_imperfecto": [
+            "desperdiciaba",
+            "desperdiciabas",
+            "desperdiciaba",
+            "desperdiciábamos",
+            "desperdiciabais",
+            "desperdiciaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he desperdiciado",
+            "has desperdiciado",
+            "ha desperdiciado",
+            "hemos desperdiciado",
+            "habéis desperdiciado",
+            "han desperdiciado"
+          ],
+          "futuro_simple": [
+            "desperdiciaré",
+            "desperdiciarás",
+            "desperdiciará",
+            "desperdiciaremos",
+            "desperdiciaréis",
+            "desperdiciarán"
+          ],
+          "condicional_simple": [
+            "desperdiciaría",
+            "desperdiciarías",
+            "desperdiciaría",
+            "desperdiciaríamos",
+            "desperdiciaríais",
+            "desperdiciarían"
+          ],
+          "subjuntivo_presente": [
+            "desperdicie",
+            "desperdicies",
+            "desperdicie",
+            "desperdiciemos",
+            "desperdiciéis",
+            "desperdicien"
+          ],
+          "imperativo": [
+            "desperdicia!",
+            "desperdicie!",
+            "desperdiciad!",
+            "desperdicien!"
+          ]
+        },
+        "examples": [
+          "No desperdicio comida."
+        ],
+        "en_lemma": "waste",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "detestar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "dislike",
+        "infinitive": "detestar",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Sentir aversión hacia algo o alguien.",
+        "tenses": {
+          "presente": [
+            "detesto",
+            "detestas",
+            "detesta",
+            "detestamos",
+            "detestáis",
+            "detestan"
+          ],
+          "pasado": [
+            "detesté",
+            "detestaste",
+            "detestó",
+            "detestamos",
+            "detestasteis",
+            "detestaron"
+          ],
+          "preterito_imperfecto": [
+            "detestaba",
+            "detestabas",
+            "detestaba",
+            "detestábamos",
+            "detestabais",
+            "detestaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he detestado",
+            "has detestado",
+            "ha detestado",
+            "hemos detestado",
+            "habéis detestado",
+            "han detestado"
+          ],
+          "futuro_simple": [
+            "detestaré",
+            "detestarás",
+            "detestará",
+            "detestaremos",
+            "detestaréis",
+            "detestarán"
+          ],
+          "condicional_simple": [
+            "detestaría",
+            "detestarías",
+            "detestaría",
+            "detestaríamos",
+            "detestaríais",
+            "detestarían"
+          ],
+          "subjuntivo_presente": [
+            "deteste",
+            "detestes",
+            "deteste",
+            "detestemos",
+            "detestéis",
+            "detesten"
+          ],
+          "imperativo": [
+            "detesta!",
+            "deteste!",
+            "detestad!",
+            "detesten!"
+          ]
+        },
+        "examples": [
+          "Detesto esperar en las colas."
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -2572,6 +5233,249 @@
         },
         "examples": [
           "Dibujo un mapa sencillo para el viajero."
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "discrepar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "en_lemma": "disagree",
+        "infinitive": "discrepar",
+        "group": "Standard",
+        "level": "A1",
+        "definition": "Tener una opinión distinta de la de otra persona.",
+        "tenses": {
+          "presente": [
+            "discrepo",
+            "discrepas",
+            "discrepa",
+            "discrepamos",
+            "discrepáis",
+            "discrepan"
+          ],
+          "pasado": [
+            "discrepé",
+            "discrepaste",
+            "discrepó",
+            "discrepamos",
+            "discrepasteis",
+            "discreparon"
+          ],
+          "preterito_imperfecto": [
+            "discrepaba",
+            "discrepabas",
+            "discrepaba",
+            "discrepábamos",
+            "discrepabais",
+            "discrepaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he discrepado",
+            "has discrepado",
+            "ha discrepado",
+            "hemos discrepado",
+            "habéis discrepado",
+            "han discrepado"
+          ],
+          "futuro_simple": [
+            "discreparé",
+            "discreparás",
+            "discrepará",
+            "discreparemos",
+            "discreparéis",
+            "discreparán"
+          ],
+          "condicional_simple": [
+            "discreparía",
+            "discreparías",
+            "discreparía",
+            "discreparíamos",
+            "discreparíais",
+            "discreparían"
+          ],
+          "subjuntivo_presente": [
+            "discrepe",
+            "discrepes",
+            "discrepe",
+            "discrepemos",
+            "discrepéis",
+            "discrepen"
+          ],
+          "imperativo": [
+            "discrepa!",
+            "discrepe!",
+            "discrepad!",
+            "discrepen!"
+          ]
+        },
+        "examples": [
+          "Discrepo de tu propuesta, pero la escucho."
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "disculparse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "por"
+        ],
+        "pronominal": true,
+        "pattern": "disculparse + por + [algo/infinitivo]",
+        "level": "A2",
+        "definition": "Pedir perdón por una falta.",
+        "grammar_rule": "Pronominal con «por» + causa: disculparse por el retraso.",
+        "examples": [
+          "Me disculpo por el retraso.",
+          "Se disculpó por no venir."
+        ],
+        "common_mistake": "❌ Me disculpo de el retraso. ➜ ✅ Me disculpo por el retraso.",
+        "synonyms": [
+          "excusarse"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:disculparse:verb"
+      }
+    },
+    {
+      "lemma": "disfrutar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": false,
+        "pattern": "disfrutar + de + [algo]",
+        "level": "A2",
+        "definition": "Sentir placer con algo.",
+        "grammar_rule": "«de» + cosa: disfrutar del sol. Contracción: del.",
+        "examples": [
+          "Disfruto del sol en la playa.",
+          "Disfrutamos de la cena."
+        ],
+        "common_mistake": "❌ Disfruto de el sol. ➜ ✅ Disfruto del sol.",
+        "synonyms": [
+          "gozar"
+        ],
+        "antonyms": [
+          "sufrir"
+        ],
+        "vocabulary_id": "es:disfrutar:verb"
+      }
+    },
+    {
+      "lemma": "disgustar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Causar descontento o no gustar.",
+        "antonyms": [
+          "gustar"
+        ],
+        "tenses": {
+          "presente": [
+            "disgusto",
+            "disgustas",
+            "disgusta",
+            "disgustamos",
+            "disgustáis",
+            "disgustan"
+          ],
+          "pasado": [
+            "disgusté",
+            "disgustaste",
+            "disgustó",
+            "disgustamos",
+            "disgustasteis",
+            "disgustaron"
+          ],
+          "preterito_imperfecto": [
+            "disgustaba",
+            "disgustabas",
+            "disgustaba",
+            "disgustábamos",
+            "disgustabais",
+            "disgustaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he disgustado",
+            "has disgustado",
+            "ha disgustado",
+            "hemos disgustado",
+            "habéis disgustado",
+            "han disgustado"
+          ],
+          "futuro_simple": [
+            "disgustaré",
+            "disgustarás",
+            "disgustará",
+            "disgustaremos",
+            "disgustaréis",
+            "disgustarán"
+          ],
+          "condicional_simple": [
+            "disgustaría",
+            "disgustarías",
+            "disgustaría",
+            "disgustaríamos",
+            "disgustaríais",
+            "disgustarían"
+          ],
+          "subjuntivo_presente": [
+            "disguste",
+            "disgustes",
+            "disguste",
+            "disgustemos",
+            "disgustéis",
+            "disgusten"
+          ],
+          "imperativo": [
+            "disgusta!",
+            "disguste!",
+            "disgustad!",
+            "disgusten!"
+          ]
+        },
+        "examples": [
+          "A él le disgusta el ruido fuerte."
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "dudar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": false,
+        "pattern": "dudar + de + [algo/alguien]",
+        "level": "B1",
+        "definition": "No estar seguro de algo.",
+        "grammar_rule": "«de» + cosa o persona: dudar de sus palabras. Con «que» se usa subjuntivo: dudo que venga.",
+        "examples": [
+          "Dudo de sus palabras.",
+          "No dudes de ti mismo."
+        ],
+        "common_mistake": "❌ Dudo en sus palabras. ➜ ✅ Dudo de sus palabras.",
+        "synonyms": [
+          "desconfiar"
+        ],
+        "antonyms": [
+          "confiar"
         ]
       }
     },
@@ -2650,7 +5554,8 @@
         },
         "examples": [
           "La película dura dos horas completas."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -2728,7 +5633,8 @@
         },
         "examples": [
           "Elijo la opción más conveniente."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -2808,7 +5714,31 @@
         },
         "examples": [
           "La clase empieza a las nueve de la mañana."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "enamorarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "enamorarse + de + [persona]",
+        "level": "A2",
+        "definition": "Sentir amor por alguien.",
+        "grammar_rule": "Pronominal con «de» + persona: enamorarse de alguien.",
+        "examples": [
+          "Se enamoró de ella en la universidad.",
+          "Me he enamorado de esta ciudad."
+        ],
+        "common_mistake": "❌ Se enamoró con ella. ➜ ✅ Se enamoró de ella.",
+        "synonyms": [],
+        "antonyms": []
       }
     },
     {
@@ -2886,7 +5816,8 @@
         },
         "examples": [
           "Me encanta viajar por la costa."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -2966,7 +5897,118 @@
         },
         "examples": [
           "Por fin encuentro una solución clara."
+        ],
+        "en_lemma": "meet",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "enfadarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "con"
+        ],
+        "pronominal": true,
+        "pattern": "enfadarse + con + [persona]",
+        "level": "A2",
+        "definition": "Sentir enojo hacia alguien.",
+        "grammar_rule": "Pronominal con «con» + persona: enfadarse con un amigo.",
+        "examples": [
+          "Me enfadé con mi hermano.",
+          "No te enfades conmigo."
+        ],
+        "common_mistake": "❌ Me enfado de mi hermano. ➜ ✅ Me enfado con mi hermano.",
+        "synonyms": [
+          "enojarse"
+        ],
+        "antonyms": [
+          "calmarse"
         ]
+      }
+    },
+    {
+      "lemma": "entender",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "2do grupo (-er)",
+        "level": "A1",
+        "definition": "Tener clara la idea de las cosas o captar su sentido.",
+        "antonyms": [
+          "confundir"
+        ],
+        "tenses": {
+          "presente": [
+            "entiendo",
+            "entiendes",
+            "entiende",
+            "entendemos",
+            "entendéis",
+            "entienden"
+          ],
+          "pasado": [
+            "entendí",
+            "entendiste",
+            "entendió",
+            "entendimos",
+            "entendisteis",
+            "entendieron"
+          ],
+          "preterito_imperfecto": [
+            "entendía",
+            "entendías",
+            "entendía",
+            "entendíamos",
+            "entendíais",
+            "entendían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he entendido",
+            "has entendido",
+            "ha entendido",
+            "hemos entendido",
+            "habéis entendido",
+            "han entendido"
+          ],
+          "futuro_simple": [
+            "entenderé",
+            "entenderás",
+            "entenderá",
+            "entenderemos",
+            "entenderéis",
+            "entenderán"
+          ],
+          "condicional_simple": [
+            "entendería",
+            "entenderías",
+            "entendería",
+            "entenderíamos",
+            "entenderíais",
+            "entenderían"
+          ],
+          "subjuntivo_presente": [
+            "entienda",
+            "entiendas",
+            "entienda",
+            "entendamos",
+            "entendáis",
+            "entiendan"
+          ],
+          "imperativo": [
+            "entiende!",
+            "entienda!",
+            "entended!",
+            "entiendan!"
+          ]
+        },
+        "examples": [
+          "¿Entiendes lo que te estoy explicando?"
+        ],
+        "en_lemma": "understand",
+        "regularity": "regular"
       }
     },
     {
@@ -3046,7 +6088,8 @@
         },
         "examples": [
           "Entro en la biblioteca silenciosamente."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -3126,7 +6169,9 @@
         },
         "examples": [
           "Envío un mensaje de texto a mi amigo."
-        ]
+        ],
+        "en_lemma": "send",
+        "regularity": "regular"
       }
     },
     {
@@ -3206,7 +6251,9 @@
         },
         "examples": [
           "Escribo una carta a mi amigo."
-        ]
+        ],
+        "en_lemma": "write",
+        "regularity": "regular"
       }
     },
     {
@@ -3286,7 +6333,9 @@
         },
         "examples": [
           "Escucho música latina por las mañanas."
-        ]
+        ],
+        "en_lemma": "listen",
+        "regularity": "regular"
       }
     },
     {
@@ -3364,7 +6413,9 @@
         },
         "examples": [
           "Espero el autobús en la parada."
-        ]
+        ],
+        "en_lemma": "wait",
+        "regularity": "regular"
       }
     },
     {
@@ -3442,7 +6493,8 @@
         },
         "examples": [
           "¿Cómo estás hoy? Estoy muy bien."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -3520,7 +6572,9 @@
         },
         "examples": [
           "Estudio gramática todas las tardes."
-        ]
+        ],
+        "en_lemma": "study",
+        "regularity": "regular"
       }
     },
     {
@@ -3598,7 +6652,89 @@
         },
         "examples": [
           "La profesora explica la lección con paciencia."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "fabricar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Producir objetos con medios industriales o manuales.",
+        "antonyms": [
+          "destruir"
+        ],
+        "tenses": {
+          "presente": [
+            "fabrico",
+            "fabricas",
+            "fabrica",
+            "fabricamos",
+            "fabricáis",
+            "fabrican"
+          ],
+          "pasado": [
+            "fabriqué",
+            "fabricaste",
+            "fabricó",
+            "fabricamos",
+            "fabricasteis",
+            "fabricaron"
+          ],
+          "preterito_imperfecto": [
+            "fabricaba",
+            "fabricabas",
+            "fabricaba",
+            "fabricábamos",
+            "fabricabais",
+            "fabricaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he fabricado",
+            "has fabricado",
+            "ha fabricado",
+            "hemos fabricado",
+            "habéis fabricado",
+            "han fabricado"
+          ],
+          "futuro_simple": [
+            "fabricaré",
+            "fabricarás",
+            "fabricará",
+            "fabricaremos",
+            "fabricaréis",
+            "fabricarán"
+          ],
+          "condicional_simple": [
+            "fabricaría",
+            "fabricarías",
+            "fabricaría",
+            "fabricaríamos",
+            "fabricaríais",
+            "fabricarían"
+          ],
+          "subjuntivo_presente": [
+            "fabrique",
+            "fabriques",
+            "fabrique",
+            "fabriquemos",
+            "fabriquéis",
+            "fabriquen"
+          ],
+          "imperativo": [
+            "fabrica!",
+            "fabrique!",
+            "fabricad!",
+            "fabriquen!"
+          ]
+        },
+        "examples": [
+          "Esta fábrica fabrica piezas de automóviles."
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -3678,7 +6814,88 @@
         },
         "examples": [
           "Nuestro equipo gana el partido decisivo."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "gastar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Usar dinero para comprar algo.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "gasto",
+            "gastas",
+            "gasta",
+            "gastamos",
+            "gastáis",
+            "gastan"
+          ],
+          "pasado": [
+            "gasté",
+            "gastaste",
+            "gastó",
+            "gastamos",
+            "gastasteis",
+            "gastaron"
+          ],
+          "preterito_imperfecto": [
+            "gastaba",
+            "gastabas",
+            "gastaba",
+            "gastábamos",
+            "gastabais",
+            "gastaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he gastado",
+            "has gastado",
+            "ha gastado",
+            "hemos gastado",
+            "habéis gastado",
+            "han gastado"
+          ],
+          "futuro_simple": [
+            "gastaré",
+            "gastarás",
+            "gastará",
+            "gastaremos",
+            "gastaréis",
+            "gastarán"
+          ],
+          "condicional_simple": [
+            "gastaría",
+            "gastarías",
+            "gastaría",
+            "gastaríamos",
+            "gastaríais",
+            "gastarían"
+          ],
+          "subjuntivo_presente": [
+            "gaste",
+            "gastes",
+            "gaste",
+            "gastemos",
+            "gastéis",
+            "gasten"
+          ],
+          "imperativo": [
+            "gasta!",
+            "gaste!",
+            "gastad!",
+            "gasten!"
+          ]
+        },
+        "examples": [
+          "Gasto mucho dinero en libros."
+        ],
+        "en_lemma": "spend",
+        "regularity": "regular"
       }
     },
     {
@@ -3758,7 +6975,166 @@
         },
         "examples": [
           "Me gusta mucho el helado de chocolate."
-        ]
+        ],
+        "en_lemma": "like",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "haber",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Auxiliar / Irregular",
+        "level": "A1",
+        "definition": "Existir o constituir el verbo auxiliar principal para tiempos compuestos.",
+        "antonyms": [
+          "faltar"
+        ],
+        "tenses": {
+          "presente": [
+            "he",
+            "has",
+            "ha / hay",
+            "hemos",
+            "habéis",
+            "han"
+          ],
+          "pasado": [
+            "hube",
+            "hubiste",
+            "hubo",
+            "hubimos",
+            "hubisteis",
+            "hubieron"
+          ],
+          "preterito_imperfecto": [
+            "había",
+            "habías",
+            "había",
+            "habíamos",
+            "habíais",
+            "habían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "habido"
+          ],
+          "futuro_simple": [
+            "habré",
+            "habrás",
+            "habrá",
+            "habremos",
+            "habréis",
+            "habrán"
+          ],
+          "condicional_simple": [
+            "habría",
+            "habrías",
+            "habría",
+            "habríamos",
+            "habríais",
+            "habrían"
+          ],
+          "subjuntivo_presente": [
+            "haya",
+            "hayas",
+            "haya",
+            "hayamos",
+            "hayáis",
+            "hayan"
+          ],
+          "imperativo": [
+            "he!",
+            "haya!",
+            "habed!",
+            "hayan!"
+          ]
+        },
+        "examples": [
+          "Hay muchas personas en la plaza hoy."
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "habitar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Vivir o morar habitualmente en un lugar.",
+        "antonyms": [
+          "desocupar"
+        ],
+        "tenses": {
+          "presente": [
+            "habito",
+            "habitas",
+            "habita",
+            "habitamos",
+            "habitáis",
+            "habitan"
+          ],
+          "pasado": [
+            "habité",
+            "habitaste",
+            "habitó",
+            "habitamos",
+            "habitasteis",
+            "habitaron"
+          ],
+          "preterito_imperfecto": [
+            "habitaba",
+            "habitabas",
+            "habitaba",
+            "habitábamos",
+            "habitabais",
+            "habitaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he habitado",
+            "has habitado",
+            "ha habitado",
+            "hemos habitado",
+            "habéis habitado",
+            "han habitado"
+          ],
+          "futuro_simple": [
+            "habitaré",
+            "habitarás",
+            "habitará",
+            "habitaremos",
+            "habitaréis",
+            "habitarán"
+          ],
+          "condicional_simple": [
+            "habitaría",
+            "habitarías",
+            "habitaría",
+            "habitaríamos",
+            "habitaríais",
+            "habitarían"
+          ],
+          "subjuntivo_presente": [
+            "habite",
+            "habites",
+            "habite",
+            "habitemos",
+            "habitéis",
+            "habiten"
+          ],
+          "imperativo": [
+            "habita!",
+            "habite!",
+            "habitad!",
+            "habiten!"
+          ]
+        },
+        "examples": [
+          "Muchas especies habitan en esta selva."
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -3839,7 +7215,9 @@
         },
         "examples": [
           "Hablo español con mis amigos todos los días."
-        ]
+        ],
+        "en_lemma": "speak",
+        "regularity": "regular"
       }
     },
     {
@@ -3917,6 +7295,118 @@
         },
         "examples": [
           "Hago mis tareas por la tarde."
+        ],
+        "en_lemma": "do",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "influir",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "en"
+        ],
+        "pronominal": false,
+        "pattern": "influir + en + [algo/alguien]",
+        "level": "B1",
+        "definition": "Producir un efecto sobre algo o alguien.",
+        "grammar_rule": "«en» + objeto: influir en la decisión.",
+        "examples": [
+          "Influye en la decisión final.",
+          "La música influye en el estado de ánimo."
+        ],
+        "common_mistake": "❌ Influye la decisión. ➜ ✅ Influye en la decisión.",
+        "synonyms": [
+          "afectar"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:influir:verb"
+      }
+    },
+    {
+      "lemma": "informar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de",
+          "sobre"
+        ],
+        "pronominal": false,
+        "pattern": "informar + de / sobre + [algo]",
+        "level": "B1",
+        "definition": "Dar noticias de algo.",
+        "grammar_rule": "«de» o «sobre» + tema: informar de los resultados, informar sobre el incidente.",
+        "examples": [
+          "Informo de los resultados al equipo.",
+          "Informaron sobre el incidente."
+        ],
+        "common_mistake": "❌ Informo los resultados. ➜ ✅ Informo de los resultados.",
+        "synonyms": [
+          "comunicar"
+        ],
+        "antonyms": [
+          "ocultar"
+        ],
+        "vocabulary_id": "es:informar:verb"
+      }
+    },
+    {
+      "lemma": "inscribirse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "en"
+        ],
+        "pronominal": true,
+        "pattern": "inscribirse + en + [actividad/lugar]",
+        "level": "A2",
+        "definition": "Apuntarse a una actividad o registro.",
+        "grammar_rule": "Pronominal con «en»: inscribirse en el curso.",
+        "examples": [
+          "Me inscribo en el curso de español.",
+          "Se inscribieron en el torneo."
+        ],
+        "common_mistake": "❌ Me inscribo el curso. ➜ ✅ Me inscribo en el curso.",
+        "synonyms": [
+          "apuntarse"
+        ],
+        "antonyms": [
+          "darse de baja"
+        ],
+        "vocabulary_id": "es:inscribirse:verb"
+      }
+    },
+    {
+      "lemma": "insistir",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "en"
+        ],
+        "pronominal": false,
+        "pattern": "insistir + en + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Repetir una petición o mantener una idea.",
+        "grammar_rule": "«en» + cosa o infinitivo: insistir en la respuesta.",
+        "examples": [
+          "Insisto en mi respuesta.",
+          "Insistió en pagar la cena."
+        ],
+        "common_mistake": "❌ Insisto de la respuesta. ➜ ✅ Insisto en la respuesta.",
+        "synonyms": [
+          "reiterar"
+        ],
+        "antonyms": [
+          "desistir"
         ]
       }
     },
@@ -3995,7 +7485,8 @@
         },
         "examples": [
           "Intento resolver el ejercicio correctamente."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -4073,7 +7564,8 @@
         },
         "examples": [
           "Te invito a cenar a mi restaurante favorito."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -4153,7 +7645,9 @@
         },
         "examples": [
           "Voy al parque con mi familia."
-        ]
+        ],
+        "en_lemma": "go",
+        "regularity": "regular"
       }
     },
     {
@@ -4231,7 +7725,9 @@
         },
         "examples": [
           "Los niños juegan en el parque."
-        ]
+        ],
+        "en_lemma": "play",
+        "regularity": "regular"
       }
     },
     {
@@ -4311,7 +7807,9 @@
         },
         "examples": [
           "Leo las noticias todos los días."
-        ]
+        ],
+        "en_lemma": "read",
+        "regularity": "regular"
       }
     },
     {
@@ -4389,7 +7887,8 @@
         },
         "examples": [
           "Llamo a mi madre todas las semanas."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -4469,7 +7968,8 @@
         },
         "examples": [
           "El tren llega puntualmente a la estación."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -4549,7 +8049,8 @@
         },
         "examples": [
           "Llevo una chaqueta verde hoy."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -4629,7 +8130,8 @@
         },
         "examples": [
           "El bebé llora cuando tiene hambre."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -4707,7 +8209,9 @@
         },
         "examples": [
           "Miro los árboles desde mi ventana."
-        ]
+        ],
+        "en_lemma": "look",
+        "regularity": "regular"
       }
     },
     {
@@ -4785,7 +8289,8 @@
         },
         "examples": [
           "Nado en la piscina olímpica los sábados."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -4863,7 +8368,284 @@
         },
         "examples": [
           "Necesito más información sobre este curso."
-        ]
+        ],
+        "en_lemma": "need",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "observar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A2",
+        "definition": "Mirar algo o a alguien con atención y detenimiento.",
+        "antonyms": [
+          "ignorar"
+        ],
+        "tenses": {
+          "presente": [
+            "observo",
+            "observas",
+            "observa",
+            "observamos",
+            "observáis",
+            "observan"
+          ],
+          "pasado": [
+            "observé",
+            "observaste",
+            "observó",
+            "observamos",
+            "observasteis",
+            "observaron"
+          ],
+          "preterito_imperfecto": [
+            "observaba",
+            "observabas",
+            "observaba",
+            "observábamos",
+            "observabais",
+            "observaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he observado",
+            "has observado",
+            "ha observado",
+            "hemos observado",
+            "habéis observado",
+            "han observado"
+          ],
+          "futuro_simple": [
+            "observaré",
+            "observarás",
+            "observará",
+            "observaremos",
+            "observaréis",
+            "observarán"
+          ],
+          "condicional_simple": [
+            "observaría",
+            "observarías",
+            "observaría",
+            "observaríamos",
+            "observaríais",
+            "observarían"
+          ],
+          "subjuntivo_presente": [
+            "observe",
+            "observes",
+            "observe",
+            "observemos",
+            "observéis",
+            "observen"
+          ],
+          "imperativo": [
+            "observa!",
+            "observe!",
+            "observad!",
+            "observen!"
+          ]
+        },
+        "examples": [
+          "El científico observa los resultados del experimento."
+        ],
+        "en_lemma": "watch",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "ocuparse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "ocuparse + de + [algo/alguien]",
+        "level": "B1",
+        "definition": "Encargarse de algo o atender a alguien.",
+        "grammar_rule": "Pronominal con «de»: ocuparse del papeleo. Contracción: del.",
+        "examples": [
+          "Me ocupo del papeleo los lunes.",
+          "¿Quién se ocupa de los niños?"
+        ],
+        "common_mistake": "❌ Me ocupo de el papeleo. ➜ ✅ Me ocupo del papeleo.",
+        "synonyms": [
+          "encargarse"
+        ],
+        "antonyms": [
+          "desatender"
+        ],
+        "vocabulary_id": "es:ocuparse:verb"
+      }
+    },
+    {
+      "lemma": "odiar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Sentir aversión o rechazo por alguien o algo.",
+        "antonyms": [
+          "amar",
+          "adorar"
+        ],
+        "tenses": {
+          "presente": [
+            "odio",
+            "odias",
+            "odia",
+            "odiamos",
+            "odiáis",
+            "odian"
+          ],
+          "pasado": [
+            "odié",
+            "odiaste",
+            "odió",
+            "odiamos",
+            "odiasteis",
+            "odiaron"
+          ],
+          "preterito_imperfecto": [
+            "odiaba",
+            "odiabas",
+            "odiaba",
+            "odiábamos",
+            "odiabais",
+            "odiaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he odiado",
+            "has odiado",
+            "ha odiado",
+            "hemos odiado",
+            "habéis odiado",
+            "han odiado"
+          ],
+          "futuro_simple": [
+            "odiaré",
+            "odiarás",
+            "odiará",
+            "odiaremos",
+            "odiaréis",
+            "odiarán"
+          ],
+          "condicional_simple": [
+            "odiaría",
+            "odiarías",
+            "odiaría",
+            "odiaríamos",
+            "odiaríais",
+            "odiarían"
+          ],
+          "subjuntivo_presente": [
+            "odie",
+            "odies",
+            "odie",
+            "odiemos",
+            "odiéis",
+            "odien"
+          ],
+          "imperativo": [
+            "odia!",
+            "odie!",
+            "odiad!",
+            "odien!"
+          ]
+        },
+        "examples": [
+          "No me gusta odiar a nadie."
+        ],
+        "en_lemma": "hate",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "oír",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "3er grupo (-ir)",
+        "level": "A1",
+        "definition": "Percibir con el oído los sonidos.",
+        "antonyms": [
+          "ensordecer"
+        ],
+        "tenses": {
+          "presente": [
+            "oigo",
+            "oyes",
+            "oye",
+            "oímos",
+            "oís",
+            "oyen"
+          ],
+          "pasado": [
+            "oí",
+            "oíste",
+            "oyó",
+            "oímos",
+            "oísteis",
+            "oyeron"
+          ],
+          "preterito_imperfecto": [
+            "oía",
+            "oías",
+            "oía",
+            "oíamos",
+            "oíais",
+            "oían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he oído",
+            "has oído",
+            "ha oído",
+            "hemos oído",
+            "habéis oído",
+            "han oído"
+          ],
+          "futuro_simple": [
+            "oiré",
+            "oirás",
+            "oirá",
+            "oiremos",
+            "oiréis",
+            "oirán"
+          ],
+          "condicional_simple": [
+            "oiría",
+            "oirías",
+            "oiría",
+            "oiríamos",
+            "oiríais",
+            "oirían"
+          ],
+          "subjuntivo_presente": [
+            "oiga",
+            "oigas",
+            "oiga",
+            "oigamos",
+            "oigáis",
+            "oigan"
+          ],
+          "imperativo": [
+            "oye!",
+            "oiga!",
+            "oíd!",
+            "oigan!"
+          ]
+        },
+        "examples": [
+          "¿Puedes oír el canto de los pájaros?"
+        ],
+        "en_lemma": "hear",
+        "regularity": "regular"
       }
     },
     {
@@ -4943,7 +8725,144 @@
         },
         "examples": [
           "A veces olvido dónde puse las llaves."
+        ],
+        "en_lemma": "forget",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "olvidarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "olvidarse + de + [algo/infinitivo]",
+        "level": "A2",
+        "definition": "No recordar algo o no hacerlo.",
+        "grammar_rule": "Pronominal con «de»: me olvido de las llaves. La forma sin pronombre es transitiva: olvidé las llaves.",
+        "examples": [
+          "Me olvidé de las llaves.",
+          "No te olvides de llamar."
+        ],
+        "common_mistake": "❌ Me olvido de el paraguas. ➜ ✅ Me olvido del paraguas.",
+        "synonyms": [
+          "olvidar"
+        ],
+        "antonyms": [
+          "recordar"
+        ],
+        "vocabulary_id": "es:olvidar:verb"
+      }
+    },
+    {
+      "lemma": "oponerse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "a"
+        ],
+        "pronominal": true,
+        "pattern": "oponerse + a + [algo/alguien]",
+        "level": "B1",
+        "definition": "Estar en contra de algo.",
+        "grammar_rule": "Pronominal con «a»: oponerse al plan. Contracción: al.",
+        "examples": [
+          "Se opone al plan del ayuntamiento.",
+          "Nos oponemos a la reforma."
+        ],
+        "common_mistake": "❌ Se opone el plan. ➜ ✅ Se opone al plan.",
+        "synonyms": [
+          "rechazar"
+        ],
+        "antonyms": [
+          "apoyar"
         ]
+      }
+    },
+    {
+      "lemma": "pagar",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "1er grupo (-ar)",
+        "level": "A1",
+        "definition": "Dar dinero a cambio de algo.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "pago",
+            "pagas",
+            "paga",
+            "pagamos",
+            "pagáis",
+            "pagan"
+          ],
+          "pasado": [
+            "pagué",
+            "pagaste",
+            "pagó",
+            "pagamos",
+            "pagasteis",
+            "pagaron"
+          ],
+          "preterito_imperfecto": [
+            "pagaba",
+            "pagabas",
+            "pagaba",
+            "pagábamos",
+            "pagabais",
+            "pagaban"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he pagado",
+            "has pagado",
+            "ha pagado",
+            "hemos pagado",
+            "habéis pagado",
+            "han pagado"
+          ],
+          "futuro_simple": [
+            "pagaré",
+            "pagarás",
+            "pagará",
+            "pagaremos",
+            "pagaréis",
+            "pagarán"
+          ],
+          "condicional_simple": [
+            "pagaría",
+            "pagarías",
+            "pagaría",
+            "pagaríamos",
+            "pagaríais",
+            "pagarían"
+          ],
+          "subjuntivo_presente": [
+            "pague",
+            "pagues",
+            "pague",
+            "paguemos",
+            "paguéis",
+            "paguen"
+          ],
+          "imperativo": [
+            "paga!",
+            "pague!",
+            "pagad!",
+            "paguen!"
+          ]
+        },
+        "examples": [
+          "Pago con tarjeta."
+        ],
+        "en_lemma": "pay",
+        "regularity": "regular"
       }
     },
     {
@@ -5023,7 +8942,8 @@
         },
         "examples": [
           "El autobús para justo enfrente del parque."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -5101,7 +9021,34 @@
         },
         "examples": [
           "Esta idea me parece brillante."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "participar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "en"
+        ],
+        "pronominal": false,
+        "pattern": "participar + en + [actividad]",
+        "level": "B1",
+        "definition": "Tomar parte en una actividad.",
+        "grammar_rule": "«en» + actividad: participar en el curso.",
+        "examples": [
+          "Participo en un curso de inglés.",
+          "Participamos en el concurso."
+        ],
+        "common_mistake": "❌ Participo el curso. ➜ ✅ Participo en el curso.",
+        "synonyms": [
+          "colaborar"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:participar:verb"
       }
     },
     {
@@ -5179,7 +9126,8 @@
         },
         "examples": [
           "Paso las vacaciones en la playa."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -5257,7 +9205,8 @@
         },
         "examples": [
           "Pido un café con leche en el bar."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -5335,7 +9284,9 @@
         },
         "examples": [
           "Pienso viajar a España el próximo año."
-        ]
+        ],
+        "en_lemma": "think",
+        "regularity": "regular"
       }
     },
     {
@@ -5416,7 +9367,34 @@
         },
         "examples": [
           "A veces pierdo el autobús por llegar tarde."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "pertenecer",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "a"
+        ],
+        "pronominal": false,
+        "pattern": "pertenecer + a + [grupo/persona]",
+        "level": "A2",
+        "definition": "Formar parte de un grupo o ser propiedad de alguien.",
+        "grammar_rule": "«a» + grupo o dueño: pertenecer al club. Contracción: al.",
+        "examples": [
+          "Pertenezco al club de lectura.",
+          "Este libro pertenece a mi hermano."
+        ],
+        "common_mistake": "❌ Pertenezco el club. ➜ ✅ Pertenezco al club.",
+        "synonyms": [],
+        "antonyms": [
+          "excluir"
+        ],
+        "vocabulary_id": "es:pertenecer:verb"
       }
     },
     {
@@ -5494,7 +9472,8 @@
         },
         "examples": [
           "Pinto un cuadro hermoso con acuarelas."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -5572,7 +9551,9 @@
         },
         "examples": [
           "¿Puedo ayudarte con la maleta?"
-        ]
+        ],
+        "en_lemma": "can",
+        "regularity": "regular"
       }
     },
     {
@@ -5652,7 +9633,8 @@
         },
         "examples": [
           "Pongo los platos sobre la mesa."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -5732,7 +9714,92 @@
         },
         "examples": [
           "Pregunto al guía por la dirección correcta."
+        ],
+        "en_lemma": "ask",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "preocuparse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "por"
+        ],
+        "pronominal": true,
+        "pattern": "preocuparse + por + [algo/alguien]",
+        "level": "A2",
+        "definition": "Sentir inquietud por algo o alguien.",
+        "grammar_rule": "Pronominal con «por» + causa: preocuparse por los hijos. «Preocuparse de» significa ocuparse de algo.",
+        "examples": [
+          "Me preocupo por ti.",
+          "No te preocupes por el examen."
+        ],
+        "common_mistake": "❌ Me preocupo de ti. ➜ ✅ Me preocupo por ti.",
+        "synonyms": [
+          "inquietarse"
+        ],
+        "antonyms": [
+          "tranquilizarse"
         ]
+      }
+    },
+    {
+      "lemma": "prescindir",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": false,
+        "pattern": "prescindir + de + [algo/alguien]",
+        "level": "B1",
+        "definition": "Arreglárselas sin algo o alguien.",
+        "grammar_rule": "«de» + cosa o persona: prescindir del coche. Contracción: del.",
+        "examples": [
+          "Prescindo del coche en la ciudad.",
+          "No podemos prescindir de tu ayuda."
+        ],
+        "common_mistake": "❌ Prescindo el coche. ➜ ✅ Prescindo del coche.",
+        "synonyms": [
+          "renunciar a"
+        ],
+        "antonyms": [
+          "necesitar"
+        ],
+        "vocabulary_id": "es:prescindir:verb"
+      }
+    },
+    {
+      "lemma": "proteger",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": false,
+        "pattern": "proteger + de + [peligro]",
+        "level": "B1",
+        "definition": "Defender a alguien o algo de un daño.",
+        "grammar_rule": "«de» + peligro: proteger del sol. Contracción: del.",
+        "examples": [
+          "Protege del sol a los niños.",
+          "La crema protege del frío."
+        ],
+        "common_mistake": "❌ Protege el sol. ➜ ✅ Protege del sol.",
+        "synonyms": [
+          "defender"
+        ],
+        "antonyms": [
+          "exponer"
+        ],
+        "vocabulary_id": "es:proteger:verb"
       }
     },
     {
@@ -5810,7 +9877,33 @@
         },
         "examples": [
           "Quedamos a las seis en la cafetería."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "quejarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "quejarse + de + [algo/alguien]",
+        "level": "A2",
+        "definition": "Expresar descontento por algo.",
+        "grammar_rule": "Pronominal con «de» + causa: quejarse del ruido. Contracción: del.",
+        "examples": [
+          "Se queja del ruido de la calle.",
+          "Me quejo de las notas."
+        ],
+        "common_mistake": "❌ Se queja de el ruido. ➜ ✅ Se queja del ruido.",
+        "synonyms": [
+          "lamentarse"
+        ],
+        "antonyms": []
       }
     },
     {
@@ -5888,7 +9981,9 @@
         },
         "examples": [
           "Quiero aprender francés e italiano."
-        ]
+        ],
+        "en_lemma": "want",
+        "regularity": "regular"
       }
     },
     {
@@ -5968,7 +10063,8 @@
         },
         "examples": [
           "Recibo una postal desde Madrid."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -6048,7 +10144,62 @@
         },
         "examples": [
           "Recuerdo con alegría mis días de infancia."
-        ]
+        ],
+        "en_lemma": "remember",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "recuperarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "recuperarse + de + [enfermedad/situación]",
+        "level": "A2",
+        "definition": "Volver a la salud o a la normalidad.",
+        "grammar_rule": "Pronominal con «de»: recuperarse de la gripe. Contracción: del resfriado.",
+        "examples": [
+          "Me recupero de la gripe.",
+          "Se recuperó del susto."
+        ],
+        "common_mistake": "❌ Me recupero de el resfriado. ➜ ✅ Me recupero del resfriado.",
+        "synonyms": [
+          "restablecerse"
+        ],
+        "antonyms": [
+          "empeorar"
+        ],
+        "vocabulary_id": "es:recuperarse:verb"
+      }
+    },
+    {
+      "lemma": "referirse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "a"
+        ],
+        "pronominal": true,
+        "pattern": "referirse + a + [algo/alguien]",
+        "level": "B1",
+        "definition": "Aludir a algo o alguien.",
+        "grammar_rule": "Pronominal con «a»: referirse al informe. Contracción: al.",
+        "examples": [
+          "Se refiere al informe del lunes.",
+          "¿A qué te refieres?"
+        ],
+        "common_mistake": "❌ Se refiere el informe. ➜ ✅ Se refiere al informe.",
+        "synonyms": [
+          "aludir"
+        ],
+        "antonyms": []
       }
     },
     {
@@ -6126,7 +10277,8 @@
         },
         "examples": [
           "Le regalo un libro a mi hermano."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -6206,7 +10358,114 @@
         },
         "examples": [
           "Reímos mucho con las comedias teatrales."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "reírse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "reírse + de + [algo/alguien]",
+        "level": "A2",
+        "definition": "Burlarse de alguien o algo.",
+        "grammar_rule": "Pronominal con «de»: reírse de alguien. Contracción: del chiste.",
+        "examples": [
+          "Se ríe de todo.",
+          "No te rías de mí."
+        ],
+        "common_mistake": "❌ Se ríe de el chiste. ➜ ✅ Se ríe del chiste.",
+        "synonyms": [
+          "burlarse"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:reir:verb"
+      }
+    },
+    {
+      "lemma": "resolver",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "2do grupo (-er)",
+        "level": "A2",
+        "definition": "Encontrar la solución a un problema.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "resuelvo",
+            "resuelves",
+            "resuelve",
+            "resolvemos",
+            "resolvéis",
+            "resuelven"
+          ],
+          "pasado": [
+            "resolví",
+            "resolviste",
+            "resolvió",
+            "resolvimos",
+            "resolvisteis",
+            "resolvieron"
+          ],
+          "preterito_imperfecto": [
+            "resolvía",
+            "resolvías",
+            "resolvía",
+            "resolvíamos",
+            "resolvíais",
+            "resolvían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he resuelto",
+            "has resuelto",
+            "ha resuelto",
+            "hemos resuelto",
+            "habéis resuelto",
+            "han resuelto"
+          ],
+          "futuro_simple": [
+            "resolveré",
+            "resolverás",
+            "resolverá",
+            "resolveremos",
+            "resolveréis",
+            "resolverán"
+          ],
+          "condicional_simple": [
+            "resolvería",
+            "resolverías",
+            "resolvería",
+            "resolveríamos",
+            "resolveríais",
+            "resolverían"
+          ],
+          "subjuntivo_presente": [
+            "resuelva",
+            "resuelvas",
+            "resuelva",
+            "resolvamos",
+            "resolváis",
+            "resuelvan"
+          ],
+          "imperativo": [
+            "resuelve!",
+            "resuelva!",
+            "resolved!",
+            "resuelvan!"
+          ]
+        },
+        "examples": [
+          "Resuelvo el problema."
+        ],
+        "en_lemma": "solve",
+        "regularity": "regular"
       }
     },
     {
@@ -6286,7 +10545,9 @@
         },
         "examples": [
           "Respondo a todas las preguntas del examen."
-        ]
+        ],
+        "en_lemma": "answer",
+        "regularity": "regular"
       }
     },
     {
@@ -6366,7 +10627,8 @@
         },
         "examples": [
           "A veces se rompe un plato al lavarlo."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -6446,7 +10708,9 @@
         },
         "examples": [
           "Sé hablar tres idiomas."
-        ]
+        ],
+        "en_lemma": "know",
+        "regularity": "regular"
       }
     },
     {
@@ -6526,7 +10790,8 @@
         },
         "examples": [
           "Salgo de casa a las ocho en punto."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -6606,7 +10871,8 @@
         },
         "examples": [
           "Sigo las instrucciones cuidadosamente."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -6684,7 +10950,37 @@
         },
         "examples": [
           "Me siento muy feliz por tu logro."
-        ]
+        ],
+        "en_lemma": "feel",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "separar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": false,
+        "pattern": "separar + de + [algo/alguien]",
+        "level": "B1",
+        "definition": "Poner distancia entre cosas o personas.",
+        "grammar_rule": "«de» + cosa o persona: separar la basura del resto.",
+        "examples": [
+          "Separa la basura del resto.",
+          "No separes al niño de su madre."
+        ],
+        "common_mistake": "❌ Separa la basura de el resto. ➜ ✅ Separa la basura del resto.",
+        "synonyms": [
+          "apartar"
+        ],
+        "antonyms": [
+          "unir"
+        ],
+        "vocabulary_id": "es:separar:verb"
       }
     },
     {
@@ -6762,7 +11058,36 @@
         },
         "examples": [
           "Soy estudiante de idiomas."
-        ]
+        ],
+        "en_lemma": "be",
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "servir",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "para",
+          "de"
+        ],
+        "pronominal": false,
+        "pattern": "servir + para / de",
+        "level": "A2",
+        "definition": "Tener una utilidad o funcionar como algo.",
+        "grammar_rule": "«para» utilidad + infinitivo o nombre, «de» función: sirve para cortar, sirve de ejemplo.",
+        "examples": [
+          "Este cuchillo sirve para cortar pan.",
+          "La caja sirve de mesa."
+        ],
+        "common_mistake": "❌ Sirve a cortar. ➜ ✅ Sirve para cortar.",
+        "synonyms": [
+          "valer"
+        ],
+        "antonyms": [],
+        "vocabulary_id": "es:servir:verb"
       }
     },
     {
@@ -6840,7 +11165,31 @@
         },
         "examples": [
           "¿Qué significa esta palabra en español?"
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "soñar",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "con"
+        ],
+        "pronominal": false,
+        "pattern": "soñar + con + [algo/infinitivo]",
+        "level": "B1",
+        "definition": "Desear intensamente algo o verlo mientras duermes.",
+        "grammar_rule": "«con» + cosa o infinitivo: soñar con viajar.",
+        "examples": [
+          "Sueño con viajar a Japón.",
+          "Soñé contigo anoche."
+        ],
+        "common_mistake": "❌ Sueño de viajar. ➜ ✅ Sueño con viajar.",
+        "synonyms": [],
+        "antonyms": []
       }
     },
     {
@@ -6918,7 +11267,9 @@
         },
         "examples": [
           "Tengo dos hermanos y un perro."
-        ]
+        ],
+        "en_lemma": "have",
+        "regularity": "regular"
       }
     },
     {
@@ -6998,7 +11349,8 @@
         },
         "examples": [
           "Termino mis tareas antes del almuerzo."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -7076,7 +11428,8 @@
         },
         "examples": [
           "Toco la guitarra en mis ratos libres."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -7154,7 +11507,9 @@
         },
         "examples": [
           "Tomo un vaso de agua bien fría."
-        ]
+        ],
+        "en_lemma": "take",
+        "regularity": "regular"
       }
     },
     {
@@ -7234,7 +11589,9 @@
         },
         "examples": [
           "Trabajo en un hospital céntrico."
-        ]
+        ],
+        "en_lemma": "work",
+        "regularity": "regular"
       }
     },
     {
@@ -7314,7 +11671,31 @@
         },
         "examples": [
           "El camarero trae el postre a la mesa."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "tratarse",
+      "kind": "verbs",
+      "source": "tools/es/regimen/data/verbs.json",
+      "data": {
+        "word_type": "verb",
+        "prepositions": [
+          "de"
+        ],
+        "pronominal": true,
+        "pattern": "tratarse + de + [algo]",
+        "level": "B1",
+        "definition": "Tener como tema o asunto algo.",
+        "grammar_rule": "Pronominal con «de»: se trata del problema. Contracción: del.",
+        "examples": [
+          "Se trata de un malentendido.",
+          "¿De qué se trata?"
+        ],
+        "common_mistake": "❌ Se trata de el problema. ➜ ✅ Se trata del problema.",
+        "synonyms": [],
+        "antonyms": []
       }
     },
     {
@@ -7392,7 +11773,8 @@
         },
         "examples": [
           "Uso la computadora para estudiar."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -7472,7 +11854,88 @@
         },
         "examples": [
           "Vende su coche antiguo a buen precio."
-        ]
+        ],
+        "regularity": "regular"
+      }
+    },
+    {
+      "lemma": "venir",
+      "kind": "verbs",
+      "source": "tools/es/conjugeur/data/verbs.json",
+      "data": {
+        "group": "Irregular",
+        "level": "A1",
+        "definition": "Moverse hacia el lugar donde está el que habla.",
+        "antonyms": [],
+        "tenses": {
+          "presente": [
+            "vengo",
+            "vienes",
+            "viene",
+            "venimos",
+            "venís",
+            "vienen"
+          ],
+          "pasado": [
+            "vine",
+            "viniste",
+            "vino",
+            "vinimos",
+            "vinisteis",
+            "vinieron"
+          ],
+          "preterito_imperfecto": [
+            "venía",
+            "venías",
+            "venía",
+            "veníamos",
+            "veníais",
+            "venían"
+          ],
+          "preterito_perfecto_compuesto": [
+            "he venido",
+            "has venido",
+            "ha venido",
+            "hemos venido",
+            "habéis venido",
+            "han venido"
+          ],
+          "futuro_simple": [
+            "vendré",
+            "vendrás",
+            "vendrá",
+            "vendremos",
+            "vendréis",
+            "vendrán"
+          ],
+          "condicional_simple": [
+            "vendría",
+            "vendrías",
+            "vendría",
+            "vendríamos",
+            "vendríais",
+            "vendrían"
+          ],
+          "subjuntivo_presente": [
+            "venga",
+            "vengas",
+            "venga",
+            "vengamos",
+            "vengáis",
+            "vengan"
+          ],
+          "imperativo": [
+            "ven!",
+            "venga!",
+            "venid!",
+            "vengan!"
+          ]
+        },
+        "examples": [
+          "Vengo de la escuela."
+        ],
+        "en_lemma": "come",
+        "regularity": "regular"
       }
     },
     {
@@ -7550,7 +12013,9 @@
         },
         "examples": [
           "Veo una película en el cine."
-        ]
+        ],
+        "en_lemma": "see",
+        "regularity": "regular"
       }
     },
     {
@@ -7628,7 +12093,8 @@
         },
         "examples": [
           "Viajo en avión durante las vacaciones."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -7706,7 +12172,8 @@
         },
         "examples": [
           "Visito a mis tíos el fin de semana."
-        ]
+        ],
+        "regularity": "regular"
       }
     },
     {
@@ -7786,7 +12253,9 @@
         },
         "examples": [
           "Vivo en una casa cerca del mar."
-        ]
+        ],
+        "en_lemma": "live",
+        "regularity": "regular"
       }
     },
     {
@@ -7867,7 +12336,8 @@
         },
         "examples": [
           "Vuelvo a casa al atardecer."
-        ]
+        ],
+        "regularity": "regular"
       }
     }
   ]

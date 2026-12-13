@@ -101,11 +101,6 @@
       "note": "Declension and plural reference; no catalogued equivalent."
     },
     {
-      "path": "practice/daily/index.html",
-      "status": "content",
-      "target": null
-    },
-    {
       "path": "practice/index.html",
       "status": "content",
       "target": null,
@@ -115,6 +110,12 @@
       "path": "practice/quick-drills/index.html",
       "status": "content",
       "target": null
+    },
+    {
+      "path": "practice/ru/index.html",
+      "status": "content",
+      "target": null,
+      "note": "Russian-language practice page; candidate for cataloguing or migration."
     },
     {
       "path": "practice/top-verbs/index.html",
@@ -155,8 +156,8 @@
     {
       "path": "prepositions/russian/index.html",
       "status": "redirect",
-      "target": "prepositions/index.html",
-      "note": "Redirect target carries a query string: ../../prepositions/index.html?lang=ru Redirects within the legacy generation, to the family guide with a lang parameter; no Russian preposition tool exists in the catalogue."
+      "target": "tools/ru/particles/index.html",
+      "note": "Redirects to the Russian particles/prepositions tool."
     },
     {
       "path": "verb-patterns/index.html",

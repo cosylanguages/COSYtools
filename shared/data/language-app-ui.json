@@ -1,0 +1,1696 @@
+{
+  "en": {
+    "tagline": "Dictionary & grammar",
+    "kicker": "Dictionary · Grammar · Practice",
+    "heroTitle": "Type a word.<br>See the whole card.",
+    "heroLede": "Search a word, a form or a beginning. The card connects meaning, examples and the matching grammar tools.",
+    "searchLabel": "Search a word",
+    "searchPlaceholder": "house, houses, went …",
+    "loading": "Loading the dictionary …",
+    "quick": "Quick:",
+    "quickWords": [
+      "house",
+      "go",
+      "be",
+      "houses"
+    ],
+    "recent": "Recently viewed",
+    "meaning": "Meaning",
+    "examples": "Examples",
+    "grammar": "Grammar",
+    "related": "Related",
+    "synonyms": "Synonyms",
+    "antonyms": "Antonyms",
+    "relatedForms": "Related forms",
+    "noExample": "No example yet.",
+    "toolsKicker": "Tools",
+    "toolsTitle": "Grammar tools",
+    "allTools": "See all tools →",
+    "practiceKicker": "Practice",
+    "practiceTitle": "Five minutes",
+    "practiceBody": "Open a card and practise the forms you see. The full exercises stay in the tools.",
+    "practiceCta": "Practise conjugation",
+    "practiceAll": "Practice area",
+    "install": "Install app",
+    "allToolsShort": "All tools",
+    "meta": "{count} entries · Updated {date} · Source: COSYdata {commit}",
+    "status": {
+      "ready": "{count} entries ready.",
+      "noResults": "No entry found for “{query}”.",
+      "hits": "{count} matches. Use the arrow keys to choose, Enter to open.",
+      "loadingCard": "Loading the card …",
+      "loadError": "The card could not be loaded. Please try again.",
+      "offline": "Offline — saved cards stay available."
+    },
+    "save": "Save word",
+    "unsave": "Remove saved word",
+    "practiceCard": "Practise this card",
+    "openConjugation": "Open verb guide",
+    "practiceConjugation": "Practise verbs",
+    "openGender": "Open noun guide",
+    "practiceGender": "Practise nouns",
+    "openPrepositions": "Open prepositions",
+    "practicePrepositions": "Practise prepositions",
+    "present": "Present",
+    "open": "Open →",
+    "formLabels": {
+      "noun": "Noun",
+      "verb": "Verb",
+      "adjective": "Adjective",
+      "adverb": "Adverb",
+      "number": "Number",
+      "pronoun": "Pronoun",
+      "preposition": "Preposition",
+      "conjunction": "Conjunction",
+      "interjection": "Interjection",
+      "phrase": "Phrase",
+      "idiom": "Idiom",
+      "article": "Article"
+    },
+    "grammarLabels": {
+      "article": "Article",
+      "gender": "Gender",
+      "plural": "Plural",
+      "countability": "Countability",
+      "group": "Group",
+      "preposition": "Preposition",
+      "case": "Case",
+      "pattern": "Pattern"
+    },
+    "toolTypes": {
+      "conjugation": "Conjugation",
+      "gender": "Gender",
+      "gender-case": "Gender & cases",
+      "case": "Cases",
+      "nouns": "Nouns",
+      "prepositions": "Prepositions",
+      "syntax": "Syntax",
+      "speaking": "Speaking"
+    },
+    "statusLabels": {
+      "stable": "Stable",
+      "beta": "Beta",
+      "stub": "In development"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Search a word",
+        "short_name": "Search",
+        "url": "./index.html"
+      },
+      {
+        "name": "Irregular verbs",
+        "short_name": "Verbs",
+        "url": "./irregular-verbs/"
+      },
+      {
+        "name": "Practice area",
+        "short_name": "Practice",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Language reference tools across 14 languages. 100% client-side &amp; private.",
+    "footerSub": "Open language reference tools.",
+    "themeToggle": "Switch theme",
+    "countabilityLabels": {
+      "countable": "Countable",
+      "uncountable": "Uncountable",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Invariable",
+      "false_plural": "False plural"
+    }
+  },
+  "de": {
+    "tagline": "Wörterbuch & Grammatik",
+    "kicker": "Wörterbuch · Grammatik · Übung",
+    "heroTitle": "Ein Wort eintippen.<br>Die ganze Karte sehen.",
+    "heroLede": "Suche ein Wort, eine Form oder einen Anfang. Die Karte verbindet Bedeutung, Beispiele und die passenden Grammatikwerkzeuge.",
+    "searchLabel": "Wort suchen",
+    "searchPlaceholder": "Haus, Häuser, ging …",
+    "loading": "Wörterbuch wird geladen …",
+    "quick": "Schnell:",
+    "quickWords": [
+      "Haus",
+      "gehen",
+      "sein",
+      "Häuser"
+    ],
+    "recent": "Zuletzt angesehen",
+    "meaning": "Bedeutung",
+    "examples": "Beispiele",
+    "grammar": "Grammatik",
+    "related": "Verwandt",
+    "synonyms": "Synonyme",
+    "antonyms": "Antonyme",
+    "relatedForms": "Verwandte Formen",
+    "noExample": "Noch kein Beispiel hinterlegt.",
+    "toolsKicker": "Werkzeuge",
+    "toolsTitle": "Grammatik für Deutsch",
+    "allTools": "Alle Werkzeuge ansehen →",
+    "practiceKicker": "Übung",
+    "practiceTitle": "Fünf Minuten Deutsch",
+    "practiceBody": "Öffne eine Karte und übe die Formen, die du gerade siehst. Die vollständigen Übungen bleiben in den Werkzeugen.",
+    "practiceCta": "Konjugation üben",
+    "practiceAll": "Übungsbereich",
+    "install": "App installieren",
+    "allToolsShort": "Alle Tools",
+    "meta": "{count} Einträge · Stand {date} · Quelle: COSYdata {commit}",
+    "status": {
+      "ready": "{count} Einträge bereit.",
+      "noResults": "Kein Eintrag für „{query}“ gefunden.",
+      "hits": "{count} Treffer. Mit Pfeiltasten wählen, mit Enter öffnen.",
+      "loadingCard": "Karte wird geladen …",
+      "loadError": "Die Karte konnte nicht geladen werden. Bitte erneut versuchen.",
+      "offline": "Offline — gespeicherte Karten bleiben verfügbar."
+    },
+    "save": "Wort merken",
+    "unsave": "Wort nicht mehr merken",
+    "practiceCard": "Diese Karte üben",
+    "openConjugation": "Konjugation öffnen",
+    "practiceConjugation": "Konjugation üben",
+    "openGender": "Genus öffnen",
+    "practiceGender": "Genus üben",
+    "openPrepositions": "Präpositionen öffnen",
+    "practicePrepositions": "Präpositionen üben",
+    "present": "Präsens",
+    "open": "Öffnen →",
+    "formLabels": {
+      "noun": "Nomen",
+      "verb": "Verb",
+      "adjective": "Adjektiv",
+      "adverb": "Adverb",
+      "number": "Zahlwort",
+      "pronoun": "Pronomen",
+      "preposition": "Präposition",
+      "conjunction": "Konjunktion",
+      "interjection": "Interjektion",
+      "phrase": "Wendung",
+      "idiom": "Redewendung",
+      "article": "Artikel"
+    },
+    "grammarLabels": {
+      "article": "Artikel",
+      "gender": "Genus",
+      "plural": "Plural",
+      "countability": "Zählbarkeit",
+      "group": "Gruppe",
+      "preposition": "Präposition",
+      "case": "Kasus",
+      "pattern": "Muster"
+    },
+    "toolTypes": {
+      "conjugation": "Konjugation",
+      "gender": "Genus",
+      "gender-case": "Genus & Fälle",
+      "case": "Fälle",
+      "nouns": "Nomen",
+      "prepositions": "Präpositionen",
+      "syntax": "Syntax",
+      "speaking": "Sprechen"
+    },
+    "statusLabels": {
+      "stable": "Stabil",
+      "beta": "Beta",
+      "stub": "In Entwicklung"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Wort suchen",
+        "short_name": "Suche",
+        "url": "./index.html"
+      },
+      {
+        "name": "Konjugation",
+        "short_name": "Verben",
+        "url": "./konjugation/"
+      },
+      {
+        "name": "Übungsbereich",
+        "short_name": "Üben",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Sprachnachschlagewerke für 14 Sprachen. 100% clientseitig & privat.",
+    "footerSub": "Offene Sprachnachschlagewerke.",
+    "themeToggle": "Design wechseln",
+    "countabilityLabels": {
+      "countable": "zählbar",
+      "uncountable": "nicht zählbar",
+      "pluralia_tantum": "Pluraletantum",
+      "invariable": "unveränderlich",
+      "false_plural": "falscher Plural"
+    }
+  },
+  "fr": {
+    "tagline": "Dictionnaire & grammaire",
+    "kicker": "Dictionnaire · Grammaire · Pratique",
+    "heroTitle": "Tapez un mot.<br>Voyez la fiche complète.",
+    "heroLede": "Cherchez un mot, une forme ou un début. La fiche réunit le sens, des exemples et les outils de grammaire adaptés.",
+    "searchLabel": "Chercher un mot",
+    "searchPlaceholder": "maison, maisons, allait …",
+    "loading": "Chargement du dictionnaire …",
+    "quick": "Rapide :",
+    "quickWords": [
+      "maison",
+      "parler",
+      "être",
+      "maisons"
+    ],
+    "recent": "Vus récemment",
+    "meaning": "Sens",
+    "examples": "Exemples",
+    "grammar": "Grammaire",
+    "related": "Lié",
+    "synonyms": "Synonymes",
+    "antonyms": "Antonymes",
+    "relatedForms": "Formes liées",
+    "noExample": "Aucun exemple pour le moment.",
+    "toolsKicker": "Outils",
+    "toolsTitle": "Grammaire du français",
+    "allTools": "Voir tous les outils →",
+    "practiceKicker": "Pratique",
+    "practiceTitle": "Cinq minutes de français",
+    "practiceBody": "Ouvrez une fiche et travaillez les formes que vous voyez. Les exercices complets restent dans les outils.",
+    "practiceCta": "Pratiquer la conjugaison",
+    "practiceAll": "Espace d’exercices",
+    "install": "Installer l’application",
+    "allToolsShort": "Tous les outils",
+    "meta": "{count} entrées · Mise à jour {date} · Source : COSYdata {commit}",
+    "status": {
+      "ready": "{count} entrées prêtes.",
+      "noResults": "Aucune entrée trouvée pour « {query} ».",
+      "hits": "{count} résultats. Utilisez les flèches pour choisir, Entrée pour ouvrir.",
+      "loadingCard": "Chargement de la fiche …",
+      "loadError": "La fiche n’a pas pu être chargée. Veuillez réessayer.",
+      "offline": "Hors ligne — les fiches enregistrées restent disponibles."
+    },
+    "save": "Mémoriser le mot",
+    "unsave": "Ne plus mémoriser le mot",
+    "practiceCard": "Pratiquer cette fiche",
+    "openConjugation": "Ouvrir la conjugaison",
+    "practiceConjugation": "Pratiquer la conjugaison",
+    "openGender": "Ouvrir le genre",
+    "practiceGender": "Pratiquer le genre",
+    "openPrepositions": "Ouvrir les prépositions",
+    "practicePrepositions": "Pratiquer les prépositions",
+    "present": "Présent",
+    "open": "Ouvrir →",
+    "formLabels": {
+      "noun": "Nom",
+      "verb": "Verbe",
+      "adjective": "Adjectif",
+      "adverb": "Adverbe",
+      "number": "Nombre",
+      "pronoun": "Pronom",
+      "preposition": "Préposition",
+      "conjunction": "Conjonction",
+      "interjection": "Interjection",
+      "phrase": "Expression",
+      "idiom": "Idiotisme",
+      "article": "Article"
+    },
+    "grammarLabels": {
+      "article": "Article",
+      "gender": "Genre",
+      "plural": "Pluriel",
+      "countability": "Comptabilité",
+      "group": "Groupe",
+      "preposition": "Préposition",
+      "case": "Cas",
+      "pattern": "Construction"
+    },
+    "toolTypes": {
+      "conjugation": "Conjugaison",
+      "gender": "Genre",
+      "gender-case": "Genre & cas",
+      "case": "Cas",
+      "nouns": "Noms",
+      "prepositions": "Prépositions",
+      "syntax": "Syntaxe",
+      "speaking": "Expression orale"
+    },
+    "statusLabels": {
+      "stable": "Stable",
+      "beta": "Bêta",
+      "stub": "En développement"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Chercher un mot",
+        "short_name": "Recherche",
+        "url": "./index.html"
+      },
+      {
+        "name": "Conjugaison",
+        "short_name": "Verbes",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "Espace d’exercices",
+        "short_name": "Exercices",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Outils de référence linguistique dans 14 langues. 100% côté client & privé.",
+    "footerSub": "Outils de référence linguistique ouverts.",
+    "themeToggle": "Changer de thème",
+    "countabilityLabels": {
+      "countable": "Dénombrable",
+      "uncountable": "Indénombrable",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Invariable",
+      "false_plural": "Faux pluriel"
+    }
+  },
+  "es": {
+    "tagline": "Diccionario y gramática",
+    "kicker": "Diccionario · Gramática · Práctica",
+    "heroTitle": "Escribe una palabra.<br>Mira la ficha completa.",
+    "heroLede": "Busca una palabra, una forma o un comienzo. La ficha reúne el significado, ejemplos y las herramientas de gramática adecuadas.",
+    "searchLabel": "Buscar una palabra",
+    "searchPlaceholder": "casa, casas, hablaba …",
+    "loading": "Cargando el diccionario …",
+    "quick": "Rápido:",
+    "quickWords": [
+      "casa",
+      "hablar",
+      "ser",
+      "casas"
+    ],
+    "recent": "Vistos recientemente",
+    "meaning": "Significado",
+    "examples": "Ejemplos",
+    "grammar": "Gramática",
+    "related": "Relacionado",
+    "synonyms": "Sinónimos",
+    "antonyms": "Antónimos",
+    "relatedForms": "Formas relacionadas",
+    "noExample": "Todavía no hay ejemplo.",
+    "toolsKicker": "Herramientas",
+    "toolsTitle": "Gramática del español",
+    "allTools": "Ver todas las herramientas →",
+    "practiceKicker": "Práctica",
+    "practiceTitle": "Cinco minutos de español",
+    "practiceBody": "Abre una ficha y trabaja las formas que ves. Los ejercicios completos están en las herramientas.",
+    "practiceCta": "Practicar la conjugación",
+    "practiceAll": "Zona de ejercicios",
+    "install": "Instalar la aplicación",
+    "allToolsShort": "Todas las herramientas",
+    "meta": "{count} entradas · Actualizado {date} · Fuente: COSYdata {commit}",
+    "status": {
+      "ready": "{count} entradas listas.",
+      "noResults": "No se encontró ninguna entrada para «{query}».",
+      "hits": "{count} resultados. Usa las flechas para elegir y Enter para abrir.",
+      "loadingCard": "Cargando la ficha …",
+      "loadError": "No se pudo cargar la ficha. Inténtalo de nuevo.",
+      "offline": "Sin conexión: las fichas guardadas siguen disponibles."
+    },
+    "save": "Guardar palabra",
+    "unsave": "Quitar palabra guardada",
+    "practiceCard": "Practicar esta ficha",
+    "openConjugation": "Abrir la conjugación",
+    "practiceConjugation": "Practicar la conjugación",
+    "openGender": "Abrir el género",
+    "practiceGender": "Practicar el género",
+    "openPrepositions": "Abrir las preposiciones",
+    "practicePrepositions": "Practicar las preposiciones",
+    "present": "Presente",
+    "open": "Abrir →",
+    "formLabels": {
+      "noun": "Nombre",
+      "verb": "Verbo",
+      "adjective": "Adjetivo",
+      "adverb": "Adverbio",
+      "number": "Número",
+      "pronoun": "Pronombre",
+      "preposition": "Preposición",
+      "conjunction": "Conjunción",
+      "interjection": "Interjección",
+      "phrase": "Expresión",
+      "idiom": "Modismo",
+      "article": "Artículo"
+    },
+    "grammarLabels": {
+      "article": "Artículo",
+      "gender": "Género",
+      "plural": "Plural",
+      "countability": "Contabilidad",
+      "group": "Grupo",
+      "preposition": "Preposición",
+      "case": "Caso",
+      "pattern": "Patrón"
+    },
+    "toolTypes": {
+      "conjugation": "Conjugación",
+      "gender": "Género",
+      "gender-case": "Género y casos",
+      "case": "Casos",
+      "nouns": "Nombres",
+      "prepositions": "Preposiciones",
+      "syntax": "Sintaxis",
+      "speaking": "Expresión oral"
+    },
+    "statusLabels": {
+      "stable": "Estable",
+      "beta": "Beta",
+      "stub": "En desarrollo"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Buscar una palabra",
+        "short_name": "Buscar",
+        "url": "./index.html"
+      },
+      {
+        "name": "Conjugación",
+        "short_name": "Verbos",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "Zona de ejercicios",
+        "short_name": "Ejercicios",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Herramientas de consulta lingüística en 14 idiomas. 100% en el cliente y privado.",
+    "footerSub": "Herramientas de consulta lingüística abiertas.",
+    "themeToggle": "Cambiar tema",
+    "countabilityLabels": {
+      "countable": "Contable",
+      "uncountable": "Incontable",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Invariable",
+      "false_plural": "Falso plural"
+    }
+  },
+  "it": {
+    "tagline": "Dizionario e grammatica",
+    "kicker": "Dizionario · Grammatica · Pratica",
+    "heroTitle": "Digita una parola.<br>Guarda la scheda completa.",
+    "heroLede": "Cerca una parola, una forma o un inizio. La scheda riunisce significato, esempi e gli strumenti di grammatica adatti.",
+    "searchLabel": "Cerca una parola",
+    "searchPlaceholder": "casa, case, parlava …",
+    "loading": "Caricamento del dizionario …",
+    "quick": "Rapido:",
+    "quickWords": [
+      "casa",
+      "parlare",
+      "essere",
+      "case"
+    ],
+    "recent": "Visti di recente",
+    "meaning": "Significato",
+    "examples": "Esempi",
+    "grammar": "Grammatica",
+    "related": "Correlati",
+    "synonyms": "Sinonimi",
+    "antonyms": "Contrari",
+    "relatedForms": "Forme correlate",
+    "noExample": "Nessun esempio disponibile.",
+    "toolsKicker": "Strumenti",
+    "toolsTitle": "Grammatica dell’italiano",
+    "allTools": "Vedi tutti gli strumenti →",
+    "practiceKicker": "Pratica",
+    "practiceTitle": "Cinque minuti di italiano",
+    "practiceBody": "Apri una scheda e lavora sulle forme che vedi. Gli esercizi completi restano negli strumenti.",
+    "practiceCta": "Esercita la coniugazione",
+    "practiceAll": "Area esercizi",
+    "install": "Installa l’app",
+    "allToolsShort": "Tutti gli strumenti",
+    "meta": "{count} voci · Aggiornato {date} · Fonte: COSYdata {commit}",
+    "status": {
+      "ready": "{count} voci pronte.",
+      "noResults": "Nessuna voce trovata per «{query}».",
+      "hits": "{count} risultati. Usa le frecce per scegliere, Invio per aprire.",
+      "loadingCard": "Caricamento della scheda …",
+      "loadError": "Impossibile caricare la scheda. Riprova.",
+      "offline": "Offline: le schede salvate restano disponibili."
+    },
+    "save": "Salva parola",
+    "unsave": "Rimuovi parola salvata",
+    "practiceCard": "Esercita questa scheda",
+    "openConjugation": "Apri la coniugazione",
+    "practiceConjugation": "Esercita la coniugazione",
+    "openGender": "Apri il genere",
+    "practiceGender": "Esercita il genere",
+    "openPrepositions": "Apri le preposizioni",
+    "practicePrepositions": "Esercita le preposizioni",
+    "present": "Presente",
+    "open": "Apri →",
+    "formLabels": {
+      "noun": "Nome",
+      "verb": "Verbo",
+      "adjective": "Aggettivo",
+      "adverb": "Avverbio",
+      "number": "Numero",
+      "pronoun": "Pronome",
+      "preposition": "Preposizione",
+      "conjunction": "Congiunzione",
+      "interjection": "Interiezione",
+      "phrase": "Espressione",
+      "idiom": "Modo di dire",
+      "article": "Articolo"
+    },
+    "grammarLabels": {
+      "article": "Articolo",
+      "gender": "Genere",
+      "plural": "Plurale",
+      "countability": "Numerabilità",
+      "group": "Gruppo",
+      "preposition": "Preposizione",
+      "case": "Caso",
+      "pattern": "Schema"
+    },
+    "toolTypes": {
+      "conjugation": "Coniugazione",
+      "gender": "Genere",
+      "gender-case": "Genere e casi",
+      "case": "Casi",
+      "nouns": "Nomi",
+      "prepositions": "Preposizioni",
+      "syntax": "Sintassi",
+      "speaking": "Espressione orale"
+    },
+    "statusLabels": {
+      "stable": "Stabile",
+      "beta": "Beta",
+      "stub": "In sviluppo"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Cerca una parola",
+        "short_name": "Cerca",
+        "url": "./index.html"
+      },
+      {
+        "name": "Coniugazione",
+        "short_name": "Verbi",
+        "url": "./coniugatore/"
+      },
+      {
+        "name": "Area esercizi",
+        "short_name": "Esercizi",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Strumenti di consultazione linguistica in 14 lingue. 100% lato client e privato.",
+    "footerSub": "Strumenti di consultazione linguistica aperti.",
+    "themeToggle": "Cambia tema",
+    "countabilityLabels": {
+      "countable": "Numerabile",
+      "uncountable": "Non numerabile",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Invariabile",
+      "false_plural": "Falso plurale"
+    }
+  },
+  "pt": {
+    "tagline": "Dicionário e gramática",
+    "kicker": "Dicionário · Gramática · Prática",
+    "heroTitle": "Escreva uma palavra.<br>Veja a ficha completa.",
+    "heroLede": "Pesquise uma palavra, uma forma ou um início. A ficha reúne significado, exemplos e as ferramentas de gramática adequadas.",
+    "searchLabel": "Pesquisar uma palavra",
+    "searchPlaceholder": "casa, casas, falava …",
+    "loading": "A carregar o dicionário …",
+    "quick": "Rápido:",
+    "quickWords": [
+      "casa",
+      "falar",
+      "ser",
+      "casas"
+    ],
+    "recent": "Vistos recentemente",
+    "meaning": "Significado",
+    "examples": "Exemplos",
+    "grammar": "Gramática",
+    "related": "Relacionado",
+    "synonyms": "Sinónimos",
+    "antonyms": "Antónimos",
+    "relatedForms": "Formas relacionadas",
+    "noExample": "Ainda não há exemplo.",
+    "toolsKicker": "Ferramentas",
+    "toolsTitle": "Gramática do português",
+    "allTools": "Ver todas as ferramentas →",
+    "practiceKicker": "Prática",
+    "practiceTitle": "Cinco minutos de português",
+    "practiceBody": "Abra uma ficha e trabalhe as formas que vê. Os exercícios completos ficam nas ferramentas.",
+    "practiceCta": "Praticar a conjugação",
+    "practiceAll": "Zona de exercícios",
+    "install": "Instalar a aplicação",
+    "allToolsShort": "Todas as ferramentas",
+    "meta": "{count} entradas · Atualizado {date} · Fonte: COSYdata {commit}",
+    "status": {
+      "ready": "{count} entradas prontas.",
+      "noResults": "Nenhuma entrada encontrada para «{query}».",
+      "hits": "{count} resultados. Use as setas para escolher e Enter para abrir.",
+      "loadingCard": "A carregar a ficha …",
+      "loadError": "Não foi possível carregar a ficha. Tente novamente.",
+      "offline": "Sem ligação — as fichas guardadas continuam disponíveis."
+    },
+    "save": "Guardar palavra",
+    "unsave": "Remover palavra guardada",
+    "practiceCard": "Praticar esta ficha",
+    "openConjugation": "Abrir a conjugação",
+    "practiceConjugation": "Praticar a conjugação",
+    "openGender": "Abrir o género",
+    "practiceGender": "Praticar o género",
+    "openPrepositions": "Abrir as preposições",
+    "practicePrepositions": "Praticar as preposições",
+    "present": "Presente",
+    "open": "Abrir →",
+    "formLabels": {
+      "noun": "Nome",
+      "verb": "Verbo",
+      "adjective": "Adjetivo",
+      "adverb": "Advérbio",
+      "number": "Número",
+      "pronoun": "Pronome",
+      "preposition": "Preposição",
+      "conjunction": "Conjunção",
+      "interjection": "Interjeição",
+      "phrase": "Expressão",
+      "idiom": "Expressão idiomática",
+      "article": "Artigo"
+    },
+    "grammarLabels": {
+      "article": "Artigo",
+      "gender": "Género",
+      "plural": "Plural",
+      "countability": "Contabilidade",
+      "group": "Grupo",
+      "preposition": "Preposição",
+      "case": "Caso",
+      "pattern": "Padrão"
+    },
+    "toolTypes": {
+      "conjugation": "Conjugação",
+      "gender": "Género",
+      "gender-case": "Género e casos",
+      "case": "Casos",
+      "nouns": "Nomes",
+      "prepositions": "Preposições",
+      "syntax": "Sintaxe",
+      "speaking": "Expressão oral"
+    },
+    "statusLabels": {
+      "stable": "Estável",
+      "beta": "Beta",
+      "stub": "Em desenvolvimento"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Pesquisar uma palavra",
+        "short_name": "Pesquisar",
+        "url": "./index.html"
+      },
+      {
+        "name": "Conjugação",
+        "short_name": "Verbos",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "Zona de exercícios",
+        "short_name": "Exercícios",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Ferramentas de referência linguística em 14 idiomas. 100% no cliente e privado.",
+    "footerSub": "Ferramentas de referência linguística abertas.",
+    "themeToggle": "Alternar tema",
+    "countabilityLabels": {
+      "countable": "Contável",
+      "uncountable": "Incontável",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Invariável",
+      "false_plural": "Falso plural"
+    }
+  },
+  "ru": {
+    "tagline": "Словарь и грамматика",
+    "kicker": "Словарь · Грамматика · Практика",
+    "heroTitle": "Введите слово.<br>Откройте всю карточку.",
+    "heroLede": "Найдите слово, форму или начало. Карточка объединяет значение, примеры и подходящие грамматические инструменты.",
+    "searchLabel": "Поиск слова",
+    "searchPlaceholder": "дом, дома, читал …",
+    "loading": "Загрузка словаря …",
+    "quick": "Быстро:",
+    "quickWords": [
+      "дом",
+      "читать",
+      "быть",
+      "дома"
+    ],
+    "recent": "Недавно просмотренные",
+    "meaning": "Значение",
+    "examples": "Примеры",
+    "grammar": "Грамматика",
+    "related": "Связанное",
+    "synonyms": "Синонимы",
+    "antonyms": "Антонимы",
+    "relatedForms": "Формы",
+    "noExample": "Пример пока не добавлен.",
+    "toolsKicker": "Инструменты",
+    "toolsTitle": "Грамматика русского языка",
+    "allTools": "Все инструменты →",
+    "practiceKicker": "Практика",
+    "practiceTitle": "Пять минут русского",
+    "practiceBody": "Откройте карточку и проработайте формы. Полные упражнения остаются в инструментах.",
+    "practiceCta": "Тренировать спряжение",
+    "practiceAll": "Раздел упражнений",
+    "install": "Установить приложение",
+    "allToolsShort": "Все инструменты",
+    "meta": "{count} слов · Обновлено {date} · Источник: COSYdata {commit}",
+    "status": {
+      "ready": "{count} слов готово.",
+      "noResults": "По запросу «{query}» ничего не найдено.",
+      "hits": "{count} результатов. Стрелки — выбор, Enter — открыть.",
+      "loadingCard": "Загрузка карточки …",
+      "loadError": "Не удалось загрузить карточку. Попробуйте ещё раз.",
+      "offline": "Нет сети — сохранённые карточки доступны."
+    },
+    "save": "Сохранить слово",
+    "unsave": "Убрать слово из сохранённых",
+    "practiceCard": "Тренировать карточку",
+    "openConjugation": "Открыть спряжение",
+    "practiceConjugation": "Тренировать спряжение",
+    "openGender": "Открыть род",
+    "practiceGender": "Тренировать род",
+    "openPrepositions": "Открыть предлоги",
+    "practicePrepositions": "Тренировать предлоги",
+    "present": "Настоящее время",
+    "open": "Открыть →",
+    "formLabels": {
+      "noun": "Существительное",
+      "verb": "Глагол",
+      "adjective": "Прилагательное",
+      "adverb": "Наречие",
+      "number": "Числительное",
+      "pronoun": "Местоимение",
+      "preposition": "Предлог",
+      "conjunction": "Союз",
+      "interjection": "Междометие",
+      "phrase": "Выражение",
+      "idiom": "Идиома",
+      "article": "Артикль"
+    },
+    "grammarLabels": {
+      "article": "Артикль",
+      "gender": "Род",
+      "plural": "Множественное число",
+      "countability": "Исчисляемость",
+      "group": "Группа",
+      "preposition": "Предлог",
+      "case": "Падеж",
+      "pattern": "Схема"
+    },
+    "toolTypes": {
+      "conjugation": "Спряжение",
+      "gender": "Род",
+      "gender-case": "Род и падежи",
+      "case": "Падежи",
+      "nouns": "Существительные",
+      "prepositions": "Предлоги",
+      "syntax": "Синтаксис",
+      "speaking": "Говорение"
+    },
+    "statusLabels": {
+      "stable": "Стабильно",
+      "beta": "Бета",
+      "stub": "В разработке"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Поиск слова",
+        "short_name": "Поиск",
+        "url": "./index.html"
+      },
+      {
+        "name": "Спряжение",
+        "short_name": "Глаголы",
+        "url": "./spryazhenie/"
+      },
+      {
+        "name": "Раздел упражнений",
+        "short_name": "Упражнения",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Языковые справочные инструменты для 14 языков. 100% на стороне клиента и конфиденциально.",
+    "footerSub": "Открытые языковые справочные инструменты.",
+    "themeToggle": "Переключить тему",
+    "countabilityLabels": {
+      "countable": "Исчисляемое",
+      "uncountable": "Неисчисляемое",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Неизменяемое",
+      "false_plural": "Ложное множественное"
+    }
+  },
+  "el": {
+    "tagline": "Λεξικό και γραμματική",
+    "kicker": "Λεξικό · Γραμματική · Εξάσκηση",
+    "heroTitle": "Πληκτρολογήστε μια λέξη.<br>Δείτε ολόκληρη την κάρτα.",
+    "heroLede": "Αναζητήστε μια λέξη, έναν τύπο ή μια αρχή. Η κάρτα συνδυάζει σημασία, παραδείγματα και τα κατάλληλα γραμματικά εργαλεία.",
+    "searchLabel": "Αναζήτηση λέξης",
+    "searchPlaceholder": "σπίτι, σπίτια, άκουγα …",
+    "loading": "Φόρτωση λεξικού …",
+    "quick": "Γρήγορα:",
+    "quickWords": [
+      "σπίτι",
+      "ακούω",
+      "είμαι",
+      "σπίτια"
+    ],
+    "recent": "Πρόσφατα προβεβλημένα",
+    "meaning": "Σημασία",
+    "examples": "Παραδείγματα",
+    "grammar": "Γραμματική",
+    "related": "Σχετικά",
+    "synonyms": "Συνώνυμα",
+    "antonyms": "Αντώνυμα",
+    "relatedForms": "Τύποι",
+    "noExample": "Δεν υπάρχει ακόμη παράδειγμα.",
+    "toolsKicker": "Εργαλεία",
+    "toolsTitle": "Γραμματική της ελληνικής",
+    "allTools": "Όλα τα εργαλεία →",
+    "practiceKicker": "Εξάσκηση",
+    "practiceTitle": "Πέντε λεπτά ελληνικά",
+    "practiceBody": "Ανοίξτε μια κάρτα και δουλέψτε τους τύπους που βλέπετε. Οι πλήρεις ασκήσεις μένουν στα εργαλεία.",
+    "practiceCta": "Εξάσκηση κλίσης",
+    "practiceAll": "Χώρος ασκήσεων",
+    "install": "Εγκατάσταση εφαρμογής",
+    "allToolsShort": "Όλα τα εργαλεία",
+    "meta": "{count} λήμματα · Ενημέρωση {date} · Πηγή: COSYdata {commit}",
+    "status": {
+      "ready": "{count} λήμματα έτοιμα.",
+      "noResults": "Δεν βρέθηκε λήμμα για «{query}».",
+      "hits": "{count} αποτελέσματα. Βέλη για επιλογή, Enter για άνοιγμα.",
+      "loadingCard": "Φόρτωση κάρτας …",
+      "loadError": "Η κάρτα δεν φορτώθηκε. Δοκιμάστε ξανά.",
+      "offline": "Εκτός σύνδεσης — οι αποθηκευμένες κάρτες είναι διαθέσιμες."
+    },
+    "save": "Αποθήκευση λέξης",
+    "unsave": "Αφαίρεση από αποθηκευμένες",
+    "practiceCard": "Εξάσκηση σε αυτή την κάρτα",
+    "openConjugation": "Άνοιγμα κλίσης",
+    "practiceConjugation": "Εξάσκηση κλίσης",
+    "openGender": "Άνοιγμα γένους",
+    "practiceGender": "Εξάσκηση γένους",
+    "openPrepositions": "Άνοιγμα προθέσεων",
+    "practicePrepositions": "Εξάσκηση προθέσεων",
+    "present": "Ενεστώτας",
+    "open": "Άνοιγμα →",
+    "formLabels": {
+      "noun": "Ουσιαστικό",
+      "verb": "Ρήμα",
+      "adjective": "Επίθετο",
+      "adverb": "Επίρρημα",
+      "number": "Αριθμητικό",
+      "pronoun": "Αντωνυμία",
+      "preposition": "Πρόθεση",
+      "conjunction": "Σύνδεσμος",
+      "interjection": "Επιφώνημα",
+      "phrase": "Φράση",
+      "idiom": "Ιδιωτισμός",
+      "article": "Άρθρο"
+    },
+    "grammarLabels": {
+      "article": "Άρθρο",
+      "gender": "Γένος",
+      "plural": "Πληθυντικός",
+      "countability": "Μετρησιμότητα",
+      "group": "Ομάδα",
+      "preposition": "Πρόθεση",
+      "case": "Πτώση",
+      "pattern": "Μοτίβο"
+    },
+    "toolTypes": {
+      "conjugation": "Κλίση",
+      "gender": "Γένος",
+      "gender-case": "Γένος και πτώσεις",
+      "case": "Πτώσεις",
+      "nouns": "Ουσιαστικά",
+      "prepositions": "Προθέσεις",
+      "syntax": "Σύνταξη",
+      "speaking": "Ομιλία"
+    },
+    "statusLabels": {
+      "stable": "Σταθερό",
+      "beta": "Beta",
+      "stub": "Σε ανάπτυξη"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Αναζήτηση λέξης",
+        "short_name": "Αναζήτηση",
+        "url": "./index.html"
+      },
+      {
+        "name": "Κλίση",
+        "short_name": "Ρήματα",
+        "url": "./klisi-rimaton/"
+      },
+      {
+        "name": "Χώρος ασκήσεων",
+        "short_name": "Ασκήσεις",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Εργαλεία γλωσσικής αναφοράς σε 14 γλώσσες. 100% client-side & ιδιωτικά.",
+    "footerSub": "Ανοιχτά εργαλεία γλωσσικής αναφοράς.",
+    "themeToggle": "Αλλαγή θέματος",
+    "countabilityLabels": {
+      "countable": "Μετρήσιμο",
+      "uncountable": "Μη μετρήσιμο",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Άκλιτο",
+      "false_plural": "Ψευδής πληθυντικός"
+    }
+  },
+  "hy": {
+    "tagline": "Բառարան և քերականություն",
+    "kicker": "Բառարան · Քերականություն · Պարապմունք",
+    "heroTitle": "Մուտքագրեք բառ։<br>Տեսեք ամբողջական քարտը։",
+    "heroLede": "Որոնեք բառ, ձև կամ սկիզբ։ Քարտը միավորում է իմաստը, օրինակները և համապատասխան քերականական գործիքները։",
+    "searchLabel": "Որոնել բառ",
+    "searchPlaceholder": "տուն, տներ, խոսում էի …",
+    "loading": "Բառարանը բեռնվում է …",
+    "quick": "Արագ՝",
+    "quickWords": [
+      "տուն",
+      "խոսել",
+      "լինել",
+      "տներ"
+    ],
+    "recent": "Վերջերս դիտված",
+    "meaning": "Իմաստ",
+    "examples": "Օրինակներ",
+    "grammar": "Քերականություն",
+    "related": "Կապված",
+    "synonyms": "Հոմանիշներ",
+    "antonyms": "Հականիշներ",
+    "relatedForms": "Ձևեր",
+    "noExample": "Օրինակ դեռ չկա։",
+    "toolsKicker": "Գործիքներ",
+    "toolsTitle": "Հայերենի քերականություն",
+    "allTools": "Բոլոր գործիքները →",
+    "practiceKicker": "Պարապմունք",
+    "practiceTitle": "Հինգ րոպե հայերեն",
+    "practiceBody": "Բացեք քարտը և աշխատեք տեսած ձևերի վրա։ Ամբողջական վարժությունները մնում են գործիքներում։",
+    "practiceCta": "Խոնարհման վարժություն",
+    "practiceAll": "Վարժությունների բաժին",
+    "install": "Տեղադրել հավելվածը",
+    "allToolsShort": "Բոլոր գործիքները",
+    "meta": "{count} գրառում · Թարմացվել է {date} · Աղբյուր՝ COSYdata {commit}",
+    "status": {
+      "ready": "{count} գրառում պատրաստ է։",
+      "noResults": "«{query}»-ի համար գրառում չգտնվեց։",
+      "hits": "{count} արդյունք։ Օգտագործեք սլաքները՝ ընտրելու, Enter՝ բացելու համար։",
+      "loadingCard": "Քարտը բեռնվում է …",
+      "loadError": "Չհաջողվեց բեռնել քարտը։ Փորձեք նորից։",
+      "offline": "Առանց ցանցի՝ պահված քարտերը հասանելի են։"
+    },
+    "save": "Պահել բառը",
+    "unsave": "Հեռացնել պահվածից",
+    "practiceCard": "Վարժվել այս քարտով",
+    "openConjugation": "Բացել խոնարհումը",
+    "practiceConjugation": "Վարժվել խոնարհումը",
+    "openGender": "Բացել սեռը",
+    "practiceGender": "Վարժվել սեռը",
+    "openPrepositions": "Բացել կապերը",
+    "practicePrepositions": "Վարժվել կապերը",
+    "present": "Ներկա ժամանակ",
+    "open": "Բացել →",
+    "formLabels": {
+      "noun": "Գոյական",
+      "verb": "Բայ",
+      "adjective": "Ածական",
+      "adverb": "Մակբայ",
+      "number": "Թվական",
+      "pronoun": "Դերանուն",
+      "preposition": "Կապ",
+      "conjunction": "Շաղկապ",
+      "interjection": "Ձայնարկություն",
+      "phrase": "Արտահայտություն",
+      "idiom": "Դարձվածք",
+      "article": "Հոդ"
+    },
+    "grammarLabels": {
+      "article": "Հոդ",
+      "gender": "Սեռ",
+      "plural": "Հոգնակի",
+      "countability": "Հաշվելիություն",
+      "group": "Խումբ",
+      "preposition": "Կապ",
+      "case": "Հոլով",
+      "pattern": "Կաղապար"
+    },
+    "toolTypes": {
+      "conjugation": "Խոնարհում",
+      "gender": "Սեռ",
+      "gender-case": "Սեռ և հոլով",
+      "case": "Հոլովներ",
+      "nouns": "Գոյականներ",
+      "prepositions": "Կապեր",
+      "syntax": "Շարահյուսություն",
+      "speaking": "Խոսք"
+    },
+    "statusLabels": {
+      "stable": "Կայուն",
+      "beta": "Բետա",
+      "stub": "Մշակման մեջ"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Որոնել բառ",
+        "short_name": "Որոնում",
+        "url": "./index.html"
+      },
+      {
+        "name": "Խոնարհում",
+        "short_name": "Բայեր",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "Վարժությունների բաժին",
+        "short_name": "Վարժություններ",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Language reference tools across 14 languages. 100% client-side &amp; private.",
+    "footerSub": "Open language reference tools.",
+    "themeToggle": "Switch theme",
+    "countabilityLabels": {
+      "countable": "Հաշվելի",
+      "uncountable": "Անհաշվելի",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Անփոփոխ",
+      "false_plural": "Կեղծ հոգնակի"
+    }
+  },
+  "ka": {
+    "tagline": "ლექსიკონი და გრამატიკა",
+    "kicker": "ლექსიკონი · გრამატიკა · ვარჯიში",
+    "heroTitle": "შეიყვანეთ სიტყვა.<br>ნახეთ სრული ბარათი.",
+    "heroLede": "მოძებნეთ სიტყვა, ფორმა ან დასაწყისი. ბარათი აერთიანებს მნიშვნელობას, მაგალითებსა და შესაბამის გრამატიკულ ხელსაწყოებს.",
+    "searchLabel": "სიტყვის ძიება",
+    "searchPlaceholder": "სახლი, სახლები, წერდა …",
+    "loading": "ლექსიკონი იტვირთება …",
+    "quick": "სწრაფად:",
+    "quickWords": [
+      "სახლი",
+      "წერს",
+      "ყოფნა",
+      "სახლები"
+    ],
+    "recent": "ბოლოს ნანახი",
+    "meaning": "მნიშვნელობა",
+    "examples": "მაგალითები",
+    "grammar": "გრამატიკა",
+    "related": "დაკავშირებული",
+    "synonyms": "სინონიმები",
+    "antonyms": "ანტონიმები",
+    "relatedForms": "ფორმები",
+    "noExample": "მაგალითი ჯერ არ არის.",
+    "toolsKicker": "ხელსაწყოები",
+    "toolsTitle": "ქართული გრამატიკა",
+    "allTools": "ყველა ხელსაწყო →",
+    "practiceKicker": "ვარჯიში",
+    "practiceTitle": "ხუთი წუთი ქართულად",
+    "practiceBody": "გახსენით ბარათი და იმუშავეთ ნანახ ფორმებზე. სრული სავარჯიშოები ხელსაწყოებში რჩება.",
+    "practiceCta": "უღვლილების ვარჯიში",
+    "practiceAll": "სავარჯიშოების განყოფილება",
+    "install": "აპის დაყენება",
+    "allToolsShort": "ყველა ხელსაწყო",
+    "meta": "{count} ჩანაწერი · განახლდა {date} · წყარო: COSYdata {commit}",
+    "status": {
+      "ready": "{count} ჩანაწერი მზადაა.",
+      "noResults": "«{query}»-ისთვის ჩანაწერი ვერ მოიძებნა.",
+      "hits": "{count} შედეგი. აირჩიეთ ისრებით, გახსენით Enter-ით.",
+      "loadingCard": "ბარათი იტვირთება …",
+      "loadError": "ბარათი ვერ ჩაიტვირთა. სცადეთ ხელახლა.",
+      "offline": "ხაზგარეშე — შენახული ბარათები ხელმისაწვდომია."
+    },
+    "save": "სიტყვის შენახვა",
+    "unsave": "შენახულიდან წაშლა",
+    "practiceCard": "ამ ბარათის ვარჯიში",
+    "openConjugation": "უღვლილების გახსნა",
+    "practiceConjugation": "უღვლილების ვარჯიში",
+    "openGender": "სქესის გახსნა",
+    "practiceGender": "სქესის ვარჯიში",
+    "openPrepositions": "წინდებულების გახსნა",
+    "practicePrepositions": "წინდებულების ვარჯიში",
+    "present": "აწმყო",
+    "open": "გახსნა →",
+    "formLabels": {
+      "noun": "არსებითი სახელი",
+      "verb": "ზმნა",
+      "adjective": "ზედსართავი სახელი",
+      "adverb": "ზმნიზედა",
+      "number": "რიცხვითი სახელი",
+      "pronoun": "ნაცვალსახელი",
+      "preposition": "წინდებული",
+      "conjunction": "კავშირი",
+      "interjection": "შორისდებული",
+      "phrase": "ფრაზა",
+      "idiom": "იდიომა",
+      "article": "არტიკლი"
+    },
+    "grammarLabels": {
+      "article": "არტიკლი",
+      "gender": "სქესი",
+      "plural": "მრავლობითი",
+      "countability": "თვლადობა",
+      "group": "ჯგუფი",
+      "preposition": "წინდებული",
+      "case": "ბრუნვა",
+      "pattern": "ნიმუში"
+    },
+    "toolTypes": {
+      "conjugation": "უღვლილება",
+      "gender": "სქესი",
+      "gender-case": "სქესი და ბრუნვები",
+      "case": "ბრუნვები",
+      "nouns": "არსებითი სახელები",
+      "prepositions": "წინდებულები",
+      "syntax": "სინტაქსი",
+      "speaking": "მეტყველება"
+    },
+    "statusLabels": {
+      "stable": "სტაბილური",
+      "beta": "ბეტა",
+      "stub": "მუშავდება"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "სიტყვის ძიება",
+        "short_name": "ძიება",
+        "url": "./index.html"
+      },
+      {
+        "name": "უღვლილება",
+        "short_name": "ზმნები",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "სავარჯიშოების განყოფილება",
+        "short_name": "ვარჯიში",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Language reference tools across 14 languages. 100% client-side &amp; private.",
+    "footerSub": "Open language reference tools.",
+    "themeToggle": "Switch theme",
+    "countabilityLabels": {
+      "countable": "თვლადი",
+      "uncountable": "უთვლადი",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "უცვლელი",
+      "false_plural": "ცრუ მრავლობითი"
+    }
+  },
+  "br": {
+    "tagline": "Geriadur ha yezhadur",
+    "kicker": "Geriadur · Yezhadur · Pleustriñ",
+    "heroTitle": "Skrivit ur ger.<br>Gwelit ar gartenn glok.",
+    "heroLede": "Klaskit ur ger, ur stumm pe ur penn-kentañ. Ar gartenn a unan ar ster, ar skouerioù hag an ostilhoù yezhadur a glot.",
+    "searchLabel": "Klask ur ger",
+    "searchPlaceholder": "ti, tiez, komze …",
+    "loading": "O kargañ ar geriadur …",
+    "quick": "Buan:",
+    "quickWords": [
+      "ti",
+      "komz",
+      "bezañ",
+      "tiez"
+    ],
+    "recent": "Gwelet nevez zo",
+    "meaning": "Ster",
+    "examples": "Skouerioù",
+    "grammar": "Yezhadur",
+    "related": "Liammet",
+    "synonyms": "Heñvelsterioù",
+    "antonyms": "Enepsterioù",
+    "relatedForms": "Stummoù",
+    "noExample": "N'eus skouer ebet c'hoazh.",
+    "toolsKicker": "Ostilhoù",
+    "toolsTitle": "Yezhadur ar brezhoneg",
+    "allTools": "Gwelit an holl ostilhoù →",
+    "practiceKicker": "Pleustriñ",
+    "practiceTitle": "Pemp munut brezhoneg",
+    "practiceBody": "Digorit ur gartenn ha labourit ar stummoù a welit. Ar pleustriñ klok a chom en ostilhoù.",
+    "practiceCta": "Pleustriñ an displegadur",
+    "practiceAll": "Takad pleustriñ",
+    "install": "Staliañ an arload",
+    "allToolsShort": "An holl ostilhoù",
+    "meta": "{count} enmont · Hizivaet {date} · Mammenn: COSYdata {commit}",
+    "status": {
+      "ready": "{count} enmont prest.",
+      "noResults": "N'eus enmont ebet evit «{query}».",
+      "hits": "{count} disoc'h. Grit gant ar birioù evit dibab, Enter evit digeriñ.",
+      "loadingCard": "O kargañ ar gartenn …",
+      "loadError": "N'eo ket bet karget ar gartenn. Klaskit en-dro.",
+      "offline": "E-maez linenn — ar c'hartennoù enrollet a chom hegerz."
+    },
+    "save": "Enrollañ ar ger",
+    "unsave": "Dilemel ar ger enrollet",
+    "practiceCard": "Pleustriñ ar gartenn-mañ",
+    "openConjugation": "Digeriñ an displegadur",
+    "practiceConjugation": "Pleustriñ an displegadur",
+    "openGender": "Digeriñ ar reizh",
+    "practiceGender": "Pleustriñ ar reizh",
+    "openPrepositions": "Digeriñ an araogennoù",
+    "practicePrepositions": "Pleustriñ an araogennoù",
+    "present": "Amzer-vremañ",
+    "open": "Digeriñ →",
+    "formLabels": {
+      "noun": "Anv-kadarn",
+      "verb": "Verb",
+      "adjective": "Anv-gwan",
+      "adverb": "Adverb",
+      "number": "Niver",
+      "pronoun": "Raganv",
+      "preposition": "Araogenn",
+      "conjunction": "Stagell",
+      "interjection": "Estlammadell",
+      "phrase": "Tro-lavar",
+      "idiom": "Doare-lavar",
+      "article": "Ger-mell"
+    },
+    "grammarLabels": {
+      "article": "Ger-mell",
+      "gender": "Reizh",
+      "plural": "Liester",
+      "countability": "Niveradusted",
+      "group": "Strollad",
+      "preposition": "Araogenn",
+      "case": "Troad",
+      "pattern": "Patrom"
+    },
+    "toolTypes": {
+      "conjugation": "Displegadur",
+      "gender": "Reizh",
+      "gender-case": "Reizh ha troadoù",
+      "case": "Troadoù",
+      "nouns": "Anvioù-kadarn",
+      "prepositions": "Araogennoù",
+      "syntax": "Keñver",
+      "speaking": "Komz"
+    },
+    "statusLabels": {
+      "stable": "Stabil",
+      "beta": "Beta",
+      "stub": "O vezañ savet"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Klask ur ger",
+        "short_name": "Klask",
+        "url": "./index.html"
+      },
+      {
+        "name": "Displegadur",
+        "short_name": "Verboù",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "Takad pleustriñ",
+        "short_name": "Pleustriñ",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Language reference tools across 14 languages. 100% client-side &amp; private.",
+    "footerSub": "Open language reference tools.",
+    "themeToggle": "Switch theme",
+    "countabilityLabels": {
+      "countable": "Niveradus",
+      "uncountable": "Dianiveradus",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Digemm",
+      "false_plural": "Fals liester"
+    }
+  },
+  "ba": {
+    "tagline": "Һүҙлек һәм грамматика",
+    "kicker": "Һүҙлек · Грамматика · Күнегеү",
+    "heroTitle": "Һүҙ яҙығыҙ.<br>Тулы карточканы күрегеҙ.",
+    "heroLede": "Һүҙ, форма йәки башланғыс эҙләгеҙ. Карточка мәғәнәне, миҫалдарҙы һәм тейешле грамматик ҡоралдарҙы берләштерә.",
+    "searchLabel": "Һүҙ эҙләү",
+    "searchPlaceholder": "өй, өйҙәр, буламын …",
+    "loading": "Һүҙлек йөкләнә …",
+    "quick": "Тиҙ:",
+    "quickWords": [
+      "өй",
+      "булыу",
+      "буламын",
+      "өйҙәр"
+    ],
+    "recent": "Һуңғы ҡаралғандар",
+    "meaning": "Мәғәнә",
+    "examples": "Миҫалдар",
+    "grammar": "Грамматика",
+    "related": "Бәйле",
+    "synonyms": "Синонимдар",
+    "antonyms": "Антонимдар",
+    "relatedForms": "Формалар",
+    "noExample": "Миҫал әле юҡ.",
+    "toolsKicker": "Ҡоралдар",
+    "toolsTitle": "Башҡорт грамматикаһы",
+    "allTools": "Бөтә ҡоралдар →",
+    "practiceKicker": "Күнегеү",
+    "practiceTitle": "Биш минут башҡортса",
+    "practiceBody": "Карточканы асығыҙ һәм күргән формалар менән эшләгеҙ. Тулы күнегеүҙәр ҡоралдарҙа ҡала.",
+    "practiceCta": "Ҡалыптарҙы күнектереү",
+    "practiceAll": "Күнегеү бүлеге",
+    "install": "Ҡушымтаны ҡуйыу",
+    "allToolsShort": "Бөтә ҡоралдар",
+    "meta": "{count} яҙма · Яңыртылды {date} · Сығанаҡ: COSYdata {commit}",
+    "status": {
+      "ready": "{count} яҙма әҙер.",
+      "noResults": "«{query}» буйынса яҙма табылманы.",
+      "hits": "{count} һөҙөмтә. Һайлау өсөн уҡтар, асыу өсөн Enter.",
+      "loadingCard": "Карточка йөкләнә …",
+      "loadError": "Карточканы йөкләп булманы. Ҡабатлап ҡарағыҙ.",
+      "offline": "Селтәрһеҙ — һаҡланған карточкалар бар."
+    },
+    "save": "Һүҙҙе һаҡлау",
+    "unsave": "Һаҡланғандан алыу",
+    "practiceCard": "Был карточканы күнектереү",
+    "openConjugation": "Ҡалыптарҙы асыу",
+    "practiceConjugation": "Ҡалыптарҙы күнектереү",
+    "openGender": "Грамматик родты асыу",
+    "practiceGender": "Грамматик родты күнектереү",
+    "openPrepositions": "Предлогтарҙы асыу",
+    "practicePrepositions": "Предлогтарҙы күнектереү",
+    "present": "Хәҙерге заман",
+    "open": "Асыу →",
+    "formLabels": {
+      "noun": "Исем",
+      "verb": "Ҡылым",
+      "adjective": "Сифат",
+      "adverb": "Рәүеш",
+      "number": "Һан",
+      "pronoun": "Алмаш",
+      "preposition": "Предлог",
+      "conjunction": "Теркәүес",
+      "interjection": "Ымлыҡ",
+      "phrase": "Фраза",
+      "idiom": "Идиома",
+      "article": "Артикль"
+    },
+    "grammarLabels": {
+      "article": "Артикль",
+      "gender": "Род",
+      "plural": "Күплек",
+      "countability": "Иҫәпләнеүсәнлек",
+      "group": "Төркөм",
+      "preposition": "Предлог",
+      "case": "Килеш",
+      "pattern": "Ҡалып"
+    },
+    "toolTypes": {
+      "conjugation": "Ҡылым төрләнеше",
+      "gender": "Род",
+      "gender-case": "Род һәм килештәр",
+      "case": "Килештәр",
+      "nouns": "Исемдәр",
+      "prepositions": "Предлогтар",
+      "syntax": "Синтаксис",
+      "speaking": "Һөйләү"
+    },
+    "statusLabels": {
+      "stable": "Тотороҡло",
+      "beta": "Бета",
+      "stub": "Эшләнә"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Һүҙ эҙләү",
+        "short_name": "Эҙләү",
+        "url": "./index.html"
+      },
+      {
+        "name": "Ҡылым төрләнеше",
+        "short_name": "Ҡылымдар",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "Күнегеү бүлеге",
+        "short_name": "Күнегеү",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Language reference tools across 14 languages. 100% client-side &amp; private.",
+    "footerSub": "Open language reference tools.",
+    "themeToggle": "Switch theme",
+    "countabilityLabels": {
+      "countable": "Иҫәпләнеүсән",
+      "uncountable": "Иҫәпләнмәүсән",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Үҙгәрмәүсән",
+      "false_plural": "Ялған күплек"
+    }
+  },
+  "cv": {
+    "tagline": "Сӑмахсар тата грамматика",
+    "kicker": "Сӑмахсар · Грамматика · Хӑнӑхтарӑвӗ",
+    "heroTitle": "Сӑмах ҫырӑр.<br>Тулли карточкӑна курӑр.",
+    "heroLede": "Сӑмах, форми е пуҫламӑш шырар. Карточка пӗлтерӗшне, тӗслӗхсене тата кирлӗ грамматика хатӗрӗсене пӗрлештерет.",
+    "searchLabel": "Сӑмах шыравӗ",
+    "searchPlaceholder": "ҫурт, ҫуртсем, пулатӑп …",
+    "loading": "Сӑмахсар тиевлӗнет …",
+    "quick": "Хӑвӑрт:",
+    "quickWords": [
+      "ҫурт",
+      "пулни",
+      "пулатӑп",
+      "ҫуртсем"
+    ],
+    "recent": "Юлашкинчен пӑхнисем",
+    "meaning": "Пӗлтерӗш",
+    "examples": "Тӗслӗхсем",
+    "grammar": "Грамматика",
+    "related": "Ҫыхӑннӑ",
+    "synonyms": "Синонимсем",
+    "antonyms": "Антонимсем",
+    "relatedForms": "Формӑсем",
+    "noExample": "Тӗслӗх халлӗ те ҫук.",
+    "toolsKicker": "Хатӗрсем",
+    "toolsTitle": "Чӑваш грамматики",
+    "allTools": "Пур хатӗрсене курӑр →",
+    "practiceKicker": "Хӑнӑхтарӑвӗ",
+    "practiceTitle": "Пилек минут чӑвашла",
+    "practiceBody": "Карточкӑна уҫӑр та курнӑ формӑсемпе ӗҫлӗр. Тулли хӑнӑхтарусем хатӗрсенче юлаҫҫӗ.",
+    "practiceCta": "Глагол формисене хӑнӑхтар",
+    "practiceAll": "Хӑнӑхтарӑвӗ уйӗ",
+    "install": "Программӑна вырнаҫтар",
+    "allToolsShort": "Пур хатӗрсем",
+    "meta": "{count} ҫыру · Ҫӗнетнӗ {date} · Ҫӑлкуҫ: COSYdata {commit}",
+    "status": {
+      "ready": "{count} ҫыру хатӗр.",
+      "noResults": "«{query}» валли ҫыру тупӑнмарӗ.",
+      "hits": "{count} результата. Суйлама стрелкасем, уҫма Enter.",
+      "loadingCard": "Карточка тиевлӗнет …",
+      "loadError": "Карточкӑна тиеме май ҫук. Кайран тӑрӑх кӑтартӑр.",
+      "offline": "Ҫыхӑну ҫук — упранӑ карточкӑсем пур."
+    },
+    "save": "Сӑмах упра",
+    "unsave": "Упранӑ сӑмаха кӑлар",
+    "practiceCard": "Ку карточкӑпа хӑнӑхтар",
+    "openConjugation": "Глагол формисене уҫ",
+    "practiceConjugation": "Глагол формисене хӑнӑхтар",
+    "openGender": "Грамматика родне уҫ",
+    "practiceGender": "Грамматика родне хӑнӑхтар",
+    "openPrepositions": "Предлогсене уҫ",
+    "practicePrepositions": "Предлогсене хӑнӑхтар",
+    "present": "Хальхи вӑхӑт",
+    "open": "Уҫ →",
+    "formLabels": {
+      "noun": "Ят",
+      "verb": "Глагол",
+      "adjective": "Паллӑ ят",
+      "adverb": "Наречи",
+      "number": "Хисеп",
+      "pronoun": "Местоимени",
+      "preposition": "Предлог",
+      "conjunction": "Союз",
+      "interjection": "Ырӑ сӑмах",
+      "phrase": "Фраза",
+      "idiom": "Идиома",
+      "article": "Артикль"
+    },
+    "grammarLabels": {
+      "article": "Артикль",
+      "gender": "Род",
+      "plural": "Нумайлӑх",
+      "countability": "Шутлану",
+      "group": "Ушкӑн",
+      "preposition": "Предлог",
+      "case": "Падеж",
+      "pattern": "Схема"
+    },
+    "toolTypes": {
+      "conjugation": "Глагол формисем",
+      "gender": "Род",
+      "gender-case": "Род тата падежсем",
+      "case": "Падежсем",
+      "nouns": "Ятсем",
+      "prepositions": "Предлогсем",
+      "syntax": "Синтаксис",
+      "speaking": "Калаҫу"
+    },
+    "statusLabels": {
+      "stable": "Тӗреклӗ",
+      "beta": "Бета",
+      "stub": "Хатӗрленет"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Сӑмах шыравӗ",
+        "short_name": "Шырав",
+        "url": "./index.html"
+      },
+      {
+        "name": "Глагол формисем",
+        "short_name": "Глаголсем",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "Хӑнӑхтарӑвӗ уйӗ",
+        "short_name": "Хӑнӑхтарӑвӗ",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Language reference tools across 14 languages. 100% client-side &amp; private.",
+    "footerSub": "Open language reference tools.",
+    "themeToggle": "Switch theme",
+    "countabilityLabels": {
+      "countable": "Шутланакан",
+      "uncountable": "Шутланмакан",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Улшӑнман",
+      "false_plural": "Йӑнӑш нумайлӑх"
+    }
+  },
+  "tt": {
+    "tagline": "Сүзлек һәм грамматика",
+    "kicker": "Сүзлек · Грамматика · Күнегү",
+    "heroTitle": "Сүз языгыз.<br>Тулы карточканы күрегез.",
+    "heroLede": "Сүз, форма яки башлангыч эзләгез. Карточка мәгънәне, мисалларны һәм кирәкле грамматик коралларны берләштерә.",
+    "searchLabel": "Сүз эзләү",
+    "searchPlaceholder": "өй, өйләр, булам …",
+    "loading": "Сүзлек йөкләнә …",
+    "quick": "Тиз:",
+    "quickWords": [
+      "өй",
+      "булу",
+      "булам",
+      "өйләр"
+    ],
+    "recent": "Соңгы каралганнар",
+    "meaning": "Мәгънә",
+    "examples": "Мисаллар",
+    "grammar": "Грамматика",
+    "related": "Бәйле",
+    "synonyms": "Синонимнар",
+    "antonyms": "Антонимнар",
+    "relatedForms": "Формалар",
+    "noExample": "Мисал әле юк.",
+    "toolsKicker": "Кораллар",
+    "toolsTitle": "Татар грамматикасы",
+    "allTools": "Барлык кораллар →",
+    "practiceKicker": "Күнегү",
+    "practiceTitle": "Биш минут татарча",
+    "practiceBody": "Карточканы ачыгыз һәм күргән формалар белән эшләгез. Тулы күнегүләр коралларда кала.",
+    "practiceCta": "Затланышны күнектерү",
+    "practiceAll": "Күнегүләр бүлеге",
+    "install": "Кушымтаны урнаштыру",
+    "allToolsShort": "Барлык кораллар",
+    "meta": "{count} язма · Яңартылды {date} · Чыганак: COSYdata {commit}",
+    "status": {
+      "ready": "{count} язма әзер.",
+      "noResults": "«{query}» буенча язма табылмады.",
+      "hits": "{count} нәтиҗә. Сайлау өчен уклар, ачу өчен Enter.",
+      "loadingCard": "Карточка йөкләнә …",
+      "loadError": "Карточканы йөкләп булмады. Кабатлап карагыз.",
+      "offline": "Челтәрсез — сакланган карточкалар бар."
+    },
+    "save": "Сүзне саклау",
+    "unsave": "Сакланганнан алу",
+    "practiceCard": "Бу карточканы күнектерү",
+    "openConjugation": "Затланышны ачу",
+    "practiceConjugation": "Затланышны күнектерү",
+    "openGender": "Грамматик родны ачу",
+    "practiceGender": "Грамматик родны күнектерү",
+    "openPrepositions": "Предлогларны ачу",
+    "practicePrepositions": "Предлогларны күнектерү",
+    "present": "Хәзерге заман",
+    "open": "Ачу →",
+    "formLabels": {
+      "noun": "Исем",
+      "verb": "Фигыль",
+      "adjective": "Сыйфат",
+      "adverb": "Рәвеш",
+      "number": "Сан",
+      "pronoun": "Алмашлык",
+      "preposition": "Предлог",
+      "conjunction": "Теркәгеч",
+      "interjection": "Ымлык",
+      "phrase": "Фраза",
+      "idiom": "Идиома",
+      "article": "Артикль"
+    },
+    "grammarLabels": {
+      "article": "Артикль",
+      "gender": "Род",
+      "plural": "Күплек",
+      "countability": "Саналучанлык",
+      "group": "Төркем",
+      "preposition": "Предлог",
+      "case": "Килеш",
+      "pattern": "Схема"
+    },
+    "toolTypes": {
+      "conjugation": "Затланыш",
+      "gender": "Род",
+      "gender-case": "Род һәм килешләр",
+      "case": "Килешләр",
+      "nouns": "Исемнәр",
+      "prepositions": "Предлоглар",
+      "syntax": "Синтаксис",
+      "speaking": "Сөйләү"
+    },
+    "statusLabels": {
+      "stable": "Тотрыклы",
+      "beta": "Бета",
+      "stub": "Эшләнә"
+    },
+    "manifestShortcuts": [
+      {
+        "name": "Сүз эзләү",
+        "short_name": "Эзләү",
+        "url": "./index.html"
+      },
+      {
+        "name": "Затланыш",
+        "short_name": "Фигыльләр",
+        "url": "./conjugeur/"
+      },
+      {
+        "name": "Күнегүләр бүлеге",
+        "short_name": "Күнегүләр",
+        "url": "../../practice/index.html"
+      }
+    ],
+    "footer": "Language reference tools across 14 languages. 100% client-side &amp; private.",
+    "footerSub": "Open language reference tools.",
+    "themeToggle": "Switch theme",
+    "countabilityLabels": {
+      "countable": "Саналучан",
+      "uncountable": "Саналмаучан",
+      "pluralia_tantum": "Pluralia tantum",
+      "invariable": "Үзгәрми торган",
+      "false_plural": "Ялган күплек"
+    }
+  }
+}

@@ -73,6 +73,14 @@ async function testWorkflow() {
     const infHead = window.document.getElementById('verb-infinitive');
     check('Verb result view displayed', resultCard.style.display === 'block');
     check('Infinitive heading renders "parler"', infHead.textContent === 'parler');
+    const passeSimple = [...window.document.querySelectorAll('#tense-ps li')].map(li => li.textContent.replace(/\s+/g, ' ').trim());
+    check('Passé simple renders six persons', passeSimple.length === 6, passeSimple.join(' | '));
+    check('Passé simple includes "je parlai" and "nous parlâmes"', passeSimple.some(t => t.includes('je parlai')) && passeSimple.some(t => t.includes('nous parlâmes')), passeSimple.join(' | '));
+    const gerondif = window.document.getElementById('tense-ger')?.textContent.replace(/\s+/g, ' ').trim();
+    check('Gérondif renders "en parlant"', gerondif === 'en parlant', gerondif);
+    engine.searchVerb('falloir');
+    check('No gérondif is invented for an impersonal verb', window.document.getElementById('tense-ger')?.textContent.trim() === '');
+    engine.searchVerb('parler');
 
     // 2. Launch practice from verb result
     const practiceBtn = window.document.getElementById('practice-this-verb-btn');
@@ -83,6 +91,15 @@ async function testWorkflow() {
     const gameContainer = window.document.getElementById('game-container');
     check('Game container visible', gameContainer.style.display === 'block');
     check('Result container hidden during practice', resultCard.style.display === 'none');
+
+    // 2b. Group filter limits the practice pool
+    engine.setGroupFilter('2');
+    const group2 = engine.practice.currentSession || [];
+    check('Group 2 filter returns a pool', group2.length > 0);
+    check('Group 2 filter only contains 2e groupe verbs', group2.every(item => item.entry.group_id === '2'));
+    engine.setGroupFilter('all');
+    check('All-groups filter restores the full pool', (engine.practice.currentSession || []).length > 0);
+    check('Verb phrases are not conjugation entries', !Object.prototype.hasOwnProperty.call(verbsData, 'faire la vaisselle'));
 
     // 3. Return to reference tool
     engine.toggleGameMode();

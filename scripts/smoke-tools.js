@@ -6,6 +6,7 @@ const puppeteer = require('puppeteer');
 
 const PORT = 8085;
 const ROOT_DIR = path.resolve(__dirname, '..');
+const SITE_PREFIX = '/COSYtools';
 
 const ACCEPTED_QUERY_PARAMS = ['verb', 'infinitive', 'noun', 'word', 'q', 'search', 'lang'];
 
@@ -53,6 +54,12 @@ const MIME_TYPES = {
 function createServer() {
     return http.createServer((req, res) => {
         let reqPath = decodeURIComponent(req.url.split('?')[0]);
+        if (reqPath === SITE_PREFIX) {
+            res.writeHead(302, { Location: `${SITE_PREFIX}/` });
+            res.end();
+            return;
+        }
+        if (reqPath.startsWith(`${SITE_PREFIX}/`)) reqPath = reqPath.slice(SITE_PREFIX.length);
         if (reqPath.endsWith('/')) reqPath += 'index.html';
         const filePath = path.join(ROOT_DIR, reqPath);
 
@@ -87,6 +94,13 @@ function getToolPageQuery(pageRelPath) {
         return content[0]?.word || content[0]?.lemma || content[0]?.title || content[0]?.id || 'test';
     } else if (typeof content === 'object' && content !== null) {
         const keys = Object.keys(content);
+        for (const key of keys) {
+            if (Array.isArray(content[key]) && content[key][0]) {
+                const first = content[key][0];
+                const value = first.word || first.lemma || first.title || first.id;
+                if (value) return value;
+            }
+        }
         return keys.length > 0 ? keys[0] : 'test';
     }
     return 'test';
@@ -162,8 +176,8 @@ async function runSmokeTests() {
             const sampleQuery = getToolPageQuery(pageRelPath);
             const paramKey = getQueryParamForTool(pageRelPath);
             const pageUrl = pageRelPath === 'index.html'
-                ? `http://localhost:${PORT}/index.html`
-                : `http://localhost:${PORT}/${pageRelPath}?${paramKey}=${encodeURIComponent(sampleQuery)}`;
+                ? `http://localhost:${PORT}${SITE_PREFIX}/index.html`
+                : `http://localhost:${PORT}${SITE_PREFIX}/${pageRelPath}?${paramKey}=${encodeURIComponent(sampleQuery)}`;
 
             let pageFunctionalPassed = false;
 
@@ -240,22 +254,19 @@ async function runSmokeTests() {
                     structuralCheck.forEach(e => pageErrors.push(`Structural Error: ${e}`));
                 }
 
-                // Theme Toggle Assertion
+                // Theme Toggle Assertion (light-only design system)
                 if (vp.width === 1280) {
                     const themeTogglePassed = await page.evaluate(() => {
                         const toggleBtn = document.getElementById('cosy-theme-toggle');
                         if (!toggleBtn) return true;
 
-                        const initialTheme = document.documentElement.getAttribute('data-theme') || 'light';
                         toggleBtn.click();
-                        const newTheme = document.documentElement.getAttribute('data-theme') || 'light';
-                        const themeChanged = initialTheme !== newTheme;
-                        toggleBtn.click(); // restore
-                        return themeChanged;
+                        const theme = document.documentElement.getAttribute('data-theme') || 'light';
+                        return theme === 'light';
                     });
 
                     if (!themeTogglePassed) {
-                        pageErrors.push(`Theme toggle assertion failed: clicking #cosy-theme-toggle did not change data-theme`);
+                        pageErrors.push(`Theme toggle assertion failed: clicking #cosy-theme-toggle left light-only mode`);
                     }
                 }
 

@@ -43,8 +43,16 @@ class GermanPraepositionenEngine {
             this.datasets.nouns = await nounsRes.json();
             this.datasets.adjectives = await adjRes.json();
             this.datasets.two_way = await twoWayRes.json();
+            if (typeof COSYDataLexicon !== 'undefined') {
+                this.datasets = await COSYDataLexicon.applyAll(this.datasets, 'cosy-de-praepositionen', ['verbs', 'nouns', 'adjectives']);
+            }
 
             this.renderFilterPills();
+            const initialType = new URLSearchParams(location.search).get('type');
+            if (initialType && this.datasets[initialType]) {
+                this.setWordType(initialType);
+                this.setSessionFilter(initialType);
+            }
             this.updateFilteredKeys();
             this.practice = new PracticeManager(this, this.srs);
 
@@ -277,7 +285,7 @@ class GermanPraepositionenEngine {
             isCorrect = true;
         }
 
-        const srsResult = this.srs.recordAnswer(current.type, current.key, isCorrect);
+        const srsResult = this.srs.recordAnswer(current.type, current.key, isCorrect, data);
 
         const feedback = document.getElementById('srs-feedback-box');
         feedback.style.display = 'block';

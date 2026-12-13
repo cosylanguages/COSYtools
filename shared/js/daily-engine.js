@@ -16,9 +16,9 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
     'use strict';
 
-    var BANDS = ['a0-a1', 'a2', 'b1-b2', 'c1-c2'];
-    var LEVEL_TO_BAND = { A0: 'a0-a1', A1: 'a0-a1', A2: 'a2', B1: 'b1-b2', B2: 'b1-b2', C1: 'c1-c2', C2: 'c1-c2' };
-    var LEVEL_ORDER = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    var BANDS = ['a1', 'a2', 'b1-b2', 'c1-c2'];
+    var LEVEL_TO_BAND = { A1: 'a1', A2: 'a2', B1: 'b1-b2', B2: 'b1-b2', C1: 'c1-c2', C2: 'c1-c2' };
+    var LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     var cache = new Map();
 
     function manifestUrl() {
@@ -58,14 +58,14 @@
 
     function bandOfLevel(level) {
         if (!level) return null;
-        var first = String(level).toUpperCase().match(/A0|A1|A2|B1|B2|C1|C2/);
+        var first = String(level).toUpperCase().match(/A1|A2|B1|B2|C1|C2/);
         return first ? LEVEL_TO_BAND[first[0]] : null;
     }
 
     // A band that spans two levels alternates by day so both get exposure.
     function levelPrefs(band, dayIndex) {
         var odd = Math.abs(dayIndex) % 2 === 1;
-        if (band === 'a0-a1') return odd ? ['A1', 'A0'] : ['A0', 'A1'];
+        if (band === 'a1') return ['A1'];
         if (band === 'a2') return ['A2'];
         if (band === 'b1-b2') return odd ? ['B2', 'B1'] : ['B1', 'B2'];
         if (band === 'c1-c2') return odd ? ['C2', 'C1'] : ['C1', 'C2'];
@@ -117,8 +117,13 @@
                 id: item.id,
                 level: item.level || null,
                 band: ctx.band,
-                body: item.prompt || item.fact,
+                headword: item.word || item.term || '',
+                body: item.prompt || item.fact || item.text || item.phrase || item.question || '',
+                translation: item.translation || '',
+                phonemes: item.phonemes || [],
+                tip: item.tip || '',
                 follow_ups: item.follow_ups || [],
+                extra: item,
                 source: { repo: element.owner, url: url, id: item.id },
                 pool_size: pool.length
             });
@@ -221,6 +226,95 @@
         });
     }
 
+    /* ---------- learner state ---------- */
+
+    function store() {
+        try { return typeof localStorage !== 'undefined' ? localStorage : null; } catch (e) { return null; }
+    }
+
+    function readJSON(key, fallback) {
+        var s = store();
+        if (!s) return fallback;
+        try {
+            var raw = s.getItem(key);
+            return raw ? JSON.parse(raw) : fallback;
+        } catch (e) { return fallback; }
+    }
+
+    function writeJSON(key, value) {
+        var s = store();
+        if (!s) return;
+        try { s.setItem(key, JSON.stringify(value)); } catch (e) { /* storage blocked or full */ }
+    }
+
+    function doneKey(dateKey) {
+        return 'cosy.dailyDone.' + dateKey;
+    }
+
+    function doneIds(dateKey) {
+        var ids = readJSON(doneKey(dateKey), []);
+        return Array.isArray(ids) ? ids : [];
+    }
+
+    function isDone(elementId, dateKey) {
+        return doneIds(dateKey).indexOf(elementId) !== -1;
+    }
+
+    function markDone(elementId, dateKey, done) {
+        var ids = doneIds(dateKey);
+        var at = ids.indexOf(elementId);
+        if (done === false) {
+            if (at !== -1) ids.splice(at, 1);
+        } else if (at === -1) {
+            ids.push(elementId);
+        }
+        writeJSON(doneKey(dateKey), ids);
+        if (typeof document !== 'undefined' && typeof CustomEvent !== 'undefined') {
+            document.dispatchEvent(new CustomEvent('cosyDailyProgress', {
+                detail: { elementId: elementId, done: done !== false, date: dateKey, doneIds: ids.slice() }
+            }));
+        }
+        return ids;
+    }
+
+    function progress(elementIds, dateKey) {
+        var ids = doneIds(dateKey);
+        var total = elementIds.length;
+        var done = elementIds.filter(function (id) { return ids.indexOf(id) !== -1; }).length;
+        return { done: done, total: total, percent: total ? Math.round((done / total) * 100) : 0 };
+    }
+
+    function getPrefs() {
+        var s = store();
+        return {
+            lang: (s && (s.getItem('cosy.dailyLang') || s.getItem('cosy.pinnedLang'))) || 'en',
+            band: (s && (s.getItem('cosy.dailyBand') || s.getItem('cosy.dailyLevel'))) || 'a1'
+        };
+    }
+
+    function setPrefs(prefs) {
+        var s = store();
+        if (!s) return;
+        try {
+            if (prefs && prefs.lang) {
+                s.setItem('cosy.dailyLang', prefs.lang);
+                s.setItem('cosy.pinnedLang', prefs.lang);
+            }
+            if (prefs && prefs.band) {
+                s.setItem('cosy.dailyBand', prefs.band);
+                s.setItem('cosy.dailyLevel', prefs.band);
+            }
+        } catch (e) { /* storage blocked */ }
+    }
+
+    function streak() {
+        var s = store();
+        if (!s) return 0;
+        var a = parseInt(s.getItem('cosy-streak') || '0', 10) || 0;
+        var b = parseInt(s.getItem('practice_streak') || '0', 10) || 0;
+        return Math.max(a, b, 0);
+    }
+
     /* ---------- public API ---------- */
 
     function resolve(element, opts, manifest) {
@@ -288,6 +382,14 @@
         resolve: resolve,
         resolveAll: resolveAll,
         directoryHosts: directoryHosts,
+        doneKey: doneKey,
+        doneIds: doneIds,
+        isDone: isDone,
+        markDone: markDone,
+        progress: progress,
+        getPrefs: getPrefs,
+        setPrefs: setPrefs,
+        streak: streak,
         clearCache: function () { cache.clear(); }
     };
 });

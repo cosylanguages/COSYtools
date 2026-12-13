@@ -11,7 +11,8 @@ const MIRRORS = [
   ['tools/fr/genre/data/nouns.json', 'shared/data/genders-fr.json'],
   ['tools/it/genere/data/nouns.json', 'shared/data/genders-it.json'],
   ['tools/ru/rod-padezhi/data/nouns.json', 'shared/data/genders-ru.json'],
-  ['tools/el/genos-ptoseis/data/nouns.json', 'shared/data/genders-el.json']
+  ['tools/el/genos-ptoseis/data/nouns.json', 'shared/data/genders-el.json'],
+  ['tools/fr/conjugeur/data/verbs.json', 'shared/data/verbs-fr.json']
 ];
 
 if (SYNC === CHECK) {
@@ -50,5 +51,5 @@ if (errors.length) {
 }
 
 console.log(SYNC
-  ? `Synchronized ${MIRRORS.length} public gender dataset mirrors.`
-  : `Shared dataset check passed: ${MIRRORS.length} public gender mirrors match their canonical tool datasets.`);
+  ? `Synchronized ${MIRRORS.length} public dataset mirrors.`
+  : `Shared dataset check passed: ${MIRRORS.length} public dataset mirrors match their canonical tool datasets.`);

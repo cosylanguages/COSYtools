@@ -1,8 +1,149 @@
 {
+  "dimettersi": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "B1",
+    "definition": "Rinunciare volontariamente a una carica o a un impiego.",
+    "transcription": "/diˈmettersi/",
+    "examples": [
+      "Ha deciso di dimettersi per cambiare lavoro."
+    ],
+    "antonyms": [],
+    "auxiliary": "essere",
+    "usage_hint": "dimettersi da (un lavoro / un incarico)",
+    "tenses": {
+      "pres": [
+        "mi dimetto",
+        "ti dimetti",
+        "si dimette",
+        "ci dimettiamo",
+        "vi dimettete",
+        "si dimettono"
+      ],
+      "imp": [
+        "mi dimettevo",
+        "ti dimettevi",
+        "si dimetteva",
+        "ci dimettevamo",
+        "vi dimettevate",
+        "si dimettevano"
+      ],
+      "fut": [
+        "mi dimetterò",
+        "ti dimetterai",
+        "si dimetterà",
+        "ci dimetteremo",
+        "vi dimetterete",
+        "si dimetteranno"
+      ],
+      "cond": [
+        "mi dimetterei",
+        "ti dimetteresti",
+        "si dimetterebbe",
+        "ci dimetteremmo",
+        "vi dimettereste",
+        "si dimetterebbero"
+      ],
+      "subj": [
+        "che io mi dimetta",
+        "che tu ti dimetta",
+        "che egli si dimetta",
+        "che noi ci dimettiamo",
+        "che voi vi dimettiate",
+        "che essi si dimettano"
+      ],
+      "impv": [
+        "dimettiti!",
+        "dimettiamoci!",
+        "dimettetevi!"
+      ],
+      "part": [
+        "dimesso"
+      ],
+      "cond_pass": [
+        "mi sarei dimesso",
+        "ti saresti dimesso",
+        "si sarebbe dimesso",
+        "ci saremmo dimessi",
+        "vi sareste dimessi",
+        "si sarebbero dimessi"
+      ],
+      "subj_pass": [
+        "mi sia dimesso",
+        "ti sia dimesso",
+        "si sia dimesso",
+        "ci siamo dimessi",
+        "vi siate dimessi",
+        "si siano dimessi"
+      ],
+      "subj_imp": [
+        "mi dimettessi",
+        "ti dimettessi",
+        "si dimettesse",
+        "ci dimettessimo",
+        "vi dimetteste",
+        "si dimettessero"
+      ],
+      "trap_pass": [
+        "mi ero dimesso",
+        "ti eri dimesso",
+        "si era dimesso",
+        "ci eravamo dimessi",
+        "vi eravate dimessi",
+        "si erano dimessi"
+      ],
+      "fut_ant": [
+        "mi sarò dimesso",
+        "ti sarai dimesso",
+        "si sarà dimesso",
+        "ci saremo dimessi",
+        "vi sarete dimessi",
+        "si saranno dimessi"
+      ],
+      "pc": [
+        "mi sono dimesso",
+        "ti sei dimesso",
+        "si è dimesso",
+        "ci siamo dimessi",
+        "vi siete dimessi",
+        "si sono dimessi"
+      ],
+      "subj_trap": [
+        "mi fossi dimesso",
+        "ti fossi dimesso",
+        "si fosse dimesso",
+        "ci fossimo dimessi",
+        "vi foste dimessi",
+        "si fossero dimessi"
+      ],
+      "pass_rem": [
+        "mi dimisi",
+        "ti dimettesti",
+        "si dimise",
+        "ci dimettemmo",
+        "vi dimetteste",
+        "si dimisero"
+      ],
+      "trap_rem": [
+        "mi fui dimesso",
+        "ti fosti dimesso",
+        "si fu dimesso",
+        "ci fummo dimessi",
+        "vi foste dimessi",
+        "si furono dimessi"
+      ]
+    },
+    "irregular": true,
+    "vocabulary_id": "it:dimettersi:verb",
+    "regularity": "irregular"
+  },
   "credere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Avere fiducia o ritenere vero.",
+    "transcription": "/ˈkreː.de.re/",
+    "examples": [
+      "Credo che questa sia la strada giusta per la stazione."
+    ],
     "antonyms": [
       "dubitare"
     ],
@@ -102,17 +243,47 @@
         "abbiamo creduto",
         "avete creduto",
         "hanno creduto"
+      ],
+      "subj_trap": [
+        "avessi creduto",
+        "avessi creduto",
+        "avesse creduto",
+        "avessimo creduto",
+        "aveste creduto",
+        "avessero creduto"
+      ],
+      "pass_rem": [
+        "credei",
+        "credesti",
+        "credette",
+        "credemmo",
+        "credeste",
+        "credettero"
+      ],
+      "trap_rem": [
+        "ebbi creduto",
+        "avesti creduto",
+        "ebbe creduto",
+        "avemmo creduto",
+        "aveste creduto",
+        "ebbero creduto"
       ]
     },
     "usage_hint": "credere a (qualcuno) / in (dio) / di (fare)",
     "grammar_rule": "💡 REMEMBER: Richiede SEMPRE il Congiuntivo nelle frasi di opinione e credenza ('credo che vengano').",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": false,
+    "vocabulary_id": "it:credere:verb",
+    "regularity": "regular"
   },
   "essere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Esistere o avere una qualità.",
+    "transcription": "/ˈɛs.se.re/",
+    "examples": [
+      "Io sono italiano e abito a Firenze."
+    ],
     "antonyms": [
       "sembrare"
     ],
@@ -130,7 +301,7 @@
         "eri",
         "era",
         "eravamo",
-        "erate",
+        "eravate",
         "erano"
       ],
       "fut": [
@@ -166,20 +337,20 @@
         "stato"
       ],
       "cond_pass": [
-        "avrei stato",
-        "avresti stato",
-        "avrebbe stato",
-        "avremmo stato",
-        "avreste stato",
-        "avrebbero stato"
+        "sarei stato",
+        "saresti stato",
+        "sarebbe stato",
+        "saremmo stati",
+        "sareste stati",
+        "sarebbero stati"
       ],
       "subj_pass": [
-        "abbia stato",
-        "abbia stato",
-        "abbia stato",
-        "abbiamo stato",
-        "abbiate stato",
-        "abbiano stato"
+        "sia stato",
+        "sia stato",
+        "sia stato",
+        "siamo stati",
+        "siate stati",
+        "siano stati"
       ],
       "subj_imp": [
         "fossi",
@@ -190,38 +361,68 @@
         "fossero"
       ],
       "trap_pass": [
-        "avevo stato",
-        "avevi stato",
-        "aveva stato",
-        "avevamo stato",
-        "avevate stato",
-        "avevano stato"
+        "ero stato",
+        "eri stato",
+        "era stato",
+        "eravamo stati",
+        "eravate stati",
+        "erano stati"
       ],
       "fut_ant": [
-        "avrò stato",
-        "avrai stato",
-        "avrà stato",
-        "avremo stato",
-        "avrete stato",
-        "avranno stato"
+        "sarò stato",
+        "sarai stato",
+        "sarà stato",
+        "saremo stati",
+        "sarete stati",
+        "saranno stati"
       ],
       "pc": [
-        "ho stato",
-        "hai stato",
-        "ha stato",
-        "abbiamo stato",
-        "avete stato",
-        "hanno stato"
+        "sono stato",
+        "sei stato",
+        "è stato",
+        "siamo stati",
+        "siete stati",
+        "sono stati"
+      ],
+      "subj_trap": [
+        "fossi stato",
+        "fossi stato",
+        "fosse stato",
+        "fossimo stati",
+        "foste stati",
+        "fossero stati"
+      ],
+      "pass_rem": [
+        "fui",
+        "fosti",
+        "fu",
+        "fummo",
+        "foste",
+        "furono"
+      ],
+      "trap_rem": [
+        "fui stato",
+        "fosti stato",
+        "fu stato",
+        "fummo stati",
+        "foste stati",
+        "furono stati"
       ]
     },
     "usage_hint": "essere di (possesso) / in / a / + aggettivo",
     "auxiliary": "essere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:essere:verb",
+    "regularity": "irregular"
   },
   "avere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Possedere un oggetto o uno stato.",
+    "transcription": "/aˈveː.re/",
+    "examples": [
+      "Ho due cani e un gatto a casa."
+    ],
     "antonyms": [
       "mancare"
     ],
@@ -321,16 +522,46 @@
         "abbiamo avuto",
         "avete avuto",
         "hanno avuto"
+      ],
+      "subj_trap": [
+        "avessi avuto",
+        "avessi avuto",
+        "avesse avuto",
+        "avessimo avuto",
+        "aveste avuto",
+        "avessero avuto"
+      ],
+      "pass_rem": [
+        "ebbi",
+        "avesti",
+        "ebbe",
+        "avemmo",
+        "aveste",
+        "ebbero"
+      ],
+      "trap_rem": [
+        "ebbi avuto",
+        "avesti avuto",
+        "ebbe avuto",
+        "avemmo avuto",
+        "aveste avuto",
+        "ebbero avuto"
       ]
     },
     "usage_hint": "avere bisogno di / avere paura di / + oggetto diretto",
     "auxiliary": "avere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:avere:verb",
+    "regularity": "irregular"
   },
   "potere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Avere la capacità.",
+    "transcription": "/poˈteː.re/",
+    "examples": [
+      "Posso entrare in aula adesso?"
+    ],
     "antonyms": [
       "non potere"
     ],
@@ -374,11 +605,6 @@
         "che noi possiamo",
         "che voi possiate",
         "che essi possano"
-      ],
-      "impv": [
-        "possa!",
-        "possiamo!",
-        "possiate!"
       ],
       "part": [
         "potuto"
@@ -430,17 +656,47 @@
         "abbiamo potuto",
         "avete potuto",
         "hanno potuto"
+      ],
+      "subj_trap": [
+        "avessi potuto",
+        "avessi potuto",
+        "avesse potuto",
+        "avessimo potuto",
+        "aveste potuto",
+        "avessero potuto"
+      ],
+      "pass_rem": [
+        "potei",
+        "potesti",
+        "potette",
+        "potemmo",
+        "poteste",
+        "potettero"
+      ],
+      "trap_rem": [
+        "ebbi potuto",
+        "avesti potuto",
+        "ebbe potuto",
+        "avemmo potuto",
+        "aveste potuto",
+        "ebbero potuto"
       ]
     },
     "usage_hint": "+ infinito diretto (potere fare)",
     "grammar_rule": "💡 REMEMBER: Verbo servile/modale — esprime possibilità o permesso, seguito dall'infinito senza preposizione.",
     "auxiliary": "avere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:potere:verb",
+    "regularity": "irregular"
   },
   "volere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Avere il desiderio di.",
+    "transcription": "/voˈleː.re/",
+    "examples": [
+      "Voglio comprare una pizza per cena."
+    ],
     "antonyms": [
       "rifiutare"
     ],
@@ -540,17 +796,47 @@
         "abbiamo voluto",
         "avete voluto",
         "hanno voluto"
+      ],
+      "subj_trap": [
+        "avessi voluto",
+        "avessi voluto",
+        "avesse voluto",
+        "avessimo voluto",
+        "aveste voluto",
+        "avessero voluto"
+      ],
+      "pass_rem": [
+        "volli",
+        "volesti",
+        "volle",
+        "volemmo",
+        "voleste",
+        "vollero"
+      ],
+      "trap_rem": [
+        "ebbi voluto",
+        "avesti voluto",
+        "ebbe voluto",
+        "avemmo voluto",
+        "aveste voluto",
+        "ebbero voluto"
       ]
     },
     "usage_hint": "+ oggetto diretto / + infinito diretto",
     "grammar_rule": "💡 REMEMBER: Verbo servile/modale — seguito direttamente dall'infinito ('voglio andare') o richiede il Congiuntivo se i soggetti differiscono ('voglio che tu venga').",
     "auxiliary": "avere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:volere:verb",
+    "regularity": "irregular"
   },
   "sapere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Avere la conoscenza.",
+    "transcription": "/saˈpeː.re/",
+    "examples": [
+      "So parlare bene due lingue straniere."
+    ],
     "antonyms": [
       "ignorare"
     ],
@@ -650,16 +936,46 @@
         "abbiamo saputo",
         "avete saputo",
         "hanno saputo"
+      ],
+      "subj_trap": [
+        "avessi saputo",
+        "avessi saputo",
+        "avesse saputo",
+        "avessimo saputo",
+        "aveste saputo",
+        "avessero saputo"
+      ],
+      "pass_rem": [
+        "seppi",
+        "sapesti",
+        "seppe",
+        "sapemmo",
+        "sapeste",
+        "seppero"
+      ],
+      "trap_rem": [
+        "ebbi saputo",
+        "avesti saputo",
+        "ebbe saputo",
+        "avemmo saputo",
+        "aveste saputo",
+        "ebbero saputo"
       ]
     },
-    "usage_hint": "+ oggetto diretto / + infinito direct",
+    "usage_hint": "+ oggetto diretto / + infinito",
     "auxiliary": "avere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:sapere:verb",
+    "regularity": "irregular"
   },
   "dovere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Avere l'obbligo di.",
+    "transcription": "/doˈvere/",
+    "examples": [
+      "Devo studiare per l'esame di domani."
+    ],
     "antonyms": [
       "essere libero"
     ],
@@ -677,7 +993,7 @@
         "dovevi",
         "doveva",
         "dovevamo",
-        "dovete",
+        "dovevate",
         "dovevano"
       ],
       "fut": [
@@ -701,13 +1017,8 @@
         "che tu debba",
         "che egli debba",
         "che noi dobbiamo",
-        "che voi debbiate",
+        "che voi dobbiate",
         "che essi debbano"
-      ],
-      "impv": [
-        "devi!",
-        "dobbiamo!",
-        "dovete!"
       ],
       "part": [
         "dovuto"
@@ -759,17 +1070,47 @@
         "abbiamo dovuto",
         "avete dovuto",
         "hanno dovuto"
+      ],
+      "subj_trap": [
+        "avessi dovuto",
+        "avessi dovuto",
+        "avesse dovuto",
+        "avessimo dovuto",
+        "aveste dovuto",
+        "avessero dovuto"
+      ],
+      "pass_rem": [
+        "dovei",
+        "dovesti",
+        "dovette",
+        "dovemmo",
+        "doveste",
+        "dovettero"
+      ],
+      "trap_rem": [
+        "ebbi dovuto",
+        "avesti dovuto",
+        "ebbe dovuto",
+        "avemmo dovuto",
+        "aveste dovuto",
+        "ebbero dovuto"
       ]
     },
     "usage_hint": "+ infinito diretto (dovere fare)",
     "grammar_rule": "💡 REMEMBER: Verbo servile/modale — esprime un'obbligazione, seguito direttamente dall'infinito senza preposizione.",
     "auxiliary": "avere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:dovere:verb",
+    "regularity": "irregular"
   },
   "leggere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Interpretare segni scritti.",
+    "transcription": "/ˈlɛd.dʒe.re/",
+    "examples": [
+      "Leggo un libro interessante prima di dormire."
+    ],
     "antonyms": [
       "scrivere"
     ],
@@ -786,7 +1127,7 @@
         "leggevo",
         "leggevi",
         "leggeva",
-        "leggavamo",
+        "leggevamo",
         "leggevate",
         "leggevano"
       ],
@@ -869,16 +1210,46 @@
         "abbiamo letto",
         "avete letto",
         "hanno letto"
+      ],
+      "subj_trap": [
+        "avessi letto",
+        "avessi letto",
+        "avesse letto",
+        "avessimo letto",
+        "aveste letto",
+        "avessero letto"
+      ],
+      "pass_rem": [
+        "lessi",
+        "leggesti",
+        "lesse",
+        "leggemmo",
+        "leggeste",
+        "lessero"
+      ],
+      "trap_rem": [
+        "ebbi letto",
+        "avesti letto",
+        "ebbe letto",
+        "avemmo letto",
+        "aveste letto",
+        "ebbero letto"
       ]
     },
     "usage_hint": "+ oggetto diretto (leggere un libro)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:leggere:verb",
+    "regularity": "irregular"
   },
   "scrivere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Tracciare segni su carta.",
+    "transcription": "/ˈskriː.ve.re/",
+    "examples": [
+      "Scrivo una lettera a un caro amico d'infanzia."
+    ],
     "antonyms": [
       "leggere"
     ],
@@ -978,18 +1349,61 @@
         "abbiamo scritto",
         "avete scritto",
         "hanno scritto"
+      ],
+      "subj_trap": [
+        "avessi scritto",
+        "avessi scritto",
+        "avesse scritto",
+        "avessimo scritto",
+        "aveste scritto",
+        "avessero scritto"
+      ],
+      "pass_rem": [
+        "scrissi",
+        "scrivesti",
+        "scrisse",
+        "scrivemmo",
+        "scriveste",
+        "scrissero"
+      ],
+      "trap_rem": [
+        "ebbi scritto",
+        "avesti scritto",
+        "ebbe scritto",
+        "avemmo scritto",
+        "aveste scritto",
+        "ebbero scritto"
       ]
     },
     "usage_hint": "scrivere (qualcosa) a (qualcuno)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:scrivere:verb",
+    "regularity": "irregular",
+    "family": {
+      "root": "scrivere",
+      "note": "I derivati mantengono le irregolarità di scrivere: scrivo → descrivo; participio scritto → descritto.",
+      "members": [
+        {
+          "verb": "descrivere",
+          "prefix": "de-",
+          "meaning": "descrivere qualcosa / qualcuno"
+        }
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
+    }
   },
   "vedere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Percepire con gli occhi.",
+    "transcription": "/veˈdeː.re/",
+    "examples": [
+      "Vedo un bel fiore rosso nel giardino."
+    ],
     "antonyms": [
-      "ciecare"
+      "accecare"
     ],
     "tenses": {
       "pres": [
@@ -1087,16 +1501,59 @@
         "abbiamo visto",
         "avete visto",
         "hanno visto"
+      ],
+      "subj_trap": [
+        "avessi visto",
+        "avessi visto",
+        "avesse visto",
+        "avessimo visto",
+        "aveste visto",
+        "avessero visto"
+      ],
+      "pass_rem": [
+        "vidi",
+        "vedesti",
+        "vide",
+        "vedemmo",
+        "vedeste",
+        "videro"
+      ],
+      "trap_rem": [
+        "ebbi visto",
+        "avesti visto",
+        "ebbe visto",
+        "avemmo visto",
+        "aveste visto",
+        "ebbero visto"
       ]
     },
     "usage_hint": "+ oggetto diretto (vedere qualcuno)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:vedere:verb",
+    "regularity": "irregular",
+    "family": {
+      "root": "vedere",
+      "note": "I derivati mantengono le irregolarità di vedere: vedo → prevedo; passato remoto vidi → previdi.",
+      "members": [
+        {
+          "verb": "prevedere",
+          "prefix": "pre-",
+          "meaning": "prevedere un evento / una conseguenza"
+        }
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
+    }
   },
   "prendere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Pigliare con le mani.",
+    "transcription": "/ˈprɛn.de.re/",
+    "examples": [
+      "Prendo l'autobus per andare in centro."
+    ],
     "antonyms": [
       "lasciare"
     ],
@@ -1196,16 +1653,60 @@
         "abbiamo preso",
         "avete preso",
         "hanno preso"
+      ],
+      "subj_trap": [
+        "avessi preso",
+        "avessi preso",
+        "avesse preso",
+        "avessimo preso",
+        "aveste preso",
+        "avessero preso"
+      ],
+      "pass_rem": [
+        "presi",
+        "prendesti",
+        "prese",
+        "prendemmo",
+        "prendeste",
+        "presero"
+      ],
+      "trap_rem": [
+        "ebbi preso",
+        "avesti preso",
+        "ebbe preso",
+        "avemmo preso",
+        "aveste preso",
+        "ebbero preso"
       ]
     },
     "usage_hint": "prendere + oggetto diretto / prendersi cura di",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:prendere:verb",
+    "regularity": "irregular",
+    "family": {
+      "root": "prendere",
+      "note": "I derivati mantengono le irregolarità di prendere: prendo → comprendo; passato remoto presi → compresi.",
+      "members": [
+        {
+          "verb": "comprendere",
+          "prefix": "com-",
+          "meaning": "comprendere qualcosa / qualcuno"
+        }
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
+    }
   },
   "mettere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Collocare in un posto.",
+    "transcription": "/ˈmet.te.re/",
+    "examples": [
+      "Metti la borsa qui.",
+      "Lei mette i soldi in banca."
+    ],
     "antonyms": [
       "togliere"
     ],
@@ -1305,16 +1806,69 @@
         "abbiamo messo",
         "avete messo",
         "hanno messo"
+      ],
+      "subj_trap": [
+        "avessi messo",
+        "avessi messo",
+        "avesse messo",
+        "avessimo messo",
+        "aveste messo",
+        "avessero messo"
+      ],
+      "pass_rem": [
+        "misi",
+        "mettesti",
+        "mise",
+        "mettemmo",
+        "metteste",
+        "misero"
+      ],
+      "trap_rem": [
+        "ebbi messo",
+        "avesti messo",
+        "ebbe messo",
+        "avemmo messo",
+        "aveste messo",
+        "ebbero messo"
       ]
     },
     "usage_hint": "mettere (qualcosa) in / su",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:mettere:verb",
+    "regularity": "irregular",
+    "family": {
+      "root": "mettere",
+      "note": "Le forme derivate mantengono la coniugazione regolare di mettere: metto → ammetto, prometto, permetto.",
+      "members": [
+        {
+          "verb": "ammettere",
+          "prefix": "am-",
+          "meaning": "ammettere un errore / qualcuno"
+        },
+        {
+          "verb": "promettere",
+          "prefix": "pro-",
+          "meaning": "promettere qualcosa a qualcuno"
+        },
+        {
+          "verb": "permettere",
+          "prefix": "per-",
+          "meaning": "permettere a qualcuno di fare qualcosa"
+        }
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
+    }
   },
   "chiudere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Serrare un passaggio.",
+    "transcription": "/ˈkjuː.de.re/",
+    "examples": [
+      "Chiudo la porta di casa prima di uscire."
+    ],
     "antonyms": [
       "aprire"
     ],
@@ -1414,16 +1968,46 @@
         "abbiamo chiuso",
         "avete chiuso",
         "hanno chiuso"
+      ],
+      "subj_trap": [
+        "avessi chiuso",
+        "avessi chiuso",
+        "avesse chiuso",
+        "avessimo chiuso",
+        "aveste chiuso",
+        "avessero chiuso"
+      ],
+      "pass_rem": [
+        "chiusi",
+        "chiudesti",
+        "chiuse",
+        "chiudemmo",
+        "chiudeste",
+        "chiusero"
+      ],
+      "trap_rem": [
+        "ebbi chiuso",
+        "avesti chiuso",
+        "ebbe chiuso",
+        "avemmo chiuso",
+        "aveste chiuso",
+        "ebbero chiuso"
       ]
     },
     "usage_hint": "+ oggetto diretto (chiudere la porta)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:chiudere:verb",
+    "regularity": "irregular"
   },
   "chiedere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Domandare una risposta.",
+    "transcription": "/ˈkjen.de.re/",
+    "examples": [
+      "Chiedo un'informazione al vigile urbano."
+    ],
     "antonyms": [
       "rispondere"
     ],
@@ -1523,16 +2107,46 @@
         "abbiamo chiesto",
         "avete chiesto",
         "hanno chiesto"
+      ],
+      "subj_trap": [
+        "avessi chiesto",
+        "avessi chiesto",
+        "avesse chiesto",
+        "avessimo chiesto",
+        "aveste chiesto",
+        "avessero chiesto"
+      ],
+      "pass_rem": [
+        "chiesi",
+        "chiedesti",
+        "chiese",
+        "chiedemmo",
+        "chiedeste",
+        "chiesero"
+      ],
+      "trap_rem": [
+        "ebbi chiesto",
+        "avesti chiesto",
+        "ebbe chiesto",
+        "avemmo chiesto",
+        "aveste chiesto",
+        "ebbero chiesto"
       ]
     },
     "usage_hint": "chiedere (qualcosa) a (qualcuno) / di (fare)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:chiedere:verb",
+    "regularity": "irregular"
   },
   "rispondere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Dare una risposta.",
+    "transcription": "/risˈpon.de.re/",
+    "examples": [
+      "Rispondo subito alla telefonata di mia madre."
+    ],
     "antonyms": [
       "chiedere"
     ],
@@ -1632,16 +2246,46 @@
         "abbiamo risposto",
         "avete risposto",
         "hanno risposto"
+      ],
+      "subj_trap": [
+        "avessi risposto",
+        "avessi risposto",
+        "avesse risposto",
+        "avessimo risposto",
+        "aveste risposto",
+        "avessero risposto"
+      ],
+      "pass_rem": [
+        "risposi",
+        "rispondesti",
+        "rispose",
+        "rispondemmo",
+        "rispondeste",
+        "risposero"
+      ],
+      "trap_rem": [
+        "ebbi risposto",
+        "avesti risposto",
+        "ebbe risposto",
+        "avemmo risposto",
+        "aveste risposto",
+        "ebbero risposto"
       ]
     },
     "usage_hint": "rispondere a (qualcuno / qualcosa)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:rispondere:verb",
+    "regularity": "irregular"
   },
   "vincere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Ottenere la vittoria.",
+    "transcription": "/ˈvin.tʃe.re/",
+    "examples": [
+      "La nostra squadra ha vinto la partita di calcio."
+    ],
     "antonyms": [
       "perdere"
     ],
@@ -1651,7 +2295,7 @@
         "vinci",
         "vince",
         "vinciamo",
-        "vincere",
+        "vincete",
         "vincono"
       ],
       "imp": [
@@ -1741,16 +2385,46 @@
         "abbiamo vinto",
         "avete vinto",
         "hanno vinto"
+      ],
+      "subj_trap": [
+        "avessi vinto",
+        "avessi vinto",
+        "avesse vinto",
+        "avessimo vinto",
+        "aveste vinto",
+        "avessero vinto"
+      ],
+      "pass_rem": [
+        "vinsi",
+        "vincesti",
+        "vinse",
+        "vincemmo",
+        "vinceste",
+        "vinsero"
+      ],
+      "trap_rem": [
+        "ebbi vinto",
+        "avesti vinto",
+        "ebbe vinto",
+        "avemmo vinto",
+        "aveste vinto",
+        "ebbero vinto"
       ]
     },
     "usage_hint": "+ oggetto diretto / contro (un avversario)",
     "auxiliary": "avere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:vincere:verb",
+    "regularity": "irregular"
   },
   "perdere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Non mantenere più una cosa.",
+    "transcription": "/ˈpɛr.de.re/",
+    "examples": [
+      "Ho perso le chiavi di casa nel parco."
+    ],
     "antonyms": [
       "vincere"
     ],
@@ -1850,16 +2524,46 @@
         "abbiamo perso",
         "avete perso",
         "hanno perso"
+      ],
+      "subj_trap": [
+        "avessi perso",
+        "avessi perso",
+        "avesse perso",
+        "avessimo perso",
+        "aveste perso",
+        "avessero perso"
+      ],
+      "pass_rem": [
+        "persi",
+        "perdesti",
+        "perse",
+        "perdemmo",
+        "perdeste",
+        "persero"
+      ],
+      "trap_rem": [
+        "ebbi perso",
+        "avesti perso",
+        "ebbe perso",
+        "avemmo perso",
+        "aveste perso",
+        "ebbero perso"
       ]
     },
     "usage_hint": "+ oggetto diretto / contro",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:perdere:verb",
+    "regularity": "irregular"
   },
   "bere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Inghiottire un liquido.",
+    "transcription": "/ˈbeː.re/",
+    "examples": [
+      "Bevo un bicchiere d'acqua fresca dopo la corsa."
+    ],
     "antonyms": [
       "mangiare"
     ],
@@ -1959,16 +2663,46 @@
         "abbiamo bevuto",
         "avete bevuto",
         "hanno bevuto"
+      ],
+      "subj_trap": [
+        "avessi bevuto",
+        "avessi bevuto",
+        "avesse bevuto",
+        "avessimo bevuto",
+        "aveste bevuto",
+        "avessero bevuto"
+      ],
+      "pass_rem": [
+        "bevvi",
+        "bevesti",
+        "bevve",
+        "bevemmo",
+        "beveste",
+        "bevvero"
+      ],
+      "trap_rem": [
+        "ebbi bevuto",
+        "avesti bevuto",
+        "ebbe bevuto",
+        "avemmo bevuto",
+        "aveste bevuto",
+        "ebbero bevuto"
       ]
     },
     "usage_hint": "+ oggetto diretto (bere acqua)",
     "auxiliary": "avere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:bere:verb",
+    "regularity": "irregular"
   },
   "rimanere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Restare in un luogo.",
+    "transcription": "/rimaˈnere/",
+    "examples": [
+      "Si prega di rimanere seduti fino a quando l'aereo non si ferma."
+    ],
     "antonyms": [
       "partire"
     ],
@@ -1978,7 +2712,7 @@
         "rimani",
         "rimane",
         "rimaniamo",
-        "rimarete",
+        "rimanete",
         "rimangono"
       ],
       "imp": [
@@ -2068,16 +2802,46 @@
         "siamo rimasti",
         "siete rimasti",
         "sono rimasti"
+      ],
+      "subj_trap": [
+        "fossi rimasto",
+        "fossi rimasto",
+        "fosse rimasto",
+        "fossimo rimasti",
+        "foste rimasti",
+        "fossero rimasti"
+      ],
+      "pass_rem": [
+        "rimasi",
+        "rimanesti",
+        "rimase",
+        "rimanemmo",
+        "rimaneste",
+        "rimasero"
+      ],
+      "trap_rem": [
+        "fui rimasto",
+        "fosti rimasto",
+        "fu rimasto",
+        "fummo rimasti",
+        "foste rimasti",
+        "furono rimasti"
       ]
     },
     "usage_hint": "intransitivo: rimanere a / in / con",
     "auxiliary": "essere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:rimanere:verb",
+    "regularity": "irregular"
   },
   "scendere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Andare verso il basso.",
+    "transcription": "/ˈʃendere/",
+    "examples": [
+      "Scendo alla prossima fermata."
+    ],
     "antonyms": [
       "salire"
     ],
@@ -2177,11 +2941,35 @@
         "siamo scesi",
         "siete scesi",
         "sono scesi"
+      ],
+      "subj_trap": [
+        "fossi sceso",
+        "fossi sceso",
+        "fosse sceso",
+        "fossimo scesi",
+        "foste scesi",
+        "fossero scesi"
+      ],
+      "pass_rem": [
+        "scesi",
+        "scendesti",
+        "scese",
+        "scendemmo",
+        "scendeste",
+        "scesero"
+      ],
+      "trap_rem": [
+        "fui sceso",
+        "fosti sceso",
+        "fu sceso",
+        "fummo scesi",
+        "foste scesi",
+        "furono scesi"
       ]
     },
     "usage_hint": "intransitivo: scendere da (treno) / in (strada)",
     "auxiliary": "both",
-    "irregular": false,
+    "irregular": true,
     "dual_auxiliary_rules": {
       "avere": {
         "condition": "Transitivo (+ Oggetto Diretto)",
@@ -2191,12 +2979,18 @@
         "condition": "Intransitivo (movimento verso il basso)",
         "example": "Sono sceso alla fermata."
       }
-    }
+    },
+    "vocabulary_id": "it:scendere:verb",
+    "regularity": "irregular"
   },
   "correre": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Muoversi velocemente a piedi.",
+    "transcription": "/ˈkor.re.re/",
+    "examples": [
+      "Mio fratello corre veloce per prendere il treno."
+    ],
     "antonyms": [
       "camminare"
     ],
@@ -2296,11 +3090,35 @@
         "abbiamo corso",
         "avete corso",
         "hanno corso"
+      ],
+      "subj_trap": [
+        "avessi corso",
+        "avessi corso",
+        "avesse corso",
+        "avessimo corso",
+        "aveste corso",
+        "avessero corso"
+      ],
+      "pass_rem": [
+        "corsi",
+        "corresti",
+        "corse",
+        "corremmo",
+        "correste",
+        "corsero"
+      ],
+      "trap_rem": [
+        "ebbi corso",
+        "avesti corso",
+        "ebbe corso",
+        "avemmo corso",
+        "aveste corso",
+        "ebbero corso"
       ]
     },
     "usage_hint": "correre verso / in / dietro a",
     "auxiliary": "both",
-    "irregular": false,
+    "irregular": true,
     "dual_auxiliary_rules": {
       "avere": {
         "condition": "Attività di corsa in sé (durata / esercizio)",
@@ -2310,12 +3128,18 @@
         "condition": "Corsa verso una meta (direzione)",
         "example": "Sono corso a casa subito."
       }
-    }
+    },
+    "vocabulary_id": "it:correre:verb",
+    "regularity": "irregular"
   },
   "nascere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Iniziare l'esistenza.",
+    "transcription": "/ˈnaʃʃere/",
+    "examples": [
+      "Sono nato a Napoli nel 1998."
+    ],
     "antonyms": [
       "morire"
     ],
@@ -2325,7 +3149,7 @@
         "nasci",
         "nasce",
         "nasciamo",
-        "nascite",
+        "nascete",
         "nascono"
       ],
       "imp": [
@@ -2361,9 +3185,9 @@
         "che essi nascano"
       ],
       "impv": [
-        "nasci!",
-        "nasciamo!",
-        "nascite!"
+        "nasci",
+        "nasciamo",
+        "nascete"
       ],
       "part": [
         "nato"
@@ -2415,16 +3239,46 @@
         "siamo nati",
         "siete nati",
         "sono nati"
+      ],
+      "subj_trap": [
+        "fossi nato",
+        "fossi nato",
+        "fosse nato",
+        "fossimo nati",
+        "foste nati",
+        "fossero nati"
+      ],
+      "pass_rem": [
+        "nacqui",
+        "nascesti",
+        "nacque",
+        "nascemmo",
+        "nasceste",
+        "nacquero"
+      ],
+      "trap_rem": [
+        "fui nato",
+        "fosti nato",
+        "fu nato",
+        "fummo nati",
+        "foste nati",
+        "furono nati"
       ]
     },
     "usage_hint": "nascere a (città) / in (anno)",
     "auxiliary": "essere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:nascere:verb",
+    "regularity": "irregular"
   },
   "vivere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Essere in vita.",
+    "transcription": "/ˈviː.ve.re/",
+    "examples": [
+      "Vivo a Roma da tre anni con la mia famiglia."
+    ],
     "antonyms": [
       "morire"
     ],
@@ -2524,16 +3378,46 @@
         "abbiamo vissuto",
         "avete vissuto",
         "hanno vissuto"
+      ],
+      "subj_trap": [
+        "avessi vissuto",
+        "avessi vissuto",
+        "avesse vissuto",
+        "avessimo vissuto",
+        "aveste vissuto",
+        "avessero vissuto"
+      ],
+      "pass_rem": [
+        "vissi",
+        "vivesti",
+        "visse",
+        "vivemmo",
+        "viveste",
+        "vissero"
+      ],
+      "trap_rem": [
+        "ebbi vissuto",
+        "avesti vissuto",
+        "ebbe vissuto",
+        "avemmo vissuto",
+        "aveste vissuto",
+        "ebbero vissuto"
       ]
     },
     "usage_hint": "vivere a / in / con / di",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:vivere:verb",
+    "regularity": "irregular"
   },
   "giungere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Arrivare in un posto.",
+    "transcription": "/ˈdʒuŋ.dʒe.re/",
+    "examples": [
+      "Giungiamo al rifugio prima del tramonto."
+    ],
     "antonyms": [
       "partire"
     ],
@@ -2587,20 +3471,20 @@
         "giunto"
       ],
       "cond_pass": [
-        "avrei giunto",
-        "avresti giunto",
-        "avrebbe giunto",
-        "avremmo giunto",
-        "avreste giunto",
-        "avrebbero giunto"
+        "sarei giunto",
+        "saresti giunto",
+        "sarebbe giunto",
+        "saremmo giunti",
+        "sareste giunti",
+        "sarebbero giunti"
       ],
       "subj_pass": [
-        "abbia giunto",
-        "abbia giunto",
-        "abbia giunto",
-        "abbiamo giunto",
-        "abbiate giunto",
-        "abbiano giunto"
+        "sia giunto",
+        "sia giunto",
+        "sia giunto",
+        "siamo giunti",
+        "siate giunti",
+        "siano giunti"
       ],
       "subj_imp": [
         "giungessi",
@@ -2611,38 +3495,78 @@
         "giungessero"
       ],
       "trap_pass": [
-        "avevo giunto",
-        "avevi giunto",
-        "aveva giunto",
-        "avevamo giunto",
-        "avevate giunto",
-        "avevano giunto"
+        "ero giunto",
+        "eri giunto",
+        "era giunto",
+        "eravamo giunti",
+        "eravate giunti",
+        "erano giunti"
       ],
       "fut_ant": [
-        "avrò giunto",
-        "avrai giunto",
-        "avrà giunto",
-        "avremo giunto",
-        "avrete giunto",
-        "avranno giunto"
+        "sarò giunto",
+        "sarai giunto",
+        "sarà giunto",
+        "saremo giunti",
+        "sarete giunti",
+        "saranno giunti"
       ],
       "pc": [
-        "ho giunto",
-        "hai giunto",
-        "ha giunto",
-        "abbiamo giunto",
-        "avete giunto",
-        "hanno giunto"
+        "sono giunto",
+        "sei giunto",
+        "è giunto",
+        "siamo giunti",
+        "siete giunti",
+        "sono giunti"
+      ],
+      "subj_trap": [
+        "fossi giunto",
+        "fossi giunto",
+        "fosse giunto",
+        "fossimo giunti",
+        "foste giunti",
+        "fossero giunti"
+      ],
+      "pass_rem": [
+        "giunsi",
+        "giungesti",
+        "giunse",
+        "giungemmo",
+        "giungeste",
+        "giunsero"
+      ],
+      "trap_rem": [
+        "fui giunto",
+        "fosti giunto",
+        "fu giunto",
+        "fummo giunti",
+        "foste giunti",
+        "furono giunti"
       ]
     },
     "usage_hint": "intransitivo: giungere a / in",
-    "auxiliary": "avere",
-    "irregular": false
+    "auxiliary": "both",
+    "irregular": true,
+    "dual_auxiliary_rules": {
+      "essere": {
+        "condition": "Intransitivo: arrivare in un luogo",
+        "example": "Sono giunto alla stazione."
+      },
+      "avere": {
+        "condition": "Transitivo: unire, congiungere",
+        "example": "Ho giunto le mani."
+      }
+    },
+    "vocabulary_id": "it:giungere:verb",
+    "regularity": "irregular"
   },
   "permettere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Dare il consenso.",
+    "transcription": "/perˈmet.te.re/",
+    "examples": [
+      "La madre permette ai bambini di giocare nel parco."
+    ],
     "antonyms": [
       "vietare"
     ],
@@ -2742,16 +3666,49 @@
         "abbiamo permesso",
         "avete permesso",
         "hanno permesso"
+      ],
+      "subj_trap": [
+        "avessi permesso",
+        "avessi permesso",
+        "avesse permesso",
+        "avessimo permesso",
+        "aveste permesso",
+        "avessero permesso"
+      ],
+      "pass_rem": [
+        "permisi",
+        "permettesti",
+        "permise",
+        "permettemmo",
+        "permetteste",
+        "permisero"
+      ],
+      "trap_rem": [
+        "ebbi permesso",
+        "avesti permesso",
+        "ebbe permesso",
+        "avemmo permesso",
+        "aveste permesso",
+        "ebbero permesso"
       ]
     },
     "usage_hint": "permettere (qualcosa) a (qualcuno) / di (fare)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:permettere:verb",
+    "regularity": "irregular",
+    "family_root": "mettere",
+    "family_prefix": "per-",
+    "family_meaning": "permettere a qualcuno di fare qualcosa"
   },
   "promettere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Dare la propria parola.",
+    "transcription": "/proˈmet.te.re/",
+    "examples": [
+      "Ti prometto che arriverò in orario alla lezione."
+    ],
     "antonyms": [
       "ingannare"
     ],
@@ -2851,16 +3808,49 @@
         "abbiamo promesso",
         "avete promesso",
         "hanno promesso"
+      ],
+      "subj_trap": [
+        "avessi promesso",
+        "avessi promesso",
+        "avesse promesso",
+        "avessimo promesso",
+        "aveste promesso",
+        "avessero promesso"
+      ],
+      "pass_rem": [
+        "promisi",
+        "promettesti",
+        "promise",
+        "promettemmo",
+        "prometteste",
+        "promisero"
+      ],
+      "trap_rem": [
+        "ebbi promesso",
+        "avesti promesso",
+        "ebbe promesso",
+        "avemmo promesso",
+        "aveste promesso",
+        "ebbero promesso"
       ]
     },
     "usage_hint": "promettere (qualcosa) a (qualcuno) / di (fare)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:promettere:verb",
+    "regularity": "irregular",
+    "family_root": "mettere",
+    "family_prefix": "pro-",
+    "family_meaning": "promettere qualcosa a qualcuno"
   },
   "offendere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Recare offesa.",
+    "transcription": "/ofˈfɛn.de.re/",
+    "examples": [
+      "Le sue parole offendono i presenti."
+    ],
     "antonyms": [
       "lodare"
     ],
@@ -2960,16 +3950,46 @@
         "abbiamo offeso",
         "avete offeso",
         "hanno offeso"
+      ],
+      "subj_trap": [
+        "avessi offeso",
+        "avessi offeso",
+        "avesse offeso",
+        "avessimo offeso",
+        "aveste offeso",
+        "avessero offeso"
+      ],
+      "pass_rem": [
+        "offesi",
+        "offendesti",
+        "offese",
+        "offendemmo",
+        "offendeste",
+        "offesero"
+      ],
+      "trap_rem": [
+        "ebbi offeso",
+        "avesti offeso",
+        "ebbe offeso",
+        "avemmo offeso",
+        "aveste offeso",
+        "ebbero offeso"
       ]
     },
     "usage_hint": "+ oggetto diretto (offendere qualcuno)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:offendere:verb",
+    "regularity": "irregular"
   },
   "difendere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Proteggere da attacchi.",
+    "transcription": "/diˈfɛn.de.re/",
+    "examples": [
+      "Difendo le mie idee con calma."
+    ],
     "antonyms": [
       "attaccare"
     ],
@@ -3069,16 +4089,46 @@
         "abbiamo difeso",
         "avete difeso",
         "hanno difeso"
+      ],
+      "subj_trap": [
+        "avessi difeso",
+        "avessi difeso",
+        "avesse difeso",
+        "avessimo difeso",
+        "aveste difeso",
+        "avessero difeso"
+      ],
+      "pass_rem": [
+        "difesi",
+        "difendesti",
+        "difese",
+        "difendemmo",
+        "difendeste",
+        "difesero"
+      ],
+      "trap_rem": [
+        "ebbi difeso",
+        "avesti difeso",
+        "ebbe difeso",
+        "avemmo difeso",
+        "aveste difeso",
+        "ebbero difeso"
       ]
     },
     "usage_hint": "difendere (qualcuno) da / contro",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:difendere:verb",
+    "regularity": "irregular"
   },
   "muovere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Spostare da un luogo.",
+    "transcription": "/ˈmwɔ.ve.re/",
+    "examples": [
+      "Muovo la sedia vicino alla finestra."
+    ],
     "antonyms": [
       "fermare"
     ],
@@ -3178,16 +4228,46 @@
         "abbiamo mosso",
         "avete mosso",
         "hanno mosso"
+      ],
+      "subj_trap": [
+        "avessi mosso",
+        "avessi mosso",
+        "avesse mosso",
+        "avessimo mosso",
+        "aveste mosso",
+        "avessero mosso"
+      ],
+      "pass_rem": [
+        "mossi",
+        "movesti",
+        "mosse",
+        "movemmo",
+        "moveste",
+        "mossero"
+      ],
+      "trap_rem": [
+        "ebbi mosso",
+        "avesti mosso",
+        "ebbe mosso",
+        "avemmo mosso",
+        "aveste mosso",
+        "ebbero mosso"
       ]
     },
     "usage_hint": "+ oggetto diretto",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:muovere:verb",
+    "regularity": "irregular"
   },
   "accendere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Dare fuoco o attivare la luce.",
+    "transcription": "/atˈtʃen.de.re/",
+    "examples": [
+      "Accendo la luce della camera perché fa buio."
+    ],
     "antonyms": [
       "spegnere"
     ],
@@ -3287,27 +4367,57 @@
         "abbiamo acceso",
         "avete acceso",
         "hanno acceso"
+      ],
+      "subj_trap": [
+        "avessi acceso",
+        "avessi acceso",
+        "avesse acceso",
+        "avessimo acceso",
+        "aveste acceso",
+        "avessero acceso"
+      ],
+      "pass_rem": [
+        "accesi",
+        "accendesti",
+        "accese",
+        "accendemmo",
+        "accendeste",
+        "accesero"
+      ],
+      "trap_rem": [
+        "ebbi acceso",
+        "avesti acceso",
+        "ebbe acceso",
+        "avemmo acceso",
+        "aveste acceso",
+        "ebbero acceso"
       ]
     },
     "usage_hint": "+ oggetto diretto (accendere la luce)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:accendere:verb",
+    "regularity": "irregular"
   },
   "spegnere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Estinguere il fuoco o la luce.",
+    "transcription": "/ˈspeɲ.ɲe.re/",
+    "examples": [
+      "Spengo la televisione prima di andare a dormire."
+    ],
     "antonyms": [
       "accendere"
     ],
     "tenses": {
       "pres": [
-        "spegno",
+        "spengo",
         "spegni",
         "spegne",
         "spegniamo",
         "spegnete",
-        "spegnono"
+        "spengono"
       ],
       "imp": [
         "spegnevo",
@@ -3334,12 +4444,12 @@
         "spegnerebbero"
       ],
       "subj": [
-        "che io spegna",
-        "che tu spegna",
-        "che egli spegna",
+        "che io spenga",
+        "che tu spenga",
+        "che egli spenga",
         "che noi spegniamo",
         "che voi spegniate",
-        "che essi spegnano"
+        "che essi spengano"
       ],
       "impv": [
         "spegni!",
@@ -3396,16 +4506,46 @@
         "abbiamo spento",
         "avete spento",
         "hanno spento"
+      ],
+      "subj_trap": [
+        "avessi spento",
+        "avessi spento",
+        "avesse spento",
+        "avessimo spento",
+        "aveste spento",
+        "avessero spento"
+      ],
+      "pass_rem": [
+        "spensi",
+        "spegnesti",
+        "spense",
+        "spegnemmo",
+        "spegneste",
+        "spensero"
+      ],
+      "trap_rem": [
+        "ebbi spento",
+        "avesti spento",
+        "ebbe spento",
+        "avemmo spento",
+        "aveste spento",
+        "ebbero spento"
       ]
     },
     "usage_hint": "+ oggetto diretto (spegnere la TV)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:spegnere:verb",
+    "regularity": "irregular"
   },
   "battere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Colpire con forza.",
+    "transcription": "/ˈbat.te.re/",
+    "examples": [
+      "Il cuore batte forte per l'emozione."
+    ],
     "antonyms": [
       "accarezzare"
     ],
@@ -3505,16 +4645,46 @@
         "abbiamo battuto",
         "avete battuto",
         "hanno battuto"
+      ],
+      "subj_trap": [
+        "avessi battuto",
+        "avessi battuto",
+        "avesse battuto",
+        "avessimo battuto",
+        "aveste battuto",
+        "avessero battuto"
+      ],
+      "pass_rem": [
+        "battei",
+        "battesti",
+        "battette",
+        "battemmo",
+        "batteste",
+        "battettero"
+      ],
+      "trap_rem": [
+        "ebbi battuto",
+        "avesti battuto",
+        "ebbe battuto",
+        "avemmo battuto",
+        "aveste battuto",
+        "ebbero battuto"
       ]
     },
     "usage_hint": "+ oggetto diretto / contro",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": false,
+    "vocabulary_id": "it:battere:verb",
+    "regularity": "regular"
   },
   "cadere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Andare verso il basso.",
+    "transcription": "/kaˈdeː.re/",
+    "examples": [
+      "Le foglie secche cadono dagli alberi in autunno."
+    ],
     "antonyms": [
       "alzarsi"
     ],
@@ -3536,20 +4706,20 @@
         "cadevano"
       ],
       "fut": [
-        "caderò",
-        "caderai",
-        "caderà",
-        "caderemo",
-        "caderete",
-        "caderanno"
+        "cadrò",
+        "cadrai",
+        "cadrà",
+        "cadremo",
+        "cadrete",
+        "cadranno"
       ],
       "cond": [
-        "caderei",
-        "caderesti",
-        "caderebbe",
-        "caderemmo",
-        "cadereste",
-        "caderebbero"
+        "cadrei",
+        "cadresti",
+        "cadrebbe",
+        "cadremmo",
+        "cadreste",
+        "cadrebbero"
       ],
       "subj": [
         "che io cada",
@@ -3614,16 +4784,46 @@
         "siamo caduti",
         "siete caduti",
         "sono caduti"
+      ],
+      "subj_trap": [
+        "fossi caduto",
+        "fossi caduto",
+        "fosse caduto",
+        "fossimo caduti",
+        "foste caduti",
+        "fossero caduti"
+      ],
+      "pass_rem": [
+        "caddi",
+        "cadesti",
+        "cadde",
+        "cademmo",
+        "cadeste",
+        "caddero"
+      ],
+      "trap_rem": [
+        "fui caduto",
+        "fosti caduto",
+        "fu caduto",
+        "fummo caduti",
+        "foste caduti",
+        "furono caduti"
       ]
     },
     "usage_hint": "intransitivo: cadere da / su / in",
     "auxiliary": "essere",
-    "irregular": false
+    "irregular": false,
+    "vocabulary_id": "it:cadere:verb",
+    "regularity": "regular"
   },
   "ridere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Esprimere allegria.",
+    "transcription": "/ˈriː.de.re/",
+    "examples": [
+      "Rido di cuore per una battuta spiritosa."
+    ],
     "antonyms": [
       "piangere"
     ],
@@ -3723,16 +4923,46 @@
         "abbiamo riso",
         "avete riso",
         "hanno riso"
+      ],
+      "subj_trap": [
+        "avessi riso",
+        "avessi riso",
+        "avesse riso",
+        "avessimo riso",
+        "aveste riso",
+        "avessero riso"
+      ],
+      "pass_rem": [
+        "risi",
+        "ridesti",
+        "rise",
+        "ridemmo",
+        "rideste",
+        "risero"
+      ],
+      "trap_rem": [
+        "ebbi riso",
+        "avesti riso",
+        "ebbe riso",
+        "avemmo riso",
+        "aveste riso",
+        "ebbero riso"
       ]
     },
     "usage_hint": "ridere di (qualcosa/qualcuno)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:ridere:verb",
+    "regularity": "irregular"
   },
   "ammettere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Riconoscere come vero.",
+    "transcription": "/amˈmet.te.re/",
+    "examples": [
+      "Ha ammesso l'errore ed ha chiesto scusa a tutti."
+    ],
     "antonyms": [
       "negare"
     ],
@@ -3832,16 +5062,50 @@
         "abbiamo ammesso",
         "avete ammesso",
         "hanno ammesso"
+      ],
+      "subj_trap": [
+        "avessi ammesso",
+        "avessi ammesso",
+        "avesse ammesso",
+        "avessimo ammesso",
+        "aveste ammesso",
+        "avessero ammesso"
+      ],
+      "pass_rem": [
+        "ammisi",
+        "ammettesti",
+        "ammise",
+        "ammettemmo",
+        "ammetteste",
+        "ammisero"
+      ],
+      "trap_rem": [
+        "ebbi ammesso",
+        "avesti ammesso",
+        "ebbe ammesso",
+        "avemmo ammesso",
+        "aveste ammesso",
+        "ebbero ammesso"
       ]
     },
     "usage_hint": "ammettere + oggetto diretto / di (fare)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:ammettere:verb",
+    "regularity": "irregular",
+    "family_root": "mettere",
+    "family_prefix": "am-",
+    "family_meaning": "ammettere un errore / qualcuno"
   },
   "conoscere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Avere familiarità con qualcuno.",
+    "transcription": "/koˈnoʃʃere/",
+    "examples": [
+      "Conosco bene Roma.",
+      "Piacere di conoscerti."
+    ],
     "antonyms": [
       "ignorare"
     ],
@@ -3941,16 +5205,46 @@
         "abbiamo conosciuto",
         "avete conosciuto",
         "hanno conosciuto"
+      ],
+      "subj_trap": [
+        "avessi conosciuto",
+        "avessi conosciuto",
+        "avesse conosciuto",
+        "avessimo conosciuto",
+        "aveste conosciuto",
+        "avessero conosciuto"
+      ],
+      "pass_rem": [
+        "conobbi",
+        "conoscesti",
+        "conobbe",
+        "conoscemmo",
+        "conosceste",
+        "conobbero"
+      ],
+      "trap_rem": [
+        "ebbi conosciuto",
+        "avesti conosciuto",
+        "ebbe conosciuto",
+        "avemmo conosciuto",
+        "aveste conosciuto",
+        "ebbero conosciuto"
       ]
     },
     "usage_hint": "+ oggetto diretto (conoscere una persona)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:conoscere:verb",
+    "regularity": "irregular"
   },
   "correggere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Eliminare gli errori.",
+    "transcription": "/korˈrɛd.dʒe.re/",
+    "examples": [
+      "Il maestro corregge i compiti degli alunni."
+    ],
     "antonyms": [
       "sbagliare"
     ],
@@ -4050,16 +5344,46 @@
         "abbiamo corretto",
         "avete corretto",
         "hanno corretto"
+      ],
+      "subj_trap": [
+        "avessi corretto",
+        "avessi corretto",
+        "avesse corretto",
+        "avessimo corretto",
+        "aveste corretto",
+        "avessero corretto"
+      ],
+      "pass_rem": [
+        "corressi",
+        "correggesti",
+        "corresse",
+        "correggemmo",
+        "correggeste",
+        "corressero"
+      ],
+      "trap_rem": [
+        "ebbi corretto",
+        "avesti corretto",
+        "ebbe corretto",
+        "avemmo corretto",
+        "aveste corretto",
+        "ebbero corretto"
       ]
     },
     "usage_hint": "+ oggetto diretto",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:correggere:verb",
+    "regularity": "irregular"
   },
   "descrivere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Rappresentare a parole.",
+    "transcription": "/deˈskriː.ve.re/",
+    "examples": [
+      "Descrivi la tua casa al professore durante la lezione."
+    ],
     "antonyms": [
       "confondere"
     ],
@@ -4159,16 +5483,49 @@
         "abbiamo descritto",
         "avete descritto",
         "hanno descritto"
+      ],
+      "subj_trap": [
+        "avessi descritto",
+        "avessi descritto",
+        "avesse descritto",
+        "avessimo descritto",
+        "aveste descritto",
+        "avessero descritto"
+      ],
+      "pass_rem": [
+        "descrissi",
+        "descrivesti",
+        "descrisse",
+        "descrivemmo",
+        "descriveste",
+        "descrissero"
+      ],
+      "trap_rem": [
+        "ebbi descritto",
+        "avesti descritto",
+        "ebbe descritto",
+        "avemmo descritto",
+        "aveste descritto",
+        "ebbero descritto"
       ]
     },
     "usage_hint": "+ oggetto diretto",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:descrivere:verb",
+    "regularity": "irregular",
+    "family_root": "scrivere",
+    "family_prefix": "de-",
+    "family_meaning": "descrivere qualcosa / qualcuno"
   },
   "distruggere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "B1",
     "definition": "Demolire completamente.",
+    "transcription": "/diˈstrud.dʒe.re/",
+    "examples": [
+      "L'incendio distrugge il vecchio magazzino."
+    ],
     "antonyms": [
       "costruire"
     ],
@@ -4268,16 +5625,46 @@
         "abbiamo distrutto",
         "avete distrutto",
         "hanno distrutto"
+      ],
+      "subj_trap": [
+        "avessi distrutto",
+        "avessi distrutto",
+        "avesse distrutto",
+        "avessimo distrutto",
+        "aveste distrutto",
+        "avessero distrutto"
+      ],
+      "pass_rem": [
+        "distrussi",
+        "distruggesti",
+        "distrusse",
+        "distruggemmo",
+        "distruggeste",
+        "distrussero"
+      ],
+      "trap_rem": [
+        "ebbi distrutto",
+        "avesti distrutto",
+        "ebbe distrutto",
+        "avemmo distrutto",
+        "aveste distrutto",
+        "ebbero distrutto"
       ]
     },
     "usage_hint": "+ oggetto diretto",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:distruggere:verb",
+    "regularity": "irregular"
   },
   "nascondere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Sottrarre alla vista.",
+    "transcription": "/nasˈkon.de.re/",
+    "examples": [
+      "Ha nascosto le chiavi di riserva nel cassetto."
+    ],
     "antonyms": [
       "mostrare"
     ],
@@ -4377,16 +5764,46 @@
         "abbiamo nascosto",
         "avete nascosto",
         "hanno nascosto"
+      ],
+      "subj_trap": [
+        "avessi nascosto",
+        "avessi nascosto",
+        "avesse nascosto",
+        "avessimo nascosto",
+        "aveste nascosto",
+        "avessero nascosto"
+      ],
+      "pass_rem": [
+        "nascosi",
+        "nascondesti",
+        "nascose",
+        "nascondemmo",
+        "nascondeste",
+        "nascosero"
+      ],
+      "trap_rem": [
+        "ebbi nascosto",
+        "avesti nascosto",
+        "ebbe nascosto",
+        "avemmo nascosto",
+        "aveste nascosto",
+        "ebbero nascosto"
       ]
     },
     "usage_hint": "nascondere (qualcosa) a (qualcuno)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:nascondere:verb",
+    "regularity": "irregular"
   },
   "piangere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A1",
     "definition": "Versare lacrime.",
+    "transcription": "/ˈpjan.dʒe.re/",
+    "examples": [
+      "Il bambino piange perché ha perso il giocattolo."
+    ],
     "antonyms": [
       "ridere"
     ],
@@ -4486,16 +5903,46 @@
         "abbiamo pianto",
         "avete pianto",
         "hanno pianto"
+      ],
+      "subj_trap": [
+        "avessi pianto",
+        "avessi pianto",
+        "avesse pianto",
+        "avessimo pianto",
+        "aveste pianto",
+        "avessero pianto"
+      ],
+      "pass_rem": [
+        "piansi",
+        "piangesti",
+        "pianse",
+        "piangemmo",
+        "piangeste",
+        "piansero"
+      ],
+      "trap_rem": [
+        "ebbi pianto",
+        "avesti pianto",
+        "ebbe pianto",
+        "avemmo pianto",
+        "aveste pianto",
+        "ebbero pianto"
       ]
     },
     "usage_hint": "piangere per / di (gioia/dolore)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:piangere:verb",
+    "regularity": "irregular"
   },
   "vendere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Cedere per denaro.",
+    "transcription": "/ˈven.de.re/",
+    "examples": [
+      "Il mercante vende frutta e verdura al mercato."
+    ],
     "antonyms": [
       "comprare"
     ],
@@ -4595,17 +6042,47 @@
         "abbiamo venduto",
         "avete venduto",
         "hanno venduto"
+      ],
+      "subj_trap": [
+        "avessi venduto",
+        "avessi venduto",
+        "avesse venduto",
+        "avessimo venduto",
+        "aveste venduto",
+        "avessero venduto"
+      ],
+      "pass_rem": [
+        "vendei",
+        "vendesti",
+        "vendette",
+        "vendemmo",
+        "vendeste",
+        "vendettero"
+      ],
+      "trap_rem": [
+        "ebbi venduto",
+        "avesti venduto",
+        "ebbe venduto",
+        "avemmo venduto",
+        "aveste venduto",
+        "ebbero venduto"
       ]
     },
     "usage_hint": "vendere (qualcosa) a (qualcuno)",
     "auxiliary": "avere",
-    "irregular": false
+    "irregular": false,
+    "vocabulary_id": "it:vendere:verb",
+    "regularity": "regular"
   },
   "piacere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "essere",
     "level": "A1",
     "definition": "Risultare gradito.",
+    "transcription": "/pjaˈtʃeː.re/",
+    "examples": [
+      "Mi piace molto mangiare la pizza napoletana."
+    ],
     "antonyms": [
       "dispiacere"
     ],
@@ -4643,37 +6120,36 @@
         "piacerebbero"
       ],
       "subj": [
-        "che io piaci",
-        "che tu piaci",
-        "che lui/lei piaci",
-        "che noi piaciamo",
-        "che voi piaciate",
-        "che loro piacino"
+        "che io piaccia",
+        "che tu piaccia",
+        "che egli piaccia",
+        "che noi piacciamo",
+        "che voi piacciate",
+        "che essi piacciano"
       ],
       "impv": [
-        "piaca",
-        "piaciamo",
-        "piacate"
+        "piaci",
+        "piacciamo",
+        "piacete"
       ],
       "part": [
-        "piacente",
         "piaciuto"
       ],
       "cond_pass": [
-        "sarei piacato",
-        "saresti piacato",
-        "sarebbe piacato",
-        "saremmo piacati",
-        "sareste piacati",
-        "sarebbero piacati"
+        "sarei piaciuto",
+        "saresti piaciuto",
+        "sarebbe piaciuto",
+        "saremmo piaciuti",
+        "sareste piaciuti",
+        "sarebbero piaciuti"
       ],
       "subj_pass": [
-        "sia piacato",
-        "sia piacato",
-        "sia piacato",
-        "siamo piacati",
-        "siate piacati",
-        "siano piacati"
+        "sia piaciuto",
+        "sia piaciuto",
+        "sia piaciuto",
+        "siamo piaciuti",
+        "siate piaciuti",
+        "siano piaciuti"
       ],
       "subj_imp": [
         "piacessi",
@@ -4684,20 +6160,20 @@
         "piacessero"
       ],
       "trap_pass": [
-        "ero piacato",
-        "eri piacato",
-        "era piacato",
-        "eravamo piacati",
-        "eravate piacati",
-        "erano piacati"
+        "ero piaciuto",
+        "eri piaciuto",
+        "era piaciuto",
+        "eravamo piaciuti",
+        "eravate piaciuti",
+        "erano piaciuti"
       ],
       "fut_ant": [
-        "sarò piacato",
-        "sarai piacato",
-        "sarà piacato",
-        "saremo piacati",
-        "sarete piacati",
-        "saranno piacati"
+        "sarò piaciuto",
+        "sarai piaciuto",
+        "sarà piaciuto",
+        "saremo piaciuti",
+        "sarete piaciuti",
+        "saranno piaciuti"
       ],
       "imp": [
         "piacevo",
@@ -4706,16 +6182,46 @@
         "piacevamo",
         "piacevate",
         "piacevano"
+      ],
+      "subj_trap": [
+        "fossi piaciuto",
+        "fossi piaciuto",
+        "fosse piaciuto",
+        "fossimo piaciuti",
+        "foste piaciuti",
+        "fossero piaciuti"
+      ],
+      "pass_rem": [
+        "piacqui",
+        "piacesti",
+        "piacque",
+        "piacemmo",
+        "piaceste",
+        "piacquero"
+      ],
+      "trap_rem": [
+        "fui piaciuto",
+        "fosti piaciuto",
+        "fu piaciuto",
+        "fummo piaciuti",
+        "foste piaciuti",
+        "furono piaciuti"
       ]
     },
     "usage_hint": "piacere a (qualcuno: mi piace il caffè)",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:piacere:verb",
+    "regularity": "irregular"
   },
   "rompere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "avere",
     "level": "A1",
     "definition": "Spezzare in parti.",
+    "transcription": "/ˈrom.pe.re/",
+    "examples": [
+      "Il bambino ha rotto il bicchiere di vetro cadendo."
+    ],
     "antonyms": [
       "aggiustare"
     ],
@@ -4753,20 +6259,19 @@
         "romperebbero"
       ],
       "subj": [
-        "che io rompi",
-        "che tu rompi",
-        "che lui/lei rompi",
+        "che io rompa",
+        "che tu rompa",
+        "che egli rompa",
         "che noi rompiamo",
         "che voi rompiate",
-        "che loro rompino"
+        "che essi rompano"
       ],
       "impv": [
-        "rompa",
+        "rompi",
         "rompiamo",
-        "rompate"
+        "rompete"
       ],
       "part": [
-        "rompente",
         "rotto"
       ],
       "cond_pass": [
@@ -4816,16 +6321,46 @@
         "rompevamo",
         "rompevate",
         "rompevano"
+      ],
+      "subj_trap": [
+        "avessi rotto",
+        "avessi rotto",
+        "avesse rotto",
+        "avessimo rotto",
+        "aveste rotto",
+        "avessero rotto"
+      ],
+      "pass_rem": [
+        "ruppi",
+        "rompesti",
+        "ruppe",
+        "rompemmo",
+        "rompeste",
+        "ruppero"
+      ],
+      "trap_rem": [
+        "ebbi rotto",
+        "avesti rotto",
+        "ebbe rotto",
+        "avemmo rotto",
+        "aveste rotto",
+        "ebbero rotto"
       ]
     },
     "usage_hint": "+ oggetto diretto (rompere un vetro)",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:rompere:verb",
+    "regularity": "irregular"
   },
   "appartenere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "essere",
     "level": "A2",
     "definition": "Essere di proprietà.",
+    "transcription": "/ap.par.teˈneː.re/",
+    "examples": [
+      "Questo libro di grammatica appartiene a mio fratello."
+    ],
     "antonyms": [
       "alienare"
     ],
@@ -4839,12 +6374,12 @@
         "appartengono"
       ],
       "pc": [
-        "sono appartenato",
-        "sei appartenato",
-        "è appartenato",
-        "siamo appartenati",
-        "siete appartenati",
-        "sono appartenati"
+        "sono appartenuto",
+        "sei appartenuto",
+        "è appartenuto",
+        "siamo appartenuti",
+        "siete appartenuti",
+        "sono appartenuti"
       ],
       "fut": [
         "apparterrò",
@@ -4863,37 +6398,36 @@
         "apparterrebbero"
       ],
       "subj": [
-        "che io apparteni",
-        "che tu apparteni",
-        "che lui/lei apparteni",
+        "che io appartenga",
+        "che tu appartenga",
+        "che egli appartenga",
         "che noi apparteniamo",
         "che voi apparteniate",
-        "che loro appartenino"
+        "che essi appartengano"
       ],
       "impv": [
-        "appartena",
+        "appartieni",
         "apparteniamo",
-        "appartenate"
+        "appartenete"
       ],
       "part": [
-        "appartenente",
         "appartenuto"
       ],
       "cond_pass": [
-        "sarei appartenato",
-        "saresti appartenato",
-        "sarebbe appartenato",
-        "saremmo appartenati",
-        "sareste appartenati",
-        "sarebbero appartenati"
+        "sarei appartenuto",
+        "saresti appartenuto",
+        "sarebbe appartenuto",
+        "saremmo appartenuti",
+        "sareste appartenuti",
+        "sarebbero appartenuti"
       ],
       "subj_pass": [
-        "sia appartenato",
-        "sia appartenato",
-        "sia appartenato",
-        "siamo appartenati",
-        "siate appartenati",
-        "siano appartenati"
+        "sia appartenuto",
+        "sia appartenuto",
+        "sia appartenuto",
+        "siamo appartenuti",
+        "siate appartenuti",
+        "siano appartenuti"
       ],
       "subj_imp": [
         "appartenessi",
@@ -4904,20 +6438,20 @@
         "appartenessero"
       ],
       "trap_pass": [
-        "ero appartenato",
-        "eri appartenato",
-        "era appartenato",
-        "eravamo appartenati",
-        "eravate appartenati",
-        "erano appartenati"
+        "ero appartenuto",
+        "eri appartenuto",
+        "era appartenuto",
+        "eravamo appartenuti",
+        "eravate appartenuti",
+        "erano appartenuti"
       ],
       "fut_ant": [
-        "sarò appartenato",
-        "sarai appartenato",
-        "sarà appartenato",
-        "saremo appartenati",
-        "sarete appartenati",
-        "saranno appartenati"
+        "sarò appartenuto",
+        "sarai appartenuto",
+        "sarà appartenuto",
+        "saremo appartenuti",
+        "sarete appartenuti",
+        "saranno appartenuti"
       ],
       "imp": [
         "appartenevo",
@@ -4926,17 +6460,46 @@
         "appartenevamo",
         "appartenevate",
         "appartenevano"
+      ],
+      "subj_trap": [
+        "fossi appartenuto",
+        "fossi appartenuto",
+        "fosse appartenuto",
+        "fossimo appartenuti",
+        "foste appartenuti",
+        "fossero appartenuti"
+      ],
+      "pass_rem": [
+        "appartenni",
+        "appartenesti",
+        "appartenne",
+        "appartenemmo",
+        "apparteneste",
+        "appartennero"
+      ],
+      "trap_rem": [
+        "fui appartenuto",
+        "fosti appartenuto",
+        "fu appartenuto",
+        "fummo appartenuti",
+        "foste appartenuti",
+        "furono appartenuti"
       ]
     },
     "usage_hint": "appartenere a (qualcuno)",
     "irregular": true,
-    "needs_review": true
+    "vocabulary_id": "it:appartenere:verb",
+    "regularity": "irregular"
   },
   "comprendere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "avere",
     "level": "A2",
     "definition": "Capire appieno.",
+    "transcription": "/komˈprɛn.de.re/",
+    "examples": [
+      "Comprendo la tua difficoltà."
+    ],
     "antonyms": [
       "fraintendere"
     ],
@@ -4974,20 +6537,19 @@
         "comprenderebbero"
       ],
       "subj": [
-        "che io comprendi",
-        "che tu comprendi",
-        "che lui/lei comprendi",
+        "che io comprenda",
+        "che tu comprenda",
+        "che egli comprenda",
         "che noi comprendiamo",
         "che voi comprendiate",
-        "che loro comprendino"
+        "che essi comprendano"
       ],
       "impv": [
-        "comprenda",
+        "comprendi",
         "comprendiamo",
-        "comprendate"
+        "comprendete"
       ],
       "part": [
-        "comprendente",
         "compreso"
       ],
       "cond_pass": [
@@ -5037,16 +6599,49 @@
         "comprendevamo",
         "comprendevate",
         "comprendevano"
+      ],
+      "subj_trap": [
+        "avessi compreso",
+        "avessi compreso",
+        "avesse compreso",
+        "avessimo compreso",
+        "aveste compreso",
+        "avessero compreso"
+      ],
+      "pass_rem": [
+        "compresi",
+        "comprendesti",
+        "comprese",
+        "comprendemmo",
+        "comprendeste",
+        "compresero"
+      ],
+      "trap_rem": [
+        "ebbi compreso",
+        "avesti compreso",
+        "ebbe compreso",
+        "avemmo compreso",
+        "aveste compreso",
+        "ebbero compreso"
       ]
     },
     "usage_hint": "+ oggetto diretto",
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:comprendere:verb",
+    "regularity": "irregular",
+    "family_root": "prendere",
+    "family_prefix": "com-",
+    "family_meaning": "comprendere qualcosa / qualcuno"
   },
   "decidere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "avere",
     "level": "A2",
     "definition": "Prendere una decisione.",
+    "transcription": "/deˈtʃiː.de.re/",
+    "examples": [
+      "Abbiamo deciso di partire per il mare sabato mattina."
+    ],
     "antonyms": [
       "esitare"
     ],
@@ -5060,12 +6655,12 @@
         "decidono"
       ],
       "pc": [
-        "ho decidato",
-        "hai decidato",
-        "ha decidato",
-        "abbiamo decidato",
-        "avete decidato",
-        "hanno decidato"
+        "ho deciso",
+        "hai deciso",
+        "ha deciso",
+        "abbiamo deciso",
+        "avete deciso",
+        "hanno deciso"
       ],
       "fut": [
         "deciderò",
@@ -5084,37 +6679,36 @@
         "deciderebbero"
       ],
       "subj": [
-        "che io decidi",
-        "che tu decidi",
-        "che lui/lei decidi",
+        "che io decida",
+        "che tu decida",
+        "che egli decida",
         "che noi decidiamo",
         "che voi decidiate",
-        "che loro decidino"
+        "che essi decidano"
       ],
       "impv": [
-        "decida",
+        "decidi",
         "decidiamo",
-        "decidate"
+        "decidete"
       ],
       "part": [
-        "decidente",
         "deciso"
       ],
       "cond_pass": [
-        "avrei decidato",
-        "avresti decidato",
-        "avrebbe decidato",
-        "avremmo decidato",
-        "avreste decidato",
-        "avrebbero decidato"
+        "avrei deciso",
+        "avresti deciso",
+        "avrebbe deciso",
+        "avremmo deciso",
+        "avreste deciso",
+        "avrebbero deciso"
       ],
       "subj_pass": [
-        "abbia decidato",
-        "abbia decidato",
-        "abbia decidato",
-        "abbiamo decidato",
-        "abbiate decidato",
-        "abbiano decidato"
+        "abbia deciso",
+        "abbia deciso",
+        "abbia deciso",
+        "abbiamo deciso",
+        "abbiate deciso",
+        "abbiano deciso"
       ],
       "subj_imp": [
         "decidessi",
@@ -5125,20 +6719,20 @@
         "decidessero"
       ],
       "trap_pass": [
-        "avevo decidato",
-        "avevi decidato",
-        "aveva decidato",
-        "avevamo decidato",
-        "avevate decidato",
-        "avevano decidato"
+        "avevo deciso",
+        "avevi deciso",
+        "aveva deciso",
+        "avevamo deciso",
+        "avevate deciso",
+        "avevano deciso"
       ],
       "fut_ant": [
-        "avrò decidato",
-        "avrai decidato",
-        "avrà decidato",
-        "avremo decidato",
-        "avrete decidato",
-        "avranno decidato"
+        "avrò deciso",
+        "avrai deciso",
+        "avrà deciso",
+        "avremo deciso",
+        "avrete deciso",
+        "avranno deciso"
       ],
       "imp": [
         "decidevo",
@@ -5147,17 +6741,46 @@
         "decidevamo",
         "decidevate",
         "decidevano"
+      ],
+      "subj_trap": [
+        "avessi deciso",
+        "avessi deciso",
+        "avesse deciso",
+        "avessimo deciso",
+        "aveste deciso",
+        "avessero deciso"
+      ],
+      "pass_rem": [
+        "decisi",
+        "decidesti",
+        "decise",
+        "decidemmo",
+        "decideste",
+        "decisero"
+      ],
+      "trap_rem": [
+        "ebbi deciso",
+        "avesti deciso",
+        "ebbe deciso",
+        "avemmo deciso",
+        "aveste deciso",
+        "ebbero deciso"
       ]
     },
     "usage_hint": "decidere di (fare qualcosa)",
-    "irregular": false,
-    "needs_review": true
+    "irregular": true,
+    "vocabulary_id": "it:decidere:verb",
+    "regularity": "irregular"
   },
   "raccogliere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "avere",
     "level": "A2",
     "definition": "Prendere da terra.",
+    "transcription": "/rakˈkɔʎ.ʎe.re/",
+    "examples": [
+      "Raccolgo i fiori nel giardino."
+    ],
     "antonyms": [
       "disperdere"
     ],
@@ -5171,12 +6794,12 @@
         "raccolgono"
       ],
       "pc": [
-        "ho raccogliato",
-        "hai raccogliato",
-        "ha raccogliato",
-        "abbiamo raccogliato",
-        "avete raccogliato",
-        "hanno raccogliato"
+        "ho raccolto",
+        "hai raccolto",
+        "ha raccolto",
+        "abbiamo raccolto",
+        "avete raccolto",
+        "hanno raccolto"
       ],
       "fut": [
         "raccoglierò",
@@ -5195,37 +6818,36 @@
         "raccoglierebbero"
       ],
       "subj": [
-        "che io raccoglii",
-        "che tu raccoglii",
-        "che lui/lei raccoglii",
-        "che noi raccogliiamo",
-        "che voi raccogliiate",
-        "che loro raccogliino"
+        "che io raccolga",
+        "che tu raccolga",
+        "che egli raccolga",
+        "che noi raccogliamo",
+        "che voi raccogliate",
+        "che essi raccolgano"
       ],
       "impv": [
-        "raccoglia",
-        "raccogliiamo",
-        "raccogliate"
+        "raccogli",
+        "raccogliamo",
+        "raccogliete"
       ],
       "part": [
-        "raccogliente",
         "raccolto"
       ],
       "cond_pass": [
-        "avrei raccogliato",
-        "avresti raccogliato",
-        "avrebbe raccogliato",
-        "avremmo raccogliato",
-        "avreste raccogliato",
-        "avrebbero raccogliato"
+        "avrei raccolto",
+        "avresti raccolto",
+        "avrebbe raccolto",
+        "avremmo raccolto",
+        "avreste raccolto",
+        "avrebbero raccolto"
       ],
       "subj_pass": [
-        "abbia raccogliato",
-        "abbia raccogliato",
-        "abbia raccogliato",
-        "abbiamo raccogliato",
-        "abbiate raccogliato",
-        "abbiano raccogliato"
+        "abbia raccolto",
+        "abbia raccolto",
+        "abbia raccolto",
+        "abbiamo raccolto",
+        "abbiate raccolto",
+        "abbiano raccolto"
       ],
       "subj_imp": [
         "raccogliessi",
@@ -5236,20 +6858,20 @@
         "raccogliessero"
       ],
       "trap_pass": [
-        "avevo raccogliato",
-        "avevi raccogliato",
-        "aveva raccogliato",
-        "avevamo raccogliato",
-        "avevate raccogliato",
-        "avevano raccogliato"
+        "avevo raccolto",
+        "avevi raccolto",
+        "aveva raccolto",
+        "avevamo raccolto",
+        "avevate raccolto",
+        "avevano raccolto"
       ],
       "fut_ant": [
-        "avrò raccogliato",
-        "avrai raccogliato",
-        "avrà raccogliato",
-        "avremo raccogliato",
-        "avrete raccogliato",
-        "avranno raccogliato"
+        "avrò raccolto",
+        "avrai raccolto",
+        "avrà raccolto",
+        "avremo raccolto",
+        "avrete raccolto",
+        "avranno raccolto"
       ],
       "imp": [
         "raccoglievo",
@@ -5258,17 +6880,46 @@
         "raccoglievamo",
         "raccoglievate",
         "raccoglievano"
+      ],
+      "subj_trap": [
+        "avessi raccolto",
+        "avessi raccolto",
+        "avesse raccolto",
+        "avessimo raccolto",
+        "aveste raccolto",
+        "avessero raccolto"
+      ],
+      "pass_rem": [
+        "raccolsi",
+        "raccogliesti",
+        "raccolse",
+        "raccogliemmo",
+        "raccoglieste",
+        "raccolsero"
+      ],
+      "trap_rem": [
+        "ebbi raccolto",
+        "avesti raccolto",
+        "ebbe raccolto",
+        "avemmo raccolto",
+        "aveste raccolto",
+        "ebbero raccolto"
       ]
     },
     "usage_hint": "+ oggetto diretto",
     "irregular": true,
-    "needs_review": true
+    "vocabulary_id": "it:raccogliere:verb",
+    "regularity": "irregular"
   },
   "raggiungere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "avere",
     "level": "A2",
     "definition": "Giungere a destinazione.",
+    "transcription": "/radˈdʒun.dʒe.re/",
+    "examples": [
+      "Ho raggiunto l'obiettivo di superare l'esame d'italiano."
+    ],
     "antonyms": [
       "allontanarsi"
     ],
@@ -5282,12 +6933,12 @@
         "raggiungono"
       ],
       "pc": [
-        "ho raggiungato",
-        "hai raggiungato",
-        "ha raggiungato",
-        "abbiamo raggiungato",
-        "avete raggiungato",
-        "hanno raggiungato"
+        "ho raggiunto",
+        "hai raggiunto",
+        "ha raggiunto",
+        "abbiamo raggiunto",
+        "avete raggiunto",
+        "hanno raggiunto"
       ],
       "fut": [
         "raggiungerò",
@@ -5306,37 +6957,36 @@
         "raggiungerebbero"
       ],
       "subj": [
-        "che io raggiungi",
-        "che tu raggiungi",
-        "che lui/lei raggiungi",
+        "che io raggiunga",
+        "che tu raggiunga",
+        "che egli raggiunga",
         "che noi raggiungiamo",
         "che voi raggiungiate",
-        "che loro raggiungino"
+        "che essi raggiungano"
       ],
       "impv": [
-        "raggiunga",
+        "raggiungi",
         "raggiungiamo",
-        "raggiungate"
+        "raggiungete"
       ],
       "part": [
-        "raggiungente",
         "raggiunto"
       ],
       "cond_pass": [
-        "avrei raggiungato",
-        "avresti raggiungato",
-        "avrebbe raggiungato",
-        "avremmo raggiungato",
-        "avreste raggiungato",
-        "avrebbero raggiungato"
+        "avrei raggiunto",
+        "avresti raggiunto",
+        "avrebbe raggiunto",
+        "avremmo raggiunto",
+        "avreste raggiunto",
+        "avrebbero raggiunto"
       ],
       "subj_pass": [
-        "abbia raggiungato",
-        "abbia raggiungato",
-        "abbia raggiungato",
-        "abbiamo raggiungato",
-        "abbiate raggiungato",
-        "abbiano raggiungato"
+        "abbia raggiunto",
+        "abbia raggiunto",
+        "abbia raggiunto",
+        "abbiamo raggiunto",
+        "abbiate raggiunto",
+        "abbiano raggiunto"
       ],
       "subj_imp": [
         "raggiungessi",
@@ -5347,20 +6997,20 @@
         "raggiungessero"
       ],
       "trap_pass": [
-        "avevo raggiungato",
-        "avevi raggiungato",
-        "aveva raggiungato",
-        "avevamo raggiungato",
-        "avevate raggiungato",
-        "avevano raggiungato"
+        "avevo raggiunto",
+        "avevi raggiunto",
+        "aveva raggiunto",
+        "avevamo raggiunto",
+        "avevate raggiunto",
+        "avevano raggiunto"
       ],
       "fut_ant": [
-        "avrò raggiungato",
-        "avrai raggiungato",
-        "avrà raggiungato",
-        "avremo raggiungato",
-        "avrete raggiungato",
-        "avranno raggiungato"
+        "avrò raggiunto",
+        "avrai raggiunto",
+        "avrà raggiunto",
+        "avremo raggiunto",
+        "avrete raggiunto",
+        "avranno raggiunto"
       ],
       "imp": [
         "raggiungevo",
@@ -5369,17 +7019,46 @@
         "raggiungevamo",
         "raggiungevate",
         "raggiungevano"
+      ],
+      "subj_trap": [
+        "avessi raggiunto",
+        "avessi raggiunto",
+        "avesse raggiunto",
+        "avessimo raggiunto",
+        "aveste raggiunto",
+        "avessero raggiunto"
+      ],
+      "pass_rem": [
+        "raggiunsi",
+        "raggiungesti",
+        "raggiunse",
+        "raggiungemmo",
+        "raggiungeste",
+        "raggiunsero"
+      ],
+      "trap_rem": [
+        "ebbi raggiunto",
+        "avesti raggiunto",
+        "ebbe raggiunto",
+        "avemmo raggiunto",
+        "aveste raggiunto",
+        "ebbero raggiunto"
       ]
     },
     "usage_hint": "+ oggetto diretto",
-    "irregular": false,
-    "needs_review": true
+    "irregular": true,
+    "vocabulary_id": "it:raggiungere:verb",
+    "regularity": "irregular"
   },
   "ricevere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "avere",
     "level": "A1",
     "definition": "Prendere quanto inviato.",
+    "transcription": "/riˈtʃɛvere/",
+    "examples": [
+      "Spero di ricevere presto una risposta."
+    ],
     "antonyms": [
       "inviare"
     ],
@@ -5417,20 +7096,19 @@
         "riceverebbero"
       ],
       "subj": [
-        "che io ricevi",
-        "che tu ricevi",
-        "che lui/lei ricevi",
+        "che io riceva",
+        "che tu riceva",
+        "che egli riceva",
         "che noi riceviamo",
         "che voi riceviate",
-        "che loro ricevino"
+        "che essi ricevano"
       ],
       "impv": [
-        "riceva",
+        "ricevi",
         "riceviamo",
-        "ricevate"
+        "ricevete"
       ],
       "part": [
-        "ricevente",
         "ricevuto"
       ],
       "cond_pass": [
@@ -5480,16 +7158,46 @@
         "ricevevamo",
         "ricevevate",
         "ricevevano"
+      ],
+      "subj_trap": [
+        "avessi ricevuto",
+        "avessi ricevuto",
+        "avesse ricevuto",
+        "avessimo ricevuto",
+        "aveste ricevuto",
+        "avessero ricevuto"
+      ],
+      "pass_rem": [
+        "ricevei",
+        "ricevesti",
+        "ricevette",
+        "ricevemmo",
+        "riceveste",
+        "ricevettero"
+      ],
+      "trap_rem": [
+        "ebbi ricevuto",
+        "avesti ricevuto",
+        "ebbe ricevuto",
+        "avemmo ricevuto",
+        "aveste ricevuto",
+        "ebbero ricevuto"
       ]
     },
     "usage_hint": "ricevere (qualcosa) da (qualcuno)",
-    "irregular": false
+    "irregular": false,
+    "vocabulary_id": "it:ricevere:verb",
+    "regularity": "regular"
   },
   "ripetere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "avere",
     "level": "A1",
     "definition": "Dire una seconda volta.",
+    "transcription": "/riˈpɛː.te.re/",
+    "examples": [
+      "Può ripetere la frase per favore? Non ho capito."
+    ],
     "antonyms": [
       "tacere"
     ],
@@ -5503,12 +7211,12 @@
         "ripetono"
       ],
       "pc": [
-        "ho ripetato",
-        "hai ripetato",
-        "ha ripetato",
-        "abbiamo ripetato",
-        "avete ripetato",
-        "hanno ripetato"
+        "ho ripetuto",
+        "hai ripetuto",
+        "ha ripetuto",
+        "abbiamo ripetuto",
+        "avete ripetuto",
+        "hanno ripetuto"
       ],
       "fut": [
         "ripeterò",
@@ -5527,37 +7235,36 @@
         "ripeterebbero"
       ],
       "subj": [
-        "che io ripeti",
-        "che tu ripeti",
-        "che lui/lei ripeti",
+        "che io ripeta",
+        "che tu ripeta",
+        "che egli ripeta",
         "che noi ripetiamo",
         "che voi ripetiate",
-        "che loro ripetino"
+        "che essi ripetano"
       ],
       "impv": [
-        "ripeta",
+        "ripeti",
         "ripetiamo",
-        "ripetate"
+        "ripetete"
       ],
       "part": [
-        "ripetente",
         "ripetuto"
       ],
       "cond_pass": [
-        "avrei ripetato",
-        "avresti ripetato",
-        "avrebbe ripetato",
-        "avremmo ripetato",
-        "avreste ripetato",
-        "avrebbero ripetato"
+        "avrei ripetuto",
+        "avresti ripetuto",
+        "avrebbe ripetuto",
+        "avremmo ripetuto",
+        "avreste ripetuto",
+        "avrebbero ripetuto"
       ],
       "subj_pass": [
-        "abbia ripetato",
-        "abbia ripetato",
-        "abbia ripetato",
-        "abbiamo ripetato",
-        "abbiate ripetato",
-        "abbiano ripetato"
+        "abbia ripetuto",
+        "abbia ripetuto",
+        "abbia ripetuto",
+        "abbiamo ripetuto",
+        "abbiate ripetuto",
+        "abbiano ripetuto"
       ],
       "subj_imp": [
         "ripetessi",
@@ -5568,20 +7275,20 @@
         "ripetessero"
       ],
       "trap_pass": [
-        "avevo ripetato",
-        "avevi ripetato",
-        "aveva ripetato",
-        "avevamo ripetato",
-        "avevate ripetato",
-        "avevano ripetato"
+        "avevo ripetuto",
+        "avevi ripetuto",
+        "aveva ripetuto",
+        "avevamo ripetuto",
+        "avevate ripetuto",
+        "avevano ripetuto"
       ],
       "fut_ant": [
-        "avrò ripetato",
-        "avrai ripetato",
-        "avrà ripetato",
-        "avremo ripetato",
-        "avrete ripetato",
-        "avranno ripetato"
+        "avrò ripetuto",
+        "avrai ripetuto",
+        "avrà ripetuto",
+        "avremo ripetuto",
+        "avrete ripetuto",
+        "avranno ripetuto"
       ],
       "imp": [
         "ripetevo",
@@ -5590,17 +7297,46 @@
         "ripetevamo",
         "ripetevate",
         "ripetevano"
+      ],
+      "subj_trap": [
+        "avessi ripetuto",
+        "avessi ripetuto",
+        "avesse ripetuto",
+        "avessimo ripetuto",
+        "aveste ripetuto",
+        "avessero ripetuto"
+      ],
+      "pass_rem": [
+        "ripetei",
+        "ripetesti",
+        "ripetette",
+        "ripetemmo",
+        "ripeteste",
+        "ripetettero"
+      ],
+      "trap_rem": [
+        "ebbi ripetuto",
+        "avesti ripetuto",
+        "ebbe ripetuto",
+        "avemmo ripetuto",
+        "aveste ripetuto",
+        "ebbero ripetuto"
       ]
     },
     "usage_hint": "+ oggetto diretto",
     "irregular": false,
-    "needs_review": true
+    "vocabulary_id": "it:ripetere:verb",
+    "regularity": "regular"
   },
   "scegliere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "avere",
     "level": "A1",
     "definition": "Effettuare una scelta.",
+    "transcription": "/ˈʃeʎ.ʎe.re/",
+    "examples": [
+      "Scegli il primo piatto che desideri ordinare."
+    ],
     "antonyms": [
       "scartare"
     ],
@@ -5614,12 +7350,12 @@
         "scelgono"
       ],
       "pc": [
-        "ho scegliato",
-        "hai scegliato",
-        "ha scegliato",
-        "abbiamo scegliato",
-        "avete scegliato",
-        "hanno scegliato"
+        "ho scelto",
+        "hai scelto",
+        "ha scelto",
+        "abbiamo scelto",
+        "avete scelto",
+        "hanno scelto"
       ],
       "fut": [
         "sceglierò",
@@ -5638,37 +7374,36 @@
         "sceglierebbero"
       ],
       "subj": [
-        "che io sceglii",
-        "che tu sceglii",
-        "che lui/lei sceglii",
-        "che noi scegliiamo",
-        "che voi scegliiate",
-        "che loro scegliino"
+        "che io scelga",
+        "che tu scelga",
+        "che egli scelga",
+        "che noi scegliamo",
+        "che voi scegliate",
+        "che essi scelgano"
       ],
       "impv": [
-        "sceglia",
-        "scegliiamo",
-        "scegliate"
+        "scegli",
+        "scegliamo",
+        "scegliete"
       ],
       "part": [
-        "scegliente",
         "scelto"
       ],
       "cond_pass": [
-        "avrei scegliato",
-        "avresti scegliato",
-        "avrebbe scegliato",
-        "avremmo scegliato",
-        "avreste scegliato",
-        "avrebbero scegliato"
+        "avrei scelto",
+        "avresti scelto",
+        "avrebbe scelto",
+        "avremmo scelto",
+        "avreste scelto",
+        "avrebbero scelto"
       ],
       "subj_pass": [
-        "abbia scegliato",
-        "abbia scegliato",
-        "abbia scegliato",
-        "abbiamo scegliato",
-        "abbiate scegliato",
-        "abbiano scegliato"
+        "abbia scelto",
+        "abbia scelto",
+        "abbia scelto",
+        "abbiamo scelto",
+        "abbiate scelto",
+        "abbiano scelto"
       ],
       "subj_imp": [
         "scegliessi",
@@ -5679,20 +7414,20 @@
         "scegliessero"
       ],
       "trap_pass": [
-        "avevo scegliato",
-        "avevi scegliato",
-        "aveva scegliato",
-        "avevamo scegliato",
-        "avevate scegliato",
-        "avevano scegliato"
+        "avevo scelto",
+        "avevi scelto",
+        "aveva scelto",
+        "avevamo scelto",
+        "avevate scelto",
+        "avevano scelto"
       ],
       "fut_ant": [
-        "avrò scegliato",
-        "avrai scegliato",
-        "avrà scegliato",
-        "avremo scegliato",
-        "avrete scegliato",
-        "avranno scegliato"
+        "avrò scelto",
+        "avrai scelto",
+        "avrà scelto",
+        "avremo scelto",
+        "avrete scelto",
+        "avranno scelto"
       ],
       "imp": [
         "sceglievo",
@@ -5701,17 +7436,46 @@
         "sceglievamo",
         "sceglievate",
         "sceglievano"
+      ],
+      "subj_trap": [
+        "avessi scelto",
+        "avessi scelto",
+        "avesse scelto",
+        "avessimo scelto",
+        "aveste scelto",
+        "avessero scelto"
+      ],
+      "pass_rem": [
+        "scelsi",
+        "scegliesti",
+        "scelse",
+        "scegliemmo",
+        "sceglieste",
+        "scelsero"
+      ],
+      "trap_rem": [
+        "ebbi scelto",
+        "avesti scelto",
+        "ebbe scelto",
+        "avemmo scelto",
+        "aveste scelto",
+        "ebbero scelto"
       ]
     },
     "usage_hint": "scegliere + oggetto diretto / di (fare)",
     "irregular": true,
-    "needs_review": true
+    "vocabulary_id": "it:scegliere:verb",
+    "regularity": "irregular"
   },
   "uccidere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "avere",
     "level": "A2",
     "definition": "Togliere la vita.",
+    "transcription": "/utˈtʃidere/",
+    "examples": [
+      "Non bisogna uccidere gli insetti senza motivo."
+    ],
     "antonyms": [
       "salvare"
     ],
@@ -5725,12 +7489,12 @@
         "uccidono"
       ],
       "pc": [
-        "ho uccidato",
-        "hai uccidato",
-        "ha uccidato",
-        "abbiamo uccidato",
-        "avete uccidato",
-        "hanno uccidato"
+        "ho ucciso",
+        "hai ucciso",
+        "ha ucciso",
+        "abbiamo ucciso",
+        "avete ucciso",
+        "hanno ucciso"
       ],
       "fut": [
         "ucciderò",
@@ -5749,37 +7513,36 @@
         "ucciderebbero"
       ],
       "subj": [
-        "che io uccidi",
-        "che tu uccidi",
-        "che lui/lei uccidi",
+        "che io uccida",
+        "che tu uccida",
+        "che egli uccida",
         "che noi uccidiamo",
         "che voi uccidiate",
-        "che loro uccidino"
+        "che essi uccidano"
       ],
       "impv": [
-        "uccida",
+        "uccidi",
         "uccidiamo",
-        "uccidate"
+        "uccidete"
       ],
       "part": [
-        "uccidente",
         "ucciso"
       ],
       "cond_pass": [
-        "avrei uccidato",
-        "avresti uccidato",
-        "avrebbe uccidato",
-        "avremmo uccidato",
-        "avreste uccidato",
-        "avrebbero uccidato"
+        "avrei ucciso",
+        "avresti ucciso",
+        "avrebbe ucciso",
+        "avremmo ucciso",
+        "avreste ucciso",
+        "avrebbero ucciso"
       ],
       "subj_pass": [
-        "abbia uccidato",
-        "abbia uccidato",
-        "abbia uccidato",
-        "abbiamo uccidato",
-        "abbiate uccidato",
-        "abbiano uccidato"
+        "abbia ucciso",
+        "abbia ucciso",
+        "abbia ucciso",
+        "abbiamo ucciso",
+        "abbiate ucciso",
+        "abbiano ucciso"
       ],
       "subj_imp": [
         "uccidessi",
@@ -5790,20 +7553,20 @@
         "uccidessero"
       ],
       "trap_pass": [
-        "avevo uccidato",
-        "avevi uccidato",
-        "aveva uccidato",
-        "avevamo uccidato",
-        "avevate uccidato",
-        "avevano uccidato"
+        "avevo ucciso",
+        "avevi ucciso",
+        "aveva ucciso",
+        "avevamo ucciso",
+        "avevate ucciso",
+        "avevano ucciso"
       ],
       "fut_ant": [
-        "avrò uccidato",
-        "avrai uccidato",
-        "avrà uccidato",
-        "avremo uccidato",
-        "avrete uccidato",
-        "avranno uccidato"
+        "avrò ucciso",
+        "avrai ucciso",
+        "avrà ucciso",
+        "avremo ucciso",
+        "avrete ucciso",
+        "avranno ucciso"
       ],
       "imp": [
         "uccidevo",
@@ -5812,17 +7575,46 @@
         "uccidevamo",
         "uccidevate",
         "uccidevano"
+      ],
+      "subj_trap": [
+        "avessi ucciso",
+        "avessi ucciso",
+        "avesse ucciso",
+        "avessimo ucciso",
+        "aveste ucciso",
+        "avessero ucciso"
+      ],
+      "pass_rem": [
+        "uccisi",
+        "uccidesti",
+        "uccise",
+        "uccidemmo",
+        "uccideste",
+        "uccisero"
+      ],
+      "trap_rem": [
+        "ebbi ucciso",
+        "avesti ucciso",
+        "ebbe ucciso",
+        "avemmo ucciso",
+        "aveste ucciso",
+        "ebbero ucciso"
       ]
     },
     "usage_hint": "+ oggetto diretto",
-    "irregular": false,
-    "needs_review": true
+    "irregular": true,
+    "vocabulary_id": "it:uccidere:verb",
+    "regularity": "irregular"
   },
   "discutere": {
     "group": "2ª coniugazione (-ere)",
     "auxiliary": "avere",
     "level": "A2",
     "definition": "Esaminare un argomento con altre persone.",
+    "transcription": "/diˈskutere/",
+    "examples": [
+      "Durante la riunione bisogna discutere del budget."
+    ],
     "antonyms": [
       "tacere"
     ],
@@ -5909,30 +7701,59 @@
         "hanno discusso"
       ],
       "subj": [
-        "discuta",
-        "discuta",
-        "discuta",
-        "discutiamo",
-        "discutiate",
-        "discutano"
+        "che io discuta",
+        "che tu discuta",
+        "che egli discuta",
+        "che noi discutiamo",
+        "che voi discutiate",
+        "che essi discutano"
       ],
       "impv": [
-        "discuti!",
-        "discutiamo!",
-        "discutate!"
+        "discuti",
+        "discutiamo",
+        "discutete"
       ],
       "part": [
-        "discutendo",
         "discusso"
+      ],
+      "subj_trap": [
+        "avessi discusso",
+        "avessi discusso",
+        "avesse discusso",
+        "avessimo discusso",
+        "aveste discusso",
+        "avessero discusso"
+      ],
+      "pass_rem": [
+        "discussi",
+        "discutesti",
+        "discusse",
+        "discutemmo",
+        "discuteste",
+        "discussero"
+      ],
+      "trap_rem": [
+        "ebbi discusso",
+        "avesti discusso",
+        "ebbe discusso",
+        "avemmo discusso",
+        "aveste discusso",
+        "ebbero discusso"
       ]
     },
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:discutere:verb",
+    "regularity": "irregular"
   },
   "convincere": {
     "group": "2ª coniugazione (-ere)",
     "level": "B2",
     "auxiliary": "avere",
     "definition": "Persuadere qualcuno della validità di un'idea.",
+    "transcription": "/konˈvin.tʃe.re/",
+    "examples": [
+      "Sono riuscito a convincere il mio amico ad uscire."
+    ],
     "antonyms": [
       "dissuadere"
     ],
@@ -5971,12 +7792,12 @@
         "convinceranno"
       ],
       "subj": [
-        "convinca",
-        "convinca",
-        "convinca",
-        "convinciamo",
-        "convinciate",
-        "convincano"
+        "che io convinca",
+        "che tu convinca",
+        "che egli convinca",
+        "che noi convinciamo",
+        "che voi convinciate",
+        "che essi convincano"
       ],
       "cond": [
         "convincerei",
@@ -5992,7 +7813,6 @@
         "convincete"
       ],
       "part": [
-        "convincendo",
         "convinto"
       ],
       "cond_pass": [
@@ -6034,15 +7854,45 @@
         "avremo convinto",
         "avrete convinto",
         "avranno convinto"
+      ],
+      "subj_trap": [
+        "avessi convinto",
+        "avessi convinto",
+        "avesse convinto",
+        "avessimo convinto",
+        "aveste convinto",
+        "avessero convinto"
+      ],
+      "pass_rem": [
+        "convinsi",
+        "convincesti",
+        "convinse",
+        "convincemmo",
+        "convinceste",
+        "convinsero"
+      ],
+      "trap_rem": [
+        "ebbi convinto",
+        "avesti convinto",
+        "ebbe convinto",
+        "avemmo convinto",
+        "aveste convinto",
+        "ebbero convinto"
       ]
     },
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:convincere:verb",
+    "regularity": "irregular"
   },
   "prevedere": {
     "group": "2ª coniugazione (-ere)",
-    "level": "B2+",
+    "level": "B2",
     "auxiliary": "avere",
     "definition": "Immaginare in anticipo eventi futuri.",
+    "transcription": "/preveˈde.re/",
+    "examples": [
+      "Le previsioni prevedono pioggia per domani."
+    ],
     "antonyms": [
       "trascurare"
     ],
@@ -6081,20 +7931,20 @@
         "prevedranno"
       ],
       "subj": [
-        "preveda",
-        "preveda",
-        "preveda",
-        "prevediamo",
-        "prevediate",
-        "prevedano"
+        "che io preveda",
+        "che tu preveda",
+        "che egli preveda",
+        "che noi prevediamo",
+        "che voi prevediate",
+        "che essi prevedano"
       ],
       "cond": [
-        "prevederei",
-        "prevederesti",
-        "prevederebbe",
-        "prevederemmo",
-        "prevedereste",
-        "prevederebbero"
+        "prevedrei",
+        "prevedresti",
+        "prevedrebbe",
+        "prevedremmo",
+        "prevedreste",
+        "prevedrebbero"
       ],
       "impv": [
         "prevedi",
@@ -6102,7 +7952,6 @@
         "prevedete"
       ],
       "part": [
-        "prevedendo",
         "previsto"
       ],
       "cond_pass": [
@@ -6144,14 +7993,47 @@
         "avremo previsto",
         "avrete previsto",
         "avranno previsto"
+      ],
+      "subj_trap": [
+        "avessi previsto",
+        "avessi previsto",
+        "avesse previsto",
+        "avessimo previsto",
+        "aveste previsto",
+        "avessero previsto"
+      ],
+      "pass_rem": [
+        "previdi",
+        "prevedesti",
+        "previde",
+        "prevedemmo",
+        "prevedeste",
+        "previdero"
+      ],
+      "trap_rem": [
+        "ebbi previsto",
+        "avesti previsto",
+        "ebbe previsto",
+        "avemmo previsto",
+        "aveste previsto",
+        "ebbero previsto"
       ]
     },
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:prevedere:verb",
+    "regularity": "irregular",
+    "family_root": "vedere",
+    "family_prefix": "pre-",
+    "family_meaning": "prevedere un evento / una conseguenza"
   },
   "insistere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "B1",
     "definition": "Persistere con fermezza in una richiesta o opinione.",
+    "transcription": "/inˈsis.te.re/",
+    "examples": [
+      "Insisto affinché tu venga a pranzo da noi la domenica."
+    ],
     "antonyms": [
       "cedere"
     ],
@@ -6253,14 +8135,44 @@
         "abbiamo insistito",
         "avete insistito",
         "hanno insistito"
+      ],
+      "subj_trap": [
+        "avessi insistito",
+        "avessi insistito",
+        "avesse insistito",
+        "avessimo insistito",
+        "aveste insistito",
+        "avessero insistito"
+      ],
+      "pass_rem": [
+        "insistei",
+        "insistesti",
+        "insistette",
+        "insistemmo",
+        "insisteste",
+        "insistettero"
+      ],
+      "trap_rem": [
+        "ebbi insistito",
+        "avesti insistito",
+        "ebbe insistito",
+        "avemmo insistito",
+        "aveste insistito",
+        "ebbero insistito"
       ]
     },
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:insistere:verb",
+    "regularity": "irregular"
   },
   "assumere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "B1",
     "definition": "Prendere alle proprie dipendenze un lavoratore.",
+    "transcription": "/asˈsuː.me.re/",
+    "examples": [
+      "L'azienda intende assumere tre nuovi sviluppatori."
+    ],
     "antonyms": [
       "licenziare"
     ],
@@ -6362,14 +8274,46 @@
         "abbiamo assunto",
         "avete assunto",
         "hanno assunto"
+      ],
+      "subj_trap": [
+        "avessi assunto",
+        "avessi assunto",
+        "avesse assunto",
+        "avessimo assunto",
+        "aveste assunto",
+        "avessero assunto"
+      ],
+      "pass_rem": [
+        "assunsi",
+        "assumesti",
+        "assunse",
+        "assumemmo",
+        "assumeste",
+        "assunsero"
+      ],
+      "trap_rem": [
+        "ebbi assunto",
+        "avesti assunto",
+        "ebbe assunto",
+        "avemmo assunto",
+        "aveste assunto",
+        "ebbero assunto"
       ]
     },
-    "irregular": false
+    "irregular": true,
+    "vocabulary_id": "it:assumere:verb",
+    "regularity": "irregular"
   },
   "ottenere": {
-    "group": "2a coniugazione",
+    "group": "2ª coniugazione (-ere)",
     "level": "A2",
     "definition": "Raggiungere o ricevere qualcosa a seguito di sforzo o richiesta.",
+    "transcription": "/otteˈnere/",
+    "examples": [
+      "Ottengo un buon stipendio.",
+      "Lui si stanca velocemente.",
+      "Lei ottiene una promozione."
+    ],
     "antonyms": [
       "perdere"
     ],
@@ -6469,17 +8413,47 @@
         "avremo ottenuto",
         "avrete ottenuto",
         "avranno ottenuto"
+      ],
+      "subj_trap": [
+        "avessi ottenuto",
+        "avessi ottenuto",
+        "avesse ottenuto",
+        "avessimo ottenuto",
+        "aveste ottenuto",
+        "avessero ottenuto"
+      ],
+      "pass_rem": [
+        "ottenni",
+        "ottenesti",
+        "ottenne",
+        "ottenemmo",
+        "otteneste",
+        "ottennero"
+      ],
+      "trap_rem": [
+        "ebbi ottenuto",
+        "avesti ottenuto",
+        "ebbe ottenuto",
+        "avemmo ottenuto",
+        "aveste ottenuto",
+        "ebbero ottenuto"
       ]
     },
     "usage_hint": "+ oggetto diretto (ottenere un risultato)",
     "auxiliary": "avere",
-    "irregular": true
+    "irregular": true,
+    "vocabulary_id": "it:ottenere:verb",
+    "regularity": "irregular"
   },
   "dispiacere": {
-    "group": "ere",
+    "group": "2ª coniugazione (-ere)",
     "auxiliary": "essere",
     "level": "A2",
     "definition": "Causare dispiacere o rammarico.",
+    "transcription": "/dispiˈa.tʃe.re/",
+    "examples": [
+      "Mi dispiace non poter venire."
+    ],
     "antonyms": [
       "piacere"
     ],
@@ -6515,8 +8489,1925 @@
         "dispiacevamo",
         "dispiacevate",
         "dispiacevano"
+      ],
+      "cond": [
+        "dispiacerei",
+        "dispiaceresti",
+        "dispiacerebbe",
+        "dispiaceremmo",
+        "dispiacereste",
+        "dispiacerebbero"
+      ],
+      "subj": [
+        "che io dispiaccia",
+        "che tu dispiaccia",
+        "che egli dispiaccia",
+        "che noi dispiacciamo",
+        "che voi dispiacciate",
+        "che essi dispiacciano"
+      ],
+      "subj_imp": [
+        "dispiacessi",
+        "dispiacessi",
+        "dispiacesse",
+        "dispiacessimo",
+        "dispiaceste",
+        "dispiacessero"
+      ],
+      "impv": [
+        "dispiaci",
+        "dispiacciamo",
+        "dispiacete"
+      ],
+      "part": [
+        "dispiaciuto"
+      ],
+      "trap_pass": [
+        "ero dispiaciuto",
+        "eri dispiaciuto",
+        "era dispiaciuto",
+        "eravamo dispiaciuti",
+        "eravate dispiaciuti",
+        "erano dispiaciuti"
+      ],
+      "fut_ant": [
+        "sarò dispiaciuto",
+        "sarai dispiaciuto",
+        "sarà dispiaciuto",
+        "saremo dispiaciuti",
+        "sarete dispiaciuti",
+        "saranno dispiaciuti"
+      ],
+      "cond_pass": [
+        "sarei dispiaciuto",
+        "saresti dispiaciuto",
+        "sarebbe dispiaciuto",
+        "saremmo dispiaciuti",
+        "sareste dispiaciuti",
+        "sarebbero dispiaciuti"
+      ],
+      "subj_pass": [
+        "sia dispiaciuto",
+        "sia dispiaciuto",
+        "sia dispiaciuto",
+        "siamo dispiaciuti",
+        "siate dispiaciuti",
+        "siano dispiaciuti"
+      ],
+      "subj_trap": [
+        "fossi dispiaciuto",
+        "fossi dispiaciuto",
+        "fosse dispiaciuto",
+        "fossimo dispiaciuti",
+        "foste dispiaciuti",
+        "fossero dispiaciuti"
+      ],
+      "pass_rem": [
+        "dispiacqui",
+        "dispiacesti",
+        "dispiacque",
+        "dispiacemmo",
+        "dispiaceste",
+        "dispiacquero"
+      ],
+      "trap_rem": [
+        "fui dispiaciuto",
+        "fosti dispiaciuto",
+        "fu dispiaciuto",
+        "fummo dispiaciuti",
+        "foste dispiaciuti",
+        "furono dispiaciuti"
       ]
     },
-    "irregular": true
+    "irregular": true,
+    "usage_hint": "dispiacere a (qualcuno) / di (qualcosa)",
+    "vocabulary_id": "it:dispiacere:verb",
+    "regularity": "irregular"
+  },
+  "risolvere": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "B1",
+    "definition": "Trovare la soluzione di un problema.",
+    "transcription": "/riˈzɔl.ve.re/",
+    "examples": [
+      "Abbiamo risolto la questione tecnica in poco tempo."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "risolvo",
+        "risolvi",
+        "risolve",
+        "risolviamo",
+        "risolvete",
+        "risolvono"
+      ],
+      "imp": [
+        "risolvevo",
+        "risolvevi",
+        "risolveva",
+        "risolvevamo",
+        "risolvevate",
+        "risolvevano"
+      ],
+      "fut": [
+        "risolverò",
+        "risolverai",
+        "risolverà",
+        "risolveremo",
+        "risolverete",
+        "risolveranno"
+      ],
+      "cond": [
+        "risolverei",
+        "risolveresti",
+        "risolverebbe",
+        "risolveremmo",
+        "risolvereste",
+        "risolverebbero"
+      ],
+      "subj": [
+        "che io risolva",
+        "che tu risolva",
+        "che egli risolva",
+        "che noi risolviamo",
+        "che voi risolviate",
+        "che essi risolvano"
+      ],
+      "subj_imp": [
+        "risolvessi",
+        "risolvessi",
+        "risolvesse",
+        "risolvessimo",
+        "risolveste",
+        "risolvessero"
+      ],
+      "impv": [
+        "risolvi",
+        "risolviamo",
+        "risolvete"
+      ],
+      "part": [
+        "risolto"
+      ],
+      "pc": [
+        "ho risolto",
+        "hai risolto",
+        "ha risolto",
+        "abbiamo risolto",
+        "avete risolto",
+        "hanno risolto"
+      ],
+      "trap_pass": [
+        "avevo risolto",
+        "avevi risolto",
+        "aveva risolto",
+        "avevamo risolto",
+        "avevate risolto",
+        "avevano risolto"
+      ],
+      "fut_ant": [
+        "avrò risolto",
+        "avrai risolto",
+        "avrà risolto",
+        "avremo risolto",
+        "avrete risolto",
+        "avranno risolto"
+      ],
+      "cond_pass": [
+        "avrei risolto",
+        "avresti risolto",
+        "avrebbe risolto",
+        "avremmo risolto",
+        "avreste risolto",
+        "avrebbero risolto"
+      ],
+      "subj_pass": [
+        "abbia risolto",
+        "abbia risolto",
+        "abbia risolto",
+        "abbiamo risolto",
+        "abbiate risolto",
+        "abbiano risolto"
+      ],
+      "subj_trap": [
+        "avessi risolto",
+        "avessi risolto",
+        "avesse risolto",
+        "avessimo risolto",
+        "aveste risolto",
+        "avessero risolto"
+      ],
+      "pass_rem": [
+        "risolsi",
+        "risolvesti",
+        "risolse",
+        "risolvemmo",
+        "risolveste",
+        "risolsero"
+      ],
+      "trap_rem": [
+        "ebbi risolto",
+        "avesti risolto",
+        "ebbe risolto",
+        "avemmo risolto",
+        "aveste risolto",
+        "ebbero risolto"
+      ]
+    },
+    "usage_hint": "risolvere un problema",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:risolvere:verb",
+    "regularity": "irregular"
+  },
+  "spendere": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "A2",
+    "definition": "Usare denaro per comprare o pagare.",
+    "transcription": "/ˈspen.de.re/",
+    "examples": [
+      "Ho speso cinquanta euro per i libri di scuola."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "spendo",
+        "spendi",
+        "spende",
+        "spendiamo",
+        "spendete",
+        "spendono"
+      ],
+      "imp": [
+        "spendevo",
+        "spendevi",
+        "spendeva",
+        "spendevamo",
+        "spendevate",
+        "spendevano"
+      ],
+      "fut": [
+        "spenderò",
+        "spenderai",
+        "spenderà",
+        "spenderemo",
+        "spenderete",
+        "spenderanno"
+      ],
+      "cond": [
+        "spenderei",
+        "spenderesti",
+        "spenderebbe",
+        "spenderemmo",
+        "spendereste",
+        "spenderebbero"
+      ],
+      "subj": [
+        "che io spenda",
+        "che tu spenda",
+        "che egli spenda",
+        "che noi spendiamo",
+        "che voi spendiate",
+        "che essi spendano"
+      ],
+      "subj_imp": [
+        "spendessi",
+        "spendessi",
+        "spendesse",
+        "spendessimo",
+        "spendeste",
+        "spendessero"
+      ],
+      "impv": [
+        "spendi",
+        "spendiamo",
+        "spendete"
+      ],
+      "part": [
+        "speso"
+      ],
+      "pc": [
+        "ho speso",
+        "hai speso",
+        "ha speso",
+        "abbiamo speso",
+        "avete speso",
+        "hanno speso"
+      ],
+      "trap_pass": [
+        "avevo speso",
+        "avevi speso",
+        "aveva speso",
+        "avevamo speso",
+        "avevate speso",
+        "avevano speso"
+      ],
+      "fut_ant": [
+        "avrò speso",
+        "avrai speso",
+        "avrà speso",
+        "avremo speso",
+        "avrete speso",
+        "avranno speso"
+      ],
+      "cond_pass": [
+        "avrei speso",
+        "avresti speso",
+        "avrebbe speso",
+        "avremmo speso",
+        "avreste speso",
+        "avrebbero speso"
+      ],
+      "subj_pass": [
+        "abbia speso",
+        "abbia speso",
+        "abbia speso",
+        "abbiamo speso",
+        "abbiate speso",
+        "abbiano speso"
+      ],
+      "subj_trap": [
+        "avessi speso",
+        "avessi speso",
+        "avesse speso",
+        "avessimo speso",
+        "aveste speso",
+        "avessero speso"
+      ],
+      "pass_rem": [
+        "spesi",
+        "spendesti",
+        "spese",
+        "spendemmo",
+        "spendeste",
+        "spesero"
+      ],
+      "trap_rem": [
+        "ebbi speso",
+        "avesti speso",
+        "ebbe speso",
+        "avemmo speso",
+        "aveste speso",
+        "ebbero speso"
+      ]
+    },
+    "usage_hint": "spendere soldi / tempo",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:spendere:verb",
+    "regularity": "irregular"
+  },
+  "tradurre": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "B1",
+    "definition": "Trasporre un testo o un discorso da una lingua a un'altra.",
+    "transcription": "/traˈdur.re/",
+    "examples": [
+      "Traduco un racconto dall'italiano al francese."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "traduco",
+        "traduci",
+        "traduce",
+        "traduciamo",
+        "traducete",
+        "traducono"
+      ],
+      "imp": [
+        "traducevo",
+        "traducevi",
+        "traduceva",
+        "traducevamo",
+        "traducevate",
+        "traducevano"
+      ],
+      "fut": [
+        "tradurrò",
+        "tradurrai",
+        "tradurrà",
+        "tradurremo",
+        "tradurrete",
+        "tradurranno"
+      ],
+      "cond": [
+        "tradurrei",
+        "tradurresti",
+        "tradurrebbe",
+        "tradurremmo",
+        "tradurreste",
+        "tradurrebbero"
+      ],
+      "subj": [
+        "che io traduca",
+        "che tu traduca",
+        "che egli traduca",
+        "che noi traduciamo",
+        "che voi traduciate",
+        "che essi traducano"
+      ],
+      "impv": [
+        "traduci!",
+        "traduciamo!",
+        "traducete!"
+      ],
+      "part": [
+        "tradotto"
+      ],
+      "cond_pass": [
+        "avrei tradotto",
+        "avresti tradotto",
+        "avrebbe tradotto",
+        "avremmo tradotto",
+        "avreste tradotto",
+        "avrebbero tradotto"
+      ],
+      "subj_pass": [
+        "abbia tradotto",
+        "abbia tradotto",
+        "abbia tradotto",
+        "abbiamo tradotto",
+        "abbiate tradotto",
+        "abbiano tradotto"
+      ],
+      "subj_imp": [
+        "traducessi",
+        "traducessi",
+        "traducesse",
+        "traducessimo",
+        "traduceste",
+        "traducessero"
+      ],
+      "trap_pass": [
+        "avevo tradotto",
+        "avevi tradotto",
+        "aveva tradotto",
+        "avevamo tradotto",
+        "avevate tradotto",
+        "avevano tradotto"
+      ],
+      "fut_ant": [
+        "avrò tradotto",
+        "avrai tradotto",
+        "avrà tradotto",
+        "avremo tradotto",
+        "avrete tradotto",
+        "avranno tradotto"
+      ],
+      "pc": [
+        "ho tradotto",
+        "hai tradotto",
+        "ha tradotto",
+        "abbiamo tradotto",
+        "avete tradotto",
+        "hanno tradotto"
+      ],
+      "subj_trap": [
+        "avessi tradotto",
+        "avessi tradotto",
+        "avesse tradotto",
+        "avessimo tradotto",
+        "aveste tradotto",
+        "avessero tradotto"
+      ],
+      "pass_rem": [
+        "tradussi",
+        "traducesti",
+        "tradusse",
+        "traducemmo",
+        "traduceste",
+        "tradussero"
+      ],
+      "trap_rem": [
+        "ebbi tradotto",
+        "avesti tradotto",
+        "ebbe tradotto",
+        "avemmo tradotto",
+        "aveste tradotto",
+        "ebbero tradotto"
+      ]
+    },
+    "usage_hint": "+ oggetto diretto (tradurre un testo)",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:tradurre:verb",
+    "regularity": "irregular",
+    "family_root": "produrre",
+    "family_prefix": "tra-",
+    "family_meaning": "tradurre da una lingua a un’altra"
+  },
+  "produrre": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "B1",
+    "definition": "Creare, fabbricare o generare qualcosa.",
+    "transcription": "/proˈdur.re/",
+    "examples": [
+      "La fabbrica produce automobili elettriche moderne."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "produco",
+        "produci",
+        "produce",
+        "produciamo",
+        "producete",
+        "producono"
+      ],
+      "imp": [
+        "producevo",
+        "producevi",
+        "produceva",
+        "producevamo",
+        "producevate",
+        "producevano"
+      ],
+      "fut": [
+        "produrrò",
+        "produrrai",
+        "produrrà",
+        "produrremo",
+        "produrrete",
+        "produrranno"
+      ],
+      "cond": [
+        "produrrei",
+        "produrresti",
+        "produrrebbe",
+        "produrremmo",
+        "produrreste",
+        "produrrebbero"
+      ],
+      "subj": [
+        "che io produca",
+        "che tu produca",
+        "che egli produca",
+        "che noi produciamo",
+        "che voi produciate",
+        "che essi producano"
+      ],
+      "impv": [
+        "produci!",
+        "produciamo!",
+        "producete!"
+      ],
+      "part": [
+        "prodotto"
+      ],
+      "cond_pass": [
+        "avrei prodotto",
+        "avresti prodotto",
+        "avrebbe prodotto",
+        "avremmo prodotto",
+        "avreste prodotto",
+        "avrebbero prodotto"
+      ],
+      "subj_pass": [
+        "abbia prodotto",
+        "abbia prodotto",
+        "abbia prodotto",
+        "abbiamo prodotto",
+        "abbiate prodotto",
+        "abbiano prodotto"
+      ],
+      "subj_imp": [
+        "producessi",
+        "producessi",
+        "producesse",
+        "producessimo",
+        "produceste",
+        "producessero"
+      ],
+      "trap_pass": [
+        "avevo prodotto",
+        "avevi prodotto",
+        "aveva prodotto",
+        "avevamo prodotto",
+        "avevate prodotto",
+        "avevano prodotto"
+      ],
+      "fut_ant": [
+        "avrò prodotto",
+        "avrai prodotto",
+        "avrà prodotto",
+        "avremo prodotto",
+        "avrete prodotto",
+        "avranno prodotto"
+      ],
+      "pc": [
+        "ho prodotto",
+        "hai prodotto",
+        "ha prodotto",
+        "abbiamo prodotto",
+        "avete prodotto",
+        "hanno prodotto"
+      ],
+      "subj_trap": [
+        "avessi prodotto",
+        "avessi prodotto",
+        "avesse prodotto",
+        "avessimo prodotto",
+        "aveste prodotto",
+        "avessero prodotto"
+      ],
+      "pass_rem": [
+        "produssi",
+        "producesti",
+        "produsse",
+        "producemmo",
+        "produceste",
+        "produssero"
+      ],
+      "trap_rem": [
+        "ebbi prodotto",
+        "avesti prodotto",
+        "ebbe prodotto",
+        "avemmo prodotto",
+        "aveste prodotto",
+        "ebbero prodotto"
+      ]
+    },
+    "usage_hint": "+ oggetto diretto (produrre energia)",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:produrre:verb",
+    "regularity": "irregular",
+    "family": {
+      "root": "produrre",
+      "note": "Le forme in -durre condividono la radice di produrre: produco → traduco; participio prodotto → tradotto.",
+      "members": [
+        {
+          "verb": "tradurre",
+          "prefix": "tra-",
+          "meaning": "tradurre da una lingua a un’altra"
+        }
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
+    }
+  },
+  "trarre": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "B1",
+    "definition": "Tirare a sé o ricavare da qualcosa.",
+    "transcription": "/ˈtrar.re/",
+    "examples": [
+      "Traggo una conclusione dai dati."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "traggo",
+        "trai",
+        "trae",
+        "traiamo",
+        "traete",
+        "traggono"
+      ],
+      "imp": [
+        "traevo",
+        "traevi",
+        "traeva",
+        "traevamo",
+        "traevate",
+        "traevano"
+      ],
+      "fut": [
+        "trarrò",
+        "trarrai",
+        "trarrà",
+        "trarremo",
+        "trarrete",
+        "trarranno"
+      ],
+      "cond": [
+        "trarrei",
+        "trarresti",
+        "trarrebbe",
+        "trarremmo",
+        "trarreste",
+        "trarrebbero"
+      ],
+      "subj": [
+        "che io tragga",
+        "che tu tragga",
+        "che egli tragga",
+        "che noi traiamo",
+        "che voi traiate",
+        "che essi traggano"
+      ],
+      "impv": [
+        "trai!",
+        "traiamo!",
+        "traete!"
+      ],
+      "part": [
+        "tratto"
+      ],
+      "cond_pass": [
+        "avrei tratto",
+        "avresti tratto",
+        "avrebbe tratto",
+        "avremmo tratto",
+        "avreste tratto",
+        "avrebbero tratto"
+      ],
+      "subj_pass": [
+        "abbia tratto",
+        "abbia tratto",
+        "abbia tratto",
+        "abbiamo tratto",
+        "abbiate tratto",
+        "abbiano tratto"
+      ],
+      "subj_imp": [
+        "traessi",
+        "traessi",
+        "traesse",
+        "traessimo",
+        "traeste",
+        "traessero"
+      ],
+      "trap_pass": [
+        "avevo tratto",
+        "avevi tratto",
+        "aveva tratto",
+        "avevamo tratto",
+        "avevate tratto",
+        "avevano tratto"
+      ],
+      "fut_ant": [
+        "avrò tratto",
+        "avrai tratto",
+        "avrà tratto",
+        "avremo tratto",
+        "avrete tratto",
+        "avranno tratto"
+      ],
+      "pc": [
+        "ho tratto",
+        "hai tratto",
+        "ha tratto",
+        "abbiamo tratto",
+        "avete tratto",
+        "hanno tratto"
+      ],
+      "subj_trap": [
+        "avessi tratto",
+        "avessi tratto",
+        "avesse tratto",
+        "avessimo tratto",
+        "aveste tratto",
+        "avessero tratto"
+      ],
+      "pass_rem": [
+        "trassi",
+        "traesti",
+        "trasse",
+        "traemmo",
+        "traeste",
+        "trassero"
+      ],
+      "trap_rem": [
+        "ebbi tratto",
+        "avesti tratto",
+        "ebbe tratto",
+        "avemmo tratto",
+        "aveste tratto",
+        "ebbero tratto"
+      ]
+    },
+    "usage_hint": "+ oggetto diretto (trarre una conclusione)",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:trarre:verb",
+    "regularity": "irregular"
+  },
+  "porre": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "B1",
+    "definition": "Mettere o collocare in un certo modo.",
+    "transcription": "/ˈpor.re/",
+    "examples": [
+      "Pongo una domanda al relatore."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "pongo",
+        "poni",
+        "pone",
+        "poniamo",
+        "ponete",
+        "pongono"
+      ],
+      "imp": [
+        "ponevo",
+        "ponevi",
+        "poneva",
+        "ponevamo",
+        "ponevate",
+        "ponevano"
+      ],
+      "fut": [
+        "porrò",
+        "porrai",
+        "porrà",
+        "porremo",
+        "porrete",
+        "porranno"
+      ],
+      "cond": [
+        "porrei",
+        "porresti",
+        "porrebbe",
+        "porremmo",
+        "porreste",
+        "porrebbero"
+      ],
+      "subj": [
+        "che io ponga",
+        "che tu ponga",
+        "che egli ponga",
+        "che noi poniamo",
+        "che voi poniate",
+        "che essi pongano"
+      ],
+      "impv": [
+        "poni!",
+        "poniamo!",
+        "ponete!"
+      ],
+      "part": [
+        "posto"
+      ],
+      "cond_pass": [
+        "avrei posto",
+        "avresti posto",
+        "avrebbe posto",
+        "avremmo posto",
+        "avreste posto",
+        "avrebbero posto"
+      ],
+      "subj_pass": [
+        "abbia posto",
+        "abbia posto",
+        "abbia posto",
+        "abbiamo posto",
+        "abbiate posto",
+        "abbiano posto"
+      ],
+      "subj_imp": [
+        "ponessi",
+        "ponessi",
+        "ponesse",
+        "ponessimo",
+        "poneste",
+        "ponessero"
+      ],
+      "trap_pass": [
+        "avevo posto",
+        "avevi posto",
+        "aveva posto",
+        "avevamo posto",
+        "avevate posto",
+        "avevano posto"
+      ],
+      "fut_ant": [
+        "avrò posto",
+        "avrai posto",
+        "avrà posto",
+        "avremo posto",
+        "avrete posto",
+        "avranno posto"
+      ],
+      "pc": [
+        "ho posto",
+        "hai posto",
+        "ha posto",
+        "abbiamo posto",
+        "avete posto",
+        "hanno posto"
+      ],
+      "subj_trap": [
+        "avessi posto",
+        "avessi posto",
+        "avesse posto",
+        "avessimo posto",
+        "aveste posto",
+        "avessero posto"
+      ],
+      "pass_rem": [
+        "posi",
+        "ponesti",
+        "pose",
+        "ponemmo",
+        "poneste",
+        "posero"
+      ],
+      "trap_rem": [
+        "ebbi posto",
+        "avesti posto",
+        "ebbe posto",
+        "avemmo posto",
+        "aveste posto",
+        "ebbero posto"
+      ]
+    },
+    "usage_hint": "+ oggetto diretto (porre una domanda)",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:porre:verb",
+    "regularity": "irregular"
+  },
+  "promuovere": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "B1",
+    "definition": "Favorire lo sviluppo o far passare a una classe superiore.",
+    "transcription": "/proˈmwɔvere/",
+    "examples": [
+      "Il direttore vuole promuovere il suo assistente."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "promuovo",
+        "promuovi",
+        "promuove",
+        "promuoviamo",
+        "promuovete",
+        "promuovono"
+      ],
+      "imp": [
+        "promuovevo",
+        "promuovevi",
+        "promuoveva",
+        "promuovevamo",
+        "promuovevate",
+        "promuovevano"
+      ],
+      "fut": [
+        "promuoverò",
+        "promuoverai",
+        "promuoverà",
+        "promuoveremo",
+        "promuoverete",
+        "promuoveranno"
+      ],
+      "cond": [
+        "promuoverei",
+        "promuoveresti",
+        "promuoverebbe",
+        "promuoveremmo",
+        "promuovereste",
+        "promuoverebbero"
+      ],
+      "subj": [
+        "che io promuova",
+        "che tu promuova",
+        "che egli promuova",
+        "che noi promuoviamo",
+        "che voi promuoviate",
+        "che essi promuovano"
+      ],
+      "impv": [
+        "promuovi!",
+        "promuoviamo!",
+        "promuovete!"
+      ],
+      "part": [
+        "promosso"
+      ],
+      "cond_pass": [
+        "avrei promosso",
+        "avresti promosso",
+        "avrebbe promosso",
+        "avremmo promosso",
+        "avreste promosso",
+        "avrebbero promosso"
+      ],
+      "subj_pass": [
+        "abbia promosso",
+        "abbia promosso",
+        "abbia promosso",
+        "abbiamo promosso",
+        "abbiate promosso",
+        "abbiano promosso"
+      ],
+      "subj_imp": [
+        "promuovessi",
+        "promuovessi",
+        "promuovesse",
+        "promuovessimo",
+        "promuoveste",
+        "promuovessero"
+      ],
+      "trap_pass": [
+        "avevo promosso",
+        "avevi promosso",
+        "aveva promosso",
+        "avevamo promosso",
+        "avevate promosso",
+        "avevano promosso"
+      ],
+      "fut_ant": [
+        "avrò promosso",
+        "avrai promosso",
+        "avrà promosso",
+        "avremo promosso",
+        "avrete promosso",
+        "avranno promosso"
+      ],
+      "pc": [
+        "ho promosso",
+        "hai promosso",
+        "ha promosso",
+        "abbiamo promosso",
+        "avete promosso",
+        "hanno promosso"
+      ],
+      "subj_trap": [
+        "avessi promosso",
+        "avessi promosso",
+        "avesse promosso",
+        "avessimo promosso",
+        "aveste promosso",
+        "avessero promosso"
+      ],
+      "pass_rem": [
+        "promossi",
+        "promovesti",
+        "promosse",
+        "promovemmo",
+        "promoveste",
+        "promossero"
+      ],
+      "trap_rem": [
+        "ebbi promosso",
+        "avesti promosso",
+        "ebbe promosso",
+        "avemmo promosso",
+        "aveste promosso",
+        "ebbero promosso"
+      ]
+    },
+    "usage_hint": "+ oggetto diretto (promuovere un progetto)",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:promuovere:verb",
+    "regularity": "irregular"
+  },
+  "sostenere": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "B1",
+    "definition": "Fornire aiuto morale e materiale a una persona cara.",
+    "transcription": "/sos.teˈneː.re/",
+    "examples": [
+      "Sostengo il mio amico in questo momento difficile."
+    ],
+    "antonyms": [
+      "ostacolare"
+    ],
+    "tenses": {
+      "pres": [
+        "sostengo",
+        "sostieni",
+        "sostiene",
+        "sosteniamo",
+        "sostenete",
+        "sostengono"
+      ],
+      "imp": [
+        "sostenevo",
+        "sostenevi",
+        "sosteneva",
+        "sostenevamo",
+        "sostenevate",
+        "sostenevano"
+      ],
+      "pass_rem": [
+        "sostenni",
+        "sostenesti",
+        "sostenne",
+        "sostenemmo",
+        "sosteneste",
+        "sostennero"
+      ],
+      "fut": [
+        "sosterrò",
+        "sosterrai",
+        "sosterrà",
+        "sosterremo",
+        "sosterrete",
+        "sosterranno"
+      ],
+      "cond": [
+        "sosterrei",
+        "sosterresti",
+        "sosterrebbe",
+        "sosterremmo",
+        "sosterreste",
+        "sosterrebbero"
+      ],
+      "subj": [
+        "sostenga",
+        "sostenga",
+        "sostenga",
+        "sosteniamo",
+        "sosteniate",
+        "sostengano"
+      ],
+      "subj_imp": [
+        "sostenessi",
+        "sostenessi",
+        "sostenesse",
+        "sostenessimo",
+        "sosteneste",
+        "sostenessero"
+      ],
+      "impv": [
+        "sostieni!",
+        "sosteniamo!",
+        "sostenete!"
+      ],
+      "part": [
+        "sostenuto"
+      ],
+      "pc": [
+        "ho sostenuto",
+        "hai sostenuto",
+        "ha sostenuto",
+        "abbiamo sostenuto",
+        "avete sostenuto",
+        "hanno sostenuto"
+      ],
+      "trap_pass": [
+        "avevo sostenuto",
+        "avevi sostenuto",
+        "aveva sostenuto",
+        "avevamo sostenuto",
+        "avevate sostenuto",
+        "avevano sostenuto"
+      ],
+      "fut_ant": [
+        "avrò sostenuto",
+        "avrai sostenuto",
+        "avrà sostenuto",
+        "avremo sostenuto",
+        "avrete sostenuto",
+        "avranno sostenuto"
+      ],
+      "cond_pass": [
+        "avrei sostenuto",
+        "avresti sostenuto",
+        "avrebbe sostenuto",
+        "avremmo sostenuto",
+        "avreste sostenuto",
+        "avrebbero sostenuto"
+      ],
+      "subj_pass": [
+        "abbia sostenuto",
+        "abbia sostenuto",
+        "abbia sostenuto",
+        "abbiamo sostenuto",
+        "abbiate sostenuto",
+        "abbiano sostenuto"
+      ],
+      "subj_trap": [
+        "avessi sostenuto",
+        "avessi sostenuto",
+        "avesse sostenuto",
+        "avessimo sostenuto",
+        "aveste sostenuto",
+        "avessero sostenuto"
+      ],
+      "trap_rem": [
+        "ebbi sostenuto",
+        "avesti sostenuto",
+        "ebbe sostenuto",
+        "avemmo sostenuto",
+        "aveste sostenuto",
+        "ebbero sostenuto"
+      ]
+    },
+    "usage_hint": "+ oggetto diretto",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:sostenere:verb",
+    "regularity": "irregular"
+  },
+  "risorgere": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "C1",
+    "definition": "Rinascere e riprendersi dopo una rovina totale.",
+    "transcription": "/riˈsord͡ʒere/",
+    "examples": [
+      "Dopo il terremoto la città è risorta più forte di prima."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "risorgo",
+        "risorgi",
+        "risorge",
+        "risorgiamo",
+        "risorgete",
+        "risorgono"
+      ],
+      "imp": [
+        "risorgevo",
+        "risorgevi",
+        "risorgeva",
+        "risorgevamo",
+        "risorgevate",
+        "risorgevano"
+      ],
+      "pass_rem": [
+        "risorsi",
+        "risorgesti",
+        "risorse",
+        "risorgemmo",
+        "risorgeste",
+        "risorsero"
+      ],
+      "fut": [
+        "risorgerò",
+        "risorgerai",
+        "risorgerà",
+        "risorgeremo",
+        "risorgerete",
+        "risorgeranno"
+      ],
+      "cond": [
+        "risorgerei",
+        "risorgeresti",
+        "risorgerebbe",
+        "risorgeremmo",
+        "risorgereste",
+        "risorgerebbero"
+      ],
+      "subj": [
+        "risorga",
+        "risorga",
+        "risorga",
+        "risorgiamo",
+        "risorgiate",
+        "risorgano"
+      ],
+      "subj_imp": [
+        "risorgessi",
+        "risorgessi",
+        "risorgesse",
+        "risorgessimo",
+        "risorgeste",
+        "risorgessero"
+      ],
+      "impv": [
+        "risorgi!",
+        "risorgiamo!",
+        "risorgete!"
+      ],
+      "part": [
+        "risorto"
+      ],
+      "pc": [
+        "ho risorto",
+        "hai risorto",
+        "ha risorto",
+        "abbiamo risorto",
+        "avete risorto",
+        "hanno risorto"
+      ],
+      "trap_pass": [
+        "avevo risorto",
+        "avevi risorto",
+        "aveva risorto",
+        "avevamo risorto",
+        "avevate risorto",
+        "avevano risorto"
+      ],
+      "fut_ant": [
+        "avrò risorto",
+        "avrai risorto",
+        "avrà risorto",
+        "avremo risorto",
+        "avrete risorto",
+        "avranno risorto"
+      ],
+      "cond_pass": [
+        "avrei risorto",
+        "avresti risorto",
+        "avrebbe risorto",
+        "avremmo risorto",
+        "avreste risorto",
+        "avrebbero risorto"
+      ],
+      "subj_pass": [
+        "abbia risorto",
+        "abbia risorto",
+        "abbia risorto",
+        "abbiamo risorto",
+        "abbiate risorto",
+        "abbiano risorto"
+      ],
+      "subj_trap": [
+        "avessi risorto",
+        "avessi risorto",
+        "avesse risorto",
+        "avessimo risorto",
+        "aveste risorto",
+        "avessero risorto"
+      ],
+      "trap_rem": [
+        "ebbi risorto",
+        "avesti risorto",
+        "ebbe risorto",
+        "avemmo risorto",
+        "aveste risorto",
+        "ebbero risorto"
+      ]
+    },
+    "usage_hint": "+ oggetto diretto",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:risorgere:verb",
+    "regularity": "irregular"
+  },
+  "pervadere": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "C2",
+    "definition": "Diffondersi e essere presente in ogni parte di qualcosa.",
+    "transcription": "/perˈvadere/",
+    "examples": [
+      "Una cultura del sovraccarico di lavoro pervade il settore dei servizi finanziari."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "pervado",
+        "pervadi",
+        "pervade",
+        "pervadiamo",
+        "pervadete",
+        "pervadono"
+      ],
+      "imp": [
+        "pervadevo",
+        "pervadevi",
+        "pervadeva",
+        "pervadevamo",
+        "pervadevate",
+        "pervadevano"
+      ],
+      "pass_rem": [
+        "pervasi",
+        "pervadesti",
+        "pervase",
+        "pervademmo",
+        "pervadeste",
+        "pervasero"
+      ],
+      "fut": [
+        "pervaderò",
+        "pervaderai",
+        "pervaderà",
+        "pervaderemo",
+        "pervaderete",
+        "pervaderanno"
+      ],
+      "cond": [
+        "pervaderei",
+        "pervaderesti",
+        "pervaderebbe",
+        "pervaderemmo",
+        "pervadereste",
+        "pervaderebbero"
+      ],
+      "subj": [
+        "pervada",
+        "pervada",
+        "pervada",
+        "pervadiamo",
+        "pervadiate",
+        "pervadano"
+      ],
+      "subj_imp": [
+        "pervadessi",
+        "pervadessi",
+        "pervadesse",
+        "pervadessimo",
+        "pervadeste",
+        "pervadessero"
+      ],
+      "impv": [
+        "pervadi!",
+        "pervadiamo!",
+        "pervadete!"
+      ],
+      "part": [
+        "pervaso"
+      ],
+      "pc": [
+        "ho pervaso",
+        "hai pervaso",
+        "ha pervaso",
+        "abbiamo pervaso",
+        "avete pervaso",
+        "hanno pervaso"
+      ],
+      "trap_pass": [
+        "avevo pervaso",
+        "avevi pervaso",
+        "aveva pervaso",
+        "avevamo pervaso",
+        "avevate pervaso",
+        "avevano pervaso"
+      ],
+      "fut_ant": [
+        "avrò pervaso",
+        "avrai pervaso",
+        "avrà pervaso",
+        "avremo pervaso",
+        "avrete pervaso",
+        "avranno pervaso"
+      ],
+      "cond_pass": [
+        "avrei pervaso",
+        "avresti pervaso",
+        "avrebbe pervaso",
+        "avremmo pervaso",
+        "avreste pervaso",
+        "avrebbero pervaso"
+      ],
+      "subj_pass": [
+        "abbia pervaso",
+        "abbia pervaso",
+        "abbia pervaso",
+        "abbiamo pervaso",
+        "abbiate pervaso",
+        "abbiano pervaso"
+      ],
+      "subj_trap": [
+        "avessi pervaso",
+        "avessi pervaso",
+        "avesse pervaso",
+        "avessimo pervaso",
+        "aveste pervaso",
+        "avessero pervaso"
+      ],
+      "trap_rem": [
+        "ebbi pervaso",
+        "avesti pervaso",
+        "ebbe pervaso",
+        "avemmo pervaso",
+        "aveste pervaso",
+        "ebbero pervaso"
+      ]
+    },
+    "usage_hint": "+ oggetto diretto",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:pervadere:verb",
+    "regularity": "irregular"
+  },
+  "trascendere": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "C2",
+    "definition": "Andare oltre i limiti di qualcosa.",
+    "transcription": "/traʃˈʃendere/",
+    "examples": [
+      "La grande arte trascende il momento storico della sua creazione."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "trascendo",
+        "trascendi",
+        "trascende",
+        "trascendiamo",
+        "trascendete",
+        "trascendono"
+      ],
+      "imp": [
+        "trascendevo",
+        "trascendevi",
+        "trascendeva",
+        "trascendevamo",
+        "trascendevate",
+        "trascendevano"
+      ],
+      "pass_rem": [
+        "trascesi",
+        "trascendesti",
+        "trascese",
+        "trascendemmo",
+        "trascendeste",
+        "trascesero"
+      ],
+      "fut": [
+        "trascenderò",
+        "trascenderai",
+        "trascenderà",
+        "trascenderemo",
+        "trascenderete",
+        "trascenderanno"
+      ],
+      "cond": [
+        "trascenderei",
+        "trascenderesti",
+        "trascenderebbe",
+        "trascenderemmo",
+        "trascendereste",
+        "trascenderebbero"
+      ],
+      "subj": [
+        "trascenda",
+        "trascenda",
+        "trascenda",
+        "trascendiamo",
+        "trascendiate",
+        "trascendano"
+      ],
+      "subj_imp": [
+        "trascendessi",
+        "trascendessi",
+        "trascendesse",
+        "trascendessimo",
+        "trascendeste",
+        "trascendessero"
+      ],
+      "impv": [
+        "trascendi!",
+        "trascendiamo!",
+        "trascendete!"
+      ],
+      "part": [
+        "trasceso"
+      ],
+      "pc": [
+        "ho trasceso",
+        "hai trasceso",
+        "ha trasceso",
+        "abbiamo trasceso",
+        "avete trasceso",
+        "hanno trasceso"
+      ],
+      "trap_pass": [
+        "avevo trasceso",
+        "avevi trasceso",
+        "aveva trasceso",
+        "avevamo trasceso",
+        "avevate trasceso",
+        "avevano trasceso"
+      ],
+      "fut_ant": [
+        "avrò trasceso",
+        "avrai trasceso",
+        "avrà trasceso",
+        "avremo trasceso",
+        "avrete trasceso",
+        "avranno trasceso"
+      ],
+      "cond_pass": [
+        "avrei trasceso",
+        "avresti trasceso",
+        "avrebbe trasceso",
+        "avremmo trasceso",
+        "avreste trasceso",
+        "avrebbero trasceso"
+      ],
+      "subj_pass": [
+        "abbia trasceso",
+        "abbia trasceso",
+        "abbia trasceso",
+        "abbiamo trasceso",
+        "abbiate trasceso",
+        "abbiano trasceso"
+      ],
+      "subj_trap": [
+        "avessi trasceso",
+        "avessi trasceso",
+        "avesse trasceso",
+        "avessimo trasceso",
+        "aveste trasceso",
+        "avessero trasceso"
+      ],
+      "trap_rem": [
+        "ebbi trasceso",
+        "avesti trasceso",
+        "ebbe trasceso",
+        "avemmo trasceso",
+        "aveste trasceso",
+        "ebbero trasceso"
+      ]
+    },
+    "usage_hint": "+ oggetto diretto",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:trascendere:verb",
+    "regularity": "irregular"
+  },
+  "fondere": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "C2",
+    "definition": "Combinare due cose distinte come se fossero la stessa cosa.",
+    "transcription": "/ˈfondere/",
+    "examples": [
+      "Il dibattito fonde l'immigrazione con la migrazione irregolare."
+    ],
+    "antonyms": [],
+    "tenses": {
+      "pres": [
+        "fondo",
+        "fondi",
+        "fonde",
+        "fondiamo",
+        "fondete",
+        "fondono"
+      ],
+      "imp": [
+        "fondevo",
+        "fondevi",
+        "fondeva",
+        "fondevamo",
+        "fondevate",
+        "fondevano"
+      ],
+      "pass_rem": [
+        "fusi",
+        "fondesti",
+        "fuse",
+        "fondemmo",
+        "fondeste",
+        "fusero"
+      ],
+      "fut": [
+        "fonderò",
+        "fonderai",
+        "fonderà",
+        "fonderemo",
+        "fonderete",
+        "fonderanno"
+      ],
+      "cond": [
+        "fonderei",
+        "fonderesti",
+        "fonderebbe",
+        "fonderemmo",
+        "fondereste",
+        "fonderebbero"
+      ],
+      "subj": [
+        "fonda",
+        "fonda",
+        "fonda",
+        "fondiamo",
+        "fondiate",
+        "fondano"
+      ],
+      "subj_imp": [
+        "fondessi",
+        "fondessi",
+        "fondesse",
+        "fondessimo",
+        "fondeste",
+        "fondessero"
+      ],
+      "impv": [
+        "fondi!",
+        "fondiamo!",
+        "fondete!"
+      ],
+      "part": [
+        "fuso"
+      ],
+      "pc": [
+        "ho fuso",
+        "hai fuso",
+        "ha fuso",
+        "abbiamo fuso",
+        "avete fuso",
+        "hanno fuso"
+      ],
+      "trap_pass": [
+        "avevo fuso",
+        "avevi fuso",
+        "aveva fuso",
+        "avevamo fuso",
+        "avevate fuso",
+        "avevano fuso"
+      ],
+      "fut_ant": [
+        "avrò fuso",
+        "avrai fuso",
+        "avrà fuso",
+        "avremo fuso",
+        "avrete fuso",
+        "avranno fuso"
+      ],
+      "cond_pass": [
+        "avrei fuso",
+        "avresti fuso",
+        "avrebbe fuso",
+        "avremmo fuso",
+        "avreste fuso",
+        "avrebbero fuso"
+      ],
+      "subj_pass": [
+        "abbia fuso",
+        "abbia fuso",
+        "abbia fuso",
+        "abbiamo fuso",
+        "abbiate fuso",
+        "abbiano fuso"
+      ],
+      "subj_trap": [
+        "avessi fuso",
+        "avessi fuso",
+        "avesse fuso",
+        "avessimo fuso",
+        "aveste fuso",
+        "avessero fuso"
+      ],
+      "trap_rem": [
+        "ebbi fuso",
+        "avesti fuso",
+        "ebbe fuso",
+        "avemmo fuso",
+        "aveste fuso",
+        "ebbero fuso"
+      ]
+    },
+    "usage_hint": "+ oggetto diretto",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:fondere:verb",
+    "regularity": "irregular"
+  },
+  "tenere": {
+    "group": "2ª coniugazione (-ere)",
+    "level": "A1",
+    "definition": "Avere qualcosa con sé, in mano o in una posizione stabile.",
+    "transcription": "/teˈneː.re/",
+    "examples": [
+      "Tengo le chiavi in tasca.",
+      "Tieni la porta aperta, per favore."
+    ],
+    "antonyms": [
+      "lasciare"
+    ],
+    "tenses": {
+      "pres": [
+        "tengo",
+        "tieni",
+        "tiene",
+        "teniamo",
+        "tenete",
+        "tengono"
+      ],
+      "imp": [
+        "tenevo",
+        "tenevi",
+        "teneva",
+        "tenevamo",
+        "tenevate",
+        "tenevano"
+      ],
+      "pass_rem": [
+        "tenni",
+        "tenesti",
+        "tenne",
+        "tenemmo",
+        "teneste",
+        "tennero"
+      ],
+      "pc": [
+        "ho tenuto",
+        "hai tenuto",
+        "ha tenuto",
+        "abbiamo tenuto",
+        "avete tenuto",
+        "hanno tenuto"
+      ],
+      "trap_pass": [
+        "avevo tenuto",
+        "avevi tenuto",
+        "aveva tenuto",
+        "avevamo tenuto",
+        "avevate tenuto",
+        "avevano tenuto"
+      ],
+      "trap_rem": [
+        "ebbi tenuto",
+        "avesti tenuto",
+        "ebbe tenuto",
+        "avemmo tenuto",
+        "aveste tenuto",
+        "ebbero tenuto"
+      ],
+      "fut": [
+        "terrò",
+        "terrai",
+        "terrà",
+        "terremo",
+        "terrete",
+        "terranno"
+      ],
+      "fut_ant": [
+        "avrò tenuto",
+        "avrai tenuto",
+        "avrà tenuto",
+        "avremo tenuto",
+        "avrete tenuto",
+        "avranno tenuto"
+      ],
+      "subj": [
+        "tenga",
+        "tenga",
+        "tenga",
+        "teniamo",
+        "teniate",
+        "tengano"
+      ],
+      "subj_pass": [
+        "abbia tenuto",
+        "abbia tenuto",
+        "abbia tenuto",
+        "abbiamo tenuto",
+        "abbiate tenuto",
+        "abbiano tenuto"
+      ],
+      "subj_imp": [
+        "tenessi",
+        "tenessi",
+        "tenesse",
+        "tenessimo",
+        "teneste",
+        "tenessero"
+      ],
+      "subj_trap": [
+        "avessi tenuto",
+        "avessi tenuto",
+        "avesse tenuto",
+        "avessimo tenuto",
+        "aveste tenuto",
+        "avessero tenuto"
+      ],
+      "cond": [
+        "terrei",
+        "terresti",
+        "terrebbe",
+        "terremmo",
+        "terreste",
+        "terrebbero"
+      ],
+      "cond_pass": [
+        "avrei tenuto",
+        "avresti tenuto",
+        "avrebbe tenuto",
+        "avremmo tenuto",
+        "avreste tenuto",
+        "avrebbero tenuto"
+      ],
+      "impv": [
+        "tieni!",
+        "teniamo!",
+        "tenete!"
+      ],
+      "part": [
+        "tenuto",
+        "tenuto"
+      ]
+    },
+    "usage_hint": "tenere + oggetto diretto",
+    "auxiliary": "avere",
+    "irregular": true,
+    "vocabulary_id": "it:tenere:verb",
+    "regularity": "irregular",
+    "family": {
+      "root": "tenere",
+      "note": "La radice -tenere resta riconoscibile nei derivati: tengo → ottengo, appartengo, sostengo.",
+      "members": [
+        {
+          "verb": "ottenere",
+          "prefix": "ot-",
+          "meaning": "venire in possesso di qualcosa"
+        },
+        {
+          "verb": "appartenere",
+          "prefix": "ap-",
+          "meaning": "essere di proprietà o di pertinenza"
+        },
+        {
+          "verb": "sostenere",
+          "prefix": "sos-",
+          "meaning": "reggere, appoggiare, difendere"
+        }
+      ],
+      "label": "🌱 Famiglia del verbo / derivati:",
+      "compareLabel": "Stesse desinenze:"
+    }
   }
 }

@@ -46,7 +46,7 @@ function main() {
   console.log('=== COSYtools Linguistic Dataset Validation Suite ===\n');
 
   // Valid CEFR levels across COSYtools tools
-  const VALID_CEFR = new Set(['A0', 'A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C2', 'All', 'all']);
+  const VALID_CEFR = new Set(['A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C2', 'All', 'all']);
 
   // Language-specific rules & expected schemas
   catalog.forEach((tool) => {
@@ -73,7 +73,15 @@ function main() {
       }
 
       const isArray = Array.isArray(data);
-      const entries = isArray ? data : Object.entries(data);
+      // Some preposition files are category objects with a rules array rather
+      // than a map of lemma -> entry. Validate the rules themselves.
+      const ruleEntries = !isArray && Array.isArray(data.rules)
+        ? data.rules.map((rule, index) => [rule.preposition || `Rule ${index + 1}`, rule])
+        : null;
+      const scenarioEntries = !isArray && Array.isArray(data.scenarios)
+        ? data.scenarios.map((scenario, index) => [scenario.id || `Scenario ${index + 1}`, scenario])
+        : null;
+      const entries = isArray ? data : (ruleEntries || scenarioEntries || Object.entries(data));
 
       entries.forEach((item, index) => {
         checkedRecords++;
@@ -117,8 +125,8 @@ function main() {
               totalWarnings++;
             }
           }
-        } else if (toolType === 'gender-case') {
-          // Noun gender and case checks
+        } else if (toolType === 'gender' || toolType === 'case' || toolType === 'gender-case') {
+          // Noun gender and case checks. A tool may cover gender, cases or both.
           if (lang === 'de') {
             if (entry.gender && !['masculine', 'feminine', 'neuter', 'maskulinum', 'femininum', 'neutrum', 'm', 'f', 'n', 'der', 'die', 'das'].includes(String(entry.gender).toLowerCase())) {
               console.error(`❌ [${relPath}] German noun "${lemma}": Invalid gender "${entry.gender}".`);
