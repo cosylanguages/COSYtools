@@ -10,6 +10,17 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # The form-entry id maps decide which id a learner's progress is stored under.
+      # Without a COSYdata checkout their comparison is skipped silently, so a stale
+      # map would pass CI unnoticed. Only that check is strict here; the lexicon
+      # snapshot check has its own known drift and stays out of this step.
+      - name: Check out COSYdata
+        uses: actions/checkout@v7
+        with:
+          repository: cosylanguages/COSYdata
+          path: cosydata
+          fetch-depth: 1
+
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
@@ -20,3 +31,8 @@ jobs:
 
       - name: Run Test Suite
         run: npm test
+
+      - name: Verify form-entry ids against COSYdata
+        env:
+          COSYDATA_ROOT: ${{ github.workspace }}/cosydata
+        run: npm run test:form-entry-ids
