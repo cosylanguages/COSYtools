@@ -183,6 +183,6 @@ If you discover a grammatical error, missing tense form, or inaccurate case endi
 
 ## Contribution & Licensing Policy
 
-- **Software Code:** Copyright (c) COSY Languages.
-- **Linguistic Data:** All reference data is provided for open educational use under a permissive client-side license.
+- **Code, data and content:** Copyright (c) COSY Languages. All rights reserved. The tools are public so they can be used and read online; the repository is not open source (see `LICENSE`).
+- **Third-party material:** fonts and other third-party files keep their own licences (see `THIRD_PARTY_NOTICES.md`).
 - **Contributions:** Pull requests adding verified language datasets or expanding existing tools are welcomed. New tool folder additions or structural schema modifications require maintainer approval.
