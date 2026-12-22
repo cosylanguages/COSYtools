@@ -32,7 +32,7 @@ function buildLexicon({ cosydataRoot = findRoot() } = {}) {
                 stats[dataset.lang].missing += 1;
                 continue;
             }
-            entries[dataset.lang][found.id] = lexicalEntry(found);
+            entries[dataset.lang][found.id] = lexicalEntry(found, index.byId);
             stats[dataset.lang].resolved += 1;
         }
     }
