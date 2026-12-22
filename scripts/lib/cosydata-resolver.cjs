@@ -181,6 +181,20 @@ function candidates(key, entry) {
     return out;
 }
 
+// COSYdata entries carry their grammatical form in `form`; adjectives and most function words
+// carry it in `pos` only. Prefer `form` where it exists, so existing matches do not change.
+function formOf(candidate) {
+    return candidate.form || candidate.pos;
+}
+
+// normalize() folds accents, so "zählen" (to count) and "zahlen" (to pay) share one bucket.
+// Entries whose own spelling equals the wanted spelling go first.
+function exactSpellingFirst(matches, name) {
+    const wanted = String(name || '').normalize('NFC').toLowerCase();
+    const exact = matches.filter((candidate) => String(candidate.word || '').normalize('NFC').toLowerCase() === wanted);
+    return exact.length ? [...exact, ...matches.filter((candidate) => !exact.includes(candidate))] : matches;
+}
+
 function resolve(index, lang, key, entry, type) {
     const table = index.byLang[lang];
     if (!table) return null;
@@ -192,22 +206,23 @@ function resolve(index, lang, key, entry, type) {
     const names = candidates(alias || key, entry);
 
     for (const name of names) {
-        const matches = table.get(normalize(name));
-        if (!matches || !matches.length) continue;
+        const bucket = table.get(normalize(name));
+        if (!bucket || !bucket.length) continue;
+        const matches = exactSpellingFirst(bucket, name);
         if (wanted) {
-            const exact = matches.find((candidate) => candidate.form === wanted);
+            const exact = matches.find((candidate) => formOf(candidate) === wanted);
             if (exact) return exact;
             if (wanted === 'verb') {
-                const phrasal = matches.find((candidate) => candidate.form === 'phrasal_verb');
+                const phrasal = matches.find((candidate) => formOf(candidate) === 'phrasal_verb');
                 if (phrasal) return phrasal;
             }
             const declaredForm = entry && entry.word_type;
             if (declaredForm && declaredForm !== wanted) {
-                const typed = matches.find((candidate) => candidate.form === declaredForm);
+                const typed = matches.find((candidate) => formOf(candidate) === declaredForm);
                 if (typed) return typed;
             }
         }
-        const phrase = matches.find((candidate) => candidate.form === 'phrase');
+        const phrase = matches.find((candidate) => formOf(candidate) === 'phrase');
         if (phrase && type !== 'conjugate') return phrase;
     }
     return null;
@@ -219,10 +234,46 @@ const LEXICAL_FIELDS = [
     'emoji', 'domain', 'theme', 'sub_theme'
 ];
 
-function lexicalEntry(entry) {
+const LEVEL_ORDER = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+// COSYdata keeps definitions and examples inside entry.cefr_views[level]. Use the view of the
+// entry's own level, then the level it was introduced at, then the lowest view that exists.
+function levelView(entry) {
+    const views = entry && entry.cefr_views;
+    if (!views || typeof views !== 'object') return null;
+    const names = Object.keys(views).sort((a, b) => LEVEL_ORDER.indexOf(a) - LEVEL_ORDER.indexOf(b));
+    if (!names.length) return null;
+    const own = [entry.level, entry.introduced_at].find((level) => level && views[level]);
+    return views[own || names[0]] || null;
+}
+
+// COSYdata stores relations as ids plus a list of words that did not resolve to an entry.
+// The tools show words, so turn the ids back into words and keep the unresolved ones.
+function relatedWords(entry, idField, unresolvedField, byId) {
+    const words = [];
+    for (const id of entry[idField] || []) {
+        const target = byId && byId[id];
+        if (target && target.word) words.push(target.word);
+    }
+    for (const word of entry[unresolvedField] || []) {
+        if (word) words.push(word);
+    }
+    return [...new Set(words)];
+}
+
+function lexicalEntry(entry, byId) {
+    const view = levelView(entry);
+    const source = { ...entry };
+    if (view) {
+        if (!source.definitions && view.definitions) source.definitions = view.definitions;
+        if (!source.examples && view.examples) source.examples = view.examples;
+    }
+    if (!source.synonyms) source.synonyms = relatedWords(entry, 'synonym_ids', 'unresolved_synonyms', byId);
+    if (!source.antonyms) source.antonyms = relatedWords(entry, 'antonym_ids', 'unresolved_antonyms', byId);
+
     const out = { id: entry.id };
     for (const field of LEXICAL_FIELDS) {
-        const value = entry[field];
+        const value = source[field];
         if (value === undefined || value === null) continue;
         if (Array.isArray(value) && value.length === 0) continue;
         if (typeof value === 'string' && !value.trim()) continue;

@@ -1,18 +1,16 @@
 #!/usr/bin/env node
 /**
- * Behavioural test: a learner who already has progress stored under an id
- * from an older form-entry map keeps that progress once the map is corrected.
+ * Behavioural test: a learner who already has progress stored under an id from an older form-entry
+ * map keeps that progress once the shipped map produces a different id for the same legacy key.
  *
- * The store re-keys a card through its legacyId when the canonical id for the
- * same legacy key changes. Each scenario below is a real id that used to
- * differ between the committed maps and COSYdata:
- *   - collocation detail:   en:sorry-for:adjective#collocation  ->  en:sorry:adjective#collocation:for
- *   - umlaut handling:      de:zaehlen:verb#verb-preposition:zu ->  de:zahlen:verb#verb-preposition:zu
- *   - wrong entry (a bug):  it:vero:adjective#collocation:con   ->  it:severo:adjective#collocation:con
+ * The store re-keys a card through its legacyId when the canonical id for the same legacy key
+ * changes. Each scenario is a real case:
+ *   - en/adjectives: an earlier release produced the head-word style id (en:addicted:...:to) while
+ *     COSYdata has the entry en:addicted-to:adjective. The shipped map must give the entry id back.
+ *   - de/verbs: zählen (count) must not collapse into zahlen (pay) when accents are folded.
+ *   - it/adjectives: "severo con" used to resolve to vero because "se-" was stripped as a reflexive.
  *
- * Run with the shipped map: the learner is "migrated" from the old id to the
- * id the shipped map produces. It fails when a shipped map still holds a
- * superseded id.
+ * It fails when a shipped map still holds a superseded id.
  */
 const fs = require('fs');
 const path = require('path');
@@ -47,10 +45,10 @@ function makeContext(storage, extraFiles = [], preset = null) {
 }
 
 const scenarios = [
-    { lang: 'en', prefix: 'cosy-en-verb-prep', type: 'adjectives', key: 'sorry for',
-      oldId: 'en:sorry-for:adjective#collocation', newId: 'en:sorry:adjective#collocation:for' },
+    { lang: 'en', prefix: 'cosy-en-verb-prep', type: 'adjectives', key: 'addicted to',
+      oldId: 'en:addicted:adjective#collocation:to', newId: 'en:addicted-to:adjective#collocation' },
     { lang: 'de', prefix: 'cosy-de-praepositionen', type: 'verbs', key: 'zählen',
-      oldId: 'de:zaehlen:verb#verb-preposition:zu', newId: 'de:zahlen:verb#verb-preposition:zu' },
+      oldId: 'de:zahlen:verb#verb-preposition:zu', newId: 'de:zaehlen:verb#verb-preposition:zu' },
     { lang: 'it', prefix: 'cosy-it-reggenza', type: 'adjectives', key: 'severo con',
       oldId: 'it:vero:adjective#collocation:con', newId: 'it:severo:adjective#collocation:con' }
 ];
