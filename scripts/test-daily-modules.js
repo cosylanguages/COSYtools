@@ -129,7 +129,7 @@ async function runTests() {
     const pack = await feed.getDailyGrammarPack('en', '2026-11-15', '');
     ok(pack && pack.verbEntry && pack.prepEntry && pack.links, 'getDailyGrammarPack generates full bundle');
 
-    // 7. COSYdata calendars hold one card per CEFR level per date
+    // 7. COSYdictionary calendars hold one card per CEFR level per date
     const lvlDay = { A2: { id: 'a', word: 'head out', definition: 'x' }, B1: { id: 'b', word: 'hand out', definition: 'y' }, B2: { id: 'c', word: 'tone down', definition: 'z' } };
     ok(feed.pickLevelCard(lvlDay, 'B2').word === 'tone down', 'pickLevelCard returns the requested level');
     ok(feed.pickLevelCard(lvlDay, 'B2').level === 'B2', 'pickLevelCard records the level on the card');
@@ -168,7 +168,7 @@ async function runTests() {
     };
     try {
         const vp = await feed.getDailyGrammarPack('en', '2026-11-15', '', 'B1');
-        ok(vp.lemma === 'begin' && vp.source === 'cosydata-feed', 'the verb of the day drives the conjugation card (no local fallback)');
+        ok(vp.lemma === 'begin' && vp.source === 'cosydictionary-feed', 'the verb of the day drives the conjugation card (no local fallback)');
         ok(vp.verbEntry && vp.verbOfDay && vp.verbOfDay.word === 'begin', 'pack exposes verbOfDay and its conjugation entry');
         ok(vp.prepLemma === 'depend' && vp.prepEntry && /depend/.test(String(vp.prepEntry.pattern || '')), 'the verb + preposition of the day drives the preposition card');
         ok(vp.verbPrepOfDay && vp.verbPrepOfDay.word === 'depend', 'pack exposes verbPrepOfDay');
@@ -191,10 +191,10 @@ async function runTests() {
     const dests = feed.getDailyDestinations();
     ok(Array.isArray(dests) && dests.length === 5, 'getDailyDestinations returns one entry per owning repository (' + dests.length + ')');
     const repos = dests.map(d => d.repo);
-    ok(repos.includes('COSYdata') && repos.includes('COSYpractice') && repos.includes('COSYlanguages') && repos.includes('COSYevents') && repos.includes('COSYplatform'), 'the directory covers vocabulary, practice, hub, events and platform repositories');
-    const vocab = dests.find(d => d.repo === 'COSYdata');
-    ok(/^https:\/\/cosylanguages\.github\.io\/COSYdata\//.test(vocab.url), 'vocabulary links to the COSYdata daily page');
-    ok(vocab.slots.some(s => /Word of the Day/.test(s.label)) && vocab.slots.some(s => /Idiom of the Day/.test(s.label)), 'COSYdata entry lists its vocabulary slots');
+    ok(repos.includes('COSYdictionary') && repos.includes('COSYpractice') && repos.includes('COSYlanguages') && repos.includes('COSYevents') && repos.includes('COSYplatform'), 'the directory covers vocabulary, practice, hub, events and platform repositories');
+    const vocab = dests.find(d => d.repo === 'COSYdictionary');
+    ok(/^https:\/\/cosylanguages\.github\.io\/COSYdictionary\//.test(vocab.url), 'vocabulary links to the COSYdictionary daily page');
+    ok(vocab.slots.some(s => /Word of the Day/.test(s.label)) && vocab.slots.some(s => /Idiom of the Day/.test(s.label)), 'COSYdictionary entry lists its vocabulary slots');
     const practice = dests.find(d => d.repo === 'COSYpractice');
     ok(practice.url.includes('#daily-challenge') && practice.slots.some(s => /Daily Challenge/.test(s.label)), 'COSYpractice entry links to the Daily Challenge');
     ok(dests.every(d => d.slots.length > 0 && /^https:\/\//.test(d.url)), 'every destination has a daily URL and at least one slot');
@@ -211,9 +211,9 @@ async function runTests() {
         const verb = { id: 'en:get:verb', word: 'get', level: 'A1', definition: 'to receive or obtain something', example: 'I get a gift today.', transcription: '/ɡet/' };
         const prep = { id: 'en:get:verb', word: 'get', level: 'A1', definition: 'to receive or obtain something', example: 'How do you get to the train station?', preposition: 'to', prepositions: ['to'], pattern: 'get to [place]' };
         const phrasal = { id: 'en:splash-out:verb', word: 'splash out', definition: 'To spend money freely or extravagantly on something special.', example: 'On our anniversary night, we decided to splash out on a luxury suite.', transcription: '/splæʃ aʊt/' };
-        if (/\/COSYdata\/daily\/en\/calendar\/verb\//.test(url)) return json({ days: { '2026-12-03': { B1: verb, B2: verb } } });
-        if (/\/COSYdata\/daily\/en\/calendar\/verb-prep\//.test(url)) return json({ days: { '2026-12-03': { B1: prep, B2: prep } } });
-        if (/\/COSYdata\/daily\/en\/calendar\/phrasal-verb\//.test(url)) return json({ days: { '2026-12-03': { B1: phrasal, B2: phrasal } } });
+        if (/\/COSYdictionary\/daily\/en\/calendar\/verb\//.test(url)) return json({ days: { '2026-12-03': { B1: verb, B2: verb } } });
+        if (/\/COSYdictionary\/daily\/en\/calendar\/verb-prep\//.test(url)) return json({ days: { '2026-12-03': { B1: prep, B2: prep } } });
+        if (/\/COSYdictionary\/daily\/en\/calendar\/phrasal-verb\//.test(url)) return json({ days: { '2026-12-03': { B1: phrasal, B2: phrasal } } });
         if (/\/tools\/en\/irregular-verbs\/data\/verbs\.json$/.test(url)) return json({ get: { base: 'get', past_simple: 'got', past_participle: 'gotten', third_person_singular: 'gets', level: 'A1', definition: 'to receive or obtain something' } });
         if (/\/tools\/en\/verb-prep\/data\/verbs\.json$/.test(url)) return json({ get: { verb: 'get', prepositions: ['to'], pattern: 'get to [place]', level: 'A1', definition: 'to receive or obtain something', examples: ['How do you get to the train station?'] } });
         return { ok: false, status: 404, json: async () => null };

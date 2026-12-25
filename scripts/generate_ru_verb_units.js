@@ -3,7 +3,7 @@
 
 /**
  * Rebuild the Russian V units in tools/ru/data/shards from the audited
- * conjugation tables. Vocabulary lemmas come from COSYdata; the forms are
+ * conjugation tables. Vocabulary lemmas come from COSYdictionary; the forms are
  * produced by COSYtools, so every verb in verbs.json has a real morphology unit.
  */
 const fs = require('fs');
@@ -58,10 +58,10 @@ function verbUnit(lemma, data) {
         lemma,
         pos: 'V',
         forms,
-        cosydata_id: data.cosydata_id,
-        cosydata_id_secondary: data.cosydata_id_secondary,
-        source: 'COSYdata',
-        source_url: 'https://cosylanguages.github.io/COSYdata/'
+        cosydictionary_id: data.cosydictionary_id,
+        cosydictionary_id_secondary: data.cosydictionary_id_secondary,
+        source: 'COSYdictionary',
+        source_url: 'https://cosylanguages.github.io/COSYdictionary/'
     };
 }
 

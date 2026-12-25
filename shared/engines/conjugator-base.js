@@ -44,8 +44,8 @@ class ConjugatorEngineBase {
     try {
       const res = await fetch(this.dataUrl);
       this.verbDb = await res.json();
-      if (typeof COSYDataLexicon !== 'undefined') {
-        this.verbDb = await COSYDataLexicon.apply(this.verbDb, this.storeKey, ['conjugate']);
+      if (typeof COSYDictionaryLexicon !== 'undefined') {
+        this.verbDb = await COSYDictionaryLexicon.apply(this.verbDb, this.storeKey, ['conjugate']);
       }
       if (typeof this.afterDataLoad === 'function') this.afterDataLoad();
       this.populateGroupFilter();

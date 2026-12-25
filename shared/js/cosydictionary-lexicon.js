@@ -1,9 +1,9 @@
 /**
- * Merges COSYdata lexical metadata into COSYtools form entries.
+ * Merges COSYdictionary lexical metadata into COSYtools form entries.
  *
- * COSYdata owns definitions, examples, transcription, relations, level and
+ * COSYdictionary owns definitions, examples, transcription, relations, level and
  * grammatical metadata. The tool keeps its drill rules and any local fallback
- * content for words that COSYdata does not cover yet.
+ * content for words that COSYdictionary does not cover yet.
  */
 (function (root) {
     'use strict';
@@ -30,7 +30,7 @@
     async function load(lang) {
         if (!lang) return {};
         if (!cache.has(lang)) {
-            cache.set(lang, fetch(new URL(`cosydata-lexicon-${lang}.json`, dataBase))
+            cache.set(lang, fetch(new URL(`cosydictionary-lexicon-${lang}.json`, dataBase))
                 .then((response) => (response.ok ? response.json() : { entries: {} }))
                 .then((payload) => payload.entries || {})
                 .catch(() => ({})));
@@ -69,12 +69,12 @@
         if (lexical.plural !== undefined) merged.lexicalPlural = lexical.plural;
 
         merged.lexicalId = lexical.id;
-        merged.lexicalSource = 'cosydata';
+        merged.lexicalSource = 'cosydictionary';
         return merged;
     }
 
     function entryId(entry) {
-        return entry && (entry.id || entry.vocabulary_id || entry.cosydata_id) || null;
+        return entry && (entry.id || entry.vocabulary_id || entry.cosydictionary_id) || null;
     }
 
     async function apply(entries, prefix, types) {
@@ -109,5 +109,5 @@
         return datasets;
     }
 
-    root.COSYDataLexicon = { apply, applyAll, baseId, languageFromPrefix, load, merge };
+    root.COSYDictionaryLexicon = { apply, applyAll, baseId, languageFromPrefix, load, merge };
 })(typeof globalThis !== 'undefined' ? globalThis : this);

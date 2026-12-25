@@ -22,13 +22,13 @@ jobs:
         run: npm test
 
       # The form-entry id maps decide which id a learner's progress is stored under.
-      # Without a COSYdata checkout their comparison is skipped silently, so a stale
-      # map would pass CI unnoticed. COSYdata is cloned outside the workspace on
+      # Without a COSYdictionary checkout their comparison is skipped silently, so a stale
+      # map would pass CI unnoticed. COSYdictionary is cloned outside the workspace on
       # purpose: several checks scan the whole repository tree. Only the id-map check
       # is strict here; the lexicon snapshot check has its own known drift.
-      - name: Verify form-entry ids against COSYdata
+      - name: Verify form-entry ids against COSYdictionary
         env:
-          COSYDATA_ROOT: ${{ runner.temp }}/COSYdata
+          COSYDICTIONARY_ROOT: ${{ runner.temp }}/COSYdictionary
         run: |
-          git clone --depth 1 https://github.com/cosylanguages/COSYdata.git "$COSYDATA_ROOT"
+          git clone --depth 1 https://github.com/cosylanguages/COSYdictionary.git "$COSYDICTIONARY_ROOT"
           npm run test:form-entry-ids

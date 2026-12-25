@@ -163,10 +163,10 @@
       "id": "word",
       "title": "Word of the Day",
       "icon": "📖",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "mode": "calendar",
       "status": "live",
-      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/word/{month}.json",
+      "url": "https://cosylanguages.github.io/COSYdictionary/daily/{lang}/calendar/word/{month}.json",
       "languages": [
         "en",
         "fr",
@@ -190,7 +190,7 @@
         "ai_allowed": false
       },
       "render": {
-        "host": "COSYdata",
+        "host": "COSYdictionary",
         "route": "/"
       },
       "notes": "nouns, adjectives, adverbs"
@@ -199,10 +199,10 @@
       "id": "verb",
       "title": "Verb of the Day",
       "icon": "🔤",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "mode": "calendar",
       "status": "live",
-      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/verb/{month}.json",
+      "url": "https://cosylanguages.github.io/COSYdictionary/daily/{lang}/calendar/verb/{month}.json",
       "languages": [
         "en",
         "fr",
@@ -236,10 +236,10 @@
       "id": "verb-prep",
       "title": "Verb + Preposition",
       "icon": "🧩",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "mode": "calendar",
       "status": "live",
-      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/verb-prep/{month}.json",
+      "url": "https://cosylanguages.github.io/COSYdictionary/daily/{lang}/calendar/verb-prep/{month}.json",
       "languages": [
         "en",
         "fr",
@@ -271,10 +271,10 @@
       "id": "phrasal-verb",
       "title": "Phrasal Verb of the Day",
       "icon": "🔗",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "mode": "calendar",
       "status": "live",
-      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/phrasal-verb/{month}.json",
+      "url": "https://cosylanguages.github.io/COSYdictionary/daily/{lang}/calendar/phrasal-verb/{month}.json",
       "languages": [
         "en"
       ],
@@ -303,10 +303,10 @@
       "id": "idiom",
       "title": "Idiom of the Day",
       "icon": "💬",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "mode": "calendar",
       "status": "live",
-      "url": "https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/idiom/{month}.json",
+      "url": "https://cosylanguages.github.io/COSYdictionary/daily/{lang}/calendar/idiom/{month}.json",
       "languages": [
         "en",
         "fr",
@@ -329,7 +329,7 @@
         "ai_allowed": false
       },
       "render": {
-        "host": "COSYdata",
+        "host": "COSYdictionary",
         "route": "/"
       },
       "notes": "legacy idiom lists still used for the other 10 languages"
@@ -880,10 +880,10 @@
   "directory": [
     {
       "key": "data",
-      "repo": "COSYdata",
+      "repo": "COSYdictionary",
       "icon": "📖",
       "title": "Vocabulary of the Day",
-      "url": "https://cosylanguages.github.io/COSYdata/",
+      "url": "https://cosylanguages.github.io/COSYdictionary/",
       "description": "Word, verb, verb + preposition, phrasal verb and idiom of the day, generated from the dictionary.",
       "slots": [
         "word",

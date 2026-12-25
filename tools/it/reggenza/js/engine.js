@@ -34,8 +34,8 @@ class ItalianReggenzaEngine {
             this.dbMap.verbs = await verbsRes.json();
             this.dbMap.nouns = await nounsRes.json();
             this.dbMap.adjectives = await adjRes.json();
-            if (typeof COSYDataLexicon !== 'undefined') {
-                this.dbMap = await COSYDataLexicon.applyAll(this.dbMap, 'cosy-it-reggenza', ['verbs', 'nouns', 'adjectives']);
+            if (typeof COSYDictionaryLexicon !== 'undefined') {
+                this.dbMap = await COSYDictionaryLexicon.applyAll(this.dbMap, 'cosy-it-reggenza', ['verbs', 'nouns', 'adjectives']);
             }
 
             this.srsStore = new SpacedRepetitionStore('cosy-it-reggenza');

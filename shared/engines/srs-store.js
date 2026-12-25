@@ -30,7 +30,7 @@ function slugifyFormPart(value) {
 function canonicalEntryId(context) {
     const entry = context && (context.entry || context.data || context);
     if (!entry || typeof entry !== 'object') return null;
-    const candidates = [entry.cosydata_id, entry.vocabulary_id, entry.entry_id, entry.id];
+    const candidates = [entry.cosydictionary_id, entry.vocabulary_id, entry.entry_id, entry.id];
     for (const candidate of candidates) {
         if (typeof candidate === 'string' && /^[a-z]{2,3}:[^#]+:[a-z_]+$/.test(candidate)) return candidate;
     }

@@ -30,7 +30,7 @@
     // dropped via data-self.
     var PUBLIC_DESTINATIONS = [
         { key: 'languages', label: 'COSYlanguages', icon: '🏠', url: BASE + 'COSYlanguages/', promise: 'Lessons, teachers and the whole map', group: 'learn' },
-        { key: 'data',      label: 'COSYdata',      icon: '📊', url: BASE + 'COSYdata/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
+        { key: 'data',      label: 'COSYdictionary',      icon: '📊', url: BASE + 'COSYdictionary/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
         { key: 'tools',     label: 'COSYtools',     icon: '🔎', url: BASE + 'COSYtools/',     promise: 'Conjugation, grammar and reference tools', group: 'learn' },
         { key: 'practice',  label: 'COSYpractice',  icon: '🗣️', url: BASE + 'COSYpractice/',  promise: 'Daily drills and speaking prompts', group: 'learn' },
         { key: 'manuals',   label: 'COSYmanuals',   icon: '📖', url: BASE + 'COSYmanuals/',   promise: 'Grammar manuals and textbooks', group: 'learn' },
@@ -132,7 +132,7 @@
             groups: { learn: 'Учиться и исследовать', live: 'Жить и играть', space: 'Ваше пространство' },
             destinations: {
                 languages: { label: 'COSYlanguages', promise: 'Уроки, преподаватели и вся карта' },
-                data: { label: 'COSYdata', promise: 'Словарь, словари и открытые данные' },
+                data: { label: 'COSYdictionary', promise: 'Словарь, словари и открытые данные' },
                 tools: { label: 'COSYtools', promise: 'Спряжение, грамматика и справочники' },
                 practice: { label: 'COSYpractice', promise: 'Ежедневные упражнения и темы для говорения' },
                 manuals: { label: 'COSYmanuals', promise: 'Грамматические справочники и учебники' },

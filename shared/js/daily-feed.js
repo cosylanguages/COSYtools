@@ -1,14 +1,14 @@
 /**
  * COSYtools Daily Feed Engine (`shared/js/daily-feed.js`)
  *
- * Ingests Word of the Day (if verb) and Phrasal Verb of the Day from COSYdata:
- *   https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/{slot}/{YYYY-MM}.json
+ * Ingests Word of the Day (if verb) and Phrasal Verb of the Day from COSYdictionary:
+ *   https://cosylanguages.github.io/COSYdictionary/daily/{lang}/calendar/{slot}/{YYYY-MM}.json
  * Matches verb headword against COSYtools conjugation database & preposition governance.
  * Handles client-side midnight rollover, offline fallback, and ecosystem deep linking.
  *
  * Ecosystem daily content stays in the repository that owns it; this module only builds the
  * directory of links out to those daily surfaces (see `getDailyDestinations`). Vocabulary lives
- * in COSYdata, prompts in COSYpractice, facts and the hub strip in COSYlanguages, and cultural
+ * in COSYdictionary, prompts in COSYpractice, facts and the hub strip in COSYlanguages, and cultural
  * spotlights in COSYevents.
  */
 
@@ -23,12 +23,12 @@
 }(typeof self !== 'undefined' ? self : this, function () {
     'use strict';
 
-    const BASE_DATA_URL = 'https://cosylanguages.github.io/COSYdata/daily';
+    const BASE_DATA_URL = 'https://cosylanguages.github.io/COSYdictionary/daily';
 
     // Canonical homes of the ecosystem daily surfaces. Each domain keeps its daily content in the
     // repository that owns it; COSYtools links out to those pages instead of copying their content.
     const ECOSYSTEM_BASE = {
-        data: 'https://cosylanguages.github.io/COSYdata',
+        data: 'https://cosylanguages.github.io/COSYdictionary',
         practice: 'https://cosylanguages.github.io/COSYpractice',
         languages: 'https://cosylanguages.github.io/COSYlanguages',
         events: 'https://cosylanguages.github.io/COSYevents',
@@ -41,7 +41,7 @@
      */
     const DAILY_DESTINATIONS = [
         {
-            repo: 'COSYdata',
+            repo: 'COSYdictionary',
             title: 'Vocabulary of the Day',
             icon: '📖',
             url: `${ECOSYSTEM_BASE.data}/`,
@@ -158,7 +158,7 @@
     }
 
     /**
-     * Fetch daily slot calendar from COSYdata.
+     * Fetch daily slot calendar from COSYdictionary.
      * If 404 or network fails, returns null.
      */
     async function fetchDailyCalendar(lang, slot, yearMonth) {
@@ -189,7 +189,7 @@
     }
 
     /**
-     * COSYdata calendars hold one card per CEFR level for each date ({"A2": {...}, "B1": {...}}).
+     * COSYdictionary calendars hold one card per CEFR level for each date ({"A2": {...}, "B1": {...}}).
      * Return the card for the preferred level, else the nearest sensible one. A flat card
      * (an object that has its own `word`) is returned as is, so older feeds keep working.
      * @param {Object|null} day calendar value for one date
@@ -552,7 +552,7 @@
         let wordOfDay = null;
         let phrasalOfDay = null;
 
-        // Attempt feed fetch from COSYdata. `verb` and `verb-prep` list only verbs these tools can drill.
+        // Attempt feed fetch from COSYdictionary. `verb` and `verb-prep` list only verbs these tools can drill.
         const [wordCal, phrasalCal, idiomCal, verbCal, verbPrepCal] = await Promise.all([
             fetchDailyCalendar(lang, 'word', ym),
             fetchDailyCalendar(lang, 'phrasal-verb', ym),
@@ -611,7 +611,7 @@
         }
 
         // If no match from external feed, use deterministic local fallback
-        let source = 'cosydata-feed';
+        let source = 'cosydictionary-feed';
         if (!isDrillableVerb(verbEntry, lang)) {
             const fallback = getFallbackDailyEntry(lang, conjData, prepData, dateStr);
             candidateLemma = fallback.verbKey;

@@ -79,17 +79,17 @@ for (const dataset of datasets) {
   let datasetUnmatched = 0;
 
   for (const [key, entry] of dataset.entries(data)) {
-    const ids = [...new Set([entry.cosydata_id, entry.vocabulary_id, entry.canonical_vocabulary_id, ...(entry.cosydata_id_secondary || [])].filter(Boolean))];
+    const ids = [...new Set([entry.cosydictionary_id, entry.vocabulary_id, entry.canonical_vocabulary_id, ...(entry.cosydictionary_id_secondary || [])].filter(Boolean))];
     if (!ids.length) {
       datasetUnmatched += 1;
-      errors.push(`${dataset.path}: "${key}" has no cosydata_id`);
+      errors.push(`${dataset.path}: "${key}" has no cosydictionary_id`);
       continue;
     }
 
     datasetMatched += 1;
     for (const id of ids) {
       if (!ID_PATTERN.test(id)) {
-        errors.push(`${dataset.path}: "${key}" has malformed COSYdata id "${id}"`);
+        errors.push(`${dataset.path}: "${key}" has malformed COSYdictionary id "${id}"`);
         continue;
       }
       if (dataset.form && !entry.vocabulary_id && !id.endsWith(`:${dataset.form}`)) {
@@ -111,17 +111,17 @@ const verbs = JSON.parse(fs.readFileSync(path.join(root, 'tools/ru/spryazhenie/d
 for (const [lemma, expected] of Object.entries(REQUIRED)) {
   if (!verbs[lemma]) {
     errors.push(`required Russian verb "${lemma}" is missing`);
-  } else if (verbs[lemma].cosydata_id !== expected) {
-    errors.push(`"${lemma}" should point at "${expected}", got "${verbs[lemma].cosydata_id || 'nothing'}"`);
+  } else if (verbs[lemma].cosydictionary_id !== expected) {
+    errors.push(`"${lemma}" should point at "${expected}", got "${verbs[lemma].cosydictionary_id || 'nothing'}"`);
   }
 }
 
-console.log(`\nCOSYdata provenance: ${matched} mapped, ${unmatched} without an upstream record.`);
+console.log(`\nCOSYdictionary provenance: ${matched} mapped, ${unmatched} without an upstream record.`);
 
 if (errors.length) {
-  console.error(`\nCOSYdata ID check failed with ${errors.length} error(s):`);
+  console.error(`\nCOSYdictionary ID check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`  - ${error}`);
   process.exit(1);
 }
 
-console.log('COSYdata ID check passed.');
+console.log('COSYdictionary ID check passed.');

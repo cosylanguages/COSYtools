@@ -4,7 +4,7 @@
 Maintenance tool (not run in CI). Requires:
     pip install pymorphy3 pymorphy3-dicts-ru ruaccent
 
-The vocabulary lemmas and their metadata come from COSYdata; this script only
+The vocabulary lemmas and their metadata come from COSYdictionary; this script only
 rebuilds the generated conjugation tables. Output is monolingual Russian.
 """
 import json
@@ -509,7 +509,7 @@ def main():
             # perfectives whose non-past forms are tagged as present by the analyser
             fut_new = present_forms(p)
 
-        # ---- present (keep the human-verified COSYdata forms) ----
+        # ---- present (keep the human-verified COSYdictionary forms) ----
         if not perf:
             if lemma == 'быть':
                 tenses['pres'] = []

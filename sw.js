@@ -103,7 +103,7 @@ const PRECACHE_URLS = [
   './shared/js/cms-editor.js',
   './shared/js/conjugation_table.js',
   './shared/js/cosy-theme.js',
-  './shared/js/cosydata-lexicon.js',
+  './shared/js/cosydictionary-lexicon.js',
   './shared/js/daily-board.js',
   './shared/js/daily-engine.js',
   './shared/js/daily-feed.js',

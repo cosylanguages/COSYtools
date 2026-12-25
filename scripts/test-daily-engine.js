@@ -179,7 +179,7 @@ const poolElement = {
     languages: ['en'], bands: manifest.bands, task: { work_seconds: 45 }
 };
 const calendarElement = {
-    id: 'word', title: 'Word of the Day', icon: '📖', owner: 'COSYdata', mode: 'calendar',
+    id: 'word', title: 'Word of the Day', icon: '📖', owner: 'COSYdictionary', mode: 'calendar',
     status: 'live', url: 'https://example.test/{lang}/{month}.json',
     languages: ['en'], bands: manifest.bands, task: { work_seconds: 60 }
 };

@@ -1,5 +1,5 @@
 /**
- * Resolves COSYtools form keys to COSYdata vocabulary entries.
+ * Resolves COSYtools form keys to COSYdictionary vocabulary entries.
  *
  * The resolver is intentionally conservative: it accepts an exact normalized
  * headword, a headword plus the governed preposition, or a headword with a
@@ -59,9 +59,9 @@ function stripParentheticals(value) {
 
 function findRoot() {
     const candidates = [
-        process.env.COSYDATA_ROOT,
-        path.resolve(__dirname, '../../../COSYdata'),
-        path.resolve(__dirname, '../../COSYdata')
+        process.env.COSYDICTIONARY_ROOT,
+        path.resolve(__dirname, '../../../COSYdictionary'),
+        path.resolve(__dirname, '../../COSYdictionary')
     ].filter(Boolean);
     return candidates.find((candidate) => fs.existsSync(path.join(candidate, 'vocabulary'))) || null;
 }
@@ -181,7 +181,7 @@ function candidates(key, entry) {
     return out;
 }
 
-// COSYdata entries carry their grammatical form in `form`; adjectives and most function words
+// COSYdictionary entries carry their grammatical form in `form`; adjectives and most function words
 // carry it in `pos` only. Prefer `form` where it exists, so existing matches do not change.
 function formOf(candidate) {
     return candidate.form || candidate.pos;
@@ -198,7 +198,7 @@ function exactSpellingFirst(matches, name) {
 function resolve(index, lang, key, entry, type) {
     const table = index.byLang[lang];
     if (!table) return null;
-    const declared = entry && (entry.id || entry.vocabulary_id || entry.cosydata_id);
+    const declared = entry && (entry.id || entry.vocabulary_id || entry.cosydictionary_id);
     if (declared && index.byId && index.byId[declared]) return index.byId[declared];
     const wanted = TYPE_TO_FORM[type] || null;
     const aliases = LEMMA_ALIASES[lang];
@@ -236,7 +236,7 @@ const LEXICAL_FIELDS = [
 
 const LEVEL_ORDER = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
-// COSYdata keeps definitions and examples inside entry.cefr_views[level]. Use the view of the
+// COSYdictionary keeps definitions and examples inside entry.cefr_views[level]. Use the view of the
 // entry's own level, then the level it was introduced at, then the lowest view that exists.
 function levelView(entry) {
     const views = entry && entry.cefr_views;
@@ -247,7 +247,7 @@ function levelView(entry) {
     return views[own || names[0]] || null;
 }
 
-// COSYdata stores relations as ids plus a list of words that did not resolve to an entry.
+// COSYdictionary stores relations as ids plus a list of words that did not resolve to an entry.
 // The tools show words, so turn the ids back into words and keep the unresolved ones.
 function relatedWords(entry, idField, unresolvedField, byId) {
     const words = [];

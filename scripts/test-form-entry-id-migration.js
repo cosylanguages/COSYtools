@@ -6,7 +6,7 @@
  * The store re-keys a card through its legacyId when the canonical id for the same legacy key
  * changes. Each scenario is a real case:
  *   - en/adjectives: an earlier release produced the head-word style id (en:addicted:...:to) while
- *     COSYdata has the entry en:addicted-to:adjective. The shipped map must give the entry id back.
+ *     COSYdictionary has the entry en:addicted-to:adjective. The shipped map must give the entry id back.
  *   - de/verbs: zählen (count) must not collapse into zahlen (pay) when accents are folded.
  *   - it/adjectives: "severo con" used to resolve to vero because "se-" was stripped as a reflexive.
  *

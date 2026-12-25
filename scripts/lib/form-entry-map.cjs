@@ -1,13 +1,13 @@
 /**
- * Builds form-entry maps from the tool datasets. When a COSYdata checkout is
- * available, resolved entries use their real COSYdata id; otherwise the
+ * Builds form-entry maps from the tool datasets. When a COSYdictionary checkout is
+ * available, resolved entries use their real COSYdictionary id; otherwise the
  * existing slug fallback is kept.
  */
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 const { DATASETS, LANGUAGES } = require('./form-datasets.cjs');
-const { findRoot, loadIndex, resolve } = require('./cosydata-resolver.cjs');
+const { findRoot, loadIndex, resolve } = require('./cosydictionary-resolver.cjs');
 
 const ROOT = path.resolve(__dirname, '../..');
 
@@ -32,7 +32,7 @@ function makeStore(prefix) {
 }
 
 function withEntryId(entry, resolved) {
-    const id = resolved?.id || entry.id || entry.vocabulary_id || entry.cosydata_id;
+    const id = resolved?.id || entry.id || entry.vocabulary_id || entry.cosydictionary_id;
     return id ? { ...entry, id } : entry;
 }
 
@@ -72,8 +72,8 @@ function addDataset(map, dataset, index, store) {
     }
 }
 
-function buildMaps({ cosydataRoot = findRoot() } = {}) {
-    const index = cosydataRoot ? loadIndex(cosydataRoot) : null;
+function buildMaps({ cosydictionaryRoot = findRoot() } = {}) {
+    const index = cosydictionaryRoot ? loadIndex(cosydictionaryRoot) : null;
     const maps = Object.fromEntries(LANGUAGES.map((lang) => [lang, {}]));
     const stats = { resolved: 0, unresolved: 0, entries: 0 };
 

@@ -3,7 +3,7 @@
  * build_language_app.js — generates one installable language app.
  *
  * Inputs
- *   - COSYdata vocabulary for the language (definitions, examples, level, theme)
+ *   - COSYdictionary vocabulary for the language (definitions, examples, level, theme)
  *   - the language's COSYtools datasets (conjugation, gender, prepositions)
  *   - catalog.json and shared/js/languages.js (tool list and language metadata)
  *
@@ -15,7 +15,7 @@
  *   tools/<lang>/data/app/cards/<letter>.json
  *
  * Usage:
- *   node scripts/build_language_app.js --lang de --cosydata ../COSYdata
+ *   node scripts/build_language_app.js --lang de --cosydictionary ../COSYdictionary
  */
 const fs = require('fs');
 const path = require('path');
@@ -29,7 +29,7 @@ const argValue = (name) => {
     const index = process.argv.indexOf(`--${name}`);
     return index >= 0 ? process.argv[index + 1] : undefined;
 };
-const COSYDATA = path.resolve(ROOT, process.env.COSYDATA_PATH || argValue('cosydata') || '../COSYdata');
+const COSYDICTIONARY = path.resolve(ROOT, process.env.COSYDICTIONARY_PATH || argValue('cosydictionary') || '../COSYdictionary');
 const LANG = argValue('lang') || 'de';
 
 const PRONOUNS = new Set(['ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man', 'er/sie/es']);
@@ -59,7 +59,7 @@ function readLanguages() {
 }
 
 function readEntries(lang) {
-    const root = path.join(COSYDATA, 'vocabulary', lang);
+    const root = path.join(COSYDICTIONARY, 'vocabulary', lang);
     const entries = [];
     const skip = /(?:^|\/)(?:index|search-index|flat-index|themes-index)\.json$/;
 
@@ -330,7 +330,7 @@ function main() {
     const catalog = readJson(path.join(ROOT, 'catalog.json'));
     const ui = readUi(LANG);
     const entries = readEntries(LANG);
-    if (!entries.length) throw new Error(`No COSYdata entries found for ${LANG} at ${COSYDATA}`);
+    if (!entries.length) throw new Error(`No COSYdictionary entries found for ${LANG} at ${COSYDICTIONARY}`);
 
     const toolData = readToolData(LANG, catalog);
     const toolsByType = {};
@@ -372,11 +372,11 @@ function main() {
     }
 
     // The newest entry date is deterministic; using today's date would make --check
-    // fail every day even when COSYdata has not changed.
+    // fail every day even when COSYdictionary has not changed.
     const generated = entries.map((entry) => entry.updated).filter(Boolean).sort().pop() || new Date().toISOString().slice(0, 10);
     let sourceCommit = 'lokal';
     try {
-        sourceCommit = execFileSync('git', ['-C', COSYDATA, 'rev-parse', '--short', 'HEAD'], { encoding: 'utf8' }).trim();
+        sourceCommit = execFileSync('git', ['-C', COSYDICTIONARY, 'rev-parse', '--short', 'HEAD'], { encoding: 'utf8' }).trim();
     } catch (error) {
         /* a source checkout is optional when regenerating from an export */
     }
@@ -384,7 +384,7 @@ function main() {
     const outputs = new Map();
     outputs.set(
         path.join(appDataDir, 'word-index.json'),
-        `${JSON.stringify({ schema: 1, language: LANG, generated, source: { cosydata: sourceCommit, entries: entries.length }, entries: indexEntries }, null, 2)}\n`
+        `${JSON.stringify({ schema: 1, language: LANG, generated, source: { cosydictionary: sourceCommit, entries: entries.length }, entries: indexEntries }, null, 2)}\n`
     );
     outputs.set(
         path.join(cardsDir, 'index.json'),

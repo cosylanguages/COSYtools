@@ -3,7 +3,7 @@
  *
  * The self-contained daily verb practice on the COSYtools hub.
  * Three short exercises — verb forms, verb + preposition and phrasal verb — drawn
- * from the COSYdata daily calendars and drilled in place. There is no separate
+ * from the COSYdictionary daily calendars and drilled in place. There is no separate
  * /practice/daily/ page: this element is the daily practice surface.
  */
 (function (root) {
@@ -192,7 +192,7 @@
         return '<article class="daily-card daily-tool-card' + (done ? ' is-done' : '') + '" data-daily-element="' + attr(meta.id) + '">' +
             '<div class="daily-card-top">' +
                 '<span class="daily-card-icon" aria-hidden="true">' + esc(meta.icon) + '</span>' +
-                '<div class="daily-card-heading"><h3>' + esc(meta.title) + '</h3><p>COSYDATA</p></div>' +
+                '<div class="daily-card-heading"><h3>' + esc(meta.title) + '</h3><p>COSYDICTIONARY</p></div>' +
                 (level ? '<span class="daily-card-level">' + esc(level) + '</span>' : '') +
             '</div>' +
             '<div class="daily-card-body">' + body + '</div>' +
