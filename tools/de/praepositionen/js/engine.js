@@ -43,8 +43,8 @@ class GermanPraepositionenEngine {
             this.datasets.nouns = await nounsRes.json();
             this.datasets.adjectives = await adjRes.json();
             this.datasets.two_way = await twoWayRes.json();
-            if (typeof COSYDataLexicon !== 'undefined') {
-                this.datasets = await COSYDataLexicon.applyAll(this.datasets, 'cosy-de-praepositionen', ['verbs', 'nouns', 'adjectives']);
+            if (typeof COSYDictionaryLexicon !== 'undefined') {
+                this.datasets = await COSYDictionaryLexicon.applyAll(this.datasets, 'cosy-de-praepositionen', ['verbs', 'nouns', 'adjectives']);
             }
 
             this.renderFilterPills();

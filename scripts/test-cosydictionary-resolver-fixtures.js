@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /**
- * Resolver and lexicon-entry tests on a small synthetic COSYdata index, so they run in CI without
- * a COSYdata checkout. Each case is a bug that once shipped in the id maps or the lexicon snapshots:
- *   - COSYdata stores the grammatical form of adjectives and most function words in `pos` only.
+ * Resolver and lexicon-entry tests on a small synthetic COSYdictionary index, so they run in CI without
+ * a COSYdictionary checkout. Each case is a bug that once shipped in the id maps or the lexicon snapshots:
+ *   - COSYdictionary stores the grammatical form of adjectives and most function words in `pos` only.
  *   - Accent folding put "zählen" (count) and "zahlen" (pay) in one bucket, and the first one won.
  *   - Definitions and examples live in entry.cefr_views[level]; relations are ids, not words.
  */
-const { lexicalEntry, normalize, resolve } = require('./lib/cosydata-resolver.cjs');
+const { lexicalEntry, normalize, resolve } = require('./lib/cosydictionary-resolver.cjs');
 
 let fails = 0;
 const ok = (condition, message) => {

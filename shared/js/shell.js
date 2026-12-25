@@ -151,7 +151,7 @@
     }
 
     // --------------------------------------------------------------------------
-    // Embedded / Iframe Mode for Sibling Repos (COSYdata / COSYlanguages)
+    // Embedded / Iframe Mode for Sibling Repos (COSYdictionary / COSYlanguages)
     // --------------------------------------------------------------------------
     function checkEmbedMode() {
         const params = new URLSearchParams(window.location.search);

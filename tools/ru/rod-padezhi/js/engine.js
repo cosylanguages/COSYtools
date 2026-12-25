@@ -20,8 +20,8 @@ class RussianGenderCasesEngine {
         try {
             const res = await fetch('data/nouns.json');
             this.nounDb = await res.json();
-            if (typeof COSYDataLexicon !== 'undefined') {
-                this.nounDb = await COSYDataLexicon.apply(this.nounDb, 'cosy-ru-rod-padezhi', ['ending', 'cases', 'gender']);
+            if (typeof COSYDictionaryLexicon !== 'undefined') {
+                this.nounDb = await COSYDictionaryLexicon.apply(this.nounDb, 'cosy-ru-rod-padezhi', ['ending', 'cases', 'gender']);
             }
             this.bindEvents();
             this.bindGameFilters();

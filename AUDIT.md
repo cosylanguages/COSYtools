@@ -162,14 +162,14 @@ A complete scan of the repository for payment endpoints, paid courseware, teache
 
 ## 5. Content Duplication and Ecosystem Overlaps
 
-The following table lists content held in `COSYtools` that overlaps with canonical authority in other COSY repositories (`COSYdata` for vocabulary/lexicon, `COSYgames` for interactive drills, `COSYmanuals` for reference documentation, and `COSYlanguages` for main portal links).
+The following table lists content held in `COSYtools` that overlaps with canonical authority in other COSY repositories (`COSYdictionary` for vocabulary/lexicon, `COSYgames` for interactive drills, `COSYmanuals` for reference documentation, and `COSYlanguages` for main portal links).
 
 | Overlapping Content Category | Exact Path | File Count | Newest Commit Date Fingerprint | Canonical Repo Target |
 | :--- | :--- | :--- | :--- | :--- |
-| **Lexicon & Morphology Datasets** | `shared/data/*.json`<br>`tools/*/data/*.json` | 448 files | `2026-10-14 16:33:51 +0200` | **COSYdata** (Vocabulary authority) |
+| **Lexicon & Morphology Datasets** | `shared/data/*.json`<br>`tools/*/data/*.json` | 448 files | `2026-10-14 16:33:51 +0200` | **COSYdictionary** (Vocabulary authority) |
 | **Interactive Practice Engines** | `practice/index.html`<br>`practice/quick-drills/index.html`<br>`practice/weak-spots/index.html`<br>`shared/engines/practice-engine.js`<br>`shared/engines/srs-store.js` | 5 files | `2026-10-14 16:33:51 +0200` | **COSYgames** (Interactive practice authority) |
 | **Grammar Reference Docs** | `verb-patterns/index.html`<br>`noun-declensions/index.html` | 2 files | `2026-10-14 16:33:51 +0200` | **COSYmanuals** (Manual & reference authority) |
-| **Staged Verb Lists & Audits** | `docs/staging/a1-master-verb-list-raw.md`<br>`docs/staging/verb-coverage-audit.md` | 2 files | `2026-10-14 16:33:51 +0200` | **COSYdata** / **COSYlanguages** |
+| **Staged Verb Lists & Audits** | `docs/staging/a1-master-verb-list-raw.md`<br>`docs/staging/verb-coverage-audit.md` | 2 files | `2026-10-14 16:33:51 +0200` | **COSYdictionary** / **COSYlanguages** |
 
 ---
 
@@ -192,7 +192,7 @@ The following list identifies all hardcoded cross-repository dependencies, HTTP 
 
 ### Shared Navigation Strip Links (`shared/templates/strip.html`)
 - `shared/templates/strip.html:3`: `https://cosylanguages.github.io/COSYlanguages/` (`COSYlanguages 🏠`)
-- `shared/templates/strip.html:4`: `https://cosylanguages.github.io/COSYdata/` (`COSYdata 📊`)
+- `shared/templates/strip.html:4`: `https://cosylanguages.github.io/COSYdictionary/` (`COSYdictionary 📊`)
 - `shared/templates/strip.html:6`: `https://cosylanguages.github.io/COSYgames/` (`COSYgames 🎮`)
 - `shared/templates/strip.html:7`: `https://cosylanguages.github.io/COSYevents/` (`COSYevents 🎉`)
 
@@ -208,7 +208,7 @@ The following list identifies all hardcoded cross-repository dependencies, HTTP 
 - `shared/js/cms-editor.js:1`: On-page founder CMS editor querying Supabase table `cms_page_overrides`.
 
 ### Global Helper Links (`shared/engines/reference-utils.js`)
-- `shared/engines/reference-utils.js:142`: Cross-app navigation generator targeting `https://cosylanguages.github.io/COSYlanguages/`, `COSYgames`, and `COSYdata`.
+- `shared/engines/reference-utils.js:142`: Cross-app navigation generator targeting `https://cosylanguages.github.io/COSYlanguages/`, `COSYgames`, and `COSYdictionary`.
 
 ---
 

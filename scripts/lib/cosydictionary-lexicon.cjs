@@ -1,22 +1,22 @@
 /**
- * Builds the per-language lexical snapshots consumed by shared/js/cosydata-lexicon.js.
- * Only fields owned by COSYdata are copied; drill-specific fields stay in the tools.
+ * Builds the per-language lexical snapshots consumed by shared/js/cosydictionary-lexicon.js.
+ * Only fields owned by COSYdictionary are copied; drill-specific fields stay in the tools.
  */
 const fs = require('fs');
 const path = require('path');
 const { DATASETS, LANGUAGES } = require('./form-datasets.cjs');
-const { findRoot, lexicalEntry, loadIndex, resolve } = require('./cosydata-resolver.cjs');
+const { findRoot, lexicalEntry, loadIndex, resolve } = require('./cosydictionary-resolver.cjs');
 
 const ROOT = path.resolve(__dirname, '../..');
-const SCHEMA = 'cosy.cosydata-lexicon/1';
+const SCHEMA = 'cosy.cosydictionary-lexicon/1';
 
 function readJson(relative) {
     return JSON.parse(fs.readFileSync(path.join(ROOT, relative), 'utf8'));
 }
 
-function buildLexicon({ cosydataRoot = findRoot() } = {}) {
-    if (!cosydataRoot) throw new Error('COSYdata checkout not found. Set COSYDATA_ROOT.');
-    const index = loadIndex(cosydataRoot);
+function buildLexicon({ cosydictionaryRoot = findRoot() } = {}) {
+    if (!cosydictionaryRoot) throw new Error('COSYdictionary checkout not found. Set COSYDICTIONARY_ROOT.');
+    const index = loadIndex(cosydictionaryRoot);
     const entries = Object.fromEntries(LANGUAGES.map((lang) => [lang, {}]));
     const stats = Object.fromEntries(LANGUAGES.map((lang) => [lang, { resolved: 0, missing: 0 }]));
     const seen = new Set();
@@ -46,7 +46,7 @@ function buildLexicon({ cosydataRoot = findRoot() } = {}) {
 function renderLexicon(lang, entries) {
     return JSON.stringify({
         schema: SCHEMA,
-        source: 'COSYdata/vocabulary',
+        source: 'COSYdictionary/vocabulary',
         language: lang,
         entries
     });
@@ -55,7 +55,7 @@ function renderLexicon(lang, entries) {
 function writeLexicon(entries) {
     for (const [lang, map] of Object.entries(entries)) {
         fs.writeFileSync(
-            path.join(ROOT, `shared/data/cosydata-lexicon-${lang}.json`),
+            path.join(ROOT, `shared/data/cosydictionary-lexicon-${lang}.json`),
             renderLexicon(lang, map)
         );
     }

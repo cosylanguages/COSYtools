@@ -38,7 +38,7 @@ The top ecosystem strip (`.cosy-ecosystem-strip`) provides unified cross-navigat
       <span class="cosy-strip-brand">🌐 COSY Ecosystem:</span>
       <ul class="cosy-strip-links">
         <li><a href="https://cosylanguages.github.io/COSYlanguages/" class="cosy-strip-link">COSYlanguages 🏠</a></li>
-        <li><a href="https://cosylanguages.github.io/COSYdata/" target="_blank" rel="noopener" class="cosy-strip-link">COSYdata 📊</a></li>
+        <li><a href="https://cosylanguages.github.io/COSYdictionary/" target="_blank" rel="noopener" class="cosy-strip-link">COSYdictionary 📊</a></li>
         <li><a href="[relative-path]/index.html" class="cosy-strip-link active">COSYtools 🔎</a></li>
         <li><a href="https://cosylanguages.github.io/COSYgames/" target="_blank" rel="noopener" class="cosy-strip-link">COSYgames 🎮</a></li>
       </ul>
@@ -53,7 +53,7 @@ COSYtools strictly enforces standard emoji and icon placement across all hub and
 
 - **Ecosystem Strip & Top-Level Jump Links (Trailing Emojis):**
   - COSYlanguages: `COSYlanguages 🏠`
-  - COSYdata: `COSYdata 📊`
+  - COSYdictionary: `COSYdictionary 📊`
   - COSYtools: `COSYtools 🔎`
   - COSYgames: `COSYgames 🎮`
   - Home: `Home 🏠`

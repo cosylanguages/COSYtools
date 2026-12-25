@@ -1,5 +1,5 @@
 /**
- * Form datasets that participate in the COSYdata id and lexical snapshots.
+ * Form datasets that participate in the COSYdictionary id and lexical snapshots.
  * `base` keeps only the entry id; `full` keeps the canonical item id.
  */
 const DATASETS = [

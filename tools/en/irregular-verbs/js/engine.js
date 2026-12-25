@@ -46,8 +46,8 @@ class EnglishIrregularVerbsEngine {
         try {
             const res = await fetch('data/verbs.json');
             this.verbDb = await res.json();
-            if (typeof COSYDataLexicon !== 'undefined') {
-                this.verbDb = await COSYDataLexicon.apply(this.verbDb, 'cosy-en-irregular-verbs', ['conjugate']);
+            if (typeof COSYDictionaryLexicon !== 'undefined') {
+                this.verbDb = await COSYDictionaryLexicon.apply(this.verbDb, 'cosy-en-irregular-verbs', ['conjugate']);
             }
             this.verbKeys = Object.keys(this.verbDb);
             this.filteredKeys = [...this.verbKeys];

@@ -98,7 +98,7 @@ function cardBlob(storage) {
     const srs = new Store('cosy-ru-spryazhenie');
     srs.recordAnswer('conjugate', 'читать:pres', true);
     const blob = cardBlob(storage);
-    ok(Boolean(blob.cards['ru:chitat:verb#conjugation:pres']), 'map: Russian conjugation writes the COSYdata entry id');
+    ok(Boolean(blob.cards['ru:chitat:verb#conjugation:pres']), 'map: Russian conjugation writes the COSYdictionary entry id');
     ok(srs.getWordProgress('conjugate', 'читать:pres').masteryLevel === 1, 'map: Russian progress reads back through the map');
 }
 
@@ -110,7 +110,7 @@ function cardBlob(storage) {
     }));
     const srs = new Store('cosy-ru-spryazhenie');
     const blob = cardBlob(storage);
-    ok(Boolean(blob.cards['ru:chitat:verb#conjugation:pres']), 'map: old Russian progress migrates to the COSYdata entry id');
+    ok(Boolean(blob.cards['ru:chitat:verb#conjugation:pres']), 'map: old Russian progress migrates to the COSYdictionary entry id');
     ok(srs.getWordProgress('conjugate', 'читать:pres').masteryLevel === 3, 'map: migrated Russian progress is readable');
 }
 

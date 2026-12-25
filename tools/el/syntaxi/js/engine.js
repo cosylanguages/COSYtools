@@ -36,9 +36,9 @@ class GreekSyntaxiEngine {
             if (nounsRes && nounsRes.ok) {
                 this.nounDb = await nounsRes.json();
             }
-            if (typeof COSYDataLexicon !== 'undefined') {
-                this.verbDb = await COSYDataLexicon.apply(this.verbDb, 'cosy-el-syntaxi', ['verbs']);
-                this.nounDb = await COSYDataLexicon.apply(this.nounDb, 'cosy-el-syntaxi', ['nouns']);
+            if (typeof COSYDictionaryLexicon !== 'undefined') {
+                this.verbDb = await COSYDictionaryLexicon.apply(this.verbDb, 'cosy-el-syntaxi', ['verbs']);
+                this.nounDb = await COSYDictionaryLexicon.apply(this.nounDb, 'cosy-el-syntaxi', ['nouns']);
             }
             this.buildNounIndex();
 

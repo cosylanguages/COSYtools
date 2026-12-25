@@ -43,7 +43,7 @@
 
     var HOST_URL = {
         COSYlanguages: 'https://cosylanguages.github.io/COSYlanguages/',
-        COSYdata: 'https://cosylanguages.github.io/COSYdata/',
+        COSYdictionary: 'https://cosylanguages.github.io/COSYdictionary/',
         COSYpractice: 'https://cosylanguages.github.io/COSYpractice/#daily-challenge',
         COSYevents: 'https://cosylanguages.github.io/COSYevents/',
         COSYtools: 'https://cosylanguages.github.io/COSYtools/#daily',

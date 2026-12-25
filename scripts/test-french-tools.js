@@ -100,7 +100,7 @@ async function load(page) {
   assert.equal(conjugation.verbDb.rappeler.tenses.indicatif_futur_simple[0], 'je rappellerai', 'rappeler doubles the l before a silent ending');
   assert.equal(conjugation.verbDb.geler.tenses.indicatif_futur_simple[0], 'je gèlerai', 'geler takes è in the future stem');
   assert.equal(conjugation.verbDb.ennuyer.tenses.indicatif_futur_simple[0], "j'ennuierai", 'ennuyer changes y to i before a silent ending');
-  assert.equal(conjugation.verbDb['disparaître'].id, 'fr:disparaitre:verb', 'disparaître uses an ASCII COSYdata id');
+  assert.equal(conjugation.verbDb['disparaître'].id, 'fr:disparaitre:verb', 'disparaître uses an ASCII COSYdictionary id');
   assert.equal(conjugation.verbDb.plaindre.tenses.indicatif_futur_simple[0], 'je plaindrai', 'plaindre keeps the d before r');
   assert.equal(conjugation.verbDb['élever'].tenses.indicatif_futur_simple[0], "j'élèverai", 'élever takes è in the future stem');
   conjugation.practice.startSession('all', 'all', false);
@@ -141,23 +141,23 @@ async function load(page) {
   assert.ok(regimeHtml.length > 0, 'regime practice renders a question');
   assert.doesNotMatch(regimeHtml, /ODD ONE OUT|Find the Fitting Preposition|Listen &amp; Write/, 'regime uses French preposition questions only');
 
-  const cosydataIndexPath = path.resolve(root, '..', 'COSYdata', 'vocabulary', 'fr', 'index.json');
-  const cosydataIndex = fs.existsSync(cosydataIndexPath) ? JSON.parse(fs.readFileSync(cosydataIndexPath, 'utf8')) : null;
+  const cosydictionaryIndexPath = path.resolve(root, '..', 'COSYdictionary', 'vocabulary', 'fr', 'index.json');
+  const cosydictionaryIndex = fs.existsSync(cosydictionaryIndexPath) ? JSON.parse(fs.readFileSync(cosydictionaryIndexPath, 'utf8')) : null;
   for (const [label, file] of [['nouns', 'tools/fr/genre/data/nouns.json'], ['regime verbs', 'tools/fr/regime/data/verbs.json']]) {
     const entries = JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
     const ids = new Set();
     let mapped = 0;
     for (const [lemma, entry] of Object.entries(entries)) {
-      // COSYdata is a separate dictionary and does not carry every tool lemma.
+      // COSYdictionary is a separate dictionary and does not carry every tool lemma.
       // Only a claimed id must resolve; never leave a stale one behind.
-      if (!entry.cosydata_id) continue;
-      assert.match(entry.cosydata_id, /^fr:/, `${label}: ${lemma} has a malformed COSYdata id`);
-      assert.ok(!ids.has(entry.cosydata_id), `${label}: ${lemma} reuses ${entry.cosydata_id}`);
-      ids.add(entry.cosydata_id);
-      if (cosydataIndex) assert.ok(cosydataIndex[entry.cosydata_id], `${label}: ${lemma} maps to a missing COSYdata id`);
+      if (!entry.cosydictionary_id) continue;
+      assert.match(entry.cosydictionary_id, /^fr:/, `${label}: ${lemma} has a malformed COSYdictionary id`);
+      assert.ok(!ids.has(entry.cosydictionary_id), `${label}: ${lemma} reuses ${entry.cosydictionary_id}`);
+      ids.add(entry.cosydictionary_id);
+      if (cosydictionaryIndex) assert.ok(cosydictionaryIndex[entry.cosydictionary_id], `${label}: ${lemma} maps to a missing COSYdictionary id`);
       mapped += 1;
     }
-    if (label === 'nouns') assert.equal(mapped, Object.keys(entries).length, 'every noun maps to COSYdata');
+    if (label === 'nouns') assert.equal(mapped, Object.keys(entries).length, 'every noun maps to COSYdictionary');
   }
 
   for (const page of [genre, conjugeur, regime]) {

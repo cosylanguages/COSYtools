@@ -7,14 +7,14 @@ another's daily content; pages link out instead.
 
 | Daily element | Owning repo | Data / component | Updates daily by |
 |---|---|---|---|
-| Word / Verb / Verb + Preposition / Phrasal Verb / Idiom of the Day | COSYdata | `daily/<lang>/calendar/<slot>/YYYY-MM.json` | `.github/workflows/daily-calendar.yml` (03:30 UTC, `scripts/build-daily-calendar.cjs`) |
+| Word / Verb / Verb + Preposition / Phrasal Verb / Idiom of the Day | COSYdictionary | `daily/<lang>/calendar/<slot>/YYYY-MM.json` | `.github/workflows/daily-calendar.yml` (03:30 UTC, `scripts/build-daily-calendar.cjs`) |
 | Speaking prompt, Writing prompt | COSYpractice | `data/daily/<lang>/{speaking,writing}.json` | client rotates by day-of-year (`js/daily-strip.js`) |
 | Daily Challenge | COSYpractice | `types/writing/daily_data.js` (`DAILY_BANK`) | 7-day schedule (`DAILY_SCHEDULE`) |
 | Fun fact | COSYlanguages | `data/daily/<lang>/facts.json` | client rotates by day-of-year |
 | Hub daily strip | COSYlanguages | `js/daily-strip.js` (+ `css/daily-strip.css`) | reads the owners above, rotates by day-of-year |
 | Shared daily directory | COSYlanguages | `js/daily-directory.js` (+ `css/daily-directory.css`) | static link directory |
 | Holiday / Science / Music / Film spotlights | COSYevents | `data/daily-spotlights.json` | `.github/workflows/daily-spotlights.yml` (04:00 UTC) |
-| Conjugation, verb + preposition and phrasal verb drills | COSYtools | `shared/js/daily-tools.js` on the hub `#daily`, `shared/js/daily-feed.js` | reads the COSYdata calendar, client midnight rollover |
+| Conjugation, verb + preposition and phrasal verb drills | COSYtools | `shared/js/daily-tools.js` on the hub `#daily`, `shared/js/daily-feed.js` | reads the COSYdictionary calendar, client midnight rollover |
 
 ### How hosts mount the directory
 
@@ -36,7 +36,7 @@ verb — and the exercise happens in the card. There is no separate `/practice/d
 page; old links to that path are redirected by `404.html` to `/#daily`.
 
 Speaking, writing, fun facts, words and idioms belong to sibling repositories and stay
-on their own surfaces. The element fetches the cards from COSYdata and drills them
+on their own surfaces. The element fetches the cards from COSYdictionary and drills them
 locally; it never copies the data. `data-lang`, `data-band`, `data-title` and
 `data-subtitle` name the section without changing the shared defaults. The component is
 in the service-worker precache; bump `VERSION` in `sw.js` when its behaviour changes.
@@ -53,13 +53,13 @@ not a tool and must not be added to `catalog.json`. All fourteen dictionary lang
 
 - Build: `npm run build:language-app` builds all fourteen apps; each `:de`, `:fr`,
   `:es`, `:it`, `:en`, `:pt`, `:ru`, `:el`, `:hy`, `:ka`, `:br`, `:ba`, `:cv` and `:tt`
-  target builds one. The script accepts `--lang <code> --cosydata <path>`.
+  target builds one. The script accepts `--lang <code> --cosydictionary <path>`.
 - Icons: `npm run build:language-app-icons` writes `tools/<lang>/icons/` from a
   local Chromium screenshot; the manifest and page use those per-language icons.
 - Freshness: `npm run check:language-app` rebuilds in memory and fails when the
   committed page, manifest or `data/app/` files differ. It needs the sibling
-  COSYdata checkout, so it is a local gate rather than part of `npm test`.
-- Source: COSYdata `vocabulary/<lang>/**/*.json` for definitions and examples, plus the
+  COSYdictionary checkout, so it is a local gate rather than part of `npm test`.
+- Source: COSYdictionary `vocabulary/<lang>/**/*.json` for definitions and examples, plus the
   language's COSYtools datasets for conjugation, gender and prepositions.
 - UI strings: `shared/data/language-app-ui.json`, keyed by language. Add the language
   there before generating its page; unknown languages fall back to English.
@@ -132,7 +132,7 @@ for it.
 - The French conjugator stores `indicatif_passe_simple` for every verb; the gérondif is
   derived from `part[0]` in the UI. `npm run test:french-coverage` guards the tense, the
   common noun/plural entries and the high-frequency prepositional regimes.
-- COSYdata's daily calendars are built ~14 months ahead and are deterministic and
+- COSYdictionary's daily calendars are built ~14 months ahead and are deterministic and
   idempotent: re-running the build with no new month leaves `git status` clean.
 - COSYpractice and COSYlanguages each gained a minimal CI workflow that runs their daily
   validator / tests (`validate-daily-prompts.js`; `node --test tests/*.test.js`).
@@ -142,9 +142,9 @@ for it.
 
 COSYtools owns form practice (`form.*`): conjugation, declension, case government, verb +
 preposition, phrasal verbs and collocations. Word-level practice (gender, number, plural,
-articles, agreement, vocabulary) belongs to COSYdata Word Lab; the gender checkers link there.
+articles, agreement, vocabulary) belongs to COSYdictionary Word Lab; the gender checkers link there.
 Skill practice (speaking, writing, mixed review) belongs to COSYpractice. The ownership table is
-COSYdata's `taxonomy/practice-facets.json`, documented in `COSYdata/docs/practice.md`.
+COSYdictionary's `taxonomy/practice-facets.json`, documented in `COSYdictionary/docs/practice.md`.
 
 `tools/fr/genre` is a lookup-only reference. Its in-page quick-check game was removed because
 French gender practice lives in Word Lab; the header keeps a "Practise in Word Lab" link. The
@@ -175,33 +175,33 @@ copies of COSYpractice's scheduler and store. `shared/engines/srs-store.js` keep
 API but writes `cosy_study_v1` when the kit is loaded: it imports `<prefix>-progress`,
 `<prefix>-streak` and `<prefix>-goal`, merges a newer legacy review from an old cached page, keeps
 the old keys as a rollback snapshot, and falls back to them if a page forgets the vendor scripts.
-Cards use the canonical item id `<entry-id>#<facet>[:<detail>]` where the dataset or COSYdata
+Cards use the canonical item id `<entry-id>#<facet>[:<detail>]` where the dataset or COSYdictionary
 entry id is available (`fr:parler:verb#conjugation:indicatif-present`); otherwise the resolver
 derives `lang:<headword>:<pos>`. Every form page with SRS loads a generated `shared/data/form-entry-ids-<lang>.js` map, so
 old progress keys migrate to the same ids the resolver derives from the dataset entry. The maps
-are built from COSYdata when it is available, so `avoir besoin` uses the real
+are built from COSYdictionary when it is available, so `avoir besoin` uses the real
 `fr:avoir-besoin-de:phrase` entry instead of a slug fallback.
 `npm run test:srs-canonical` and `npm run test:form-entry-ids` cover migration, reload, aliasing
 and the fallback. Bump `VERSION` in `sw.js` when the adapter, maps or vendor files change.
 
-Lexical content follows the same split. `shared/data/cosydata-lexicon-<lang>.json` is generated
-from COSYdata by `npm run generate:cosydata-lexicon`; `shared/js/cosydata-lexicon.js` merges its
+Lexical content follows the same split. `shared/data/cosydictionary-lexicon-<lang>.json` is generated
+from COSYdictionary by `npm run generate:cosydictionary-lexicon`; `shared/js/cosydictionary-lexicon.js` merges its
 definitions, examples, transcription, relations, level and grammatical metadata into the form
 datasets at runtime. Canonical definitions win and canonical examples lead the list; local examples
 remain for drill coverage, and local content is the fallback for uncovered words.
 Drill fields (`grammar_rule`, `common_mistake`, `pattern`, government, phrasal flags) never
-come from the snapshot. `npm run test:cosydata-lexicon` checks the files and the merge.
+come from the snapshot. `npm run test:cosydictionary-lexicon` checks the files and the merge.
 
-The resolver accepts a declared COSYdata id, an exact normalized headword, an article or reflexive
+The resolver accepts a declared COSYdictionary id, an exact normalized headword, an article or reflexive
 alias, and a governed or trailing preposition. It never falls back to a different form: `se fier`
 does not become the adjective `fier`, and a phrasal verb with a particle (`call off`) does not become
 its bare verb. A prepositional verb without a particle (`think of`) may resolve to its base verb.
-`npm run test:cosydata-lexicon` covers these cases.
+`npm run test:cosydictionary-lexicon` covers these cases.
 
 The verb data lives in this repository: `shared/data/verbs-<lang>.json` holds the conjugation
 paradigms; `tools/<lang>/<tool>/data/verbs.json` holds government, transitivity and the English
 `is_phrasal`/`particle_count` flags; `tools/<lang>/<tool>/data/nouns.json` and `adjectives.json`
-hold the collocation patterns. COSYdata's daily verb, verb + preposition and phrasal verb cards are
+hold the collocation patterns. COSYdictionary's daily verb, verb + preposition and phrasal verb cards are
 content feeds, not the practice item bank.
 
 ## Spanish prepositional regime (es-regimen)
@@ -211,8 +211,8 @@ content feeds, not the practice item bank.
   `common_mistake`, `synonyms`, `antonyms` and `vocabulary_id` when the dictionary has the word.
 - Reflexive verbs are keyed by their pronominal form (`acordarse`, `quejarse`, `reirse`), and the
   resolver does not strip the Spanish `-se` suffix, so those keys stay unresolved
-  (`es=80 entries/29 missing` in `npm run generate:cosydata-lexicon`). Either add the pronominal
-  headwords to COSYdata or teach `scripts/lib/cosydata-resolver.cjs` to strip `-se` like Italian
+  (`es=80 entries/29 missing` in `npm run generate:cosydictionary-lexicon`). Either add the pronominal
+  headwords to COSYdictionary or teach `scripts/lib/cosydictionary-resolver.cjs` to strip `-se` like Italian
   `-arsi/-ersi/-irsi`.
 - The page must keep `id="result-display"` on the detail card and load `shared/js/shell.js`:
   `test:result-announce` finds the container by one of four ids and needs shell.js's announcer.

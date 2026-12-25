@@ -60,12 +60,12 @@ For automated pipelines requiring raw lemma inflections and dictionary data:
 
 | Element | Owning Repository | Where it is shown | Example URL |
 | :--- | :--- | :--- | :--- |
-| **Word / Verb / Verb + Preposition / Phrasal Verb / Idiom of the Day** | COSYdata | COSYdata home (dictionary daily strip) | `https://cosylanguages.github.io/COSYdata/` |
+| **Word / Verb / Verb + Preposition / Phrasal Verb / Idiom of the Day** | COSYdictionary | COSYdictionary home (dictionary daily strip) | `https://cosylanguages.github.io/COSYdictionary/` |
 | **Speaking & Writing Prompts, Daily Challenge** | COSYpractice | COSYpractice `#daily-challenge` | `https://cosylanguages.github.io/COSYpractice/#daily-challenge` |
 | **Fun Fact, word, idiom (hub strip)** | COSYlanguages | COSYlanguages home (daily strip) | `https://cosylanguages.github.io/COSYlanguages/` |
 | **Cultural Spotlights** | COSYevents | COSYevents home | `https://cosylanguages.github.io/COSYevents/` |
 
-The directory is produced by `COSYDailyFeed.getDailyDestinations()` in `shared/js/daily-feed.js`. The vocabulary calendars that feed the drills are read from `https://cosylanguages.github.io/COSYdata/daily/<lang>/calendar/<slot>/YYYY-MM.json`.
+The directory is produced by `COSYDailyFeed.getDailyDestinations()` in `shared/js/daily-feed.js`. The vocabulary calendars that feed the drills are read from `https://cosylanguages.github.io/COSYdictionary/daily/<lang>/calendar/<slot>/YYYY-MM.json`.
 
 
 ---
@@ -151,7 +151,7 @@ Keyed by the nominative singular noun form.
 | `gender-case` | `gender`, `cases` | The tool teaches both gender and cases. |
 
 - **Optional Fields**: `article`, `plural`, `cases`, `irregular`, `needs_review`, `review_status` (`unreviewed` | `needs_review` | `reviewed` | `verified_native`), `source`, `reviewer`, `last_reviewed`, `review_notes`.
-- **Scope Rule**: Do not add `gender` to a case-only tool or `cases` to a gender-only tool. If a language has no grammatical gender or no grammatical case, the corresponding field is omitted; the COSYdata dictionary is the source of truth for those forms.
+- **Scope Rule**: Do not add `gender` to a case-only tool or `cases` to a gender-only tool. If a language has no grammatical gender or no grammatical case, the corresponding field is omitted; the COSYdictionary dictionary is the source of truth for those forms.
 - **Declension Key Naming Convention**: MUST use `_sing` and `_plur` suffixes (`nom_sing`, `gen_sing`, `dat_sing`, `acc_sing`, `ins_sing`, `pre_sing`, `loc_sing`, `voc_sing`, `nom_plur`, `gen_plur`, `acc_plur`).
 
 ---

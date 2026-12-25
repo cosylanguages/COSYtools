@@ -40,8 +40,8 @@ class FrenchRegimeEngine {
             this.datasets.verbs = await verbsRes.json();
             this.datasets.nouns = await nounsRes.json();
             this.datasets.adjectives = await adjRes.json();
-            if (typeof COSYDataLexicon !== 'undefined') {
-                this.datasets = await COSYDataLexicon.applyAll(this.datasets, 'cosy-fr-regime', ['verbs', 'nouns', 'adjectives']);
+            if (typeof COSYDictionaryLexicon !== 'undefined') {
+                this.datasets = await COSYDictionaryLexicon.applyAll(this.datasets, 'cosy-fr-regime', ['verbs', 'nouns', 'adjectives']);
             }
 
             const initialType = new URLSearchParams(location.search).get('type');
