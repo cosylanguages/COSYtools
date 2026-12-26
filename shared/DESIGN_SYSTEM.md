@@ -30,23 +30,6 @@ COSYtools follows the shared COSY ecosystem design system and uses the canonical
 ---
 
 ## 3. Shared Ecosystem Strip
-The top ecosystem strip (`.cosy-ecosystem-strip`) provides unified cross-navigation across COSY applications:
-- **Structure:**
-  ```html
-  <div class="cosy-ecosystem-strip" role="navigation" aria-label="COSY Ecosystem Products">
-    <div class="cosy-strip-inner">
-      <span class="cosy-strip-brand">🌐 COSY Ecosystem:</span>
-      <ul class="cosy-strip-links">
-        <li><a href="https://cosylanguages.github.io/COSYlanguages/" class="cosy-strip-link">COSYlanguages 🏠</a></li>
-        <li><a href="https://cosylanguages.github.io/COSYdictionary/" target="_blank" rel="noopener" class="cosy-strip-link">COSYdictionary 📊</a></li>
-        <li><a href="[relative-path]/index.html" class="cosy-strip-link active">COSYtools 🔎</a></li>
-        <li><a href="https://cosylanguages.github.io/COSYgames/" target="_blank" rel="noopener" class="cosy-strip-link">COSYgames 🎮</a></li>
-      </ul>
-    </div>
-  </div>
-  ```
-
----
 
 ## 4. Navigation & Emoji Conventions
 COSYtools strictly enforces standard emoji and icon placement across all hub and back navigation elements:

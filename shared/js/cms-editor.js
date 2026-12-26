@@ -228,7 +228,6 @@
 
     function getEditableCandidateElements() {
         const toolbar = document.getElementById('cosy-founder-cms-toolbar');
-        const strip = document.querySelector('.cosy-ecosystem-strip');
         const footer = document.querySelector('.cosy-footer');
 
         const elements = Array.from(document.querySelectorAll(
@@ -237,7 +236,6 @@
 
         return elements.filter(el => {
             if (toolbar && toolbar.contains(el)) return false;
-            if (strip && strip.contains(el)) return false;
             if (footer && footer.contains(el)) return false;
             if (el.tagName === 'SCRIPT' || el.tagName === 'STYLE' || el.tagName === 'INPUT' || el.tagName === 'SELECT' || el.tagName === 'BUTTON') return false;
             return true;

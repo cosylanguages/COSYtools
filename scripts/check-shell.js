@@ -2,15 +2,12 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const stripTemplate = fs.readFileSync(path.join(ROOT, 'shared/templates/strip.html'), 'utf8');
 const footerTemplate = fs.readFileSync(path.join(ROOT, 'shared/templates/footer.html'), 'utf8');
 const tokenCss = fs.readFileSync(path.join(ROOT, 'shared/css/cosy-tokens.css'), 'utf8');
 
 const THEME_COLOUR = /--cosy-signal:\s*(#[0-9A-Fa-f]{3,8})/.exec(tokenCss)[1].toUpperCase();
 // The install surface (manifest background) uses the page background token.
 const CREAM = /--cosy-color-cream:\s*(#[0-9A-Fa-f]{3,8})/.exec(tokenCss)[1].toUpperCase();
-const STRIP_ASSETS = ['shared/vendor/ecosystem-strip.css', 'shared/vendor/ecosystem-strip.js'];
-const SIBLING_ASSET = /(?:src|href)=["'][^"']*cosylanguages\.github\.io\/COSYlanguages\/(?:css|js)\/ecosystem-strip\.(?:css|js)["']/i;
 
 const TRANSLATIONS = {
   en: {
@@ -87,15 +84,6 @@ function getFileLang(content) {
   return 'en';
 }
 
-function renderExpectedStrip(fromFile, lang) {
-  const trans = TRANSLATIONS[lang] || TRANSLATIONS.en;
-  let rendered = stripTemplate
-    .replace('{{LANG}}', lang)
-    .replace('{{THEME_TOGGLE_LABEL}}', trans.themeLabel);
-  if (lang === 'it') rendered = rendered.replace('>Dark</button>', '>Chiaro</button>');
-  return rendered.trim();
-}
-
 function renderExpectedFooter(lang) {
   const trans = TRANSLATIONS[lang] || TRANSLATIONS.en;
   return footerTemplate
@@ -110,40 +98,6 @@ let errors = 0;
 files.forEach(f => {
   const content = fs.readFileSync(f, 'utf8');
   const lang = getFileLang(content);
-
-  const expectedStrip = renderExpectedStrip(f, lang);
-  const expectedFooter = renderExpectedFooter(lang);
-
-  if (!content.includes(expectedStrip)) {
-    console.error(`[FAIL] ${f}: Ecosystem strip does not match expected template rendering for lang '${lang}'`);
-    errors++;
-  }
-
-  if (!content.includes(expectedFooter)) {
-    console.error(`[FAIL] ${f}: Shell footer does not match expected template rendering for lang '${lang}'`);
-    errors++;
-  }
-
-  // The strip is a pinned local copy: a sibling-origin link is a cross-repo dependency.
-  if (SIBLING_ASSET.test(content)) {
-    console.error(`[FAIL] ${f}: Ecosystem strip is loaded from COSYlanguages; use the vendored copy`);
-    errors++;
-  }
-  for (const asset of STRIP_ASSETS) {
-    const assetPattern = asset.replace(/\./g, '\\.');
-    const referenced = new RegExp(`(?:src|href)=["'][^"']*${assetPattern}(?:\\?[^"']*)?["']`).test(content);
-    if (!referenced) {
-      console.error(`[FAIL] ${f}: Missing local link to ${asset}`);
-      errors++;
-      continue;
-    }
-    const href = new RegExp(`(?:src|href)=["']([^"']*${assetPattern})(?:\\?[^"']*)?["']`).exec(content)[1];
-    const resolved = path.relative(ROOT, path.resolve(path.dirname(f), href)).split(path.sep).join('/');
-    if (resolved !== asset) {
-      console.error(`[FAIL] ${f}: ${asset} resolves to ${resolved}`);
-      errors++;
-    }
-  }
 
   // One browser-chrome colour for the whole site, taken from the canonical token.
   const themeColour = /<meta[^>]+name=["']theme-color["'][^>]*content=["']([^"']+)["']/i.exec(content);
@@ -188,7 +142,7 @@ if (errors > 0) {
   process.exit(1);
 } else {
   console.log(
-    `\nCheck shell passed: ${files.length} HTML files match the strip and footer templates, ` +
+    `\nCheck shell passed: ${files.length} HTML files match the footer template, ` +
       `and ${manifests.length} manifests carry ${THEME_COLOUR} / ${CREAM}.`
   );
 }

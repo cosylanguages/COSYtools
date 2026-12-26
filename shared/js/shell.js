@@ -314,31 +314,6 @@
     }
 
     // --------------------------------------------------------------------------
-    // Ecosystem Strip Accessibility
-    // --------------------------------------------------------------------------
-    // The pinned strip hides its text labels at narrow widths; give the icon-only
-    // trigger and links an explicit name so they stay accessible.
-    function labelEcosystemStrip() {
-        document.querySelectorAll('.cosy-global-ecosystem, .cosy-global-login, .cosy-global-contact').forEach(function(el) {
-            if (el.getAttribute('aria-label')) return;
-            const label = el.querySelector('.cosy-global-link-label');
-            let text = label && label.textContent ? label.textContent.trim() : '';
-            if (!text) {
-                if (el.classList.contains('cosy-global-login')) text = 'Sign in';
-                else if (el.classList.contains('cosy-global-contact')) text = 'Contact us';
-                else text = 'COSY ecosystem';
-            }
-            el.setAttribute('aria-label', text);
-        });
-    }
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', labelEcosystemStrip);
-    } else {
-        labelEcosystemStrip();
-    }
-    new MutationObserver(labelEcosystemStrip).observe(document.documentElement, { childList: true, subtree: true });
-
-    // --------------------------------------------------------------------------
     // Compatibility Object
     // --------------------------------------------------------------------------
     window.COSY = window.COSY || {};

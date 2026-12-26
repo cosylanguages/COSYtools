@@ -238,13 +238,11 @@ async function runSmokeTests() {
                 const structuralCheck = await page.evaluate(() => {
                     const dictFab = document.getElementById('dict-fab');
                     const tourFab = document.getElementById('cosy-tour-fab');
-                    const strips = document.querySelectorAll('.cosy-ecosystem-strip');
                     const footers = document.querySelectorAll('.cosy-footer');
 
                     const errs = [];
                     if (dictFab) errs.push('Found removed element #dict-fab on page');
                     if (tourFab) errs.push('Found removed element #cosy-tour-fab on page');
-                    if (strips.length !== 1) errs.push(`Expected exactly 1 ecosystem strip, found ${strips.length}`);
                     if (footers.length !== 1) errs.push(`Expected exactly 1 footer, found ${footers.length}`);
 
                     return errs;

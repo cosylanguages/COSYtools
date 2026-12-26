@@ -11,7 +11,6 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const SKIP = new Set(['node_modules', '.git', 'docs']);
-// Pinned sibling copies are hashed by check:ecosystem-strip; their font fallbacks are not ours to rewrite.
 const VENDOR = path.join(ROOT, 'shared', 'vendor');
 const errors = [];
 

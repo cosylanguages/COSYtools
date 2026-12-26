@@ -90,7 +90,7 @@ assert.ok(linked >= catalog.length);
 ok(`${linked} pages: manifest and apple-touch-icon links resolve`);
 
 // Every real page must register the service worker (a page that does not gives no offline support).
-const NOT_PAGES = new Set(['offline.html', 'conjugation/template.html', 'shared/templates/footer.html', 'shared/templates/strip.html']);
+const NOT_PAGES = new Set(['offline.html', 'conjugation/template.html', 'shared/templates/footer.html']);
 const realPages = files.filter((f) => f.endsWith('.html') && !NOT_PAGES.has(path.relative(ROOT, f).split(path.sep).join('/')));
 const unregistered = realPages.filter((f) => !/<script src="[^"]*shared\/js\/sw-register\.js" defer><\/script>/.test(fs.readFileSync(f, 'utf8')));
 assert.deepEqual(unregistered.map((f) => path.relative(ROOT, f)), [], 'pages that never register the service worker');

@@ -26,12 +26,9 @@
     <link rel="stylesheet" href="../../shared/css/base.css">
     <link rel="stylesheet" href="../../shared/css/components.css">
     <link rel="stylesheet" href="../../shared/css/language-app.css">
-    <link rel="stylesheet" href="../../shared/vendor/ecosystem-strip.css?v=20261202-3">
-    <script src="../../shared/vendor/ecosystem-strip.js" defer></script>
     <script src="../../shared/js/sw-register.js" defer></script>
 </head>
 <body data-product="professional" data-language-app="{{LANG}}">
-    {{STRIP}}
 
     <header class="la-header">
         <div class="la-header-inner">

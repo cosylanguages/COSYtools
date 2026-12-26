@@ -253,15 +253,6 @@ function renderToolCards(lang, catalog, ui) {
         .join('\n');
 }
 
-function renderStrip(lang, ui) {
-    const shellLanguages = new Set(['en', 'de', 'fr', 'es', 'it', 'pt', 'ru', 'el']);
-    return fs
-        .readFileSync(path.join(ROOT, 'shared/templates/strip.html'), 'utf8')
-        .replace('{{LANG}}', shellLanguages.has(lang) ? lang : 'en')
-        .replace('{{THEME_TOGGLE_LABEL}}', ui.themeToggle)
-        .trim();
-}
-
 function renderFooter(lang, ui) {
     return fs
         .readFileSync(path.join(ROOT, 'shared/templates/footer.html'), 'utf8')
@@ -317,7 +308,6 @@ function renderPage(langInfo, catalog, count, generated, sourceCommit, ui) {
         .replaceAll('{{PRACTICE_ALL_HREF}}', escapeHtml(practiceAllHref))
         .replaceAll('{{UI_META}}', escapeHtml(meta))
         .replaceAll('{{UI_JSON}}', JSON.stringify(ui).replace(/</g, '\\u003c'))
-        .replace('{{STRIP}}', renderStrip(langInfo.code, ui))
         .replace('{{FOOTER}}', renderFooter(langInfo.code, ui))
         .replace('{{TOOLS}}', renderToolCards(langInfo.code, catalog, ui));
 }

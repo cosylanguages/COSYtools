@@ -40,8 +40,6 @@ All seven run in `npm test`. C1–C3, C5–C7 are also cheap enough to run on ev
 records the upstream URL and the SHA-256 of each copy.
 
 ```
-npm run sync:ecosystem-strip    # download, rewrite ASSETS.json, print updated/unchanged
-npm run check:ecosystem-strip   # hash every copy (part of npm test)
 ```
 
 Never edit a file in `shared/vendor/`. A local tweak fails the hash check, and the fix is

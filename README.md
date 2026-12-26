@@ -32,10 +32,7 @@ measured colour ratios and the reason behind each choice live in
 | `npm run check:sw` | The offline precache matches the tree. |
 | `npm run validate:catalog` | `catalog.json` matches the folders and datasets. |
 
-`shared/vendor/` holds byte-identical copies of COSYlanguages assets (design tokens, the
-ecosystem strip) with a SHA-256 manifest. Refresh with `npm run sync:ecosystem-strip` and
-review the diff; never edit a vendored file, because `npm run check:ecosystem-strip` hashes
-every copy.
+`shared/vendor/` holds byte-identical copies of shared COSYlanguages assets with a SHA-256 manifest. Refresh them deliberately and never edit a vendored file.
 
 ---
 
